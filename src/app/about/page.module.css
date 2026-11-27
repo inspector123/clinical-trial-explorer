@@ -1,0 +1,119 @@
+.page {
+  padding-top: var(--space-6);
+}
+
+.page > * {
+  max-width: 48rem;
+}
+
+.intro {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  font-size: var(--text-lg);
+}
+
+.section {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+}
+
+.section > p {
+  max-width: var(--measure);
+}
+
+.facts {
+  display: grid;
+  border-top: 1px solid var(--color-border);
+}
+
+.facts > div {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (min-width: 40em) {
+  .facts > div {
+    grid-template-columns: 12rem minmax(0, 1fr);
+  }
+}
+
+.facts dt {
+  font-weight: var(--weight-bold);
+}
+
+.facts dd {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+  color: var(--color-text-muted);
+}
+
+.facts .value {
+  color: var(--color-text);
+  font-weight: var(--weight-bold);
+  overflow-wrap: anywhere;
+}
+
+.params {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.rejected,
+.noteCounts,
+.files {
+  display: grid;
+  gap: var(--space-2);
+  max-width: var(--measure);
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+/* Wide tables scroll inside their own box on a narrow screen instead of widening the page. */
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+
+.table caption {
+  padding-bottom: var(--space-2);
+  font-weight: var(--weight-bold);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  text-align: right;
+  vertical-align: top;
+}
+
+.table th[scope='row'],
+.table thead th:first-child {
+  text-align: left;
+}
+
+.table th[scope='row'] {
+  font-weight: var(--weight-regular);
+}
+
+.table thead th {
+  border-bottom-color: var(--color-control);
+}
+
+.scope {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}

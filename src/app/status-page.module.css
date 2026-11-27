@@ -1,0 +1,21 @@
+/* The not-found and error pages. */
+.page {
+  display: grid;
+  gap: var(--space-4);
+  padding-top: var(--space-7);
+}
+
+.page > * {
+  max-width: 48rem;
+}
+
+.page p {
+  max-width: var(--measure);
+}
+
+.links {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: 1.25rem;
+}

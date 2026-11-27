@@ -1,0 +1,106 @@
+.page {
+  padding-top: var(--space-6);
+}
+
+.page > * {
+  max-width: 48rem;
+}
+
+.intro {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  font-size: var(--text-lg);
+}
+
+.index {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-surface);
+}
+
+.indexTitle {
+  margin-bottom: var(--space-2);
+  font-weight: var(--weight-bold);
+}
+
+.index ul {
+  columns: 2 13rem;
+  column-gap: var(--space-5);
+}
+
+.index li {
+  break-inside: avoid;
+}
+
+.index a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+}
+
+.term {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.short {
+  max-width: var(--measure);
+  font-size: var(--text-lg);
+}
+
+.definition {
+  max-width: var(--measure);
+  color: var(--color-text-muted);
+}
+
+.source {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.values {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.values h3 {
+  font-size: var(--text-md);
+}
+
+.values dl {
+  display: grid;
+  border-top: 1px solid var(--color-border);
+}
+
+.value {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  padding: var(--space-3) var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (min-width: 40em) {
+  .value {
+    grid-template-columns: 12rem minmax(0, 1fr);
+  }
+}
+
+/* The entry a link points to is highlighted, so the reader sees where they landed. */
+.value:target {
+  background: var(--color-chip-bg);
+}
+
+.value dt {
+  font-weight: var(--weight-bold);
+}
+
+.value dd {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}

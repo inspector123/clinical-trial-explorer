@@ -1,0 +1,277 @@
+/*
+ * Design tokens, a small reset and the few global helpers. Components style
+ * themselves with CSS Modules that read these custom properties. Dark mode
+ * follows the reader's system setting and only overrides color tokens.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
+  --weight-regular: 400;
+  --weight-bold: 600;
+  --measure: 70ch;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius-control: 4px;
+  --radius-card: 6px;
+  --radius-pill: 999px;
+  --target-size: 2.75rem;
+
+  --color-bg: #ffffff;
+  --color-surface: #f5f7fa;
+  --color-text: #16191f;
+  --color-text-muted: #4a5361;
+  --color-border: #d5dae1;
+  --color-control: #6b7480;
+  --color-accent: #1a56a8;
+  --color-on-accent: #ffffff;
+  --color-track: #e3e8ef;
+  --color-focus: #0b57d0;
+  --color-warn-bg: #fff5e0;
+  --color-warn-text: #6b3e00;
+  --color-warn-border: #b76e00;
+  --color-danger-bg: #fdecec;
+  --color-danger-text: #8a1616;
+  --color-danger-border: #c62828;
+  --color-ok-bg: #e6f4ea;
+  --color-ok-text: #1e5e2e;
+  --color-chip-bg: #eaf1fb;
+  --color-chip-text: #123f7d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #111418;
+    --color-surface: #1a1f26;
+    --color-text: #e6e9ee;
+    --color-text-muted: #a9b2be;
+    --color-border: #343c47;
+    --color-control: #8a94a3;
+    --color-accent: #8ab8ff;
+    --color-on-accent: #111418;
+    --color-track: #2a313b;
+    --color-focus: #a8c7fa;
+    --color-warn-bg: #2e2410;
+    --color-warn-text: #ffd89a;
+    --color-warn-border: #e0a64b;
+    --color-danger-bg: #301617;
+    --color-danger-text: #ffb4ab;
+    --color-danger-border: #f28b82;
+    --color-ok-bg: #15291b;
+    --color-ok-text: #9bd8a9;
+    --color-chip-bg: #1b2b44;
+    --color-chip-text: #cfe0ff;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+main {
+  flex: 1;
+}
+
+/* The skip link moves focus to main, which is not a control, so it shows no ring. */
+main:focus {
+  outline: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: var(--weight-bold);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-2xl);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+h3 {
+  font-size: var(--text-lg);
+}
+
+h4 {
+  font-size: var(--text-md);
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+code {
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+/* One focus style everywhere: a thick outline that clears the element. */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Headings that receive focus from code show no ring; the reader did not tab to them. */
+[tabindex='-1']:focus:not(:focus-visible) {
+  outline: none;
+}
+
+[id] {
+  scroll-margin-top: var(--space-5);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+@media (min-width: 48em) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+}
+
+/* Text reads best at about 70 characters per line. */
+.prose {
+  max-width: var(--measure);
+}
+
+/* Skip links stay out of sight until a keyboard user tabs to them. */
+.skip-link {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 10;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-bg);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-control);
+  font-weight: var(--weight-bold);
+}
+
+.skip-link:not(:focus) {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}

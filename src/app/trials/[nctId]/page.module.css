@@ -1,0 +1,146 @@
+/* The trial page is one column at every width, at most 48rem wide and aligned with the header. */
+.page {
+  padding-top: var(--space-5);
+}
+
+.page > * {
+  max-width: 48rem;
+}
+
+.header {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.kicker {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.title {
+  margin-top: calc(-1 * var(--space-3));
+  overflow-wrap: anywhere;
+}
+
+.officialTitle {
+  color: var(--color-text-muted);
+}
+
+/* Phase, study type and Fred Hutch status side by side, stacked on narrow screens. */
+.headline {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+@media (min-width: 40em) {
+  .headline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.headline dt {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+
+.headline dd {
+  font-weight: var(--weight-bold);
+}
+
+.noteList {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+}
+
+.registryLink {
+  font-weight: var(--weight-bold);
+}
+
+.registryLink > svg {
+  margin-left: var(--space-1);
+  vertical-align: -0.25em;
+}
+
+.updated {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.toc {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-surface);
+}
+
+.tocTitle {
+  font-weight: var(--weight-bold);
+}
+
+.toc ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+}
+
+.toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+}
+
+.section {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-7);
+}
+
+.section h3 {
+  margin-top: var(--space-2);
+}
+
+.lead {
+  max-width: var(--measure);
+  color: var(--color-text-muted);
+}
+
+.outcomes {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--measure);
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.measure {
+  font-weight: var(--weight-bold);
+  overflow-wrap: anywhere;
+}
+
+.timeFrame {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.dataLink {
+  margin-top: var(--space-7);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+}

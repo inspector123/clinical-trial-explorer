@@ -1,0 +1,358 @@
+/*
+ * One column on phones and tablets; from 64em the filters sit in a 26rem
+ * column beside the results. Every track is minmax(0, 1fr), so a long
+ * unbroken word such as "Cyclophosphamide/Tacrolimus/Mycophenolate" wraps
+ * inside its card instead of widening the page.
+ */
+.explorer {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+@media (min-width: 64em) {
+  .explorer {
+    grid-template-columns: 26rem minmax(0, 1fr);
+    align-items: start;
+    column-gap: var(--space-7);
+  }
+}
+
+.skipToResults {
+  top: 0;
+  left: 0;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+/* Search */
+
+.search {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.searchLabel {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+}
+
+.hint {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.searchField {
+  position: relative;
+  margin-top: var(--space-1);
+}
+
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  left: var(--space-3);
+  color: var(--color-text-muted);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.searchField input {
+  width: 100%;
+  min-height: var(--target-size);
+  padding: var(--space-2) var(--space-3) var(--space-2) 2.5rem;
+  border: 1px solid var(--color-control);
+  border-radius: var(--radius-control);
+  background: var(--color-bg);
+}
+
+.searchField input:disabled {
+  background: var(--color-surface);
+}
+
+/* Phase chart */
+
+.chartSection {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.caption {
+  max-width: var(--measure);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.tableToggle summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-size);
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%;
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.table caption {
+  padding-bottom: var(--space-2);
+  color: var(--color-text-muted);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+  text-align: right;
+}
+
+.table th[scope='row'],
+.table th:first-child {
+  text-align: left;
+}
+
+.table thead th {
+  border-bottom-color: var(--color-control);
+}
+
+.table tfoot th,
+.table tfoot td {
+  border-bottom: 0;
+  font-weight: var(--weight-bold);
+}
+
+/* More filters: a disclosure until 64em, then always open with the toggle hidden. */
+
+.more {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.moreHeading {
+  font-size: var(--text-xl);
+}
+
+.moreToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--target-size);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-control);
+  border-radius: var(--radius-control);
+  background: var(--color-bg);
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
+  text-align: left;
+}
+
+.moreToggle:hover {
+  background: var(--color-surface);
+}
+
+.selectedCount {
+  font-weight: var(--weight-regular);
+}
+
+.chevron {
+  flex: none;
+  transition: transform 150ms ease-out;
+}
+
+.moreToggle[aria-expanded='true'] .chevron {
+  transform: rotate(180deg);
+}
+
+.moreTitle {
+  display: none;
+}
+
+.morePanel {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.morePanel[hidden] {
+  display: none;
+}
+
+@media (min-width: 40em) and (max-width: 63.99em) {
+  .morePanel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+}
+
+@media (min-width: 64em) {
+  .moreToggle {
+    display: none;
+  }
+
+  .moreTitle {
+    display: inline;
+  }
+
+  .morePanel[hidden] {
+    display: grid;
+  }
+}
+
+/* Results */
+
+.resultsHeader {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.resultsHeader h2 {
+  font-variant-numeric: tabular-nums;
+}
+
+.order {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.active {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  align-items: center;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 2rem;
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--color-chip-bg);
+  color: var(--color-chip-text);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-align: left;
+}
+
+.chip:hover {
+  border-color: var(--color-chip-text);
+}
+
+.chipIcon {
+  flex: none;
+}
+
+.clearAll {
+  min-height: 2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.clearAll:hover {
+  text-decoration-thickness: 2px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+/* Loading placeholders: plain blocks with no shimmer. */
+.placeholder {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.placeholder span {
+  display: block;
+  height: 0.875rem;
+  border-radius: 2px;
+  background: var(--color-track);
+}
+
+.placeholder span:nth-child(1) {
+  width: 30%;
+}
+
+.placeholder span:nth-child(2) {
+  width: 85%;
+  height: 1.25rem;
+}
+
+.placeholder span:nth-child(3) {
+  width: 65%;
+  height: 4.5rem;
+}
+
+.empty {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px dashed var(--color-control);
+  border-radius: var(--radius-card);
+}
+
+.emptyTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.failed {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 48rem;
+}
+
+@media (forced-colors: active) {
+  .chip {
+    border-color: ButtonText;
+  }
+
+  .placeholder span {
+    background: GrayText;
+  }
+}

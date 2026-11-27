@@ -1,0 +1,89 @@
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  /* Drug and gene names can run to 40 characters without a space. */
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 48em) {
+  .card {
+    padding: var(--space-4) var(--space-5) var(--space-5);
+  }
+}
+
+.id {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.title {
+  margin-top: calc(-1 * var(--space-2));
+  font-size: var(--text-lg);
+  line-height: 1.35;
+}
+
+.title a {
+  overflow-wrap: anywhere;
+}
+
+.excerpt {
+  max-width: var(--measure);
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.facts > div {
+  display: grid;
+  gap: 0 var(--space-4);
+}
+
+.facts dt {
+  color: var(--color-text-muted);
+  font-weight: var(--weight-bold);
+}
+
+.facts dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* From 30em the term and value sit side by side. */
+@media (min-width: 30em) {
+  .facts > div {
+    grid-template-columns: 11rem minmax(0, 1fr);
+  }
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.note {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  color: var(--color-warn-text);
+  font-size: var(--text-sm);
+}
+
+.note > svg {
+  flex: none;
+  margin-top: 0.0625rem;
+}
