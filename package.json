@@ -24,7 +24,8 @@
     "data:build": "tsx pipeline/build.ts",
     "data:check": "tsx pipeline/build.ts --check",
     "data:refresh": "pnpm data:fetch && pnpm data:build",
-    "data:fixtures": "tsx pipeline/fixtures.ts"
+    "data:fixtures": "tsx pipeline/fixtures.ts",
+    "infra:check": "bash infra/check.sh"
   },
   "dependencies": {
     "next": "16.4.6",

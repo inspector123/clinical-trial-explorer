@@ -8,9 +8,15 @@ playwright-report/
 .terraform/
 *.tfstate
 *.tfstate.*
+*.tfplan
+.cache/
 *.tsbuildinfo
 next-env.d.ts
 .env*
 .DS_Store
 data/validation-report.json
 pipeline/.test-output/
+data/raw.next/
+data/raw.previous/
+public/data.next/
+public/data.previous/

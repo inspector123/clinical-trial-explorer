@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  site:
+    name: Type check, lint, test, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+
+      # The committed files in public/data must be exactly what the committed
+      # raw snapshot and the pipeline code produce.
+      - run: pnpm data:check
+
+      # Build under the same sub-path as the GitHub Pages demo, so a link or a
+      # data request that ignores the base path fails here.
+      - run: pnpm build:subpath
+      - run: pnpm check:budget
+
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm e2e
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
+  infra:
+    name: Check the Terraform, edge function and release script
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      # Static checks only: format, validate, syntax and shellcheck. Nothing
+      # here needs AWS credentials, and nothing is applied.
+      - run: bash infra/check.sh

@@ -14,6 +14,11 @@ export default defineConfig({
     // Tests run in Node. A component test opts into a browser-like DOM with a
     // "// @vitest-environment jsdom" comment at the top of its file.
     environment: 'node',
-    include: ['pipeline/**/*.test.ts', 'src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
+    include: [
+      'pipeline/**/*.test.ts',
+      'src/**/*.test.{ts,tsx}',
+      'scripts/**/*.test.ts',
+      'infra/**/*.test.ts',
+    ],
   },
 });
