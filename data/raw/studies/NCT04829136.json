@@ -1,0 +1,212 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04829136",
+      "briefTitle": "Sustained Oral Fiber Supplementation for Patients Undergoing Treatment for Hematological Malignancies",
+      "officialTitle": "Feasibility of Implementing Sustained Oral Fiber Supplementation for Patients Undergoing Treatment for Hematological Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-06-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-02-26",
+      "studyFirstSubmitQcDate": "2021-04-01",
+      "studyFirstPostDateStruct": {
+        "date": "2021-04-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial examines sustained oral fiber supplementation for patients undergoing treatment for hematological malignancies. Patients undergoing cancer treatment, including donor stem cell transplantation often develop oral and gastrointestinal damage from chemotherapy, radiotherapy, or graft-versus-host disease. Oral fiber nutrition support may improve overall nutrition, support a normal gut microbiome (bacteria that live in the gut) and/or improve gut function in patients undergoing treatment for hematological malignancies.",
+      "detailedDescription": "OUTLINE:\n\nCurrent study design: Patients receive fiber supplementation orally (PO) or enterally starting 14 to 5 days prior to standard of care treatment and continuing until day 42 post-treatment. Patients who are not able to receive sufficient nutrition by mouth may receive parenteral nutrition or enteral nutrition by feeding tube from the hospital. Patients may undergo blood sample collection throughout the study.\n\nPrevious study design: Before this study was amended in January 2024, patients were randomized to 1 of 2 arms.\n\nPrevious Arm I: Patients received enteral nutrition via nasoenteric feeding tube starting on day 1 until hospital discharge.\n\nPrevious Arm II: Patients received standard of care nutritional support.\n\nAfter completion of study treatment, patients are followed up at days 42, 60 and 90 days post transplant."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic and Lymphatic System Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (enteral nutrition) [Discontinued in January 2024]",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive enteral nutrition via nasoenteric feeding tube starting on day 1 until hospital discharge.",
+          "interventionNames": [
+            "Dietary Supplement: Kate Farms 1.0",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Arm II (standard of care) [Discontinued in January 2024]",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive standard of care nutritional support.",
+          "interventionNames": [
+            "Dietary Supplement: Standard of Care Nutritional Support",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Supportive care (Fiber) [Current study activity]",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive fiber supplementation PO or enterally starting 14 to 5 days prior to standard of care treatment and continuing until day 42 post-treatment. Stool will be collected at different time points throughout the study. Patients may also undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Other: Survey Administration",
+            "Dietary Supplement: Dietary Supplement",
+            "Procedure: Biospecimen Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Fiber and Dietary Assessments"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "Kate Farms 1.0",
+          "description": "Given enteral nutrition via nasoenteric feeding",
+          "armGroupLabels": [
+            "Arm I (enteral nutrition) [Discontinued in January 2024]"
+          ],
+          "otherNames": [
+            "Polymeric Enteral Nutrition Formula"
+          ]
+        },
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "Standard of Care Nutritional Support",
+          "description": "Given standard of care, which may be parenteral nutrition",
+          "armGroupLabels": [
+            "Arm II (standard of care) [Discontinued in January 2024]"
+          ],
+          "otherNames": [
+            "hyperalimentation",
+            "parenteral nutrition",
+            "Total Parenteral Nutrition",
+            "TPN"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (enteral nutrition) [Discontinued in January 2024]",
+            "Arm II (standard of care) [Discontinued in January 2024]",
+            "Supportive care (Fiber) [Current study activity]"
+          ]
+        },
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "Dietary Supplement",
+          "description": "Receive fiber supplementation orally or enterally",
+          "armGroupLabels": [
+            "Supportive care (Fiber) [Current study activity]"
+          ],
+          "otherNames": [
+            "nutritional supplement",
+            "supplemental nutrition",
+            "Supplements"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood and stool samples",
+          "armGroupLabels": [
+            "Supportive care (Fiber) [Current study activity]"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Supportive care (Fiber) [Current study activity]"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Fiber and Dietary Assessments",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Supportive care (Fiber) [Current study activity]"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Study participation rates",
+          "description": "The proportion of eligible patients who consent to enroll in the study will be computed based on the number approached and estimated with 95% confidence intervals.",
+          "timeFrame": "Assessed at consenting"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Able to provide written informed consent prior to initiation of any study procedures\n* Any diagnosed hematological malignancy\n* At least 18 years of age\n* Planned treatment at Fred Hutchinson Cancer Center and/or University of Washington Medical Center\n\nExclusion Criteria:\n\n* Major psychiatric diagnosis that impairs cognitive functioning or is not controlled at the time of the approach, as judged by the patient's medical team\n* Pregnant or breastfeeding. Pregnancy test is obtained as part of pre-transplant evaluation in women of child-bearing potential at arrival to transplant and again within 7 days of conditioning and will be confirmed as negative by review of the chart",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

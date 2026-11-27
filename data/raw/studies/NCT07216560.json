@@ -1,0 +1,162 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07216560",
+      "briefTitle": "First-in-human Study of 7MW4911 in GI Cancer",
+      "officialTitle": "A Phase I/II Study of 7MW4911 to Evaluate the Safety, Pharmacokinetics and Efficacy in Patients With Advanced Colorectal Cancer and Other Advanced Gastrointestinal Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-01-13",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-09-24",
+      "studyFirstSubmitQcDate": "2025-10-10",
+      "studyFirstPostDateStruct": {
+        "date": "2025-10-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Mabwell (Shanghai) Bioscience Co., Ltd.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is the first-in-human study of 7MW4911 in US patients, to investigate its prelimary safety and efficacy in patients with gastrointestinal cancers."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "GI Cancers"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "7MW4911",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: 7MW4911"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "7MW4911",
+          "description": "study drug",
+          "armGroupLabels": [
+            "7MW4911"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence and rates of adverse events",
+          "description": "To assess the safety and tolerability of 7MW4911 in patients with advanced colorectal cancer and other advanced gastrointestinal tumors",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "MTD, RED, and RP2D",
+          "description": "To determine the maximum tolerated dose (MTD) and recommended expansion dose (RED) or the recommended phase II dose (RP2D)",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged 18 and above\n2. ECOG 0-1\n3. Life expectancy ≥ 3 months\n4. Advanced or metastatic gastrointestinal cancer that has progressed after standard of care.\n5. Disease progression after the most recent treatment regimen\n6. At least one measurable lesion according to RECIST v1.1\n7. Provision of archival tumor tissue or fresh biopsy.\n8. Adequte hematologic funciton, liver function and renal function.\n9. Comply with contraceptive requirements\n\nExclusion Criteria:\n\n1. Other concurrent malignancy in the recent 3 years except for adequately treated carcinoma in situ.\n2. Active, untreated or symptomatic CNS metastasis\n3. Effusions that require frequent drainage\n4. Patients with active autoimmune disease, except for type I diabetes, hypothyroidism and other autoimmune disease that does not require systemic treatment.\n5. Severe respiratory disease that required hospitalization in the last 28 days.\n6. Significant and uncontrolled cardiovascular disease or events in the 6 months prior to study drug administration\n7. Poorly controlled blood glucose with fasting blood glucose above 10mmol/L\n8. Recipient of allogeneic stem cell transplant or organ transplant\n9. Active HIV or hepatitis B/C infection. Infection requiring systemic IV in the 14 days prior to study drug administration.\n10. Experiencing toxicities from prior anti-cancer therapies that have not recovered to CTCAE grade 0-1, except for alopecia and endocrinopathies.\n11. Prohibited treatment and treatment that requires washout period\n\n    1. Has received another Topo-I payload ADC, and/or another CDH17 targeting therapy.\n    2. Received other cancer therapy within 5 half-lives or 21 days prior to study drug administration.\n    3. Major surgeries within 28 days prior to study drug administration\n    4. Investigational therapy within 28 days prior to study drug administration\n    5. Systemic treatment with immunosuppressive agents within 28 days prior to first drug administration. Physiological dose of glucocorticoid, topical glucocorticoid are allowed.\n    6. Use of strong CYP3A4 inhibitor or inducer\n12. Known hypersensitivity to 7MW4911 or components of the formulation\n13. Abuse of narcotic or psychoactive drugs\n14. Pregnant or breastfeeding women\n15. Other circumstances or conditions where the investigator judges to be unsuitable for study.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Hematology Oncology Associates of the Treasure Coast",
+          "status": "RECRUITING",
+          "city": "Port Saint Lucie",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "START",
+          "status": "RECRUITING",
+          "city": "Long Island City",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "START Moutain Region",
+          "status": "RECRUITING",
+          "city": "West Valley City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

@@ -1,0 +1,546 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05650632",
+      "briefTitle": "A Study to Assess Adverse Events of Intravenously (IV) Infused Etentamig (ABBV-383) in Adult Participants With Relapsed or Refractory Multiple Myeloma",
+      "officialTitle": "A Multicenter, Phase 1b, Open-label Study to Evaluate Dose Optimization Measures and Safety of Etentamig (ABBV-383) in Subjects With Relapsed or Refractory Multiple Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-03-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-12-06",
+      "studyFirstSubmitQcDate": "2022-12-06",
+      "studyFirstPostDateStruct": {
+        "date": "2022-12-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "AbbVie",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Multiple Myeloma (MM) is a cancer of the blood's plasma cells ( blood cell). The cancer is typically found in the bones and bone marrow (the spongy tissue inside of the bones) and can cause bone pain, fractures, infections, weaker bones, and kidney failure. Treatments are available, but MM can come back (relapsed) or may not get better (refractory) with treatment. This is a study to determine adverse events and change in disease symptoms of etentamig (ABBV-383) in adult participants with relapsed/refractory (R/R) MM.\n\nEtentamig (ABBV-383) is an investigational drug being developed for the treatment of R/R Multiple Myeloma (MM). This study is broken into 4 Arms; Arm A (Parts 1 and 2), Arm B and Arms C \\& D. Arm A includes 2 parts: step-up dose optimization (Part 1) and dose expansion (Part 2). In Part 1, different level of step-up doses are tested followed by the target dose of etentamig (ABBV-383). In Part 2, the step-up dose identified in Part 1 (Dose A) will be used followed by the target dose A of etentamig (ABBV-383). In Arm B a flat dose of etentamig (ABBV-383) will be tested. In Arms C \\& D, the step-up dose identified in Arm A will be used followed by the target dose of etentamig (ABBV-383) to investigate outpatient administration of etentamig (ABBV-383). In Arm E, etentamig (ABBV-383) will be investigated for outpatient administration. Around 250 adult participants with relapsed/refractory multiple myeloma will be enrolled at approximately 50 sites across the world.\n\nParticipants will receive etentamig (ABBV-383) as an infusion into the vein in 28 day cycles for approximately 3 years.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, checking for side effects and questionnaires."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "keywords": [
+        "Multiple Myeloma",
+        "Cancer",
+        "ABBV-383",
+        "B-Cell Maturation Antigen"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 250,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (Part 1): ABBV-383 Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "description": "B-cell maturation antigen (BCMA) naïve participants will receive different doses of ABBV-383 in 28 day cycles.",
+          "interventionNames": [
+            "Drug: Etentamig (ABBV-383)"
+          ]
+        },
+        {
+          "label": "Arm A (Part 2): ABBV-383 Dose Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "BCMA naïve participants will receive the dose of ABBV-383 dose A in 28 day cycles.",
+          "interventionNames": [
+            "Drug: Etentamig (ABBV-383)"
+          ]
+        },
+        {
+          "label": "Arm B: ABBV-383 BCMA Exposed",
+          "type": "EXPERIMENTAL",
+          "description": "Participants previously exposed to BCMA-targeted agents will receive ABBV-383 Dose A in 28 day cycles.",
+          "interventionNames": [
+            "Drug: Etentamig (ABBV-383)"
+          ]
+        },
+        {
+          "label": "Arm C: ABBV-383 Step Up",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive step up dose and full target dose of ABBV-383 in 28 day cycles.",
+          "interventionNames": [
+            "Drug: Etentamig (ABBV-383)"
+          ]
+        },
+        {
+          "label": "Arm D: ABBV-383 Step Up",
+          "type": "EXPERIMENTAL",
+          "description": "Participants who have received at least 1 and no more than 3 prior lines of therapy will receive step up dose and full target dose of ABBV-383 in 28 day cycles.",
+          "interventionNames": [
+            "Drug: Etentamig (ABBV-383)"
+          ]
+        },
+        {
+          "label": "Arm E: ABBV-383 Step Up",
+          "type": "EXPERIMENTAL",
+          "description": "Participants who have received 1 line of therapy will receive step up dose and full target dose of ABBV-383 in 28 day cycles.",
+          "interventionNames": [
+            "Drug: Etentamig (ABBV-383)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Etentamig (ABBV-383)",
+          "description": "Intravenous Infusion",
+          "armGroupLabels": [
+            "Arm A (Part 1): ABBV-383 Dose Escalation",
+            "Arm A (Part 2): ABBV-383 Dose Expansion",
+            "Arm B: ABBV-383 BCMA Exposed",
+            "Arm C: ABBV-383 Step Up",
+            "Arm D: ABBV-383 Step Up",
+            "Arm E: ABBV-383 Step Up"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Arm A (Part 1 and Part 2) Arm C, Arm D, and Arm E: Number of Grade >= 2 Cytokine Release Syndrome (CRS) Events",
+          "description": "CRS is defined by fever, hypoxia, and hypotension and graded according to the American Society for Transplantation and Cellular Therapy (ASTCT) guidelines",
+          "timeFrame": "Up to Day 28"
+        },
+        {
+          "measure": "Arm B: Number of Adverse Events (AEs) of Special Interest (CRS and Immune Effector Cell-associated Neurotoxicity Syndrome [ICANS])",
+          "description": "AEs of special interest will be graded according to American Society for Transplantation and Cellular Therapy (ASTCT) 2019 guidelines. All other AEs will be graded according to the National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) Version 5.0.",
+          "timeFrame": "Up to Day 28"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Must have measurable disease as outlined in the protocol.\n* Eastern Cooperative Oncology Group (ECOG) performance of \\<= 2. Arm C and Arm D: ECOG performance of \\<= 1.\n* Relapsed/refractory (R/R) multiple myeloma (MM) with documented evidence of progression during or after the participant's last treatment regimen based on the investigator's determination of the International Myeloma Working Group (IMWG) 2016 criteria.\n* Must be naïve to treatment with etentamig (ABBV-383).\n* Arm A: Must have received at least 3 or more lines of therapy, including a proteasome inhibitor (PI), an immunomodulatory imide drug (IMiD), and an anti-CD38 monoclonal antibody.\n* Arm B: Must have received at least 2 or more lines of therapy, including exposure to a PI, an IMiD, an anti-CD38 monoclonal antibody, and a prior B-cell maturation antigen (BCMA)-targeted therapy (must be an anti-drug conjugate \\[ADC\\] or chimeric antigen receptor T-cell \\[CAR-T\\] directed against BCMA).\n* Arm C: Must have received at least 2 or more lines of therapy, including exposure to a PI, an IMiD, and an anti-CD38 monoclonal antibody. Must be suitable for outpatient administration of etentamig (ABBV-383).\n* Arm D: Must have received at least 1 and no more than 3 prior lines of therapy, including exposure to a PI, an IMiD, or an anti-CD38 monoclonal antibody. Must be suitable for outpatient administration of etentamig (ABBV-383).\n* Arm E: Must have received 1 line of therapy, including exposure to a PI, an IMiD, and an anti-CD38 monoclonal antibody. Must have never received BCMA-targeted therapy.\n\nExclusion Criteria:\n\n* Arm A: Received BCMA-targeted therapy.\n* Arm C and Arm D: Rapidly progressing disease per investigator.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Arizona /ID# 251405",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Highlands Oncology Group - Springdale /ID# 267742",
+          "status": "RECRUITING",
+          "city": "Springdale",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers - Aurora /ID# 268574",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants /ID# 268560",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Hope And Healing Cancer Services /ID# 268536",
+          "status": "RECRUITING",
+          "city": "Hinsdale",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Fort Wayne Medical Oncology And Hematology /ID# 268179",
+          "status": "RECRUITING",
+          "city": "Fort Wayne",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Franciscan St. Francis Health /ID# 280928",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "East Jefferson General Hospital /ID# 251204",
+          "status": "RECRUITING",
+          "city": "Metairie",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Rochester /ID# 251164",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "NHO Revive Research Institute, LLC /ID# 267869",
+          "status": "RECRUITING",
+          "city": "Lincoln",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Cancer Specialists - Omaha - Wright Street /ID# 282497",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai /ID# 251166",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center-Koch Center /ID# 251167",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina /ID# 251203",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Wake Forest Baptist Medical Center /ID# 251165",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University Of Cincinnati Medical Center /ID# 251746",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Willamette Valley Cancer Institute and Research Center /ID# 267088",
+          "status": "RECRUITING",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt Ingram Cancer Center /ID# 252470",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Central/South Texas /ID# 268563",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Dallas - Worth Street /ID# 280064",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Consultants /ID# 268323",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Northeast Texas /ID# 268877",
+          "status": "RECRUITING",
+          "city": "Tyler",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists - Fairfax /ID# 268559",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center - Seattle - Eastlake Avenue East /ID# 267940",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties Tacoma /ID# 267117",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Juravinski Cancer Centre /ID# 252053",
+          "status": "RECRUITING",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Ottawa Hospital Research Institute /ID# 252151",
+          "status": "COMPLETED",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Odense University Hospital /ID# 251261",
+          "status": "RECRUITING",
+          "city": "Odense",
+          "state": "Region Syddanmark",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Vejle Sygehus /ID# 251260",
+          "status": "RECRUITING",
+          "city": "Vejle",
+          "state": "Region Syddanmark",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Institut Paoli-Calmettes /ID# 252100",
+          "status": "COMPLETED",
+          "city": "Marseille",
+          "state": "Bouches-du-Rhone",
+          "country": "France"
+        },
+        {
+          "facility": "Hopitaux Universitaires Henri Mondor - Hopital Henri Mondor /ID# 252101",
+          "status": "COMPLETED",
+          "city": "Créteil",
+          "state": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Nantes, Hotel Dieu -HME /ID# 251196",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "state": "Pays de la Loire Region",
+          "country": "France"
+        },
+        {
+          "facility": "HCL - Hopital Lyon Sud /ID# 251223",
+          "status": "RECRUITING",
+          "city": "Pierre-Bénite",
+          "state": "Rhone",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Poitiers - La miletrie /ID# 251219",
+          "status": "RECRUITING",
+          "city": "Poitiers",
+          "state": "Vienne",
+          "country": "France"
+        },
+        {
+          "facility": "AP-HP - Hopital Saint-Antoine /ID# 252326",
+          "status": "COMPLETED",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Rabin Medical Center. /ID# 251330",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "state": "Central District",
+          "country": "Israel"
+        },
+        {
+          "facility": "Hadassah Medical Center-Hebrew University /ID# 252079",
+          "status": "RECRUITING",
+          "city": "Jerusalem",
+          "state": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "The Chaim Sheba Medical Center /ID# 251329",
+          "status": "RECRUITING",
+          "city": "Ramat Gan",
+          "state": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Tel Aviv Sourasky Medical Center /ID# 251573",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "state": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Hospital Universitario Marques de Valdecilla /ID# 251528",
+          "status": "RECRUITING",
+          "city": "Santander",
+          "state": "Cantabria",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Puerta de Hierro - Majadahonda /ID# 251545",
+          "status": "COMPLETED",
+          "city": "Majadahonda",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario de Salamanca /ID# 251529",
+          "status": "RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "UCLH NHS FT - NIHR UCLH Clinical Research Facility /ID# 251357",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "Greater London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie Hospital /ID# 251774",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,1591 @@
+{
+  "schemaVersion": 1,
+  "terms": {
+    "nctId": {
+      "label": "NCT number",
+      "short": "The ID the registry gives each study, such as NCT01234567. Use it to look the study up.",
+      "definition": "The unique identification code given to each clinical study upon registration at ClinicalTrials.gov. The format is \"NCT\" followed by an 8-digit number (for example, NCT00000419).",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "studyType": {
+      "label": "Study type",
+      "short": "Whether researchers give participants a treatment to test it, or observe people without assigning one.",
+      "definition": "Describes the nature of a clinical study. Study types include interventional studies (also called clinical trials), observational studies (including patient registries), and expanded access.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "phase": {
+      "label": "Phase",
+      "short": "How far the testing of a drug has come, from first tests in people (phase 1) to large comparisons (phase 3).",
+      "definition": "The stage of a clinical trial studying a drug or biological product, based on definitions developed by the U.S. Food and Drug Administration (FDA). The phase is based on the study's objective, the number of participants, and other characteristics. There are five phases: Early Phase 1 (formerly listed as Phase 0), Phase 1, Phase 2, Phase 3, and Phase 4. Not Applicable is used to describe trials without FDA-defined phases, including trials of devices or behavioral interventions.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "overallStatus": {
+      "label": "Overall recruitment status",
+      "short": "Whether the study as a whole is enrolling people. Every study on this site was recruiting when copied.",
+      "definition": "The recruitment status for the clinical study as a whole, based upon the status of the individual sites. If at least one facility in a multi-site clinical study has an Individual Site Status of \"Recruiting,\" then the Overall Recruitment Status for the study must be \"Recruiting.\"",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+      }
+    },
+    "fredHutchSiteStatus": {
+      "label": "Status at Fred Hutch",
+      "short": "Whether the Fred Hutch site is enrolling now. A study can recruit elsewhere before Fred Hutch opens.",
+      "definition": "The recruitment status that the sponsor reports for the Fred Hutch site of the study. A study can be recruiting overall while its Fred Hutch site has not opened yet or has stopped enrolling. When a study lists more than one Fred Hutch site, the most open status is shown, in this order: recruiting, available, enrolling by invitation, not yet recruiting, active and not recruiting, suspended, completed, terminated, withdrawn.",
+      "source": {
+        "kind": "project",
+        "url": null
+      }
+    },
+    "conditions": {
+      "label": "Conditions",
+      "short": "The diseases or health issues the study is about, in the sponsor's own words.",
+      "definition": "The disease, disorder, syndrome, illness, or injury that is being studied. On ClinicalTrials.gov, conditions may also include other health-related issues, such as lifespan, quality of life, and health risks.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "conditionGroups": {
+      "label": "Condition group",
+      "short": "A broad group such as lung cancer or leukemia, assigned by this site so similar studies can be found together.",
+      "definition": "A small set of groups made for this site so that studies can be filtered by the kind of condition they study. The groups come from the MeSH terms that the registry assigned to the conditions of a study. Only when the registry assigned none are they taken from the condition names. A study can belong to more than one group, so the group counts add up to more than the number of studies.",
+      "source": {
+        "kind": "project",
+        "url": null
+      }
+    },
+    "meshTerms": {
+      "label": "MeSH terms",
+      "short": "Standard medical terms the registry matched to the sponsor's condition names.",
+      "definition": "Terms from Medical Subject Headings (MeSH), the vocabulary that the U.S. National Library of Medicine uses to index medical topics. ClinicalTrials.gov matches the condition names of each study to MeSH terms, which gives one name to a disease that sponsors spell in different ways. When no condition name matches, the registry assigns no terms.",
+      "source": {
+        "kind": "project",
+        "url": null
+      }
+    },
+    "interventions": {
+      "label": "Interventions",
+      "short": "What the study gives or does to participants, such as a drug, a procedure, a device or counseling.",
+      "definition": "A process or action that is the focus of a clinical study. Interventions include drugs, medical devices, procedures, vaccines, and other products that are either investigational or already available. Interventions can also include noninvasive approaches, such as education or modifying diet and exercise.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "arms": {
+      "label": "Arms",
+      "short": "Groups of participants. In a trial, everyone in the same arm gets the same treatment plan.",
+      "definition": "A collection of participants who all receive the same intervention/treatment in a clinical trial, based on the trial's protocol.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "leadSponsor": {
+      "label": "Lead sponsor",
+      "short": "The organization that started the study and is responsible for it.",
+      "definition": "The organization or person who initiates the study and who has authority and control over the study.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "collaborators": {
+      "label": "Collaborators",
+      "short": "Other organizations that help with the study, for example by funding it or analyzing its data.",
+      "definition": "An organization other than the sponsor that provides support for a clinical study. This support may include activities related to funding, design, implementation, data analysis, or reporting.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "sponsorType": {
+      "label": "Organization type",
+      "short": "The kind of organization, such as a drug company, a U.S. government agency, a research network or a university.",
+      "definition": "The type of an organization that sponsors or supports a study, as ClinicalTrials.gov classifies it. The registry counts sponsors and collaborators as the funders of a study and sorts them into types: the U.S. National Institutes of Health, other U.S. federal agencies, industry, and all others, which include individuals, universities and community organizations. The data also separates research networks, other government bodies and organizations whose type is unclear or not reported.",
+      "source": {
+        "kind": "ctgov-adapted",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "enrollment": {
+      "label": "Enrollment",
+      "short": "How many people take part. For a study still recruiting, it is the number the researchers plan to enroll.",
+      "definition": "The number of participants in a clinical study. The \"estimated\" enrollment is the target number of participants that the researchers need for the study.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "actualVsEstimated": {
+      "label": "Actual or estimated",
+      "short": "Estimated means planned, and it may change. Actual means it has happened or is final.",
+      "definition": "ClinicalTrials.gov marks dates and enrollment counts as actual or estimated. An actual date has passed, and an actual count is final. An estimated date is the date the researchers expect, and an estimated count is the number of participants they plan to enroll. Some older records do not say which kind a date is.",
+      "source": {
+        "kind": "ctgov-adapted",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "startDate": {
+      "label": "Study start date",
+      "short": "When the first participant joined, or, if estimated, when the researchers expect the first one to join.",
+      "definition": "The actual date on which the first participant was enrolled in a clinical study. The \"estimated\" study start date is the date that the researchers think will be the study start date.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "primaryCompletionDate": {
+      "label": "Primary completion date",
+      "short": "When the last participant is examined to collect the data for the study's main question.",
+      "definition": "The date on which the last participant in a clinical study was examined or received an intervention to collect final data for the primary outcome measure. Whether the clinical study ended according to the protocol or was terminated does not affect this date. For clinical studies with more than one primary outcome measure with different completion dates, this term refers to the date on which data collection is completed for all the primary outcome measures. The \"estimated\" primary completion date is the date that the researchers think will be the primary completion date for the study.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "completionDate": {
+      "label": "Study completion date",
+      "short": "When the last participant has their last visit and all the data for the study have been collected.",
+      "definition": "The date on which the last participant in a clinical study was examined or received an intervention/treatment to collect final data for the primary outcome measures, secondary outcome measures, and adverse events (that is, the last participant's last visit). The \"estimated\" study completion date is the date that the researchers think will be the study completion date.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "firstPosted": {
+      "label": "First posted",
+      "short": "The date the study first appeared on ClinicalTrials.gov.",
+      "definition": "The date on which the study record was first available on ClinicalTrials.gov after National Library of Medicine (NLM) quality control (QC) review has concluded. There is typically a delay of a few days between the date the study sponsor or investigator submitted the study record and the first posted date.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "lastUpdatePosted": {
+      "label": "Last update posted",
+      "short": "The most recent date a change to the record appeared on ClinicalTrials.gov.",
+      "definition": "The most recent date on which changes to a study record were made available on ClinicalTrials.gov. There may be a delay between when the changes were submitted to ClinicalTrials.gov by the study's sponsor or investigator (the last update submitted date) and the last update posted date.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "statusVerified": {
+      "label": "Last verified",
+      "short": "When the sponsor last confirmed that the information in the record is accurate and up to date.",
+      "definition": "The most recent date on which the study sponsor or investigator confirmed the information about a clinical study on ClinicalTrials.gov as accurate and current. If a study with a recruitment status of recruiting; not yet recruiting; or active, not recruiting has not been confirmed within the past 2 years, the study's recruitment status is shown as unknown.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "eligibilityCriteria": {
+      "label": "Eligibility criteria",
+      "short": "Who can join: the requirements a person must meet, and the reasons a person cannot take part.",
+      "definition": "The key requirements that people who want to participate in a clinical study must meet or the characteristics they must have. Eligibility criteria consist of both inclusion criteria (which are required for a person to participate in the study) and exclusion criteria (which prevent a person from participating). Types of eligibility criteria include whether a study accepts healthy volunteers, has age or age group requirements, or is limited by sex.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "ageLimits": {
+      "label": "Age limits",
+      "short": "The youngest and oldest age at which someone can join. Many studies set no upper limit.",
+      "definition": "The minimum and maximum age of potential participants eligible for the clinical study, provided in relevant units of time.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+      }
+    },
+    "ageGroups": {
+      "label": "Age groups",
+      "short": "Child (under 18), adult (18 to 64) or older adult (65 and over), worked out from the age limits.",
+      "definition": "A type of eligibility criteria that indicates the age a person must be to participate in a clinical study. ClinicalTrials.gov places each study in the age groups that its age limits cover: child (birth to 17), adult (18 to 64) and older adult (65 and over).",
+      "source": {
+        "kind": "ctgov-adapted",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "sex": {
+      "label": "Sex",
+      "short": "Whether the study is open to people of all sexes, or only to females or only to males.",
+      "definition": "A type of eligibility criteria that indicates the sex of people who may participate in a clinical study (all, female, male). Sex is a person's classification as female or male based on biological distinctions. Sex is distinct from gender-based eligibility.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "healthyVolunteers": {
+      "label": "Accepts healthy volunteers",
+      "short": "Whether people who do not have the condition being studied can take part.",
+      "definition": "A type of eligibility criteria that indicates whether people who do not have the condition/disease being studied can participate in that clinical study.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "allocation": {
+      "label": "Allocation",
+      "short": "How participants are placed into groups: by chance (randomized) or by another method.",
+      "definition": "A method used to assign participants to an arm of a clinical study. The types of allocation are randomized allocation and nonrandomized.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "interventionModel": {
+      "label": "Intervention model",
+      "short": "How treatments are given: to one group, to groups side by side, or to groups that switch treatments.",
+      "definition": "The general design of the strategy for assigning interventions to participants in a clinical study. Types of intervention models include: single group assignment, parallel assignment, cross-over assignment, and factorial assignment.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "masking": {
+      "label": "Masking",
+      "short": "Whether people in the study know who gets which treatment. Hiding it, also called blinding, avoids bias.",
+      "definition": "A clinical trial design strategy in which one or more parties involved in the trial, such as the investigator or participants, do not know which participants have been assigned which interventions. Types of masking include: open label, single blind masking, and double-blind masking.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "primaryPurpose": {
+      "label": "Primary purpose",
+      "short": "The main reason for the trial, such as treating a disease, preventing one or improving comfort.",
+      "definition": "The main reason for the clinical trial. The types of primary purpose are: treatment, prevention, diagnostic, supportive care, screening, health services research, basic science, and other.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "observationalModel": {
+      "label": "Observational study model",
+      "short": "How an observational study chooses the people it follows, for example a group who share a condition.",
+      "definition": "The general design of the strategy for identifying and following up with participants during an observational study. Types of observational study models include cohort, case-control, case-only, case-cross-over, ecologic or community studies, family-based, and other.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "timePerspective": {
+      "label": "Time perspective",
+      "short": "Whether an observational study looks back at past records, follows people forward, or looks at one moment.",
+      "definition": "Temporal relationship of observation period to time of participant enrollment.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+      }
+    },
+    "primaryOutcome": {
+      "label": "Primary outcome measure",
+      "short": "The main result the study measures to answer its question, and when it is measured.",
+      "definition": "In a clinical study's protocol, the planned outcome measure that is the most important for evaluating the effect of an intervention/treatment. Most clinical studies have one primary outcome measure, but some have more than one.",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "resultsPosted": {
+      "label": "Results posted",
+      "short": "Whether summary results of the study have been posted on ClinicalTrials.gov.",
+      "definition": "A study record that includes the summary results posted in the ClinicalTrials.gov results database. Summary results information includes participant flow, baseline characteristics, outcome measures, and adverse events (including serious adverse events).",
+      "source": {
+        "kind": "ctgov",
+        "url": "https://clinicaltrials.gov/study-basics/glossary"
+      }
+    },
+    "sites": {
+      "label": "Study sites",
+      "short": "The places where the study runs. Fred Hutch sites are listed by name; the others are counted by country.",
+      "definition": "The hospitals and clinics where a study enrolls and sees participants, as the sponsor lists them. This site shows each Fred Hutch site with its own recruitment status and counts the other sites by country. The full list, with contact details, is on the record of the study at ClinicalTrials.gov.",
+      "source": {
+        "kind": "project",
+        "url": null
+      }
+    },
+    "dataNotes": {
+      "label": "Data notes",
+      "short": "Warnings this site adds when a value in the record looks out of date or looks like a placeholder.",
+      "definition": "Notes that this site computes from each record as it was when the data was copied; the registry does not publish them. They flag values a reader should not take at face value: an estimated date that has already passed, a record that has not been confirmed for more than 12 months, and an enrollment count that is likely a placeholder.",
+      "source": {
+        "kind": "project",
+        "url": null
+      }
+    }
+  },
+  "vocabularies": {
+    "studyType": [
+      {
+        "code": "INTERVENTIONAL",
+        "label": "Interventional (clinical trial)",
+        "short": "Researchers give participants a treatment or other intervention and measure its effects.",
+        "definition": "A type of clinical study in which participants are assigned to groups that receive one or more intervention/treatment (or no intervention) so that researchers can evaluate the effects of the interventions on biomedical or health-related outcomes. The assignments are determined by the study's protocol. Participants may receive diagnostic, therapeutic, or other types of interventions.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "OBSERVATIONAL",
+        "label": "Observational",
+        "short": "Researchers observe people and measure their health, but do not assign a treatment.",
+        "definition": "A type of clinical study in which participants are identified as belonging to study groups and are assessed for biomedical or health outcomes. Participants may receive diagnostic, therapeutic, or other types of interventions, but the investigator does not assign participants to a specific intervention/treatment.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "EXPANDED_ACCESS",
+        "label": "Expanded access",
+        "short": "A way for patients who cannot join a trial to get a treatment that is not approved yet.",
+        "definition": "A way for patients with serious diseases or conditions who cannot participate in a clinical trial to gain access to a medical product that has not been approved by the U.S. Food and Drug Administration (FDA). Also called compassionate use.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      }
+    ],
+    "phase": [
+      {
+        "code": "EARLY_PHASE1",
+        "label": "Early phase 1",
+        "short": "Very early tests of how a drug acts in the body, with tiny doses in a few people. Not meant to treat.",
+        "definition": "A phase of research used to describe exploratory trials conducted before traditional Phase 1 trials to investigate how or whether a drug affects the body. They involve very limited human exposure to the drug and have no therapeutic or diagnostic goals (for example, screening studies, microdose studies).",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "PHASE1",
+        "label": "Phase 1",
+        "short": "First tests in a small group of people, mainly for safety and dose.",
+        "definition": "A phase of research to describe clinical trials that focus on the safety of a drug. They are usually conducted with healthy volunteers, and the goal is to determine the drug's most frequent and serious adverse events and, often, how the drug is broken down and excreted by the body. These trials usually involve a small number of participants.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "PHASE1_PHASE2",
+        "label": "Phase 1/Phase 2",
+        "short": "Phases 1 and 2 in one study: it finds a safe dose, then looks for early signs that the treatment works.",
+        "definition": "Trials that are a combination of phases 1 and 2.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "PHASE2",
+        "label": "Phase 2",
+        "short": "Tests whether a treatment works in people with the condition, while safety is still checked.",
+        "definition": "A phase of research to describe clinical trials that gather preliminary data on whether a drug works in people who have a certain condition/disease (that is, the drug's effectiveness). For example, participants receiving the drug may be compared to similar participants receiving a different treatment, usually an inactive substance (called a placebo) or a different drug. Safety continues to be evaluated, and short-term adverse events are studied.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "PHASE2_PHASE3",
+        "label": "Phase 2/Phase 3",
+        "short": "Phases 2 and 3 in one study: it checks that a treatment works, then compares it in a larger group.",
+        "definition": "Trials that are a combination of phases 2 and 3.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "PHASE3",
+        "label": "Phase 3",
+        "short": "Larger studies that compare a treatment with the usual care to confirm that it works and is safe.",
+        "definition": "A phase of research to describe clinical trials that gather more information about a drug's safety and effectiveness by studying different populations and different dosages and by using the drug in combination with other drugs. These studies typically involve more participants.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "PHASE4",
+        "label": "Phase 4",
+        "short": "Studies of a treatment after it is approved, to learn more about its risks, benefits and best use.",
+        "definition": "A phase of research to describe clinical trials occurring after FDA has approved a drug for marketing. They include postmarket requirement and commitment studies that are required of or agreed to by the study sponsor. These trials gather additional information about a drug's safety, efficacy, or optimal use.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "NA",
+        "label": "Not applicable",
+        "short": "The study does not test a drug, so it has no phase. Examples are studies of devices, procedures or behavior.",
+        "definition": "Describes trials without FDA-defined phases, including trials of devices or behavioral interventions.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "NOT_COLLECTED",
+        "label": "No phase (observational study)",
+        "short": "Phases apply only to studies that test a treatment, so the registry records none for this kind of study.",
+        "definition": "The registry collects a phase only for interventional studies. Observational and expanded-access studies have no phase field, so this site shows them in a category of their own instead of treating the phase as missing.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      }
+    ],
+    "status": [
+      {
+        "code": "NOT_YET_RECRUITING",
+        "label": "Not yet recruiting",
+        "short": "The study has not started enrolling participants yet.",
+        "definition": "The study has not started recruiting participants.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "RECRUITING",
+        "label": "Recruiting",
+        "short": "The study is enrolling participants now.",
+        "definition": "The study is currently recruiting participants.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "ENROLLING_BY_INVITATION",
+        "label": "Enrolling by invitation",
+        "short": "Only people from a group the researchers chose in advance can join, and only by invitation.",
+        "definition": "The study is selecting its participants from a population, or group of people, decided on by the researchers in advance. These studies are not open to everyone who meets the eligibility criteria but only to people in that particular population, who are specifically invited to participate.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "ACTIVE_NOT_RECRUITING",
+        "label": "Active, not recruiting",
+        "short": "The study is under way, but it is not taking new participants.",
+        "definition": "The study is ongoing, and participants are receiving an intervention or being examined, but potential participants are not currently being recruited or enrolled.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "SUSPENDED",
+        "label": "Suspended",
+        "short": "The study has paused and may start again.",
+        "definition": "The study has stopped early but may start again.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "TERMINATED",
+        "label": "Terminated",
+        "short": "The study stopped early and will not start again.",
+        "definition": "The study has stopped early and will not start again. Participants are no longer being examined or treated.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "COMPLETED",
+        "label": "Completed",
+        "short": "The study has ended as planned.",
+        "definition": "The study has ended normally, and participants are no longer being examined or treated (that is, the last participant's last visit has occurred).",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "WITHDRAWN",
+        "label": "Withdrawn",
+        "short": "The study stopped before anyone enrolled.",
+        "definition": "The study stopped early, before enrolling its first participant.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "UNKNOWN",
+        "label": "Unknown status",
+        "short": "The planned end date has passed and the sponsor has not confirmed the status for over 2 years.",
+        "definition": "A type of recruitment status. It identifies a study on ClinicalTrials.gov whose last known status was recruiting; not yet recruiting; or active, not recruiting but that has passed its completion date, and the status has not been verified within the past 2 years. Studies with an unknown status are considered closed studies.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "AVAILABLE",
+        "label": "Available",
+        "short": "Patients who are not in a trial may be able to get the treatment through expanded access.",
+        "definition": "Expanded access is currently available for this investigational treatment, and patients who are not participants in the clinical study may be able to gain access to the drug, biologic, or medical device being studied.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "NO_LONGER_AVAILABLE",
+        "label": "No longer available",
+        "short": "Expanded access to the treatment has ended and will not return.",
+        "definition": "Expanded access was available for this intervention previously but is not currently available and will not be available in the future.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "TEMPORARILY_NOT_AVAILABLE",
+        "label": "Temporarily not available",
+        "short": "Expanded access to the treatment is paused, and it is expected to return.",
+        "definition": "Expanded access is not currently available for this intervention but is expected to be available in the future.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "APPROVED_FOR_MARKETING",
+        "label": "Approved for marketing",
+        "short": "The treatment is now approved by the FDA for use by the public.",
+        "definition": "The intervention has been approved by the U.S. Food and Drug Administration (FDA) for use by the public.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "WITHHELD",
+        "label": "Withheld",
+        "short": "A trial of a device the FDA has not approved yet. The registry hides its details until it does.",
+        "definition": "The record of a trial of a device that the U.S. Food and Drug Administration (FDA) has not yet approved or cleared. The registry withholds its details until the FDA approves or clears the device, and shows the title \"[Trial of device that is not approved or cleared by the U.S. FDA]\".",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      }
+    ],
+    "conditionGroup": [
+      {
+        "code": "leukemia",
+        "label": "Leukemia",
+        "short": "Cancers of the blood-forming cells in the bone marrow, such as AML, ALL, CLL and CML.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Leukemia\" (D007938), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions leukemia (or leukaemia), or the abbreviation AML, ALL, CLL or CML.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "lymphoma",
+        "label": "Lymphoma",
+        "short": "Cancers that start in lymphocytes, white blood cells of the immune system found in lymph nodes.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Lymphoma\" (D008223), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions lymphoma.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "myeloma",
+        "label": "Myeloma and plasma cell disorders",
+        "short": "Multiple myeloma and related conditions of plasma cells, the white blood cells that make antibodies.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Multiple Myeloma\" (D009101), \"Neoplasms, Plasma Cell\" (D054219) or \"Paraproteinemias\" (D010265), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions myeloma, plasma cell, gammopathy or amyloidosis.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "mds-mpn",
+        "label": "Myelodysplastic and myeloproliferative neoplasms",
+        "short": "Bone marrow diseases in which blood cells form abnormally or in excess. Some can turn into leukemia.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Myelodysplastic Syndromes\" (D009190) or \"Myeloproliferative Disorders\" (D009196), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions myelodysplasia, myeloproliferative or myelofibrosis, or the abbreviation MDS or MPN.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "gvhd",
+        "label": "Graft-versus-host disease",
+        "short": "A complication of a donor stem cell transplant in which the donor's immune cells attack the patient's body.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Graft vs Host Disease\" (D006086), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions graft versus host (or graft-vs-host), or the abbreviation GVHD.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "breast",
+        "label": "Breast cancer",
+        "short": "Cancer that starts in the breast.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Breast Neoplasms\" (D001943), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions breast together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "lung",
+        "label": "Lung cancer",
+        "short": "Cancer that starts in the lungs, including non-small cell and small cell lung cancer.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Lung Neoplasms\" (D008175), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions lung together with a cancer word, or the abbreviation NSCLC or SCLC. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "prostate",
+        "label": "Prostate cancer",
+        "short": "Cancer that starts in the prostate, a gland below the bladder in men.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Prostatic Neoplasms\" (D011471), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions prostate or prostatic together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "digestive",
+        "label": "Digestive system cancers",
+        "short": "Cancers of the digestive system, such as colon, rectal, stomach, esophageal, liver and pancreatic cancer.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Digestive System Neoplasms\" (D004067), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions colorectal, colon, rectal, anal, pancreas or pancreatic, liver, hepatocellular, gastric, stomach, esophagus or esophageal, gastrointestinal, GI, biliary or cholangiocarcinoma together with a cancer word, or the abbreviation HCC. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "gynecologic",
+        "label": "Gynecologic cancers",
+        "short": "Cancers of the female reproductive organs, such as ovarian, uterine, endometrial and cervical cancer.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Genital Neoplasms, Female\" (D005833), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions ovary or ovarian, endometrium or endometrial, cervix or cervical, uterus or uterine, fallopian, peritoneal, vulva or vulvar, vagina or vaginal, or female reproductive together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "urologic",
+        "label": "Bladder, kidney and urinary tract cancers",
+        "short": "Cancers of the bladder, kidneys and the tubes that carry urine.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Urologic Neoplasms\" (D014571), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions bladder, urothelial, renal, kidney, ureter or ureteral together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "skin",
+        "label": "Melanoma and skin cancers",
+        "short": "Melanoma, wherever it starts, and other cancers that start in the skin.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Skin Neoplasms\" (D012878) or \"Melanoma\" (D008545), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions melanoma or Merkel, or skin or cutaneous together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "head-neck",
+        "label": "Head and neck cancers",
+        "short": "Cancers of the mouth, throat, voice box, nose, salivary glands or thyroid.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Head and Neck Neoplasms\" (D006258), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions head and neck, oral cavity, oropharynx, larynx, nasopharynx, thyroid or salivary together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "brain-spine",
+        "label": "Brain and spinal cord tumors",
+        "short": "Tumors that start in the brain or spinal cord, such as glioma and glioblastoma.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Central Nervous System Neoplasms\" (D016543), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions glioma, glioblastoma, astrocytoma, medulloblastoma or ependymoma, or brain, spinal cord or CNS together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "sarcoma",
+        "label": "Sarcoma",
+        "short": "Cancers that start in bone or in soft tissues such as muscle, fat and blood vessels.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Sarcoma\" (D012509), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions sarcoma.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "several-or-unspecified-cancers",
+        "label": "Several or unspecified cancers",
+        "short": "Studies open to people with many kinds of cancer, or that do not name one type of cancer.",
+        "definition": "Grouped by MeSH: the registry mapped a condition to \"Neoplasms\" (D009369) or a narrower heading, but to none of the groups above. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition contains a cancer word, and no group above matched. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "other-condition",
+        "label": "Conditions other than cancer",
+        "short": "Studies of conditions that are not cancer, such as infections or memory loss.",
+        "definition": "The registry assigned MeSH terms to the conditions, but none of them is \"Neoplasms\" (D009369), a heading below it, or a heading of the groups above.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "unclassified",
+        "label": "Not grouped",
+        "short": "No group could be assigned from the conditions listed. These studies are counted here, never hidden.",
+        "definition": "The registry assigned no MeSH terms, and no condition matched the text rule of any group. The conditions are shown as the sponsor entered them.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      }
+    ],
+    "conditionGroupSource": [
+      {
+        "code": "mesh",
+        "label": "MeSH terms",
+        "short": "Grouped by the standard medical terms the registry matched to the study's conditions.",
+        "definition": "The registry matched at least one condition of the study to a MeSH term, so the groups come from those terms and the broader headings above them. The condition names are not used.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "text",
+        "label": "Condition text",
+        "short": "The registry matched no standard medical terms, so the groups come from the condition names.",
+        "definition": "The registry assigned no MeSH terms to the study, so the groups come from words in the condition names. The definition of each group states the words it looks for.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      }
+    ],
+    "agencyClass": [
+      {
+        "code": "INDUSTRY",
+        "label": "Industry",
+        "short": "A company, such as a drug or medical device maker.",
+        "definition": "A company, for example a pharmaceutical or medical device company.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "NIH",
+        "label": "U.S. National Institutes of Health",
+        "short": "The U.S. government's medical research agency, including the National Cancer Institute.",
+        "definition": "The U.S. National Institutes of Health or one of its institutes, such as the National Cancer Institute.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "FED",
+        "label": "Other U.S. federal agency",
+        "short": "A U.S. federal agency other than the NIH, such as the FDA, the CDC or Veterans Affairs.",
+        "definition": "A U.S. federal agency other than the National Institutes of Health, for example the U.S. Food and Drug Administration, the Centers for Disease Control and Prevention or the U.S. Department of Veterans Affairs.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "OTHER_GOV",
+        "label": "Other government",
+        "short": "A government body that is not a U.S. federal agency, such as a public hospital in another country.",
+        "definition": "A government organization other than a U.S. federal agency, such as a state agency, a foreign government agency or a public hospital.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "NETWORK",
+        "label": "Research network",
+        "short": "A group of hospitals and researchers that run studies together, such as a cancer research group.",
+        "definition": "A network or cooperative group of institutions that run studies together, such as the Children's Oncology Group or ECOG-ACRIN.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "OTHER",
+        "label": "Other organization",
+        "short": "A university, hospital, foundation or other organization that is not a company or a government agency.",
+        "definition": "All other organizations, including universities, hospitals, foundations and community-based organizations.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "INDIV",
+        "label": "Individual",
+        "short": "A person rather than an organization.",
+        "definition": "A person, such as an investigator, who sponsors or supports the study.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "AMBIG",
+        "label": "Unclear",
+        "short": "The registry could not tell which type of organization this is.",
+        "definition": "The registry could not assign a single type to the organization.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "UNKNOWN",
+        "label": "Not reported",
+        "short": "The registry does not say which type of organization this is.",
+        "definition": "The registry has not assigned a type to the organization.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      }
+    ],
+    "dateType": [
+      {
+        "code": "ACTUAL",
+        "label": "Actual",
+        "short": "The date has passed, or the number is final.",
+        "definition": "An actual date is a date that has passed. An actual enrollment is the number of people who took part.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "ESTIMATED",
+        "label": "Estimated",
+        "short": "A planned date or a target number, which may change.",
+        "definition": "An estimated date is the date the researchers expect. An estimated enrollment is the number of participants the researchers plan to enroll.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      }
+    ],
+    "ageGroup": [
+      {
+        "code": "CHILD",
+        "label": "Child",
+        "short": "Under 18 years old.",
+        "definition": "From birth to 17 years old.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "ADULT",
+        "label": "Adult",
+        "short": "18 to 64 years old.",
+        "definition": "From 18 to 64 years old.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "OLDER_ADULT",
+        "label": "Older adult",
+        "short": "65 years old and over.",
+        "definition": "65 years old and over.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      }
+    ],
+    "sex": [
+      {
+        "code": "ALL",
+        "label": "All",
+        "short": "Open to people of any sex.",
+        "definition": null,
+        "source": null
+      },
+      {
+        "code": "FEMALE",
+        "label": "Female",
+        "short": "Open only to females.",
+        "definition": null,
+        "source": null
+      },
+      {
+        "code": "MALE",
+        "label": "Male",
+        "short": "Open only to males.",
+        "definition": null,
+        "source": null
+      }
+    ],
+    "interventionType": [
+      {
+        "code": "DRUG",
+        "label": "Drug",
+        "short": "A medicine, including a placebo, which is an inactive look-alike.",
+        "definition": "A drug, including a placebo.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "BIOLOGICAL",
+        "label": "Biological",
+        "short": "A product made from living cells, such as a vaccine, an antibody or a cell therapy.",
+        "definition": "A biological product, including a vaccine.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "GENETIC",
+        "label": "Genetic",
+        "short": "A treatment that works through genes or cells, such as gene transfer or stem cells.",
+        "definition": "A genetic intervention, including gene transfer, stem cell and recombinant DNA.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "RADIATION",
+        "label": "Radiation",
+        "short": "Treatment with radiation, such as radiation therapy for cancer.",
+        "definition": "Radiation, for example radiation therapy.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "PROCEDURE",
+        "label": "Procedure",
+        "short": "A procedure or surgery, such as a transplant, a biopsy or a blood draw.",
+        "definition": "A procedure or surgery.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DEVICE",
+        "label": "Device",
+        "short": "A medical device, including a sham device used for comparison.",
+        "definition": "A medical device, including a sham.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "BEHAVIORAL",
+        "label": "Behavioral",
+        "short": "Support that changes behavior, such as counseling, therapy or coaching on lifestyle.",
+        "definition": "A behavioral intervention, for example psychotherapy or lifestyle counseling.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DIETARY_SUPPLEMENT",
+        "label": "Dietary supplement",
+        "short": "A supplement such as a vitamin or a mineral.",
+        "definition": "A dietary supplement, for example vitamins or minerals.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "COMBINATION_PRODUCT",
+        "label": "Combination product",
+        "short": "A product that combines a drug, a device or a biological product, such as a drug given by a device.",
+        "definition": "A product that combines a drug and a device, a biological product and a device, a drug and a biological product, or all three.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DIAGNOSTIC_TEST",
+        "label": "Diagnostic test",
+        "short": "A test that finds or measures a disease, such as a scan or a laboratory test.",
+        "definition": "A diagnostic test, for example imaging or an in vitro test.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "OTHER",
+        "label": "Other",
+        "short": "An intervention that fits none of the other types, such as collecting samples or questionnaires.",
+        "definition": "An intervention that fits none of the other types.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "armType": [
+      {
+        "code": "EXPERIMENTAL",
+        "label": "Experimental",
+        "short": "This group gets the treatment being tested.",
+        "definition": "An arm type in which a group of participants receives the intervention/treatment that is the focus of the clinical trial.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "ACTIVE_COMPARATOR",
+        "label": "Active comparator",
+        "short": "This group gets a treatment already known to work, for comparison.",
+        "definition": "An arm type in which a group of participants receives an intervention/treatment considered to be effective (or active) by health care providers.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "PLACEBO_COMPARATOR",
+        "label": "Placebo comparator",
+        "short": "This group gets a placebo, an inactive look-alike, for comparison.",
+        "definition": "An arm type in which a group of participants receives a placebo during a clinical trial.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "SHAM_COMPARATOR",
+        "label": "Sham comparator",
+        "short": "This group gets a fake procedure or device that looks real, for comparison.",
+        "definition": "An arm type in which a group of participants receives a procedure or device that appears to be the same as the actual procedure or device being studied but does not contain active processes or components.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "NO_INTERVENTION",
+        "label": "No intervention",
+        "short": "This group gets no study treatment.",
+        "definition": "An arm type in which a group of participants does not receive any intervention/treatment during the clinical trial.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "OTHER",
+        "label": "Other",
+        "short": "This group has a role that fits none of the other types.",
+        "definition": "An arm whose role fits none of the other arm types.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "allocation": [
+      {
+        "code": "RANDOMIZED",
+        "label": "Randomized",
+        "short": "Participants are placed into groups by chance, like a coin toss.",
+        "definition": "A type of allocation strategy in which participants are assigned to the arms of a clinical trial by chance.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "NON_RANDOMIZED",
+        "label": "Non-randomized",
+        "short": "Participants are placed into groups by a method other than chance, such as a doctor's choice.",
+        "definition": "Participants are expressly assigned to intervention groups through a non-random method, such as physician choice.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "NA",
+        "label": "Not applicable (one group)",
+        "short": "Everyone in the study gets the same treatment, so there are no groups to assign people to.",
+        "definition": "Used for a single-arm trial, in which there is only one group.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "interventionModel": [
+      {
+        "code": "SINGLE_GROUP",
+        "label": "Single group",
+        "short": "Everyone in the study gets the same treatment.",
+        "definition": "A type of intervention model describing a clinical trial in which all participants receive the same intervention/treatment.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "PARALLEL",
+        "label": "Parallel",
+        "short": "Two or more groups get different treatments at the same time.",
+        "definition": "A type of intervention model describing a clinical trial in which two or more groups of participants receive different interventions. For example, a two-arm parallel assignment involves two groups of participants. One group receives drug A, and the other group receives drug B. So during the trial, participants in one group receive drug A \"in parallel\" to participants in the other group, who receive drug B.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "CROSSOVER",
+        "label": "Crossover",
+        "short": "Each group gets two or more treatments one after the other, in a different order.",
+        "definition": "A type of intervention model describing a clinical trial in which groups of participants receive two or more interventions in a specific order. For example, two-by-two cross-over assignment involves two groups of participants. One group receives drug A during the initial phase of the trial, followed by drug B during a later phase. The other group receives drug B during the initial phase, followed by drug A. So during the trial, participants \"cross over\" to the other drug. All participants receive drug A and drug B at some point during the trial but in a different order, depending on the group to which they are assigned.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "FACTORIAL",
+        "label": "Factorial",
+        "short": "Groups get different combinations of two or more treatments.",
+        "definition": "A type of intervention model describing a clinical trial in which groups of participants receive one of several combinations of interventions. For example, two-by-two factorial assignment involves four groups of participants. Each group receives one of the following pairs of interventions: (1) drug A and drug B, (2) drug A and a placebo, (3) a placebo and drug B, or (4) a placebo and a placebo. So during the trial, all possible combinations of the two drugs (A and B) and the placebos are given to different groups of participants.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/study-basics/glossary"
+        }
+      },
+      {
+        "code": "SEQUENTIAL",
+        "label": "Sequential",
+        "short": "Groups start one after another, for example at higher doses once a lower dose has proved safe.",
+        "definition": "Groups of participants are assigned to receive interventions based on prior milestones being reached in the study, such as in some dose escalation and adaptive design studies.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "masking": [
+      {
+        "code": "NONE",
+        "label": "None (open label)",
+        "short": "Everyone involved, including the participants, knows which treatment each participant gets.",
+        "definition": "No one involved in the trial is prevented from knowing which intervention each participant receives.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "SINGLE",
+        "label": "Single",
+        "short": "One party, often the participants, does not know who gets which treatment.",
+        "definition": "One of the parties the registry lists (participant, care provider, investigator, outcomes assessor) does not know which intervention each participant receives.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DOUBLE",
+        "label": "Double",
+        "short": "Two parties, often the participants and the investigators, do not know who gets which treatment.",
+        "definition": "Two of the parties the registry lists (participant, care provider, investigator, outcomes assessor) do not know which intervention each participant receives.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "TRIPLE",
+        "label": "Triple",
+        "short": "Three parties, for example participants, investigators and assessors, do not know who gets which treatment.",
+        "definition": "Three of the parties the registry lists (participant, care provider, investigator, outcomes assessor) do not know which intervention each participant receives.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "QUADRUPLE",
+        "label": "Quadruple",
+        "short": "Participants, care providers, investigators and assessors: none of them know who gets which treatment.",
+        "definition": "All four parties the registry lists (participant, care provider, investigator, outcomes assessor) do not know which intervention each participant receives.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "maskedParty": [
+      {
+        "code": "PARTICIPANT",
+        "label": "Participant",
+        "short": "The people taking part in the study.",
+        "definition": null,
+        "source": null
+      },
+      {
+        "code": "CARE_PROVIDER",
+        "label": "Care provider",
+        "short": "The doctors and nurses who treat the participants.",
+        "definition": null,
+        "source": null
+      },
+      {
+        "code": "INVESTIGATOR",
+        "label": "Investigator",
+        "short": "The researchers who run the study.",
+        "definition": null,
+        "source": null
+      },
+      {
+        "code": "OUTCOMES_ASSESSOR",
+        "label": "Outcomes assessor",
+        "short": "The person who measures the results.",
+        "definition": "The individual who evaluates the outcome(s) of interest.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "primaryPurpose": [
+      {
+        "code": "TREATMENT",
+        "label": "Treatment",
+        "short": "Tests ways to treat a disease or condition.",
+        "definition": "One or more interventions are being evaluated for treating a disease, syndrome, or condition.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "PREVENTION",
+        "label": "Prevention",
+        "short": "Tests ways to keep a disease or health condition from developing.",
+        "definition": "One or more interventions are being assessed for preventing the development of a specific disease or health condition.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DIAGNOSTIC",
+        "label": "Diagnostic",
+        "short": "Tests ways to find out whether someone has a disease or condition.",
+        "definition": "One or more interventions are being evaluated for identifying a disease or health condition.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "SUPPORTIVE_CARE",
+        "label": "Supportive care",
+        "short": "Tests ways to improve comfort, reduce side effects or keep up health during illness or treatment.",
+        "definition": "One or more interventions are evaluated for maximizing comfort, minimizing side effects, or mitigating against a decline in the participant's health or function.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "SCREENING",
+        "label": "Screening",
+        "short": "Tests ways to find a condition, or its risk factors, in people not known to have it.",
+        "definition": "One or more interventions are assessed or examined for identifying a condition, or risk factors for a condition, in people who are not yet known to have the condition or risk factor.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "HEALTH_SERVICES_RESEARCH",
+        "label": "Health services research",
+        "short": "Studies how health care is delivered, organized or paid for.",
+        "definition": "One or more interventions for evaluating the delivery, processes, management, organization, or financing of healthcare.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "BASIC_SCIENCE",
+        "label": "Basic science",
+        "short": "Studies how a treatment works in the body, rather than whether it helps patients.",
+        "definition": "One or more interventions for examining the basic mechanism of action (for example, physiology or biomechanics of an intervention).",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DEVICE_FEASIBILITY",
+        "label": "Device feasibility",
+        "short": "A small, early test of whether a medical device works as designed.",
+        "definition": "An intervention of a device product is being evaluated in a small clinical trial (generally fewer than 10 participants) to determine the feasibility of the product; or a clinical trial to test a prototype device for feasibility and not health outcomes. Such studies are conducted to confirm the design and operating specifications of a device before beginning a full clinical trial.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "ECT",
+        "label": "Education, counseling or training",
+        "short": "Tests ways of teaching, counseling or training people.",
+        "definition": "One or more interventions for education, counseling or training. Older records use this purpose.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "OTHER",
+        "label": "Other",
+        "short": "A purpose that fits none of the other types.",
+        "definition": "None of the other options applies.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "observationalModel": [
+      {
+        "code": "COHORT",
+        "label": "Cohort",
+        "short": "Follows a group of people who share something, such as a condition, over time.",
+        "definition": "Group of individuals, initially defined and composed, with common characteristics (for example, condition, birth year), who are examined or traced over a given time period.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "CASE_CONTROL",
+        "label": "Case-control",
+        "short": "Compares people who have a condition with similar people who do not.",
+        "definition": "Group of individuals with specific characteristics (for example, conditions or exposures) compared to group(s) with different characteristics, but otherwise similar.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "CASE_ONLY",
+        "label": "Case-only",
+        "short": "Studies one group of people who all have the condition.",
+        "definition": "Single group of individuals with specific characteristics.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "CASE_CROSSOVER",
+        "label": "Case-crossover",
+        "short": "Compares each person shortly before a health event with the same person at an earlier time.",
+        "definition": "Characteristics of case immediately prior to disease onset (sometimes called the hazard period) compared to characteristics of same case at a prior time (that is, control period).",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "ECOLOGIC_OR_COMMUNITY",
+        "label": "Ecologic or community",
+        "short": "Compares whole populations, such as countries or regions, rather than individual people.",
+        "definition": "Geographically defined populations, such as countries or regions within a country, compared on a variety of environmental (for example, air pollution intensity, hours of sunlight) and/or global measures not reducible to individual level characteristics (for example, healthcare system, laws or policies median income, average fat intake, disease rate).",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "FAMILY_BASED",
+        "label": "Family-based",
+        "short": "Studies members of the same families, for example in genetic studies or studies of twins.",
+        "definition": "Studies conducted among family members, such as genetic studies within families or twin studies and studies of family environment.",
+        "source": {
+          "kind": "ctgov",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "DEFINED_POPULATION",
+        "label": "Defined population",
+        "short": "Studies everyone in a population defined in advance. Older records use this design.",
+        "definition": "A population defined in advance, such as the residents of one area. Older records use this design.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "NATURAL_HISTORY",
+        "label": "Natural history",
+        "short": "Follows how a condition develops over time. Older records use this design.",
+        "definition": "People with a condition followed over time to learn how it develops. Older records use this design.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "OTHER",
+        "label": "Other",
+        "short": "A design that fits none of the other types. The study description explains it.",
+        "definition": "A design that fits none of the other types. The detailed description of the study explains it.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "timePerspective": [
+      {
+        "code": "RETROSPECTIVE",
+        "label": "Retrospective",
+        "short": "Looks back at information collected before people joined the study.",
+        "definition": "Looks back using observations collected mostly before participants were selected and enrolled.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "PROSPECTIVE",
+        "label": "Prospective",
+        "short": "Follows people forward in time after they join.",
+        "definition": "Looks forward using observations collected regularly, mostly after participants enroll.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "CROSS_SECTIONAL",
+        "label": "Cross-sectional",
+        "short": "Measures things at a single point in time, usually when people join.",
+        "definition": "Observations or measurements made at a single point in time, usually when participants enroll.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      },
+      {
+        "code": "OTHER",
+        "label": "Other",
+        "short": "A time frame that fits none of the other types.",
+        "definition": "A time frame that fits none of the other types. The detailed description of the study explains it.",
+        "source": {
+          "kind": "ctgov-adapted",
+          "url": "https://clinicaltrials.gov/policy/protocol-definitions"
+        }
+      }
+    ],
+    "dataNote": [
+      {
+        "code": "START_ESTIMATE_PASSED",
+        "label": "Estimated start date has passed",
+        "short": "The start date is still marked as estimated, but it has passed. The record may be out of date.",
+        "definition": "The start date is marked as estimated, and its month ended before the data was copied. A recruiting study has usually started, so the record has probably not been updated. Dates are compared by month, so a date in the month of the copy is not flagged.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "PRIMARY_COMPLETION_ESTIMATE_PASSED",
+        "label": "Estimated primary completion date has passed",
+        "short": "The date for collecting the main results is still estimated, but it has passed. The record may be out of date.",
+        "definition": "The primary completion date is marked as estimated, and its month ended before the data was copied. Either the study has collected its main data and the record has not been updated, or the study is running later than planned. Dates are compared by month, so a date in the month of the copy is not flagged.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "STATUS_NOT_VERIFIED_12_MONTHS",
+        "label": "Not confirmed in the past 12 months",
+        "short": "The sponsor has not confirmed this record for over a year, so its status and dates may be out of date.",
+        "definition": "The month in which the sponsor last confirmed the record is more than 12 months before the month the data was copied. The registry itself shows a recruiting study as unknown status only after 2 years.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      },
+      {
+        "code": "ENROLLMENT_PLACEHOLDER",
+        "label": "Enrollment is likely a placeholder",
+        "short": "The planned number of participants, such as 99,999, looks like a placeholder rather than a real target.",
+        "definition": "The enrollment count is 9,999 or more and made only of nines. Sponsors enter such numbers when a study, such as a registry, has no fixed size. The count is kept as entered but should not be added up or compared.",
+        "source": {
+          "kind": "project",
+          "url": null
+        }
+      }
+    ]
+  }
+}

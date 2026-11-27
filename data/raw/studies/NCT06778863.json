@@ -1,0 +1,476 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06778863",
+      "briefTitle": "A Study of CLSP-1025 in Adult Patients With Solid Tumors That Harbor the p53 R175H Mutation",
+      "officialTitle": "GUARDIAN-101: A Phase 1 Dose Escalation and Expansion Study of CLSP-1025 in Adult Patients With Solid Tumors That Harbor the p53 R175H Mutation",
+      "acronym": "GUARDIAN-101"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-02",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-01-08",
+      "studyFirstSubmitQcDate": "2025-01-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Clasp Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase 1 dose escalation and expansion study of CLSP-1025, a first-in-class HLA-A\\*02:01 specific T cell engager (TCE) targeting solid tumors that harbor the p53 R175H mutation.",
+      "detailedDescription": "This Phase 1, open-label, multicenter study is designed to evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and preliminary clinical activity of CLSP-1025 when administered to HLA-A\\*02:01-positive adult patients with advanced solid tumors that harbor the p53 R175H mutation. The study will be conducted in 2 parts: Part A Monotherapy Dose Escalation to determine the recommended dose(s) for expansion (RDE\\[s\\]) and Part B Monotherapy Expansion to explore the preliminary antitumor activity as well as further characterize the safety, tolerability, PK, and PD of CLSP-1025 at the RDE(s)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor",
+        "Unresectable Solid Tumor",
+        "Metastatic Solid Tumor",
+        "Colorectal Adenocarcinoma",
+        "Pancreatic Adenocarcinoma",
+        "Lung Cancer",
+        "Ovarian Cancer",
+        "Breast Cancer",
+        "Head and Neck Squamous Cell Carcinoma",
+        "Prostate Cancer",
+        "Bladder Cancer"
+      ],
+      "keywords": [
+        "CLSP-1025",
+        "T Cell Engager",
+        "TCE",
+        "TP53"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part A: Monotherapy Dose Escalation of CLSP-1025",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation of CLSP-1025 in HLA-A\\*02:01-positive adult patients with advanced solid tumors that harbor the p53 R175H mutation",
+          "interventionNames": [
+            "Drug: CLSP-1025"
+          ]
+        },
+        {
+          "label": "Part B: Monotherapy Dose Expansion of CLSP-1025",
+          "type": "EXPERIMENTAL",
+          "description": "Dose expansion of CLSP-1025 in HLA-A\\*02:01-positive adult patients with advanced solid tumors that harbor the p53 R175H mutation",
+          "interventionNames": [
+            "Drug: CLSP-1025"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CLSP-1025",
+          "description": "CLSP-1025 will be administered by IV infusion",
+          "armGroupLabels": [
+            "Part A: Monotherapy Dose Escalation of CLSP-1025",
+            "Part B: Monotherapy Dose Expansion of CLSP-1025"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part A: Determine the maximum tolerated dose (MTD) and/or the recommended dose(s) for expansion (RDE[s])",
+          "description": "Rate of dose-limiting toxicities (DLTs) after infusion of CLSP-1025",
+          "timeFrame": "28 days after infusion"
+        },
+        {
+          "measure": "Part B: Evaluate the Objective response rate (ORR) of CLSP-1025 as a monotherapy in HLA-selected patients with advanced solid tumors that express the p53 R175H mutation",
+          "description": "Objective response rate (ORR) per RECIST V1.1 determined by Investigator assessment",
+          "timeFrame": "Up to 24 months after infusion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Patients must be at least 18 years of age at the time of signing the informed consent.\n* Patients must be willing and able to provide written informed consent\n* Patients must have locally advanced or metastatic solid tumors that have progressed after standard of care therapy or for which no standard therapy exists\n* Tumors must harbor a TP53 R175H variant mutation confirmed by an accredited laboratory-based test\n* Patients must be HLA-A\\*02:01 positive by central assay\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 1 at the time of enrollment\n* Adequate hematological, renal and hepatic function\n* Per Investigator judgement, patient is willing and able to complete study visits and/or procedures per the protocol and comply with study requirements for study participation\n\nKey Exclusion Criteria:\n\n* Patients with Li-Fraumeni syndrome or other known germline p53 R175H mutation\n* Patients who have received other p53 R175H-directed therapies\n* Patients who have not fully recovered from adverse events due to previous anticancer therapies\n* Patients with active infection requiring systemic antimicrobial therapy\n* Any other primary malignancy within the 2 years prior to enrollment (except for non- melanoma skin cancer, carcinoma in situ (eg, cervix, bladder, breast) or prostate cancer in remission.\n* Known active central nervous system metastases and/or carcinomatous meningitis",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "HonorHealth Research Institute",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Arizona Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "USC - Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami - Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Chicago Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky Markey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins - Sidney Kimmel Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University, Sidney Kimmel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute (SCRI) Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Crowley Cancer Research",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor University Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D000077195",
+          "term": "Squamous Cell Carcinoma of Head and Neck"
+        },
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        },
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

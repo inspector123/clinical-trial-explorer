@@ -1,0 +1,436 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05919511",
+      "briefTitle": "Observational Study for Patients at Risk for Chronic Graft-Versus-Host Disease",
+      "officialTitle": "A Prospective, Observational Cohort Study of Participants at Risk for Chronic Graft-Versus-Host Disease in the United States (THRIVE)",
+      "acronym": "THRIVE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-08-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-10-15",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-10-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-05-05",
+      "studyFirstSubmitQcDate": "2023-06-16",
+      "studyFirstPostDateStruct": {
+        "date": "2023-06-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Incyte Corporation",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this prospective observational study is to collect data from participants who have recently had an allogenic Stem Cell Transplant(alloSCT) and are at risk of Chronic Graft Versus Host Disease(cGVHD)"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "cGVHD"
+      ],
+      "keywords": [
+        "chronic graft versus host disease",
+        "cGVHD",
+        "MA-GVHD-401",
+        "THRIVE",
+        "GVHD",
+        "chronic GVHD",
+        "allogenic stem cell transplant (alloSCT)"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "blood and saliva"
+      },
+      "enrollmentInfo": {
+        "count": 1500,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "At risk for GVHD",
+          "description": "Equal or Greater than 18 years old post alloSCT",
+          "interventionNames": [
+            "Other: Non-Interventional"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Non-Interventional",
+          "description": "This is an observational study",
+          "armGroupLabels": [
+            "At risk for GVHD"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Burden of cGVHD diagnosis and severity",
+          "timeFrame": "36 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years inclusive at the time of signing the ICF\n* Allogeneic SCT 90 to 180 days prior to enrollment\n* Able to comprehend and willing to provide informed consent\n* Willing and able to complete participant-assessment questionnaires either alone or with minimal assistance from a caregiver and/or trained site personnel\n\nExclusion Criteria:\n\n* There are no exclusion criteria for this study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Participants greater than or equal to 18 years of age who have had Allogenic SCT 90 to 180 days prior to enrollment",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Colorado Blood Cancer Institute/Presbyterian St. Luke's",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth Orlando",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffit Cancer Center",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgia Cancer Center",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Rush University Medical Group",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Loyola University Medical Center",
+          "status": "RECRUITING",
+          "city": "Maywood",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Kansas Clinical Research Center",
+          "status": "RECRUITING",
+          "city": "Fairway",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Tulane Cancer Center",
+          "status": "COMPLETED",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland Medical Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina at Chapel Hill",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health Sciences University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Geisinger Health Systems",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Tristar Centennial Blood & Marrow Transplant",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Blood Cancer Center at St. Davids's South Austin Medical Center",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology-Baylor Charles A. Sammons Cancer Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Utah, Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

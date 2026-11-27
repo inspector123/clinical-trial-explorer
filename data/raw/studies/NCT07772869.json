@@ -1,0 +1,166 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07772869",
+      "briefTitle": "Uterine Lavage to Detect Ovarian Cancer Risk",
+      "officialTitle": "Collection of Uterine Lavage in High-Risk Patients as a Potential Biomarker for Ovarian Cancer Risk"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-09-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-06-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-06-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-08-10",
+      "studyFirstSubmitQcDate": "2026-08-13",
+      "studyFirstPostDateStruct": {
+        "date": "2026-08-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial develops a non-surgical approach using uterine lavage samples to screen for progression to ovarian cancer in high-risk patients carrying BRCA mutations. Women with inherited mutations in the BRCA1 and BRCA2 genes (BRCA carriers) have a much higher lifetime risk of developing ovarian cancer. Currently there are no effective ovarian cancer screening or early detection tests for BRCA carriers. Uterine lavage is a procedure that uses saline to rinse and collect cells from the fallopian tube. Molecular analysis of these samples may help proactively detect genetic alterations that are indicative of progression to ovarian cancer in women with BRCA mutations.",
+      "detailedDescription": "OUTLINE:\n\nPatients undergo uterine lavage prior to their standard of care (SOC) risk-reduction surgery and uterine lavage samples undergo molecular analysis on study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "BRCA Hereditary Ovarian Carcinoma",
+        "Fallopian Tube High Grade Serous Adenocarcinoma",
+        "Ovarian High Grade Serous Adenocarcinoma",
+        "Primary Peritoneal High Grade Serous Adenocarcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "SCREENING",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 75,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Screening (uterine lavage)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo uterine lavage prior to their standard of care risk-reduction surgery and uterine lavage samples undergo molecular analysis on study.",
+          "interventionNames": [
+            "Other: Uterine Lavage",
+            "Procedure: Archive Sample",
+            "Other: Survey Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Uterine Lavage",
+          "description": "Undergo uterine lavage",
+          "armGroupLabels": [
+            "Screening (uterine lavage)"
+          ],
+          "otherNames": [
+            "Irrigation",
+            "Wash"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Archive Sample",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening (uterine lavage)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening (uterine lavage)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "TP53 mutation burden (MB)",
+          "description": "Will compare TP53 MB in lavages of women with and without serous tubal intraepithelial carcinoma/high grade serous carcinoma (HGSC).",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Correlation of TP53 mutation burden (MB) in lavages with known HGSC risk factors",
+          "description": "Will correlate TP53 MB in lavages with known HGSC risk factors (age, CA125, parity, age of menarche, and use of oral contraceptives) using univariate and multivariate linear models.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Comparison of TP53 mutation burden (MB) in lavages between BRCA carriers with and without multiple TP53 pathogenic clones in fallopian tube tissue",
+          "description": "TP53 MB in lavages will also be compared between BRCA carriers with and without multiple TP53 pathogenic clones in fallopian tube tissue.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Correlation of TP53 mutation burden (MB) in fallopian tubes and uterine lavages with the presence and number of cell clusters with positive immunostaining for TP53 in fallopian tubes",
+          "description": "Will assess the correlation of TP53 MB in fallopian tubes and uterine lavages with the presence and number of cell clusters with positive immunostaining for TP53 in fallopian tubes.",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* \\> 18 years of age\n* Have a pathogenic BRCA1 or BRCA2 germline variant\n* Planned risk-reduction surgery\n* Presence of uterus and at least one fallopian tube\n\nExclusion Criteria:\n\n* Prior tubal ligation\n* Prior history of known ovarian or endometrial cancer",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

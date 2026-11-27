@@ -1,0 +1,478 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06993844",
+      "briefTitle": "Phase 1/2 Study of ETX-636 in Participants With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1/2, Open-label, First-in-human Study of the Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of ETX-636, a Pan-mutant-selective PI3Kα Inhibitor, as Monotherapy and in Combination With Other Anticancer Therapies in Participants With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-06-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-05-01",
+      "studyFirstSubmitQcDate": "2025-05-27",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Ensem Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase 1/2, open-label study of ETX-636 in participants with advanced solid tumors",
+      "detailedDescription": "Brief Summary: This is a Phase 1/2, open-label, multicenter, 3-part study to evaluate the safety, tolerability, PK, PD, and preliminary efficacy of ETX-636 in participants with advanced solid tumors harboring a PIK3CA mutation.\n\nPart A will evaluate escalating doses of ETX-636 as monotherapy in participants with advanced solid tumors. Part B will evaluate escalating doses of ETX-636 as combination therapy with fixed dose fulvestrant in participants with hormone receptor positive (HR+), HER2 negative (HER2-) locally advanced or metastatic breast cancer. Part C will be a combination therapy expansion in participants with HR+, HER2- locally advanced or metastatic breast cancer.\n\nEach study part will include a 28-day screening period, followed by treatment with ETX-636 monotherapy or combination therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumors",
+        "Advanced Breast Cancer"
+      ],
+      "keywords": [
+        "cancer",
+        "breast cancer",
+        "solid tumors",
+        "PIK3CA",
+        "PI3Kα inhibitor",
+        "Breast Neoplasms",
+        "Neoplasms by Site",
+        "Neoplasms",
+        "Breast Diseases",
+        "HER2-negative breast cancer",
+        "HR-positive breast cancer",
+        "Gynecologic cancer",
+        "Endometrial cancer",
+        "Ovarian cancer",
+        "Cervical cancer",
+        "Head and neck cancer",
+        "Head and neck squamous cell carcinoma",
+        "Fulvestrant",
+        "Antineoplastic Agents",
+        "PI3Kα",
+        "PI3K alpha",
+        "PI3Kα mutation",
+        "Alpelisib",
+        "Estrogen Receptor Antagonists",
+        "Estrogen Antagonists",
+        "Hormone Receptor Antagonists",
+        "Hormone Antagonists",
+        "Hormones, Hormone Substitutes, and Hormone Antagonists",
+        "Physiological Effects of Drugs",
+        "PIK3CA mutation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Fulvestrant",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 233,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part A Dose Escalation Monotherapy (Advanced Solid Tumors with PIK3CA mutation)",
+          "type": "EXPERIMENTAL",
+          "description": "Part A is a dose escalation monotherapy of ETX-636 in advanced solid tumors with PIK3CA mutation",
+          "interventionNames": [
+            "Drug: ETX-636 dose escalation"
+          ]
+        },
+        {
+          "label": "Part B Dose Escalation Combination Therapy (HR+/HER2- locally advanced or metastatic breast cancer)",
+          "type": "EXPERIMENTAL",
+          "description": "Part B is a dose escalation combination therapy in HR+/HER2- locally advanced or metastatic breast cancer. The study treatment will be ETX-636, a pan-mutant-selective PI3Kα inhibitor, in combination with fulvestrant (Faslodex) at a fixed dose of 500 mg IM.",
+          "interventionNames": [
+            "Drug: ETX-636 dose escalation in combination with fulvestrant"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion Combination Therapy (HR+/HER2- locally advanced or metastatic breast cancer)",
+          "type": "EXPERIMENTAL",
+          "description": "Part B is a dose expansion combination therapy in HR+/HER2- locally advanced or metastatic breast cancer. The study treatment will be ETX-636, a pan-mutant-selective PI3Kα inhibitor, in combination with fulvestrant (Faslodex) at a fixed dose of 500 mg IM.",
+          "interventionNames": [
+            "Drug: ETX-636 dose expansion in combination with fulvestrant"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ETX-636 dose escalation",
+          "description": "ETX-636 is a pan-mutant-selective PI3Kα Inhibitor and degrader in the form of an oral tablet that will be taken once per day in 28-day cycles, to evaluate escalating dose levels.",
+          "armGroupLabels": [
+            "Part A Dose Escalation Monotherapy (Advanced Solid Tumors with PIK3CA mutation)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ETX-636 dose escalation in combination with fulvestrant",
+          "description": "ETX-636 is a pan-mutant-selective PI3Kα Inhibitor and degrader in the form of an oral tablet. ETX-636 will be taken in combination with fulvestrant in 28-day cycles, to evaluate escalating dose levels. EXT-636 is an oral tablet that will be taken once per day. Fulvestrant will be administered as an injection 2 weeks apart in the first 28 days, followed by monthly injections.",
+          "armGroupLabels": [
+            "Part B Dose Escalation Combination Therapy (HR+/HER2- locally advanced or metastatic breast cancer)"
+          ],
+          "otherNames": [
+            "Faslodex"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ETX-636 dose expansion in combination with fulvestrant",
+          "description": "ETX-636 is a pan-mutant-selective PI3Kα Inhibitor and degrader in the form of an oral tablet. ETX-636 will be taken in combination with fulvestrant in 28-day cycles, to expand selected dose levels. EXT-636 is an oral tablet that will be taken once per day. Fulvestrant will be administered as an injection 2 weeks apart in the first 28 days, followed by monthly injections.",
+          "armGroupLabels": [
+            "Part C Dose Expansion Combination Therapy (HR+/HER2- locally advanced or metastatic breast cancer)"
+          ],
+          "otherNames": [
+            "Faslodex"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evaluate Safety and Tolerability of ETX-636 monotherapy in Part A and ETX-636 plus fulvestrant combination therapy in Part B",
+          "description": "Proportion of participants who experience at least 1 Dose Limiting Toxicity (DLT)",
+          "timeFrame": "First 28 days of treatment"
+        },
+        {
+          "measure": "Evaluate Safety and Tolerability of ETX-636 monotherapy in Part A and ETX-636 plus fulvestrant combination therapy in Part B",
+          "description": "Incidence of AEs, treatment discontinuations due to AEs, changes from baseline in laboratory assessments, ECGs and vital signs.",
+          "timeFrame": "Average of 6 months"
+        },
+        {
+          "measure": "Select the Recommended Phase 2 Dose(s) (RP2D) in Part B to be further explored in Part C (combination therapy expansion)",
+          "description": "Safety Parameters as described for primary outcomes",
+          "timeFrame": "Average of 6 months"
+        },
+        {
+          "measure": "Evaluate efficacy of ETX-636 plus fulvestrant combination therapy at the RP2D(s) in Part C",
+          "description": "ORR and CBR according to RECIST v1.1",
+          "timeFrame": "Average of 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Metastatic or locally advanced and unresectable solid tumor that has progressed on or after at least one available therapy.\n* Tumor harboring an activating PIK3CA mutation detected in either tumor tissue or ctDNA.\n* At least 1 measurable lesion or evaluable disease per RECIST v1.1.\n* An ECOG performance status score of 0 or 1.\n* Adequate organ function.\n\nAdditional key inclusion criterion for Parts B and C:\n\n\\- Confirmed metastatic or locally advanced HR+/HER2- breast cancer not amenable to surgical resection with curative intent and must have received at least 1 prior CDK4/6 inhibitor and at least 1 prior anti-estrogen therapy.\n\nKey Exclusion Criteria:\n\n* Has history (within ≤2 years before screening) of a solid tumor or hematological malignancy that is histologically distinct from the cancers being studied.\n* Has symptomatic brain or spinal metastases or a known or suspected history of untreated or uncontrolled central nervous system (CNS) involvement.\n* Has an established diagnosis of diabetes mellitus type 1 or has uncontrolled diabetes mellitus type 2.\n* Has received treatment with any local or systemic anticancer therapy or investigational anticancer agent within 14 days prior to start of treatment.\n* Has toxicities from previous anticancer therapies that have not resolved to baseline levels with the exception of alopecia and peripheral neuropathy.\n* Has had radiotherapy outside the target tumor lesions within 14 days prior to start of treatment.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Hoag Memorial Hospital Presbyterian",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Helen Diller Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University, Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Carolina BioOncology Institute",
+          "status": "RECRUITING",
+          "city": "Huntersville",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "START",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Beijing Luhe Hospital,Capital Medical University",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Fujian Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Sun Yat-sen University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Shandong Cancer Hospital&Institute",
+          "status": "RECRUITING",
+          "city": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D009477",
+          "term": "Hereditary Sensory and Autonomic Neuropathies"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D002583",
+          "term": "Uterine Cervical Neoplasms"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D000077195",
+          "term": "Squamous Cell Carcinoma of Head and Neck"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D009421",
+          "term": "Nervous System Malformations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D020271",
+          "term": "Heredodegenerative Disorders, Nervous System"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        },
+        {
+          "id": "D011115",
+          "term": "Polyneuropathies"
+        },
+        {
+          "id": "D010523",
+          "term": "Peripheral Nervous System Diseases"
+        },
+        {
+          "id": "D009468",
+          "term": "Neuromuscular Diseases"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        },
+        {
+          "id": "D002577",
+          "term": "Uterine Cervical Diseases"
+        },
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

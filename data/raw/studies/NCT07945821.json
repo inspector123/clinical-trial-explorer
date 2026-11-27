@@ -1,0 +1,205 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07945821",
+      "briefTitle": "A Study of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+      "officialTitle": "A Phase 1/2, Multicenter, Open-Label, Multicohort Study Evaluating the Safety and Efficacy of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+      "acronym": "TREGCHECK 103"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-11-13",
+      "studyFirstSubmitQcDate": "2026-11-13",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Coherus Oncology, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary purpose of this study is to evaluate the safety and tolerability of tagmokitug in combination with other therapies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor"
+      ],
+      "keywords": [
+        "Metastatic Castration-resistant Prostate Cancer (mCRPC)",
+        "mCRPC",
+        "Prostate Cancer",
+        "Tagmokitug",
+        "Prostatic Cancer, Castration-Resistant",
+        "Pasritamig",
+        "CHS-114"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "mCRPC: Tagmokitug + Pasritamig",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Tagmokitug",
+            "Drug: Pasritamig"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tagmokitug",
+          "description": "Specified dose on specified days.",
+          "armGroupLabels": [
+            "mCRPC: Tagmokitug + Pasritamig"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pasritamig",
+          "description": "Specified dose on specified days.",
+          "armGroupLabels": [
+            "mCRPC: Tagmokitug + Pasritamig"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to approximately 2.5 years"
+        },
+        {
+          "measure": "Number of Participants with Dose-limiting Toxicities (DLTs)",
+          "timeFrame": "Up to 56 Days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 or 1.\n* Resolved acute effects of any prior therapy to baseline severity or Grade 1 in accordance with National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) v5.0, except for adverse events (AEs) not constituting a safety risk per Investigator judgment.\n\nmCRPC:\n\n* Histologically confirmed adenocarcinoma of the prostate. Adenocarcinoma with focal small cell or neuroendocrine (NE) features based on immunohistochemistry (IHC) alone is permitted. However, small cell carcinoma, carcinoid tumor, mixed NE carcinoma, or large cell NE carcinoma is not permitted.\n* Measurable Castration-resistant Prostate Cancer (mCRPC) as defined by PCWG3 criteria. Participant must have mCRPC that is metastatic either to bone, lymph node (LN), or both without clear evidence of either measurable or nonmeasurable metastasis to visceral organs at the time of screening scan.\n* Participants must have been previously treated with at least 1 prior androgen-receptor pathway inhibitor (ARPI) (ie, abiraterone acetate, enzalutamide, apalutamide, darolutamide).\n* Participants must have received at least one prior taxane therapy unless the participant is ineligible or refused. Participants must not have received other prior cytotoxic chemotherapy (ie, cisplatin, carboplatin, etoposide).\n* Prior orchiectomy or medical castration. Participants who have not undergone orchiectomy, must be receiving ongoing androgen deprivation therapy (ADT) with a gonadotropin-releasing hormone (GnRH) analog with testosterone ≤50 nanogram per deciliter (ng/dL) prior to the first dose of study drug and must continue this therapy throughout the treatment phase.\n\nKey Exclusion Criteria:\n\n* History of prior malignancy other than the cancer under study that is progressing or has required active treatment within the past 3 years.\n* Prior exposure to anti-CCR8 antibody agents.\n* Prior allogeneic hematological stem cell transplantation or organ transplantation.\n\nmCRPC:\n\n* Any known prior history of brain metastases of prostate cancer (PCa).\n* Treatment with antineoplastic therapy (including but not limited to cytotoxic chemotherapy, biologic agents, and investigational agents) other than ADT or ARPI within 28 days or \\<5× the elimination half-life (t½), whichever is earlier, before Day 1.\n* Prior exposure to a T cell engager or human kallikrein 2 (KLK2) targeted therapy.\n* Major surgery requiring general anesthesia within 28 days prior to the first dose of study treatment, still recovering from prior surgery, or with surgery scheduled during the study.\n\nAdditional protocol-defined inclusion and exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        },
+        {
+          "id": "D064129",
+          "term": "Prostatic Neoplasms, Castration-Resistant"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

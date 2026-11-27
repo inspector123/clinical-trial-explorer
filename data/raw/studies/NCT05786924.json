@@ -1,0 +1,888 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05786924",
+      "briefTitle": "Phase 1/2 Trial of S241656 in Selected RAS/MAPK Mutation- Positive Malignancies",
+      "officialTitle": "A Phase 1/2, Open-label Study of Oral S241656 (BDTX-4933) as Monotherapy and in Combination With Other Anti-Cancer Therapies in Patients With KRAS, BRAF and Other Selected RAS/MAPK Mutation-Positive Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-04-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-03-06",
+      "studyFirstSubmitQcDate": "2023-03-15",
+      "studyFirstPostDateStruct": {
+        "date": "2023-03-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Institut de Recherches Internationales Servier",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "BDTX-4933-101 is a first-in-human, open-label, Phase 1/2 dose escalation, dose optimization and expansion study designed to evaluate the safety and tolerability of S241656 as monotherapy and in combination with other anti-cancer therapies in participants with selected advanced malignancies. The study population for the Dose Escalation part of the study comprises adults with recurrent advanced/metastatic non-small cell lung cancer (NSCLC), Gastrointestinal (GI) cancers, and other solid tumors harboring KRAS, HRAS, NRAS, BRAF, and/or CRAF (Rapidly Accelerated Fibrosarcoma (RAF1)) mutations or alterations. A dose optimization part in adults with NSCLC may follow the dose escalation phase if the sponsor, in consultation with the safety review committee, decides it is necessary to further characterize the optimal dose. The study population for the Dose Expansion part of the study comprises adults with advanced/metastatic NSCLC, GI tumors (including ColoRectal Cancer (CRC), and non-CRC GI adenocarcinoma, and Biliary Tract Cancer (BTC)) with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations and alterations. All patients will self-administer S241656 orally in 28 or 21-days cycles (depending on the study part they are included in) until disease progression, toxicity, withdrawal of consent, or termination of the study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-small Cell Lung Cancer",
+        "Histiocytic Neoplasm",
+        "Histiocytosis",
+        "BRAF Gene Mutation",
+        "BRAF V600E",
+        "BRAF V600 Mutation",
+        "BRAF Mutation-Related Tumors",
+        "BRAF",
+        "Metastatic Lung Non-Small Cell Carcinoma",
+        "Metastatic Lung Cancer",
+        "Recurrent Lung Cancer",
+        "Recurrent Lung Non-Small Cell Carcinoma",
+        "NSCLC",
+        "Solid Tumor",
+        "Solid Carcinoma",
+        "KRAS G12D",
+        "KRAS G12V",
+        "KRAS Mutation-Related Tumors",
+        "NRAS Gene Mutation",
+        "Thyroid Cancer",
+        "Thyroid Carcinoma",
+        "Colorectal Cancer",
+        "Colorectal Carcinoma",
+        "Recurrent Histiocytic and Dendritic Cell Neoplasm",
+        "Brain Metastases",
+        "Recurrent NSCLC",
+        "KRAS G13C",
+        "Acquired Resistance to KRAS G12C Inhibitor",
+        "KRAS G12A",
+        "KRAS G12F",
+        "KRAS G12R",
+        "KRAS G13D"
+      ],
+      "keywords": [
+        "BRAF Class I",
+        "BRAF Class II",
+        "BRAF Class III",
+        "KRAS",
+        "Intolerant histiocytic neoplasm",
+        "BDTX-4933",
+        "Phase 1",
+        "dose escalation",
+        "dose expansion",
+        "MAPK",
+        "mitogen-activated protein kinase",
+        "RAS",
+        "RAF",
+        "Upstream oncogenic alterations",
+        "RAF inhibitor",
+        "intracranial disease",
+        "CRAF",
+        "NRAS",
+        "RAF fusions"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 623,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1A: Dose Escalation NSCLC",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy at escalating dose levels until the biologically effective dose (BED) range is determined. This arm is for participants with advanced/metastatic NSCLC harboring KRAS non-G12C, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations, who have received at least one prior line of systemic therapy.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 1B: Dose Escalation GI Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy at escalating dose levels until the BED range is determined. This arm is for participants with advanced/metastatic GI tumors (PDAC, CRC, BTC, etc.) harboring KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations, who have received at least one prior line of systemic therapy.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 1D: Dose Escalation CRC",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered in combination with FOLFOX6/FOLFOX7 or FOLFIRI, and panitumumab or cetuximab at escalating dose levels until the BED range is determined. This arm is for participants with advanced, metastatic CRC with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations.",
+          "interventionNames": [
+            "Drug: S241656",
+            "Drug: FOLFOX6/FOLFOX7",
+            "Drug: FOLFIRI",
+            "Drug: Cetuximab",
+            "Drug: Panitumumab"
+          ]
+        },
+        {
+          "label": "Part 1E: Dose Escalation Other Solid Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy at escalating dose levels until the BED range is determined. This arm is for participants with other advanced/metastatic non-NSCLC, non-GI solid tumors with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations, who have received at least one prior line of systemic therapy.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 2A: Randomized Dose Optimization NSCLC, first dose level",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered to identify the optimal dose. This arm is for participants with advanced/metastatic BRAF mutated or altered NSCLC.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 2A2: Dose Expansion NSCLC with BRAF mutations",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy in the BED range. This arm is for participants with advanced/metastatic NSCLC with BRAF mutations or alterations.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 2B2: Dose Expansion CRC",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy in the BED range. This arm is for participants with CRC with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations who have received at least one prior line of therapy",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 2B3: Dose Expansion BTC",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy in the BED range. This arm is for participants with BTC with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations who have received at least one prior line of therapy",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 2D1: Dose Expansion CRC",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered in combination with chemotherapy (FOLFOX6/FOLFOX7 or FOLFIRI) and anti-EGFR antibody (panitumumab or cetuximab) in the BED range. The combination therapies to be used will be determined in the future. This arm is for participants with advanced/metastatic CRC with any class of BRAF mutation or alteration, who are not candidates for surgical resection, have received one prior line of therapy including BRAF-targeted therapy (if applicable and available per local guidelines), and are eligible to receive chemotherapy.",
+          "interventionNames": [
+            "Drug: S241656",
+            "Drug: FOLFOX6/FOLFOX7",
+            "Drug: FOLFIRI",
+            "Drug: Cetuximab",
+            "Drug: Panitumumab"
+          ]
+        },
+        {
+          "label": "Part 2F: Exploratory Food Effect",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 1F: Dose Escalation with Trametinib in Solid Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered in combination with Trametinib at escalating dose levels until the BED range is determined. This arm is for participants with advanced, metastatic solid tumors with BRAF or NRAS mutations or alterations.",
+          "interventionNames": [
+            "Drug: S241656",
+            "Drug: Trametinib"
+          ]
+        },
+        {
+          "label": "Part 1G: Dose Escalation with Pembrolizumab in Solid Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered in combination with Pembrolizumab at escalating dose levels until the BED range is determined. This arm is for participants with advanced/metastatic solid tumors harboring BRAF or NRAS mutations or alterations.",
+          "interventionNames": [
+            "Drug: S241656",
+            "Drug: Pembrolizumab"
+          ]
+        },
+        {
+          "label": "Part 2B4: Dose Expansion non-CRC GI Cancer",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered as a monotherapy in the BED range. This arm is for participants with non-CRC GI cancer with KRAS mutations or alterations who must have received at least one prior line of therapy, including or in addition to prior therapy with a pan-RAS inhibitor.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        },
+        {
+          "label": "Part 2A: Randomized Dose Optimization NSCLC, second dose level",
+          "type": "EXPERIMENTAL",
+          "description": "S241656 will be administered to identify the optimal dose. This arm is for participants with advanced/metastatic BRAF mutated or altered NSCLC.",
+          "interventionNames": [
+            "Drug: S241656"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "S241656",
+          "description": "RAF inhibitor targeting all classes of oncogenic BRAF alterations (Classes I, II, and III) and constitutively active CRAF, KRAS or NRAS mutations",
+          "armGroupLabels": [
+            "Part 1A: Dose Escalation NSCLC",
+            "Part 1B: Dose Escalation GI Tumors",
+            "Part 1D: Dose Escalation CRC",
+            "Part 1E: Dose Escalation Other Solid Tumors",
+            "Part 1F: Dose Escalation with Trametinib in Solid Tumors",
+            "Part 1G: Dose Escalation with Pembrolizumab in Solid Tumors",
+            "Part 2A2: Dose Expansion NSCLC with BRAF mutations",
+            "Part 2A: Randomized Dose Optimization NSCLC, first dose level",
+            "Part 2A: Randomized Dose Optimization NSCLC, second dose level",
+            "Part 2B2: Dose Expansion CRC",
+            "Part 2B3: Dose Expansion BTC",
+            "Part 2B4: Dose Expansion non-CRC GI Cancer",
+            "Part 2D1: Dose Expansion CRC",
+            "Part 2F: Exploratory Food Effect"
+          ],
+          "otherNames": [
+            "BDTX-4933"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "FOLFOX6/FOLFOX7",
+          "description": "Used as a combination therapy and administered intravenously",
+          "armGroupLabels": [
+            "Part 1D: Dose Escalation CRC",
+            "Part 2D1: Dose Expansion CRC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "FOLFIRI",
+          "description": "Used as a combination therapy and administered intravenously",
+          "armGroupLabels": [
+            "Part 1D: Dose Escalation CRC",
+            "Part 2D1: Dose Expansion CRC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cetuximab",
+          "description": "Used as a combination therapy and administered intravenously",
+          "armGroupLabels": [
+            "Part 1D: Dose Escalation CRC",
+            "Part 2D1: Dose Expansion CRC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Panitumumab",
+          "description": "Used as a combination therapy and administered intravenously",
+          "armGroupLabels": [
+            "Part 1D: Dose Escalation CRC",
+            "Part 2D1: Dose Expansion CRC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trametinib",
+          "description": "Used as a combination therapy and administered orally",
+          "armGroupLabels": [
+            "Part 1F: Dose Escalation with Trametinib in Solid Tumors"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab",
+          "description": "Used as a combination therapy and administered intravenously",
+          "armGroupLabels": [
+            "Part 1G: Dose Escalation with Pembrolizumab in Solid Tumors"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose Escalation: Incidence of dose-limiting toxicities (DLTs)",
+          "description": "A DLT is defined as any event meeting the DLT criteria occurring within the first 28-day cycle",
+          "timeFrame": "The first 28-day cycle (Cycle 1)"
+        },
+        {
+          "measure": "Dose Escalation: Number of Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Through study completion, approximately 5 years"
+        },
+        {
+          "measure": "Dose Optimization/Expansion: Objective response (OR)",
+          "timeFrame": "Through study completion, approximately 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Life expectancy of ≥ 12 weeks in the opinion of the investigator.\n* Histologically or cytologically confirmed recurrent locally advanced (unresectable) or metastatic solid tumors with documented RAS or RAF mutations or alterations.\n* Adequate bone marrow and organ function.\n* Recovered from toxicity to prior anti-cancer therapy.\n\nPart 1 Dose Escalation cohort ONLY:\n\n* Part 1A: Advanced/metastatic NSCLC with KRAS non-G12C, HRAS, NRAS, BRAF or CRAF (RAF1) mutations or alterations\n* Part 1B: Advanced/metastatic GI tumors (e.g., PDAC, CRC, and BTC) with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations\n* Part 1D: Colorectal adenocarcinoma with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations\n* Part 1E: Other advanced/metastatic non-GI, non-NSCLC solid tumors with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations\n* Part 1F: Solid tumors with BRAF or NRAS mutations or alterations\n* Part 1G: Solid tumors with BRAF or NRAS mutations or alterations\n\nPart 2 Dose Optimization and Expansion cohorts ONLY:\n\n* Part 2A: Advanced/metastatic NSCLC with BRAF mutations or alterations\n* Part 2A2: Advanced/metastatic NSCLC with BRAF mutations or alterations\n* Part 2B2: Advanced/metastatic CRC with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations\n* Part 2B3: Advanced/metastatic BTC (adenocarcinoma) with KRAS, HRAS, NRAS, BRAF, or CRAF (RAF1) mutations or alterations\n* Part 2B4: Advanced/metastatic non-CRC GI cancer (adenocarcinoma) with KRAS mutations or alterations\n* Part 2D1: Advanced/metastatic CRC (adenocarcinoma) with BRAF mutations or alterations\n* Part 2F: Advanced/metastatic tumor type with KRAS non-G12C, and/or BRAF mutations or alterations\n\nKey Exclusion Criteria:\n\n* Cancer that has a known MEK1/2 mutation.\n* Known allergy/hypersensitivity to excipients of S241656 or to any of the registered IMPs administered in combination.\n* Any contraindication, to the use of any of the combination agents administered as part of the assigned cohort, including failure to meet the regimen-specific ANC requirements\n* Major surgery within 4 weeks of study entry or planned during study.\n* Ongoing anticancer therapy.\n* Ongoing radiation therapy.\n* Uncontrolled or active clinically relevant bacterial, fungal, or specific viral infection requiring systemic therapy.\n* Clinically significant cardiovascular disease.\n* Symptomatic spinal cord compression.\n* Evidence of active malignancy (other than study-specific malignancies) requiring systemic therapy within the next 2 years.\n* History or current evidence of retinal vein occlusion (RVO) or current risk factors for RVO.\n* Females who are pregnant or breastfeeding.\n* Actively receiving systemic treatment or direct medical intervention on another therapeutic clinical study.\n* Prior use of experimental agents that target the KRAS/BRAF/MEK/ERK pathway.\n* Part 1F: Any ocular abnormality, active myositis or myopathy or history of rhabdomyolysis, or severe dermatologic condition\n* Part 1G: Active autoimmune disease, severe dermatologic condition, or systemic treatment with corticosteroids",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner Health- MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Scottsdale",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "The Angeles clinic - A cedars SINAI AFFILIATE",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco (UCSF)",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado - Aurora Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University School of Medicine - Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Lombardi Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Sibley Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "South Texas Accelerated Research Therapeutics (START) Midwest",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Masonic Cancer Center University of Minnesota",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Medical Center - Perlmutter Cancer Center (NYU Cancer Institute)",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Canon Research Institute (SCRI) Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "START San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Virginia",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Scientia Clinical Research",
+          "status": "RECRUITING",
+          "city": "Randwick",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peninsula & South Eastern Haematology and Oncology Group (PASO)",
+          "status": "RECRUITING",
+          "city": "Frankston",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "East Melbourne",
+          "country": "Australia"
+        },
+        {
+          "facility": "Westmead Hospital",
+          "status": "RECRUITING",
+          "city": "Westmead",
+          "country": "Australia"
+        },
+        {
+          "facility": "Beijing Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Shandong Cancer Hospital (Cancer Hospital of Shandong First Medical University)",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Zhongshan Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "The Second Affiliated Hospital of Soochow University",
+          "status": "RECRUITING",
+          "city": "Suzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Center for Cancer and Organ Diseases - Rigshospitalet",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Centre Georges Francois Leclerc",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Dijon",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Curie",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "AP-HP Hopital Europeen Georges Pompidou",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Eugene Marquis",
+          "status": "RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Queen Mary Hospital",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Prince of Wales",
+          "status": "RECRUITING",
+          "city": "Shatin",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "IFO - Istituto Nazionale dei Tumori Regina Elena",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Clinico Humanitas",
+          "status": "RECRUITING",
+          "city": "Rozzano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Kindai University Hospital",
+          "status": "RECRUITING",
+          "city": "Ōsaka-sayama",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanagawa Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyoto University Hospital",
+          "status": "RECRUITING",
+          "city": "Kyoto",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hospital Universitario Vall d'Hebron",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "South Texas Accelerated Research Therapeutics (START) Madrid - Hospital Fundacion Jimenez Diaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "South Texas Accelerated Research Therapeutics (START) Madrid - CIOCC",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra - Pamplona",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "The Royal Marsden NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "state": "Surrey",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College London Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Free London NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Hammersmith Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Churchill Hospital",
+          "status": "RECRUITING",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D015614",
+          "term": "Histiocytosis"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D013964",
+          "term": "Thyroid Neoplasms"
+        },
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D013959",
+          "term": "Thyroid Diseases"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

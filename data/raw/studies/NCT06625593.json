@@ -1,0 +1,538 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06625593",
+      "briefTitle": "A First-in-Human (FIH) Study of BG-C137, an Anti-Fibroblast Growth Factor Receptor 2b (FGFR2b) Antibody Drug Conjugate, in Participants With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1a/b, Open-label, Multicenter Study to Investigate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Antitumor Activity of BG-C137, an Antibody-Drug Conjugate Targeting FGFR2b, in Patients With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-12-09",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-09-23",
+      "studyFirstSubmitQcDate": "2024-10-01",
+      "studyFirstPostDateStruct": {
+        "date": "2024-10-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BeOne Medicines",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics, and preliminary antitumor activity of BG-C137 alone and in combination with anticancer agents in participants with advanced solid tumors. The study will be conducted in two phases: Phase 1a (Monotherapy Dose Escalation, and Safety Expansion; Combination Dose Confirmation and Safety Expansion) and Phase 1b (Dose Expansion).",
+      "detailedDescription": "Our company, previously known as BeiGene, is now officially BeOne Medicines. Because some of our older studies were sponsored under the name BeiGene, you may see both names used for this study on this website."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor"
+      ],
+      "keywords": [
+        "BG-C137",
+        "Advanced Solid Tumor",
+        "First-in-human",
+        "FGFR2b",
+        "ADC",
+        "Fibroblast growth factor receptor 2b"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 168,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1a: Monotherapy Dose Escalation and Safety Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "Sequential cohorts of increasing dose levels of BG-C137 will be evaluated as monotherapy",
+          "interventionNames": [
+            "Drug: BG-C137"
+          ]
+        },
+        {
+          "label": "Phase 1a: Combination Therapy Dose Confirmation and Safety Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "Sequential cohorts will be evaluated to confirm the safety levels of BG-C137 in combination with other anticancer agents at selected dose levels that have been determined to be safe in Monotherapy Dose Escalation",
+          "interventionNames": [
+            "Drug: BG-C137",
+            "Drug: Anticancer Agents"
+          ]
+        },
+        {
+          "label": "Phase 1b: Dose Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended Dose(s) of BG-C137 as determined from Ph1a will be evaluated in select indications",
+          "interventionNames": [
+            "Drug: BG-C137"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BG-C137",
+          "description": "Administered intravenously",
+          "armGroupLabels": [
+            "Phase 1a: Combination Therapy Dose Confirmation and Safety Expansion",
+            "Phase 1a: Monotherapy Dose Escalation and Safety Expansion",
+            "Phase 1b: Dose Expansion"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Anticancer Agents",
+          "description": "Administered intravenously or orally",
+          "armGroupLabels": [
+            "Phase 1a: Combination Therapy Dose Confirmation and Safety Expansion"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 1a: Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "description": "Number of participants with AEs and SAEs as graded by the National Cancer Institute- Common Terminology Criteria for Adverse Events Version (NCI CTCAE 5.0)), including AEs that meet protocol-defined dose-limiting toxicity (DLT) criteria and AEs meeting protocol-defined adverse event of clinical interest (AECIs)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Phase 1a: Maximum Tolerated Dose (MTD) or Maximum Administered Dose (MAD) of BG-C137",
+          "description": "The MTD or MAD is defined as the highest dose evaluated for which the estimated toxicity rate is closest to a target toxicity rate, or the highest dose administered, respectively.",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Phase 1a: Recommended Dose(s) for Expansion (RDFE[s]) of BG-C137 as monotherapy and in combination with anticancer agents",
+          "description": "RDFE(s) is determined based on relevant data, as available",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Phase 1b: The recommended Phase 2 dose (RP2D) of BG-C137",
+          "description": "The RP2D of BG-C137 monotherapy will be determined based on relevant data, as available",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Phase 1b: Overall Response Rate (ORR)",
+          "description": "ORR is defined as the percentage of participants with confirmed complete response (CR) or partial response (PR) by Response Evaluations Criteria in Solid Tumors Version 1.1 (RECIST v1.1)",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed advanced or metastatic solid tumors.\n2. Life expectancy of ≥ 3 months.\n3. Prior standard systemic therapy in the advanced or metastatic setting. Dose Escalation: Participants for whom further standard treatment is not available, not tolerated or determined not appropriate based on the investigator's judgment. Combo Dose Confirmation, Combo Safety Expansion, and Dose Expansion: Participants who have received at least 1 or 2 prior lines of systemic therapy, which included a fluoropyrimidine and/or a platinum in the advanced or metastatic setting\n4. Tumors with FGFR2b expression/ or FGFR2 gene amplification. Participants must provide agreement for collection of archival tissue or recently obtained fresh tumor biopsy for central evaluation of FGFR2b expression levels and other biomarker assessments.\n5. ≥ 1 measurable lesion per RECIST v1.1.\n6. Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1.\n7. Adequate organ function as determined per protocol.\n\nExclusion Criteria:\n\n1. Prior exposure to topoisomerase I inhibitor (TOP1i)-based antibody-drug conjugate (ADC) therapies or FGFR2b-targeted ADC therapies.\n2. Active or chronic corneal disorder, history of corneal transplantation, corneal keratitis, keratoconjunctivitis, keratopathy, corneal abrasion, inflammation or ulceration, other active ocular conditions and any clinically significant corneal disease that prevents adequate monitoring of drug-induced keratopathy.\n3. Spinal cord compression, or active leptomeningeal disease or uncontrolled, untreated brain metastasis.\n4. Systemic antitumor therapy (including targeted therapy and immunotherapy ≤ 14 days, ≤ 28 days for immuno- oncological antibody, ≤ 14 days or 5 half-lives \\[whichever is shorter\\] for chemotherapy, ADCs, or investigational therapy) before first dose of study drug(s).\n5. Toxicities due to prior therapy that have not recovered.\n6. Any malignancy ≤ 2 years before first dose of study drug(s) except for the specific cancer under investigation in this study and any locally recurring cancer that has been treated curatively.\n7. History of interstitial lung disease (ILD), noninfectious pneumonitis, oxygen saturation at rest \\< 92%, or requirement for supplemental oxygen at baseline.\n\nNote: Other protocol-defined Inclusion/Exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Usc Norris Comprehensive Cancer Center (Nccc)",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Rochester",
+          "status": "COMPLETED",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Md Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Blacktown Cancer and Haematology Centre",
+          "status": "RECRUITING",
+          "city": "Blacktown",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Liverpool Hospital",
+          "status": "RECRUITING",
+          "city": "Liverpool",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre South Brisbane",
+          "status": "RECRUITING",
+          "city": "South Brisbane",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Health",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cabrini Hospital Malvern",
+          "status": "RECRUITING",
+          "city": "Malvern",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Bengbu Medical University",
+          "status": "RECRUITING",
+          "city": "Bengbu",
+          "state": "Anhui",
+          "country": "China"
+        },
+        {
+          "facility": "Anhui Provincial Hospital",
+          "status": "RECRUITING",
+          "city": "Hefei",
+          "state": "Anhui",
+          "country": "China"
+        },
+        {
+          "facility": "The Second Hospital of Anhui Medical University",
+          "status": "RECRUITING",
+          "city": "Hefei",
+          "state": "Anhui",
+          "country": "China"
+        },
+        {
+          "facility": "Beijing Friendship Hospital, Capital Medical University",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Beijing Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Fujian Medical University Union Hospital",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xiamen University",
+          "status": "RECRUITING",
+          "city": "Xiamen",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "Zhongshan Hospital Xiamen University",
+          "status": "RECRUITING",
+          "city": "Xiamen",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "Guangxi Medical University Cancer Hospital Wuxiang Branch",
+          "status": "RECRUITING",
+          "city": "Nanning",
+          "state": "Guangxi",
+          "country": "China"
+        },
+        {
+          "facility": "The Fourth Hospital of Hebei Medical University",
+          "status": "RECRUITING",
+          "city": "Shijiazhuang",
+          "state": "Hebei",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Harbin",
+          "state": "Heilongjiang",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Henan University of Science and Technology",
+          "status": "RECRUITING",
+          "city": "Luoyang",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xinxiang Medical University",
+          "status": "RECRUITING",
+          "city": "Xinxiang",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Hubei Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Nanjing Drum Tower Hospital,the Affiliated Hospital of Nanjing University Medical School",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Jiangsu Province Hospital",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Affiliated Hospital of Jiangnan University South Campus",
+          "status": "RECRUITING",
+          "city": "Wuxi",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "The Affiliated Hospital of Xuzhou Medical University Kunpeng Road Branch",
+          "status": "RECRUITING",
+          "city": "Xuzhou",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Liaoning Cancer Hospital and Institute",
+          "status": "RECRUITING",
+          "city": "Shenyang",
+          "state": "Liaoning",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xian Jiaotong University",
+          "status": "RECRUITING",
+          "city": "Xi'an",
+          "state": "Shaanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Shandong Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "The Affiliated Hospital of Qingdao University Branch North",
+          "status": "RECRUITING",
+          "city": "Qingdao",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "The Second Affiliated Hospital of Shandong First Medical University",
+          "status": "RECRUITING",
+          "city": "Taian",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Weifang Peoples Hospital Beichen Branch",
+          "status": "RECRUITING",
+          "city": "Weifang",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Affiliated Zhongshan Hospital of Fudan University",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Centerpudong",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Heping Hospital Affiliated to Changzhi Medical College",
+          "status": "RECRUITING",
+          "city": "Changzhi",
+          "state": "Shanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Shanxi Provincial Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Taiyuan",
+          "state": "Shanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Sichuan Academy of Medical Sciences and Sichuan Provincial Peoples Hospital",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "Tianjin Medical University Cancer Institute and Hospital",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "state": "Tianjin Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Zhejiang Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Cha Bundang Medical Center, Cha University",
+          "status": "RECRUITING",
+          "city": "BundangGu SeongnamSi",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital",
+          "status": "RECRUITING",
+          "city": "Seongnam-si",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Kyungpook National University Chilgok Hospital",
+          "status": "RECRUITING",
+          "city": "BukGu",
+          "state": "Gyeongsangbukdo",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Gachon University Gil Medical Center",
+          "status": "RECRUITING",
+          "city": "NamdongGu",
+          "state": "Incheon Gwang'yeogsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "GangnamGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "SeodaemunGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Gangnam Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "SongpaGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

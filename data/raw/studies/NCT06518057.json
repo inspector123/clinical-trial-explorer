@@ -1,0 +1,368 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06518057",
+      "briefTitle": "Hippocampal Avoidance in Craniospinal Irradiation for the Treatment of Leptomeningeal Metastases From Breast Cancer or Non-small Cell Lung Cancer",
+      "officialTitle": "A Multi-Center Phase 2 Study of Hippocampal Avoidance in Craniospinal Irradiation for Leptomeningeal Metastases From Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-03-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-07-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-18",
+      "studyFirstSubmitQcDate": "2024-07-18",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II clinical trial studies how well craniospinal irradiation (CSI) with hippocampal avoidance, using proton therapy or volumetric modulated arc therapy (VMAT), works in treating patients with breast cancer or non-small cell lung cancer (NSCLC) that has spread from the original (primary) tumor to the cerebrospinal fluid (CSF) and meninges (thin layers of tissue that cover and protect the brain and spinal cord) (leptomeningeal metastases). Radiation therapy is an effective treatment in relieving localized symptoms caused by leptomeningeal metastases. However, the type of radiation therapy typically used does not prevent the spread of leptomeningeal disease. CSI (radiation therapy directed at the brain and spinal cord to kill tumor cells) may be able to target all of the areas of possible leptomeningeal tumor spread. CSI may however result in significant neurological side effects due to radiation damage to a part of the brain called the hippocampus. Hippocampal avoidance (HA) reduces the amount of radiation to the hippocampus. Proton or VMAT CSI with HA may be an effective treatment while reducing neurological side effects for patients with leptomeningeal metastases from breast cancer and NSCLC.",
+      "detailedDescription": "OUTLINE:\n\nPatients undergo proton or photon VMAT CSI with HA over approximately 45 minutes once daily (QD) for 10 days (Monday-Friday) in the absence of unacceptable toxicity. Patients may also undergo computed tomography (CT) or positron emission tomography (PET)/CT during screening. Additionally, patients will undergo additional CT for radiation planning during screening and magnetic resonance imaging (MRI) throughout the trial. Patients may also undergo lumbar puncture (LP) or alternative methods for cerebral spinal fluid (CSF) collection at the discretion of the treating physician and principal investigator throughout the study.\n\nAfter completion of study treatment, patients are followed up at 3, 6, 9, and 12 months, and then at the time of CNS disease progression, up to 1 year."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anatomic Stage IV Breast Cancer AJCC v8",
+        "Metastatic Breast Carcinoma",
+        "Metastatic Lung Non-Small Cell Carcinoma",
+        "Metastatic Malignant Neoplasm in the Leptomeninges",
+        "Stage IV Lung Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (Proton or Photon VMAT CSI)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo proton or photon VMAT CSI with HA over approximately 45 minutes once daily (QD) for 10 days (Monday-Friday) in the absence of unacceptable toxicity. Patients also undergo computed tomography (CT) or positron emission tomography (PET)/CT during screening. Additionally, patients undergo additional CT for radiation planning during screening and magnetic resonance imaging (MRI) throughout the trial. Patients may also undergo lumbar puncture (LP) or alternative methods for cerebral spinal fluid (CSF) collection at the discretion of the treating physician and principal investigator throughout the study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Other: Electronic Health Record Review",
+            "Procedure: Lumbar Puncture",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Positron Emission Tomography",
+            "Radiation: Proton Beam Craniospinal Irradiation",
+            "Other: Survey Administration",
+            "Radiation: Volume Modulated Arc Therapy",
+            "Procedure: Hippocampal-Avoidance Craniospinal Irradiation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo CSF sample collection",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo PET/CT and/or CT",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Lumbar Puncture",
+          "description": "Undergo lumbar puncture",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "LP",
+            "Spinal Tap"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Proton Beam Craniospinal Irradiation",
+          "description": "Undergo proton CSI",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "Craniospinal Proton Beam Radiation Therapy",
+            "p-CSI",
+            "Proton Craniospinal Irradiation",
+            "Proton Craniospinal Radiation Therapy"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Volume Modulated Arc Therapy",
+          "description": "Undergo photon VMAT CSI",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "VMAT",
+            "Volumetric Modulated Arc Therapy (procedure)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Hippocampal-Avoidance Craniospinal Irradiation",
+          "description": "Undergo HA",
+          "armGroupLabels": [
+            "Treatment (Proton or Photon VMAT CSI)"
+          ],
+          "otherNames": [
+            "Hippocampal-sparing Craniospinal Irradiation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Central nervous system (CNS)-progression free survival (PFS)",
+          "description": "PFS is defined as time from craniospinal irradiation (CSI) to CNS disease progression or death. CNS-PFS will be summarized using Kaplan-Meier methodology. Median, 95% confidence interval (CI) and Kaplan-Meier plot will be provided. One-sample log-rank test will be used to test if the median CNS PFS of hippocampal avoidance in CSI for leptomeningeal metastases from breast cancer or non-small cell lung cancer (NSCLC) is significantly larger than the expected median CNS PFS with involved-field radiation therapy (IFRT), i.e., 2.5 months. P-value will be provided.",
+          "timeFrame": "Up to 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with breast cancer or NSCLC malignancies with leptomeningeal metastases established radiographically and/or through CSF cytology\n* Patients who are candidates for radiation therapy for the treatment of leptomeningeal metastases\n* Patients ≥ 18 years old\n* Karnofsky performance status (KPS) ≥ 60 or Eastern Cooperative Oncology Group (ECOG) ≥ 2\n* The patient is able to provide informed consent\n* Hemoglobin \\> 8 g/dL\n* Absolute neutrophil count \\> 1,000/mm\n* Platelet count \\> 100,000/mm\n* Participants born female at birth must either be of non-reproductive potential (i.e. post-menopausal by history \\[≥ 60 years old, or with no menses for \\> 1 year without an alternative medical cause\\], OR history of hysterectomy, OR history of bilateral tubal ligation, OR history of bilateral oophorectomy) or must have a negative serum /urine pregnancy test within 3 weeks prior to starting radiation therapy (RT)\n* Patients with reproductive potential must agree to practice two highly effective contraceptive methods\n\nExclusion Criteria:\n\n* Patients with multiple, serious major neurologic deficits per physician/investigator assessment including encephalopathy\n* Patients with extensive systemic disease and without reasonable systemic treatment options\n* Patients who are unable to undergo MRI brain and spine with gadolinium contrast\n* Previous radiotherapy to the intended treatment site that precludes developing a treatment plan that respects normal tissue tolerances\n* Gross ventricular disease\n* Brain metastases within 5 mm of the hippocampal contours not previously treated\n* Pregnant or lactating women",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California San Francisco",
+          "status": "NOT_YET_RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055756",
+          "term": "Meningeal Carcinomatosis"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008577",
+          "term": "Meningeal Neoplasms"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

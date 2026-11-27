@@ -1,0 +1,264 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06822530",
+      "briefTitle": "A Multilevel Intervention to Increase Colorectal Cancer Screening Tests in Patients With Abnormal Fecal Immunochemical Test Results, PROACT Trial",
+      "officialTitle": "PROACT: Promoting Follow-Up of Abnormal Colorectal Cancer Screening Tests Through Multilevel Interventions"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-01-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-01-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-01-27",
+      "studyFirstSubmitQcDate": "2025-02-06",
+      "studyFirstPostDateStruct": {
+        "date": "2025-02-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies whether an intervention that addresses two or more levels of care (multilevel intervention) increases follow-up of abnormal, non-invasive, colorectal cancer (CRC) screening test results. The fecal immunochemical test (FIT) is a non-invasive, stool-based, CRC screening test. FITs are relatively inexpensive and can be completed at home, for these reasons, it is a preferred method of CRC screening in healthcare settings that care for under-resourced patients or have limited colonoscopy access. For FIT-based CRC screening to be effective, abnormal results must be followed by a colonoscopy, however many patients fail to complete this recommended follow-up test. The multilevel intervention addresses barriers to follow-up colonoscopy at the patient and health system levels of care through a CRC screening patient navigator, an educational video, and transportation assistance. The navigator provides patient support and assistance with colonoscopy scheduling. The educational video addresses identified patient fears around colonoscopies. Transportation assistance is offered after the colonoscopy through a rideshare program to address transportation barriers. Therefore, this multilevel intervention may increase follow-up colonoscopy completion in patients with abnormal FIT results.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 groups.\n\nGROUP I: Patients receive usual care from the CRC screening program navigator which includes monthly phone calls with the CRC screening program navigator, and assistance with colonoscopy scheduling.\n\nGROUP II: Patients receive usual care as described in Group I and additionally receive a quick response (QR) code with a link to a video to address patient-level fears of colonoscopy screening via text message, mailed letter, or EHR platform as well as access to transportation home after colonoscopy via a rideshare program arranged through the discharge nurse.\n\nAfter completion of study intervention, patients are followed up for 18 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colorectal Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SCREENING",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "The program navigator will be blinded to randomization assignments.",
+          "whoMasked": [
+            "CARE_PROVIDER"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 682,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group I (usual care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive usual care from the CRC screening program navigator which includes monthly phone calls with the CRC screening program navigator, and assistance with colonoscopy scheduling.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: Electronic Health Record Review"
+          ]
+        },
+        {
+          "label": "Group II (usual care, video, rideshare transportation)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive usual care as described in Group I and additionally receive a QR code with a link to a video to address patient-level fears of colonoscopy screening via text message, mailed letter, or EHR platform as well as access to transportation home after colonoscopy via a rideshare program arranged through the discharge nurse on study.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: Educational Intervention",
+            "Other: Electronic Health Record Review",
+            "Other: Interview",
+            "Other: Supportive Care",
+            "Other: Survey Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Receive usual care CRC screening program navigation",
+          "armGroupLabels": [
+            "Group I (usual care)",
+            "Group II (usual care, video, rideshare transportation)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Receive QR code and link to video addressing fears of colonoscopy",
+          "armGroupLabels": [
+            "Group II (usual care, video, rideshare transportation)"
+          ],
+          "otherNames": [
+            "Education for Intervention",
+            "Intervention by Education",
+            "Intervention through Education",
+            "Intervention, Educational"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Group I (usual care)",
+            "Group II (usual care, video, rideshare transportation)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Interview",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Group II (usual care, video, rideshare transportation)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Supportive Care",
+          "description": "Receive rideshare transportation home after colonoscopy",
+          "armGroupLabels": [
+            "Group II (usual care, video, rideshare transportation)"
+          ],
+          "otherNames": [
+            "Supportive Therapy",
+            "Symptom Management",
+            "Therapy, Supportive"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Group II (usual care, video, rideshare transportation)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rate of colonoscopy completion within 6 months",
+          "description": "Will descriptively compare the rates of colonoscopy completion at 6 months. Will fit a generalized mixed effects model with a logit link and a random effect for clinic. Will include an indicator variable for the randomized group (usual care versus (vs.) multilevel intervention) and adjust for patient-level clinical and demographic factors (e.g., age, sex, race, ethnicity, primary language, marital status, last primary care visit, insurance) and clinic-level factors (e.g., clinic size, average full-time equivalent providers per clinic, average provider panel size, primary care provider mix (Doctor of Medicine/Doctor of Osteopathic Medicine vs. other advanced degree).",
+          "timeFrame": "At 6 months after randomization"
+        },
+        {
+          "measure": "Time to colonoscopy completion",
+          "description": "Will assess the time to colonoscopy completion in days and compare these times across individual clinics.",
+          "timeFrame": "Beginning 6 months after randomization until study completion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* PATIENTS: Age \\>= 45 years old and =\\< 75 years old\n* PATIENTS: Receives care at an Harborview Medical Center (HMC) or University of Washington-Kent-Des Moines (UW-KDM) or University of Washington- Federal Way (UW-Federal Way) primary care clinic\n* PATIENTS: \\>= 1 month from documented abnormal FIT result\n* PATIENTS: Has not received a colonoscopy between the abnormal FIT and enrollment\n* CLINIC STAFF: HMC, UW-Federal Way, or UW-KDM physician or staff member who provides primary care or gastroenterology care\n* CLINIC STAFF: Staff in the Fred Hutchinson (Fred Hutch)/UW Medicine Population Health Program that provide colorectal cancer screening and navigation",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "45 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

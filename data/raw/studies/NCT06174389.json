@@ -1,0 +1,196 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06174389",
+      "briefTitle": "ADAPT Study: Assessing Diet, Appetite and Physiology Throughout Weight Loss Study)",
+      "officialTitle": "Physiological Changes Underlying the Weight Loss Plateau in Human"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-10-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-11-13",
+      "studyFirstSubmitQcDate": "2023-12-07",
+      "studyFirstPostDateStruct": {
+        "date": "2023-12-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-08-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Behavioral weight loss programs for obesity can result in weight loss and health benefits. However, behavioral weight loss often stops despite efforts to continue losing weight, this can be called an involuntarily weight loss plateau. This study investigates changes in metabolism and/or the brain that contribute to the occurrence of an involuntary weight loss plateau.",
+      "detailedDescription": "Participants will be asked to enroll for 18-months. Each participant will complete 3 in-person study visits, then participate an a 6-month weight loss program delivered remotely. Some participants may be invited to complete 3 additional in-person visits. Study Visit activities include questionnaires, blood draws, brain MRIs, body measurement and dual energy x-ray absorptiometry (DXA) scan for body composition measurement, a breathing test, and biopsies of muscle and fat tissue. Each participant will be provided a fitness tracker and body weight scale to use throughout the study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Obesity"
+      ],
+      "keywords": [
+        "Gloisis",
+        "Weight Change"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Behavioral Weight Loss",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will undergo a behavioral weight loss program.",
+          "interventionNames": [
+            "Behavioral: Behavioral Weight Loss Program"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Behavioral Weight Loss Program",
+          "description": "Behavioral Weight Loss Program is a modified version of the Diabetes Prevention Program.",
+          "armGroupLabels": [
+            "Behavioral Weight Loss"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in maximal respiratory capacity (oxygen consumption rate) in peripheral blood mononuclear cells",
+          "description": "Mitochondrial maximal respiratory capacity will be measured in fasting samples from peripheral blood mononuclear cells.",
+          "timeFrame": "From baseline to active weight loss (at least 21 days of weight loss equivalent or greater than 0.5 pounds per week) and from baseline to weight loss plateau (after active weight loss, at least 21 days of halted weight loss, or +/- 0.25 pounds/week)."
+        },
+        {
+          "measure": "Change in fMRI BOLD signal",
+          "description": "fMRI BOLD signal to visual food cues within a priori brain regions of interest pre and post consuming a standardized meal. Meal-induced change will be calculated by post-pre meal BOLD signal.",
+          "timeFrame": "From baseline to a weight loss plateau (after active weight loss, at least 21 days of halted weight loss, or +/- 0.25 pounds/week)."
+        },
+        {
+          "measure": "Entry into involuntary weight loss plateau",
+          "description": "binary outcome (Y/N) and time from baseline",
+          "timeFrame": "throughout 18-month enrollment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* BMI 30.0 - 50.0 kg/m2\n* Able to attend study intervention classes and study visits/assessments\n* Independently living with access to food preparation facilities\n\nExclusion Criteria:\n\n* Current smoker or regular use of nicotine containing products and/or cannabis\n* Heavy alcohol use (≥2 drinks/d for females, ≥3 drinks/d for males) or drug use\n* Known cognitive impairments or h/o stroke\n* Type 2 diabetes (known diagnosis or by screening A1c (≥6.5%))\n* Medical conditions (chronic diseases, cancer, MS) or labs limiting ability to participate\n* Females: currently pregnant (or 6-months postpartum of full-term pregnancy) and/or current breastfeeding\n* Use of medications with significant effects on appetite (e.g., weight loss medications, atypical antipsychotics, stimulants) and/or chronic use of anticoagulants\n* History of bariatric surgery\n* History of eating disorder\n* Current participation in a formal weight loss program\n* Prior or current participation in a research study involving weight loss\n* Weight-reduced by \\>10% within past year\n* Weight \\> 330 pounds (MRI limit)\n* Allergy or intolerance to or unwillingness to consume study foods provided at visit\n* MRI contraindication (e.g., implanted metal, claustrophobia)\n* Do not have a phone compatible with activity tracker or access to videoconferencing platform that will be used for the dietary intervention or other appropriate technology needed to complete study procedures\n* Any condition(s) found by the study team and confirmed with the PI(s) that make it unsafe to participate",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "60 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington - South Lake Union",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009765",
+          "term": "Obesity"
+        },
+        {
+          "id": "D001836",
+          "term": "Body Weight Changes"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D050177",
+          "term": "Overweight"
+        },
+        {
+          "id": "D044343",
+          "term": "Overnutrition"
+        },
+        {
+          "id": "D009748",
+          "term": "Nutrition Disorders"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D001835",
+          "term": "Body Weight"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

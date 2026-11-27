@@ -1,0 +1,147 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07737314",
+      "briefTitle": "Tele-HOPE: A Telehealth Pharmacist Opioid Patient Education Pilot Study",
+      "officialTitle": "Tele-HOPE: A Telehealth Pharmacist Opioid Patient Education Pilot Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-08-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-07-27",
+      "studyFirstSubmitQcDate": "2026-07-27",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial will evaluate the feasibility, acceptability, and potential efficacy of a palliative care pharmacist-led group telehealth opioid education session for palliative care patients prescribed opioids for cancer-related pain. While opioids are commonly used in palliative care settings to manage cancer-related pain, their significant side effects, complicated administration requirements, and concerns about addiction can make it challenging for patients to use opioids safely and effectively. Some patients may even avoid opioids altogether because of these concerns, even when opioids are clinically indicated, leading to poor symptom control. To address these challenges, a telehealth education session was developed as a clinical initiative by a palliative care pharmacist, addressing safe and effective opioid management. Educational priorities and session content were informed by a survey of interdisciplinary palliative care clinicians that identified barriers and facilitators to opioid education and key patient educational needs. Patients scheduled to attend a pharmacist-led group telehealth opioid education session who enroll in the study will complete a survey before the session and another survey afterward. This study will assess the feasibility and acceptability of delivering the intervention, as well as its preliminary effects on opioid knowledge and self-efficacy. If feasible and acceptable, this pharmacist-led telehealth education model could represent a scalable strategy to improve opioid management for patients with cancer-related pain.",
+      "detailedDescription": "OUTLINE:\n\nPatients scheduled to attend a pharmacist-led group telehealth opioid education session who enroll in the study will complete a survey before the session and another survey afterward. After attending the pharmacist education session, patients will receive a patient education handout summarizing the educational content.\n\nAfter attending the pharmacist education session, participants will complete the final survey within 1 month, concluding their participation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic and Lymphatic System Neoplasm",
+        "Malignant Solid Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Supportive care (pharmacist-led opioid education session)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients scheduled to attend a pharmacist-led group telehealth opioid education session who enroll in the study will complete a survey before the session and another survey afterward. After attending the pharmacist education session, patients will receive a patient education handout summarizing the educational content.",
+          "interventionNames": [
+            "Other: Survey Administration",
+            "Other: Electronic Health Record Review"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies - pre- and post-session surveys to assess opioid knowledge and self-efficacy, and post-session to assess session acceptability",
+          "armGroupLabels": [
+            "Supportive care (pharmacist-led opioid education session)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Supportive care (pharmacist-led opioid education session)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage of referred patients who attend pharmacist education session (Feasibility)",
+          "description": "Feasibility of the pharmacist education session will be interpreted as an overall session attendance-to-referral rate ≥ 50%.",
+          "timeFrame": "Up to 6 months"
+        },
+        {
+          "measure": "Participant score on the \"general acceptability\" item of the Theoretical Framework of Acceptability questionnaire",
+          "description": "Assessed on post-session surveys, delivered within 7 days after session attendance, with up to one month of follow-up to encourage survey completion. Acceptability of the pharmacist education session will be interpreted as \\> 70% respondents rating the sessions as ≥ 4/5 (i.e. \"acceptable\" or \"completely acceptable\") on the \"general acceptability\" item of the Theoretical Framework of Acceptability scale (5 point Likert scale), assessed on the post-session survey.",
+          "timeFrame": "Up to 1 month post-session"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years, consistent with the population of patients treated at Fred Hutch Cancer Center\n* A cancer diagnosis\n* Established care in the Fred Hutch Palliative Care Clinic (≥ 1 visit with a Fred Hutch palliative care physician or advanced practice provider within the past 12 months)\n* Prescribed opioids, defined as either ≥ 1 opioid prescription within the past 6 months documented in the Washington Prescription Drug Monitoring Program (PDMP), or a new opioid prescription initiated by the referring palliative care provider at the time of referral\n* Ability to understand and willingness to agree to an electronic consent document\n* Enrolled in MyChart and ability to participate in a telehealth video visit\n\nExclusion Criteria:\n\n* Patients who prefer a language other than English for healthcare, as the session will be conducted live and cannot currently be offered in other languages",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

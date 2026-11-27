@@ -1,0 +1,159 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07209371",
+      "briefTitle": "Rifaximin Versus No Intervention for the Treatment of IgG/IgA (Non-IgM) Monoclonal Gammopathy of Undetermined Significance",
+      "officialTitle": "Rifaximin Versus No Intervention in Patients With IgG/IgA (Non-IgM) Monoclonal Gammopathy of Undetermined Significance"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-01-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-05-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-05-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-10-01",
+      "studyFirstSubmitQcDate": "2025-10-01",
+      "studyFirstPostDateStruct": {
+        "date": "2025-10-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Rising Tide Foundation",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial compares the effect of rifaximin to no intervention for the treatment of IgG/IgA monoclonal gammopathy of undetermined significance (MGUS). Rifaximin is a type of antibiotic that is only used in cancer chemotherapy (antineoplastic antibiotic). It works by damaging the cell's DNA and may kill cancer cells or precancerous cells like those found with MGUS. Giving rifaximin may kill more precancerous cells in patients with IgG/IgA MGUS.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM A: Patients receive rifaximin orally (PO) three times daily (TID) for 14 days in the absence of disease progression or unacceptable toxicity. Patients undergo blood sample collection throughout the study.\n\nARM B: Patients undergo blood sample collection throughout the study.\n\nAfter completion of study intervention, patients are followed up at 90 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "IgA Monoclonal Gammopathy of Undetermined Significance",
+        "Non-IgM Monoclonal Gammopathy of Undetermined Significance"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (Rifaximin)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive rifaximin orally (PO) three times daily (TID) for 14 days in the absence of disease progression or unacceptable toxicity. Patients undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Drug: Rifaximin",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Arm B (No intervention)",
+          "type": "OTHER",
+          "description": "Patients undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Rifaximin",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm A (Rifaximin)"
+          ],
+          "otherNames": [
+            "Xifaxan"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm A (Rifaximin)",
+            "Arm B (No intervention)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall response rate",
+          "description": "Defined as the proportion of patients with \\> 25% decline in clonal Ig at any point within 90 days after the initiation of drug or no intervention. Logistic regression will be conducted to evaluate the association between endpoint of interest and treatment (Arm A versus \\[vs\\] B).",
+          "timeFrame": "From the start of therapy, up to 90 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Ability to understand and willingness to sign a written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of potential study participants\n* Clinical diagnosis of IgG/IgA (non-IgM) monoclonal gammopathy of undetermined significance (MGUS) based on International Myeloma Working Group (IMWG)-2014 criteria (Rajkumar et al, Lancet Oncology, 2014). It is recognized that not all patients with clinical diagnosis of MGUS undergo bone marrow biopsy. Bone marrow biopsy confirmation will not be required if not clinically indicated per treating provider\n* Agree to use adequate contraception\n\n  * For women of child-bearing potential: prior to study entry and for the duration of study participation\n  * For men: prior to study entry, for the duration of study participation, and one month after completion of rifaximin administration (for men)\n* No antibiotic use in the preceding 2 weeks\n\nExclusion Criteria:\n\n* Participants who are receiving other investigational agents\n* Pregnant women\n* Known hypersensitivity to rifaximin\n* Another concurrent malignancy requiring active therapy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

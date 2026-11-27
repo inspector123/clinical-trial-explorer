@@ -1,0 +1,430 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07444814",
+      "briefTitle": "Study Evaluating the Safety and Efficacy of HWK-007, a PTK7-directed Antibody Drug Conjugate in Participants With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1 First-in-Human Study of PTK7-Directed Antibody Drug Conjugate HWK-007 in Participants With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-02-11",
+      "studyFirstSubmitQcDate": "2026-02-24",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Whitehawk Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "HWK-007-101 is a multicenter, open-label, first-in-human (FIH) Phase 1 study evaluating HWK-007, a protein tyrosine kinase 7 (PTK7)-targeted antibody drug conjugate (ADC), in adult participants with advanced or metastatic solid tumors known to be expressing PTK7. The study employs a sequential dose escalation and dose expansion design without a control group.",
+      "detailedDescription": "The study consists of 2 phases, Phase 1a (dose escalation) and Phase 1b (dose expansion). In Phase 1a, participants with non-squamous Endothelial Growth Factor Receptor Wild type (EGFR Wt) NSCLC, platinum resistant ovarian cancer (PROC), and endometrial cancer will be enrolled. In Phase 1b, up to four expansion cohorts will be opened based on the safety, tolerability, PK, and preliminary antitumor data in Phase 1a. Expansion Cohort 1 will evaluate non-squamous EGFR WT NSCLC, and Expansion Cohort 2 will evaluate endometrial cancer.\n\nIn Phase 1a of the study, HWK-007 will initially be administered as an intravenous (IV) infusion every 3 weeks (Q3W)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometrial Cancer",
+        "Ovarian Cancer",
+        "Ovarian Cancer Metastatic",
+        "Ovarian Cancer Metastatic Recurrent",
+        "Non-squamous EGFR Wt NSCLC",
+        "Platinum Resistant Ovarian Cancer",
+        "PROC"
+      ],
+      "keywords": [
+        "PTK7",
+        "Ovarian cancer",
+        "Endometrial cancer",
+        "NSCLC",
+        "Lung cancer",
+        "Chemotherapy",
+        "ADC",
+        "Antibody-Drug-Conjugate",
+        "Solid tumor",
+        "Phase 1",
+        "Ovarian neoplasms",
+        "Endometrial neoplasms",
+        "Carcinoma, Non Small Cell Lung",
+        "Lung neoplasms",
+        "Gynecologic cancer",
+        "EGFR Wt NSCLC",
+        "Platinum Resistant Ovarian Cancer",
+        "DNA Topoisomerase I"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "The study employs a sequential dose escalation and dose expansion design without a control group",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 226,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation - 21 Day treatment cycle",
+          "type": "EXPERIMENTAL",
+          "description": "Escalating doses of HWK-007 administered intravenously (IV)",
+          "interventionNames": [
+            "Drug: HWK-007"
+          ]
+        },
+        {
+          "label": "Dose Expansion Group 1- 21-day treatment cycle - non-squamous EGFR-WT NSCLC",
+          "type": "EXPERIMENTAL",
+          "description": "Expanded enrolment at selected doses of HWK-007 in NSCLC.",
+          "interventionNames": [
+            "Drug: HWK-007"
+          ]
+        },
+        {
+          "label": "Dose Expansion Group 2 - 21-day treatment cycle - Endometrial Cancer",
+          "type": "EXPERIMENTAL",
+          "description": "Expanded enrollment at selected doses of HWK-007 in Endometrial Cancer",
+          "interventionNames": [
+            "Drug: HWK-007"
+          ]
+        },
+        {
+          "label": "Dose Expansion Group 3 - 21-day treatment cycle - Tumor TBD",
+          "type": "EXPERIMENTAL",
+          "description": "Dose Expansion of HWK-007 a PTK7-directed ADC.",
+          "interventionNames": [
+            "Drug: HWK-007"
+          ]
+        },
+        {
+          "label": "Dose Expansion Group 4 - 21-day treatment cycle - Tumor TBD",
+          "type": "EXPERIMENTAL",
+          "description": "Dose Expansion of HWK-007, a PTK7-directed ADC.",
+          "interventionNames": [
+            "Drug: HWK-007"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "HWK-007",
+          "description": "HWK-007 is a PTK7- targeted ADC being developed for the treatment of solid tumors.",
+          "armGroupLabels": [
+            "Dose Escalation - 21 Day treatment cycle",
+            "Dose Expansion Group 1- 21-day treatment cycle - non-squamous EGFR-WT NSCLC",
+            "Dose Expansion Group 2 - 21-day treatment cycle - Endometrial Cancer",
+            "Dose Expansion Group 3 - 21-day treatment cycle - Tumor TBD",
+            "Dose Expansion Group 4 - 21-day treatment cycle - Tumor TBD"
+          ],
+          "otherNames": [
+            "HWK-007 anti-PTK7 targeted ADC"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determine Maximum Tolerated Dose (MTD)",
+          "description": "Determine the highest dose of HWK-007 that can be administered without signs of toxicity measured at the end of Cycle 1 (21 day cycle) by: Incidence and severity of Adverse Events (AE). Incidence of Dose-Limiting Toxicities (DLT). Incidence of Serious Adverse Events (SAE).",
+          "timeFrame": "From Cycle 1, Day 1 until Cycle 1, Day 21 (21-day cycles)"
+        },
+        {
+          "measure": "Determine Maximum Administered Dose (MAD)",
+          "description": "Determine the highest dose administered during the dose escalation part of the study measured at the end of Cycle 1 (21 day cycle) by: Incidence and severity of Adverse Events (AE). Incidence of Dose-Limiting Toxicities (DLT). Incidence of Serious Adverse Events (SAE).",
+          "timeFrame": "From Cycle 1, Day 1 to Cycle 1, Day 21 (21-day cycles)"
+        },
+        {
+          "measure": "Determine the Recommended Dose for Expansion (RDE)",
+          "description": "Determine the dose that will be recommended for further study within the tumor types studied in this clinical trial measured at the end of Cycle 1 (21 day cycle) by: Incidence and severity of Adverse Events (AE). Incidence of Dose-Limiting Toxicities (DLT). Incidence of Serious Adverse Events (SAE).",
+          "timeFrame": "From Cycle 1, Day 1 to Cycle 1, Day 21 (21-day cycles) until MTD or MAD is identified."
+        },
+        {
+          "measure": "Determination of Recommended Phase 2 Dose (RP2D) (Phase 1b)",
+          "description": "Determine the recommended Phase 2 dose by incidence and severity of Adverse Events (AEs) incidence of Serious Adverse Events (SAEs), pharmacokinetic (PK) data, and other relevant data.",
+          "timeFrame": "From Cycle 1 Day 1 to End of Primary Completion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nHave one of the following solid tumor cancers:\n\n1. Monotherapy escalation and backfill cohorts:\n\n   1. non-squamous EGFR-Wt NSCLC\n   2. Endometrial carcinoma\n   3. Platinum Resistant Ovarian Cancer\n2. Monotherapy expansion cohorts:\n\n   a. Non-squamous EGFR-Wt NSCLC b. Endometrial Carcinoma b. Additional tumor indications to be defined in a future amendment\n\nExclusion Criteria:\n\n1. Current requirement for parenteral nutrition.\n2. Individual with active uncontrolled systemic bacterial, viral, fungal, or parasitic infection.\n3. Any serious unresolved toxicities from prior therapy\n4. Significant cardiovascular disease\n5. Prolongation of QT interval corrected for heart rate using Fridericia's formula (QTcF) ≥ 470 milliseconds (ms)\n6. History of pneumonitis/interstitial lung disease\n7. Individuals who are pregnant, breastfeeding or plan to breastfeed during study or within 30 days of last dose of study intervention",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arizona Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arkansas",
+          "status": "RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA - Hematology/Oncology Clinical Research Unit",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Institute, Stanford University",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Francis Medical Center (OSF Healthcare)",
+          "status": "RECRUITING",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "START - Midwest",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center - John Theurer Cancer Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Care Center",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospital - Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology - Austin",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT - Oncology - Houston",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "START - San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology - Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

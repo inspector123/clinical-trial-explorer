@@ -1,0 +1,144 @@
+{
+  "id": "NCT06472128",
+  "title": "Novel Digital Application for Patients With Acute Leukemia",
+  "acronym": "NAVIGATE",
+  "studyType": "INTERVENTIONAL",
+  "phase": "NA",
+  "fredHutchSiteStatus": "NOT_YET_RECRUITING",
+  "conditions": [
+    "Relapsed Adult Acute Myeloid Leukemia",
+    "Primary Refractory Acute Myeloid Leukemia",
+    "High Risk Acute Myeloid Leukemia"
+  ],
+  "conditionGroups": [
+    "leukemia"
+  ],
+  "meshTerms": [
+    "Leukemia, Myeloid, Acute"
+  ],
+  "keywords": [],
+  "interventionNames": [
+    "DREAMLAND",
+    "VITAL WELLNESS"
+  ],
+  "summaryExcerpt": "This research study is evaluating to examine the efficacy of a novel a self-administered digital application (DREAMLAND) for improving patients' long-term quality of life and psychological outcomes for patients with acute myeloid leukemia…",
+  "leadSponsor": {
+    "id": "massachusetts-general-hospital",
+    "name": "Massachusetts General Hospital",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 200,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": {
+    "value": 120,
+    "unit": "YEARS"
+  },
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 3,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-11-25",
+  "statusVerified": "2026-11",
+  "notes": [],
+  "officialTitle": "Multi-Site Randomized Controlled Trial of a Novel Digital Application (DREAMLAND) to Improve Outcomes for Patients With Acute Myeloid Leukemia",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06472128",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This research study is evaluating to examine the efficacy of a novel a self-administered digital application (DREAMLAND) for improving patients' long-term quality of life and psychological outcomes for patients with acute myeloid leukemia undergoing intensive chemotherapy.",
+  "detailedDescription": "Patients newly diagnosed with acute myeloid leukemia (AML) confront a sudden and life-threatening diagnosis, requiring an immediate disruption of their life and an urgent 4-6-week hospitalization to initiate intensive chemotherapy. During this hospitalization, they endure substantial physical symptoms due to the side-effects of chemotherapy, which negatively impact their quality of life. Importantly, patients also experience immense psychological distress as they struggle with the abrupt onset of illness, uncertainty regarding their prognosis, physical and social isolation during hospitalization, and complete loss of independence.\n\nDespite the well-described psychological sequalae patients with AML experience, interventions to support them during this challenging hospitalization are limited. Moreover, limited availability of palliative care and mental health clinicians further hinders the scalability and dissemination of supportive care interventions to address the needs of all patients with AML. The investigators developed a self-administered novel digital app (DREAMLAND) for patients with AML undergoing intensive chemotherapy. DREAMLAND includes four modules that focus on: 1) supportive psychotherapy to help patients adjust to the shock of diagnosis; 2) psychoeducation to manage illness expectations; 3) psychosocial skill-building to promote effective coping; and 4) self-care. The investigators recently completed a pilot randomized trial demonstrating the feasibility of DREAMLAND and its promising efficacy for improving patient reported quality of life, anxiety, and depression symptoms, as well as self-efficacy and symptom burden, compared to usual care. Based on these findings, DREAMLAND received an FDA Breakthrough Device Designation as a promising digital therapeutic for AML.\n\nThe purpose of this study is to conduct a multi-site randomized trial of DREAMLAND versus VITAL WELLNESS (a physical health promotion control app) in 200 patients with AML undergoing intensive chemotherapy to: a) demonstrate the efficacy of DREAMLAND versus VITAL WELLNESS for improving patient-reported quality of life, and psychological distress; b) assess the impact of DREAMLAND on patient-reported symptom burden, coping, and self-efficacy; c) explore mediators and moderators of the intervention effect on patient-reported quality of life; and d) establish the generalizability of DREAMLAND across care settings.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Hospitalized patients (age \\> 18 years) with a diagnosis of AML.\n* Initiating treatment with either a) intensive chemotherapy (7+3) or modification of this regimen on a clinical trial, or a similar intensive regimen or b) hypomethylating agents (HMA) +/- additional agents or modification of this regimen on a clinical trial.\n* Ability to comprehend and speak English as the digital apps are only available in English\n\nNote: Patients newly diagnosed as well as those with relapsed/refractory AML initiating treatment with intensive or HMA-based chemotherapy will be eligible to participate.\n\nExclusion Criteria:\n\n* Patients with a diagnosis of acute promyelocytic leukemia\n* Patients with acute or unstable psychiatric or cognitive conditions which the treating clinicians believes prohibits informed consent or compliance with study procedures.",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "SUPPORTIVE_CARE"
+  },
+  "arms": [
+    {
+      "label": "DREAMLAND",
+      "type": "EXPERIMENTAL",
+      "description": "DREAMLAND is a self-administered, multicomponent mobile psychological intervention application for patients to be used during their hospitalization for intensive chemotherapy."
+    },
+    {
+      "label": "VITAL WELLNESS",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "VITAL WELLNESS is a self-administered, multicomponent mobile application containing information on a range of physical health topics that guide patients through education about general wellness, nutrition, exercise, and cancer prevention."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "DREAMLAND",
+      "type": "BEHAVIORAL",
+      "description": "Participants assigned to DREAMLAND will start using DREAMLAND during the first week of their hospitalization, with a suggested timeline of reviewing one module each week to complete the required modules by week 4 of their hospital stay.",
+      "otherNames": [],
+      "armLabels": [
+        "DREAMLAND"
+      ]
+    },
+    {
+      "name": "VITAL WELLNESS",
+      "type": "BEHAVIORAL",
+      "description": "Participants assigned to VITAL WELLNESS will start using VITAL WELLNESS during the first week of their hospitalization, with a suggested timeline of reviewing one module each week to complete the required modules by week 4 of their hospital stay.",
+      "otherNames": [],
+      "armLabels": [
+        "VITAL WELLNESS"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Patient reported quality of life (QOL) at day 20 as measured by the Functional Assessment of Cancer Therapy-Leukemia scale",
+      "timeFrame": "Day +20"
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "national-cancer-institute-nci",
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+    }
+  ],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Research Center (FHCRC)",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "NOT_YET_RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 3
+    }
+  ],
+  "startDate": {
+    "value": "2024-10-21",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2029-04-30",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2030-04-30",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2024-06-24",
+  "hasResults": false
+}

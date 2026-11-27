@@ -1,0 +1,294 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06067841",
+      "briefTitle": "A Study to Assess BMS-986460 in Participants With Metastatic Castration-resistant Prostate Cancer",
+      "officialTitle": "A Phase 1, Open-label Study of BMS-986460 in Participants With Metastatic Castration-resistant Prostate Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-10-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-08-24",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-07-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-09-28",
+      "studyFirstSubmitQcDate": "2023-09-28",
+      "studyFirstPostDateStruct": {
+        "date": "2023-10-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Bristol-Myers Squibb",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to assess the safety, tolerability, and preliminary efficacy of BMS-986460 in men with Metastatic Castration-resistant Prostate Cancer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Castration-resistant Prostate Cancer"
+      ],
+      "keywords": [
+        "Prostate Cancer",
+        "Castration-resistant prostate cancer",
+        "Adenocarcinoma of the prostate",
+        "Prostatic Neoplasms Castration-Resistant",
+        "Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 140,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Administration of BMS-986460",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986460"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMS-986460",
+          "description": "Specified dose on specified days.",
+          "armGroupLabels": [
+            "Administration of BMS-986460"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of participants with adverse events (AEs)",
+          "timeFrame": "Up to 112 weeks"
+        },
+        {
+          "measure": "Number of participants with serious adverse events (SAEs)",
+          "timeFrame": "Up to 112 weeks"
+        },
+        {
+          "measure": "Number of participants with AEs meeting protocol defined dose limiting toxicity (DLT) criteria",
+          "timeFrame": "Up to 28 days"
+        },
+        {
+          "measure": "Number of participants with AEs leading to study intervention discontinuation",
+          "timeFrame": "Up to 104 weeks"
+        },
+        {
+          "measure": "Number of deaths",
+          "timeFrame": "Up to 108 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant must have histologically or cytologically confirmed adenocarcinoma of the prostate.\n* Participant must have an Eastern Cooperative Oncology Group (ECOG) performance status 0 to 1.\n* Participant must have prostate specific antigen (PSA) of ≥ 2 ng/mL at Screening\n* Participant must have progressed on androgen deprivation therapy (ADT) and at least one prior secondary hormonal therapy approved for castration-resistant prostate cancer (CRPC)\n\nExclusion Criteria:\n\n* Participant must not have history of brain metastases.\n* Participant must not have impaired cardiac function or clinically significant cardiac disease.\n* Participant must not have any significant medical condition, including active or uncontrolled infection, psychiatric illness, or the presence of laboratory abnormalities, which places the participant at unacceptable risk or prevent participation in the study based on Investigator assessment.\n\nOther protocol-defined inclusion/exclusion criteria apply",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Stanford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists Sarasota Drug Development Unit",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0006",
+          "status": "WITHDRAWN",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0009",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Local Institution - 0011",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Local Institution - 0018",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bordeaux",
+          "state": "Aquitaine",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Leon Berard",
+          "status": "RECRUITING",
+          "city": "Lyon Cedex08",
+          "state": "Auvergne-Rhône-Alpes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Paoli-Calmettes",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "state": "Nan",
+          "country": "France"
+        },
+        {
+          "facility": "Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "state": "Val-de-Marne",
+          "country": "France"
+        },
+        {
+          "facility": "Local Institution - 0017",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        },
+        {
+          "id": "D064129",
+          "term": "Prostatic Neoplasms, Castration-Resistant"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

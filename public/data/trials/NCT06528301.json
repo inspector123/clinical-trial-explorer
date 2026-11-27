@@ -1,0 +1,151 @@
+{
+  "id": "NCT06528301",
+  "title": "A Phase 1 Study of UB-VV111 With and Without Rapamycin in Relapsed/Refractory CD19+ B-cell Malignancies",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Lymphoma, B-Cell",
+    "Lymphoma, Non-Hodgkin (NHL)",
+    "Lymphoma, Large B-Cell, Diffuse (DLBCL)",
+    "Chronic Lymphocytic Leukemia (CLL)"
+  ],
+  "conditionGroups": [
+    "leukemia",
+    "lymphoma"
+  ],
+  "meshTerms": [
+    "Lymphoma, B-Cell",
+    "Lymphoma",
+    "Lymphoma, Non-Hodgkin",
+    "Leukemia, Lymphocytic, Chronic, B-Cell"
+  ],
+  "keywords": [
+    "CAR T",
+    "CD19",
+    "chimeric antigen receptor"
+  ],
+  "interventionNames": [
+    "UB-VV111",
+    "rapamycin"
+  ],
+  "summaryExcerpt": "This study is a Phase 1 dose-escalation and dose-confirmation study to evaluate the safety and antitumor activity of UB-VV111. The study will enroll patients with relapsed/refractory large B-cell lymphoma (LBCL) and chronic lymphocytic…",
+  "leadSponsor": {
+    "id": "umoja-biopharma",
+    "name": "Umoja Biopharma",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 106,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 9,
+  "countryCount": 2,
+  "lastUpdatePosted": "2026-10-15",
+  "statusVerified": "2026-10",
+  "notes": [],
+  "officialTitle": "A Phase 1, Multicenter, Open-label Study of UB-VV111 in Combination With Rapamycin in Relapsed/Refractory (R/R) CD19+ B-cell Malignancies",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06528301",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This study is a Phase 1 dose-escalation and dose-confirmation study to evaluate the safety and antitumor activity of UB-VV111. The study will enroll patients with relapsed/refractory large B-cell lymphoma (LBCL) and chronic lymphocytic leukemia (CLL).",
+  "detailedDescription": null,
+  "eligibilityCriteria": "Inclusion Criteria:\n\n1. 18 years or older\n2. Provides voluntary written informed consent\n3. Relapsed or refractory large B-cell lymphoma (LBCL) or chronic lymphocytic leukemia (CLL)\n4. Measurable disease according to Lugano 2014 criteria (LBCL) or iwCLL 2018 (CLL).\n5. No serious concomitant diseases or active/uncontrolled infections\n6. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n7. Adequate organ function\n8. Patients who have previously received CD19-directed therapy must have biopsy confirming CD19 expression following completion of prior CD19-directed therapy.\n\nExclusion Criteria:\n\n1. Women who are pregnant or breastfeeding\n2. Current isolated central nervous system (CNS) involvement\n3. Prior allogeneic bone marrow transplant, gene therapy, or adoptive cell transfer (exceptions include tumor-infiltrating lymphocytes and CAR T cells)\n4. History of or active human immunodeficiency virus (HIV)\n5. Active hepatitis B or C\n6. Systemic immunodeficiency diseases, except for well-controlled Type I diabetes or thyroid disease\n7. Ongoing CNS disease that would preclude neurologic assessment\n8. Uncontrolled angina or other acute heart disease\n9. Currently receiving treatment in another interventional clinical trial.",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "UB-VV111",
+      "type": "EXPERIMENTAL",
+      "description": "A single dose of UB-VV111 will be administered."
+    },
+    {
+      "label": "UB-VV111 + rapamycin",
+      "type": "EXPERIMENTAL",
+      "description": "A single dose of UB-VV111 will be administered followed by treatment with rapamycin."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "UB-VV111",
+      "type": "GENETIC",
+      "description": "UB-VV111 is a gene therapy that generates CD19 CAR T cells in the body.",
+      "otherNames": [],
+      "armLabels": [
+        "UB-VV111",
+        "UB-VV111 + rapamycin"
+      ]
+    },
+    {
+      "name": "rapamycin",
+      "type": "DRUG",
+      "description": "Rapamycin is an FDA-approved drug.",
+      "otherNames": [
+        "Rapamune, sirolimus"
+      ],
+      "armLabels": [
+        "UB-VV111 + rapamycin"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Percentage of participants with common adverse events (AEs)",
+      "timeFrame": "Up to 2 years after UB-VV111 administration"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutch Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 7
+    },
+    {
+      "country": "Australia",
+      "siteCount": 2
+    }
+  ],
+  "startDate": {
+    "value": "2025-03-10",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2029-03",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2029-03",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2024-07-30",
+  "hasResults": false
+}

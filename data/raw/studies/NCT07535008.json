@@ -1,0 +1,187 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07535008",
+      "briefTitle": "Dental Cleaning to Prevent Chronic Graft-Versus-Host Disease",
+      "officialTitle": "Dental Cleaning to Prevent Chronic Graft-Versus-Host Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-05-12",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-04-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-04-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-04-10",
+      "studyFirstSubmitQcDate": "2026-04-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial evaluates the feasibility and effectiveness of a post-transplant dental cleaning for the prevention of chronic graft versus host disease (GVHD) in patients undergoing an allogeneic hematopoietic cell transplant (HCT). HCT is the only curative treatment for some types of blood cancer. Unfortunately, this approach can lead to the development of GVHD, which is a disease caused when cells from a donated stem cell graft attack the normal tissue of the transplant patient. Some research has shown that the bacteria that is present in the dental plaque soon after transplant may affect the development of chronic GVHD. Dental cleanings prior to transplant are part of the normal standard of care for patients undergoing HCT. Adding an additional cleaning shortly after HCT may be effective for preventing the development of chronic GVHD.",
+      "detailedDescription": "OUTLINE:\n\nPatients who have not undergone dental cleaning within 3 months preceding the baseline visit undergo dental cleaning at baseline (before the initiation of transplant conditioning) according to standard of care. All patients undergo simplified dental cleaning on day +28 following HCT.\n\nAfter completion of study intervention, patients are followed up on days +84 and +180 and at 1 year."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Graft Versus Host Disease",
+        "Acute Graft Versus Host Disease",
+        "Hematopoietic and Lymphatic System Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 45,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Prevention (dental cleaning)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo simplified dental cleaning on day +28 following HCT.",
+          "interventionNames": [
+            "Procedure: Dental Cleaning",
+            "Procedure: Dental Plaque sampling"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Dental Cleaning",
+          "description": "Dental cleaning",
+          "armGroupLabels": [
+            "Prevention (dental cleaning)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Dental Plaque sampling",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Prevention (dental cleaning)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Probability of moderate-to-severe chronic graft versus host disease",
+          "timeFrame": "At 1-year post-transplant"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years old\n* T-replete allogeneic hematopoietic cell transplantation for any indication. History of prior transplantation is allowed. Any conditioning regimen is allowed\n* One of the following HCT donor types:\n\n  * 9/10 or 10/10 human leukocyte antigen (HLA)-matched unrelated donor\n  * Cord blood\n* Willing to have an in-person 1-year long-term follow-up (LTFU) visit including an oral medicine at Fred Hutch (FH)\n* Ability to understand and sign a written informed consent document (or legal representative)\n\nExclusion Criteria:\n\n* Edentulous state\n* Bone marrow as graft source\n* Use of post-transplantation cyclophosphamide (PTCy) or ruxolitinib as GVHD prophylaxis\n* Use of anti-thymocyte globulin (ATG) in conditioning",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,810 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04886804",
+      "briefTitle": "Beamion LUNG-1: A Study to Test Different Doses of Zongertinib in People With Different Types of Advanced Cancer (Solid Tumours With Changes in the HER2 Gene)",
+      "officialTitle": "Beamion LUNG-1: An Open Label, Phase I Dose Escalation Trial, With Dose Confirmation and Expansion, of Zongertinib (BI 1810631) as Monotherapy in Patients With Advanced or Metastatic Solid Tumors With HER2 Aberrations"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-07-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-02-29",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-08-29",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-05-04",
+      "studyFirstSubmitQcDate": "2021-05-12",
+      "studyFirstPostDateStruct": {
+        "date": "2021-05-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The study has 2 parts. The first part is open to adults with different types of advanced cancer (solid tumours with changes in the HER2 gene) for whom previous treatment was not successful.\n\nThe second part is open to people with non-small cell lung cancer with a specific mutation in the HER2 gene.\n\nThe purpose of the first study part is to find the highest dose of a medicine called zongertinib the participants can tolerate. Once this dose is found, it will be used in the second study part to test whether zongertinib can make tumours shrink.\n\nIn this study, zongertinib is given to people for the first time. Participants take zongertinib as tablets once a day or twice a day.\n\nThe participants are in the study for as long as they benefit from and can tolerate treatment.\n\nStudy doctors regularly check the participants' health and monitor the tumours. The doctors also take note of any unwanted effects that could have been caused by zongertinib."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Neoplasm Metastasis",
+        "Non-Small Cell Lung Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 554,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase Ia - Dose escalation part",
+          "type": "EXPERIMENTAL",
+          "description": "Consecutive cohorts of patients treated with escalating doses of BI 1810631 monotherapy.",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 1",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 2",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 3",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 4",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 5",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 6",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort only in the United States of America (USA)",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 7",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort only in Japan",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 8",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort only in the United States of America (USA)",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        },
+        {
+          "label": "Phase Ib - Dose expansion part: Cohort 9",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort only in China",
+          "interventionNames": [
+            "Drug: zongertinib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "zongertinib",
+          "description": "zongertinib",
+          "armGroupLabels": [
+            "Phase Ia - Dose escalation part",
+            "Phase Ib - Dose expansion part: Cohort 1",
+            "Phase Ib - Dose expansion part: Cohort 2",
+            "Phase Ib - Dose expansion part: Cohort 3",
+            "Phase Ib - Dose expansion part: Cohort 4",
+            "Phase Ib - Dose expansion part: Cohort 5",
+            "Phase Ib - Dose expansion part: Cohort 6",
+            "Phase Ib - Dose expansion part: Cohort 7",
+            "Phase Ib - Dose expansion part: Cohort 8",
+            "Phase Ib - Dose expansion part: Cohort 9"
+          ],
+          "otherNames": [
+            "BI 1810631, Hernexeos®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase Ia: Maximum Tolerated Dose (MTD)",
+          "description": "Maximum tolerated dose is defined as the highest dose with less than 25% risk of the true Dose Limiting Toxicity (DLT) rate being equal to or above 33% during the MTD evaluation period in any studied regimen.",
+          "timeFrame": "At the end of Cycle 1 (each cycle is 21 days)."
+        },
+        {
+          "measure": "Phase Ia: Number of patients with Dose Limiting Toxicities (DLTs) in the MTD evaluation period",
+          "timeFrame": "At the end of Cycle 1 (each cycle is 21 days)."
+        },
+        {
+          "measure": "Phase Ib - Cohorts 1, 2, 3 (enrolled from CTP v8.0), and 5: Objective response (OR) as assessed by central independent review",
+          "description": "OR is defined as best overall response of complete response (CR) or partial response (PR), where best overall response is determined according to Response Evaluation Criteria In Solid Tumors (RECIST) version 1.1, from the first treatment administration until the earliest of disease progression, death or last evaluable tumor assessment before start of subsequent anticancer therapy, loss to follow-up or withdrawal of consent.",
+          "timeFrame": "From the start of the trial treatment until end of month 12, up to 12 months."
+        },
+        {
+          "measure": "Phase Ib - Cohorts 3 (patients prior to CTP v8.0), 6, 7, 8, and 9: Objective response according to RECIST 1.1 by investigator assessment",
+          "description": "Clincal Trial Protocol version 8.0 = CTP v8.0",
+          "timeFrame": "From the start of the trial treatment until end of month 12, up to 12 months."
+        },
+        {
+          "measure": "Phase Ib: Cohort 4: Objective response according to Response Assessment in Neuro-Oncology for Brain Metastases (RANO-BM) by central independent review",
+          "timeFrame": "From the start of the trial treatment until end of month 12, up to 12 months."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed diagnosis of an advanced, unresectable and/or metastatic non-haematologic malignancy. Patient must show presence of at least one measurable lesion according to Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n* Eastern Cooperative Oncology Group (ECOG) score of 0, 1 or 2 (ECOG=2 only for Cohorts 6, 7 and 9) .\n* Availability and patient willingness to provide a sample of tumour for confirmation of the patient´s Human epidermal growth factor receptor 2 (HER2) status. This sample can be archival material obtained at any time prior to study enrollment.\n* Patient willing and able to comply with the protocol requirements for tumour biopsies (biopsies from brain metastases are not allowed).\n* Adequate organ function defined as all of the following:\n\n  * Absolute neutrophil count (ANC) ≥ 1.5 x 10\\^9/L (≥ 1.5 x 10\\^3/μL) (≥ 1500/mm\\^3); haemoglobin ≥ 9.0 g/dL (≥ 90 g/L) (≥ 5.6 mmol/L); platelets ≥ 100 x 10\\^9/L (100 x 10\\^3/μL) (100 x 10\\^3/mm3) without the use of hematopoietic growth factors within 4 weeks of start of trial medication.\n  * Total bilirubin ≤ 1.5 times the upper limit of normal (ULN), except for patients with Gilbert's syndrome: total bilirubin ≤ 3 x ULN or direct bilirubin ≤ 1.5 x ULN.\n  * Estimated Glomerular Filtration Rate (eGFR) ≥ 50 mL/min - calculated using Chronic Kidney Disease Epidemiology (CKD-EPI) formula (≥ 30 mL/min/1.73m² for cohorts 6, 8, and 9).\n  * Aspartate transaminase (AST) and alanine transaminase (ALT) ≤ 3 x ULN if no demonstrable liver metastases, or otherwise ≤ 5 x ULN if transaminase elevation is attributable to liver metastases.\n  * Alkaline Phosphatase \\< 5 x ULN.\n* Recovered from any previous therapy-related toxicity to ≤ Common Terminology Criteria for Adverse Events (CTCAE) Grade 1 at start of treatment (except for alopecia, stable sensory neuropathy and hypothyroidism (patients on thyroid replacement therapy) which must be ≤ CTCAE Grade 2)\n* Life expectancy of at least 12 weeks at the start of treatment in the opinion of the investigator.\n* At least 18 years of age at the time of consent or over the legal age of consent in countries where that is greater than 18 years.\n* Signed and dated written informed consent in accordance with International Council on Harmonisation-Good Clinical Practice (ICH-GCP) and local legislation prior to admission to the trial.\n* Male or female patients. Women of childbearing potential (WOCBP) and men who are able to father a child must be ready and able to use highly effective methods of birth control per International Council on Harmonisation (ICH) M3 (R2) that result in a low failure rate of less than 1% per year when used consistently and correctly.\n\nAdditional inclusion criteria for Phase Ia\n\n* Patients with a documented diagnosis of HER2 aberration: overexpression OR gene amplification OR non-synonymous somatic mutation OR gene rearrangement involving HER2 or Neuregulin 1 (NRG1)\n* Patient who has failed conventional treatment or for whom no therapy of proven efficacy exists or who is not eligible for established treatment options. Patient must have exhausted, or not be a suitable candidate for, available treatment options known to prolong survival for their disease\n\nAdditional inclusion criteria for Phase Ib - Cohort 1 only\n\n* Non-squamous non-small cell lung cancer (NSCLC) patients with documented human epidermal growth factor receptor 2 (HER2) mutation in the tyrosine kinase domain (TKD) as per local lab results.\n* Patient who had received, in the advanced/metastatic setting, at least one line of systemic therapy. Patients with non-squamous NSCLC harboring additionally genomic aberrations for which approved targeted therapy is available as standard of care, must have received prior treatment with an approved targeted therapy.\n\nAdditional inclusion criteria for Phase Ib - Cohort 2 only\n\n* Non-squamous NSCLC patient with a documented HER2 mutation in the tyrosine kinase domain (TKD) as per local lab results.\n* Treatment naïve for non-squamous NSCLC.\n\nAdditional inclusion criteria for Phase Ib - Cohort 3 only\n\n* NSCLC Patient with a documented HER2 mutation outside of the tyrosine kinase domain (TKD) as per local lab results or squamous NSCLC patient with mutation in the TKD as per local lab results. After implementation of CTP v8, only non-squamous NSCLC patients with a documented activating HER2 mutation outside of the tyrosine kinase domain (TKD) as per local lab results.\n* Patient who had received, in the advanced/metastatic setting, at least one line of systemic therapy. Patients with NSCLC harboring additionally genomic aberrations for which approved targeted therapy is available as standard of care, must have received prior treatment with an approved targeted therapy. After implementation of CTP v8, patients who had received, in the advanced/metastatic setting, at least one line of systemic therapy OR patients who are treatment naïve for non-squamous NSCLC (no prior systemic therapy, immunotherapy or targeted therapy for stage IIIB or IV adenocarcinoma).\n\nAdditional inclusion criteria for Phase Ib - Cohort 4 only\n\n* NSCLC patients with documented HER2 mutation in the TKD as per local lab results.\n* NSCLC patients who are either treatment naïve or who had received any prior line of treatment, in the advanced/metastatic setting. Patients with NSCLC harboring additional genomic aberrations for which approved targeted therapy is available as standard of care, must have received prior treatment with an approved targeted therapy.\n* Patient with active brain metastases who are not eligible for immediate local therapy, as per investigator evaluation.\n\nAdditional inclusion criteria for Phase Ib - Cohort 5 only\n\n* Non-squamous NSCLC patients with documented HER2 mutation in the TKD as per local lab results.\n* Patient should have received, in the advanced/metastatic setting, at least one line of systemic therapy that includes a platinum-based combination chemotherapy and should have been treated with previous HER2 directed antibody-drug conjugates (ADC) in the same advanced/metastatic setting and developed disease progression recurrence during or after completing this therapy. Patients with NSCLC harboring additional genomic aberrations for which approved targeted therapy is available as standard of care, must have received prior treatment with an approved targeted therapy.\n\nAdditional inclusion criteria for Phase Ib - Cohort 6 only\n\n* Non-squamous NSCLC patient with documented HER2 mutation in the TKD as per local lab results.\n* Patient who had received, in the advanced/metastatic setting, at least one line of systemic therapy.\n* Patient without active brain metastases or patient with active brain metastases who are not eligible for immediate local therapy, as per investigator evaluation.\n* Patient who is not eligible for any other recruiting cohort.\n\nAdditional inclusion criteria for Phase Ib - Cohort 7 only\n\n* Non-squamous NSCLC patient with documented HER2 mutation in the TKD as per local lab results.\n* Patient who had received, in the advanced/metastatic setting, at least one line of systemic therapy.\n* Patient without active brain metastases or patient with active brain metastases who are not eligible for immediate local therapy, as per investigator evaluation.\n* Patient who is not eligible for any other recruiting cohort.\n\nAdditional inclusion criteria for Phase Ib - Cohort 8 only\n\n* Treatment naïve for NSCLC\n* NSCLC (adenocarcinoma or squamous) patient with documented HER2 mutation in the tyrosine kinase domain (TKD) or non-squamous NSCLC with a documented HER2 mutation in the non tyrosine kinase domain (non TKD) as per local lab results\n\nAdditional inclusion criteria for Phase Ib - Cohort 9 only\n\n* Non-squamous NSCLC patient with documented HER2 mutation in the TKD as per local lab results.\n* Patient who had received, in the advanced/metastatic setting, at least one line of systemic therapy. Patients with NSCLC harboring additionally genomic aberrations for which approved targeted therapy is available as standard of care, must have received prior treatment with an approved targeted therapy.\n\nFurther inclusion criteria apply.\n\nExclusion Criteria:\n\n* Major surgery (major according to the investigator's assessment) performed within 4 weeks prior to first trial treatment or planned within 6 months after screening\n* Previous or concomitant malignancies other than the one treated in this trial within the last 2 years, except:\n\n  * effectively treated non-melanoma skin cancers\n  * effectively treated carcinoma in situ of the cervix\n  * effectively treated ductal carcinoma in situ\n  * other effectively treated malignancy that is considered cured by local treatment.\n* Treatment with a systemic anti-cancer therapy or investigational drug within 21 days or 5 half-lives (whichever is shorter) of the first treatment with the study medication\n* Patients who must or wish to continue the intake of restricted medication or any drug considered likely to interfere with the safe conduct of the trial\n* Previous treatment with zongertinib.\n* Radiotherapy within 2 weeks prior to first study treatment, except palliative radiotherapy to regions other than the chest, which is allowed up to 1 week prior to first study treatment.\n\nFurther exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Precision NextGen Oncology",
+          "status": "COMPLETED",
+          "city": "Beverly Hills",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope-Duarte-56419",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope - Seacliff",
+          "status": "COMPLETED",
+          "city": "Huntington Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope-Irvine-69674",
+          "status": "COMPLETED",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Valkyrie Clinical Trials",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Irvine",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Davis",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Holy Cross Hospital-Fort Lauderdale-57892",
+          "status": "RECRUITING",
+          "city": "Fort Lauderdale",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Hawaii Cancer Care - Honolulu",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura & Isaac Perlmutter Cancer Center at NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute-Nashville-48456",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Crowley Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Macquarie University",
+          "status": "COMPLETED",
+          "city": "Macquarie Park",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Ordensklinikum Linz GmbH",
+          "status": "COMPLETED",
+          "city": "Linz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Brussels - HOSP Jules Bordet",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Anderlecht/Brussels-Capital",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Beijing Cancer Hospital",
+          "status": "COMPLETED",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Jilin Province Cancer Hospital",
+          "status": "COMPLETED",
+          "city": "Changchun",
+          "country": "China"
+        },
+        {
+          "facility": "The First Hospital of Jilin University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Changchun",
+          "country": "China"
+        },
+        {
+          "facility": "Fujian Cancer Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Fuzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Guangdong Provincial People's Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital, Zhejiang University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Zhejiang Cancer Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Harbin",
+          "country": "China"
+        },
+        {
+          "facility": "The Affiliated Cancer Hospital, Guangxi Medical University",
+          "status": "COMPLETED",
+          "city": "Nanning",
+          "country": "China"
+        },
+        {
+          "facility": "Shanghai Chest Hospital",
+          "status": "COMPLETED",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Union Hospital Tongji Medical College Huazhong University of Science and Technology",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Wuhan",
+          "country": "China"
+        },
+        {
+          "facility": "Tongji Hospital Affiliated Tongji Medical College Huazhong University of S & T",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Wuhan",
+          "country": "China"
+        },
+        {
+          "facility": "First Affiliated Hospital of Xiamen University",
+          "status": "COMPLETED",
+          "city": "Xiamen",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Zhengzhou",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Zhengzhou University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Zhengzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Hopital Louis Pradel",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Bron",
+          "country": "France"
+        },
+        {
+          "facility": "CTR Leon Berard",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "HOP Timone",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "INS Curie",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "HOP Pontchaillou",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Universitätsklinikum Augsburg",
+          "status": "COMPLETED",
+          "city": "Augsburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Köln (AöR)",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Technische Universität Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Justus-Liebig Universität Gießen",
+          "status": "RECRUITING",
+          "city": "Giessen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Pius-Hospital, Oldenburg",
+          "status": "RECRUITING",
+          "city": "Oldenburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Prince of Wales Hospital-Hong Kong-20715",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Queen Mary Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Rambam Medical Center",
+          "status": "COMPLETED",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Meir Medical Center",
+          "status": "COMPLETED",
+          "city": "Kfar Saba",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sourasky Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "The Chaim Sheba Medical Center Tel HaShomer",
+          "status": "COMPLETED",
+          "city": "Tel HaShomer",
+          "country": "Israel"
+        },
+        {
+          "facility": "Istituto Di Candiolo",
+          "status": "COMPLETED",
+          "city": "Candiolo (TO)",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale IRCCS Tumori Fondazione Pascale",
+          "status": "COMPLETED",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Unversitaria di Parma",
+          "status": "COMPLETED",
+          "city": "Parma",
+          "country": "Italy"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Chiba, Kashiwa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shikoku Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ehime, Matsuyama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hiroshima University Hospital",
+          "status": "RECRUITING",
+          "city": "Hiroshima, Hiroshima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka International Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Osaka, Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital",
+          "status": "RECRUITING",
+          "city": "Osaka, Sakai",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hamamatsu University Hospital",
+          "status": "RECRUITING",
+          "city": "Shizuoka, Hamamatsu",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo, Chuo-ku",
+          "country": "Japan"
+        },
+        {
+          "facility": "Nederlands Kanker Instituut",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Leids Universitair Medisch Centrum (LUMC)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Leiden",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Hospital CUF Porto",
+          "status": "COMPLETED",
+          "city": "Porto",
+          "country": "Portugal"
+        },
+        {
+          "facility": "National University Hospital-Singapore-22806",
+          "status": "COMPLETED",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "National Cancer Centre Singapore",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Chungbuk National University Hospital",
+          "status": "RECRUITING",
+          "city": "Chungju",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital",
+          "status": "RECRUITING",
+          "city": "Seongnam",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Duran i Reynals",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "L'Hospitalet de Llobregat",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañón",
+          "status": "COMPLETED",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen de la Victoria",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Karolinska Universitetssjukhuset Solna",
+          "status": "COMPLETED",
+          "city": "Stockholm",
+          "country": "Sweden"
+        },
+        {
+          "facility": "The Royal Marsden Hospital, Chelsea",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Hammersmith Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden Hospital, Sutton",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sutton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

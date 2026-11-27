@@ -1,0 +1,1092 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07392892",
+      "briefTitle": "Symbiotic-GI-16: A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Gastroesophageal Cancer",
+      "officialTitle": "A PHASE 2/3 INTERVENTIONAL STUDY OF PF-08634404 IN COMBINATION WITH CHEMOTHERAPY IN TREATMENT-NAÏVE PARTICIPANTS WITH LOCALLY ADVANCED OR METASTATIC GASTRIC, GASTROESOPHAGEAL JUNCTION, OR ESOPHAGEAL ADENOCARCINOMA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-05-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2031-07-22",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-07-21",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-01-30",
+      "studyFirstSubmitQcDate": "2026-01-30",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Pfizer",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is being done to learn more about a new medicine called PF-08634404 and how well it works when given with chemotherapy to people with gastroesophageal cancer that is locally advanced (spread to nearby tissues) or has spread to other parts of the body.\n\nTo join the study, participants must meet the following conditions:\n\nBe 18 years or older. Have locally advanced or metastatic gastric, gastroesophageal junction or esophageal adenocarcinoma Be treatment naïve for advanced or metastatic disease Be in good physical condition and have healthy organs based on medical tests.\n\nThe study has two parts:\n\n* In the first part, researchers will check how safe the study medicine in combination with chemotherapy is and how well people respond to it.\n* In the second part, they will compare study medicine plus chemotherapy to another approved treatment (nivolumab plus chemotherapy) to see which works better.\n\nThe treatment will be given in repeated time periods called cycles."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Untreated Advanced or Metastatic Gastric, Gastroesophageal Junction , or Esophageal Adenocarcinoma",
+        "Metastatic Gastric Cancer",
+        "Gastroesophageal Junction Cancer",
+        "Esophageal Adenocarcinoma"
+      ],
+      "keywords": [
+        "gastric cancer",
+        "gastroesophageal junction cancer",
+        "esophageal adenocarcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Phase 2 is open-label, whereas Phase 3 is double-blind, randomized design",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 840,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 2 Portion",
+          "type": "EXPERIMENTAL",
+          "description": "PF-08634404 + Chemotherapy",
+          "interventionNames": [
+            "Biological: PF-08634404",
+            "Drug: Chemotherapy"
+          ]
+        },
+        {
+          "label": "Phase 3: Arm A",
+          "type": "EXPERIMENTAL",
+          "description": "PF-08634404 + Chemotherapy",
+          "interventionNames": [
+            "Biological: PF-08634404",
+            "Drug: Chemotherapy"
+          ]
+        },
+        {
+          "label": "Phase 3: Arm B",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Nivolumab + Chemotherapy",
+          "interventionNames": [
+            "Drug: Chemotherapy",
+            "Biological: Nivolumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "PF-08634404",
+          "description": "Participants will receive PF-08634404 intravenously.",
+          "armGroupLabels": [
+            "Phase 2 Portion",
+            "Phase 3: Arm A"
+          ],
+          "otherNames": [
+            "SSGJ-707"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Chemotherapy",
+          "description": "Participants will receive PF-08634404 intravenously in combination with Chemotherapy.",
+          "armGroupLabels": [
+            "Phase 2 Portion",
+            "Phase 3: Arm A",
+            "Phase 3: Arm B"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab",
+          "description": "Participants will receive Nivolumab intravenously.",
+          "armGroupLabels": [
+            "Phase 3: Arm B"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 2: Confirmed Objective response rate (ORR) using RECIST 1.1 as assessed by investigator",
+          "description": "Confirmed ORR by investigator is defined as the proportion of participants with confirmed Complete Response (CR) or Partial Response (PR) per RECIST v1.1 as assessed by investigator.",
+          "timeFrame": "Approximately 4 years"
+        },
+        {
+          "measure": "Phase 2: Number of participants with treatment-emergent adverse events",
+          "description": "Adverse Events (AEs) as characterized by type, frequency, severity (as graded by NCI CTCAE version 5.0), timing, seriousness, and relationship to study intervention.",
+          "timeFrame": "Through 90 days after the last study intervention; Approximately 4 years"
+        },
+        {
+          "measure": "Phase 3: Progression Free Survival (PFS) using RECIST 1.1 as assessed by BICR",
+          "description": "PFS by BICR is defined as the time from the date of randomization to the date of first documented disease progression per RECIST 1.1 as assessed by BICR, or death due to any cause, whichever occurs first.",
+          "timeFrame": "Approximately 4 years"
+        },
+        {
+          "measure": "Phase 3: Overall Survival (OS)",
+          "description": "OS is defined as the time from the date of randomization to the date of death due to any cause.",
+          "timeFrame": "Approximately 4 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological confirmed gastric, gastroesophageal junction or esophageal adenocarcinoma.\n* Evidence of locally advanced or metastatic disease.\n* Eastern Cooperative Oncology Group performance status (ECOG) 0-1\n* No prior systemic therapy for advanced or metastatic disease.\n* Adequate hepatic, liver, and renal function\n* HER-2 negative status based on local testing\n* PD-L1 positive status based on local testing\n\nExclusion Criteria:\n\n* Participants with known active CNS metastases, including leptomeningeal, brainstem, meningeal, or spinal cord metastases or compression\n* Clinically significant risk of hemorrhage or fistula\n* Major surgery or severe trauma within 4 weeks prior to the first dose, or planned major surgery during the study\n* History of allogeneic organ transplantation and allogeneic hematopoietic stem cell transplantation.\n* Any Grade ≥3 bleeding/hemorrhage events within 28 days of Cycle 1 Day 1, or prior history of clinically significant bleeding events\n* Clinically significant cardiovascular disease, or other comorbidities, within 6 months prior to first dose\n* Participants with active autoimmune diseases requiring systemic treatment within the past 2 years\n* Evidence of non-infectious or drug-induced interstitial lung disease (ILD) pneumonitis",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Oncura Health - Anaheim",
+          "status": "RECRUITING",
+          "city": "Anaheim",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Atascadero",
+          "status": "RECRUITING",
+          "city": "Atascadero",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Burbank",
+          "status": "RECRUITING",
+          "city": "Burbank",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Corona",
+          "status": "RECRUITING",
+          "city": "Corona",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Encino",
+          "status": "RECRUITING",
+          "city": "Encino",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Fountain Valley",
+          "status": "RECRUITING",
+          "city": "Fountain Valley",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Corporate (Central IDS & Regulatory Only)",
+          "status": "RECRUITING",
+          "city": "Glendale",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Glendale Adventist",
+          "status": "RECRUITING",
+          "city": "Glendale",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Laguna Hills",
+          "status": "RECRUITING",
+          "city": "Laguna Hills",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Good Samaritan",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Century City",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Marina del Rey",
+          "status": "RECRUITING",
+          "city": "Marina del Rey",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Pasadena",
+          "status": "RECRUITING",
+          "city": "Pasadena",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Porter Ranch",
+          "status": "RECRUITING",
+          "city": "Porter Ranch",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Riverside",
+          "status": "RECRUITING",
+          "city": "Riverside",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Helen Diller Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Investigational Drugs Pharmacy",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - San Luis Obispo",
+          "status": "RECRUITING",
+          "city": "San Luis Obispo",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Santa Barbara",
+          "status": "RECRUITING",
+          "city": "Santa Barbara",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Santa Monica",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncura Health - Valley Presbyterian",
+          "status": "RECRUITING",
+          "city": "Van Nuys",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Boulder",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Centennial",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Englewood",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Lakewood",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Littleton",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Longmont",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Pueblo",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Thornton",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Daytona Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Fleming Island",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Palm Beach Gardens",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Sebring",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Wellington",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Arlington Heights",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare - Bloomington",
+          "status": "RECRUITING",
+          "city": "Bloomington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare - Galesburg",
+          "status": "RECRUITING",
+          "city": "Galesburg",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Niles",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Ottawa-Fox River Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ottawa",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Pekin",
+          "status": "RECRUITING",
+          "city": "Pekin",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare, P.C.",
+          "status": "RECRUITING",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Peru - Valley Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Peru",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Washington",
+          "status": "RECRUITING",
+          "city": "Washington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's South Hospital",
+          "status": "RECRUITING",
+          "city": "Overland Park",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Annapolis",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Brandywine",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Germantown",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Largo",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Rockville",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, P.A.",
+          "status": "RECRUITING",
+          "city": "Silver Spring",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Hospital of Kansas City",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's North Hospital",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's East Hospital",
+          "status": "RECRUITING",
+          "city": "Lee's Summit",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Health Medical Oncology",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Office of Clinical Research",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health System",
+          "status": "RECRUITING",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health System / Overlook Medical Center",
+          "status": "RECRUITING",
+          "city": "Summit",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center Pharmacy (IMP ship to address)",
+          "status": "RECRUITING",
+          "city": "Long Island City",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center Pharmacy (IMP storage location)",
+          "status": "RECRUITING",
+          "city": "Long Island City",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - David H. Koch Center for Cancer Care (74th Street).",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Rockefeller Outpatient Pavilion (53rd Street)",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - Main Campus",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Care Clinical Trials, LLC",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Care Clinical Trials, LLC",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Care Clinical Trials, LLC",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Care Clinical Trials, LLC",
+          "status": "RECRUITING",
+          "city": "Fairfield",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Bensalem",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Doylestown",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Horsham",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Langhorne",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Media",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Sellersville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Alliance Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Wynnewood",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "US Oncology Investigational Products Center (IPC)",
+          "status": "RECRUITING",
+          "city": "Irving",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Arlington",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Chesapeake",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Hampton",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Manassas",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Newport News",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Norfolk",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Reston",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Virginia Beach",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Woodbridge",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Harborview Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Northwest",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Spokane",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Northwest",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Spokane",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Northwest",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Spokane Valley",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "London Health Sciences Centre - Verspeeten Family Cancer Centre",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Sixth Affiliated hospital, Sun Yat-sen University",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Hubei Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Zhongshan Hospital,Fudan University",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Sichuan Cancer hospital",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "Institut Paoli-Calmettes",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Européen Georges Pompidou",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Rabin Medical Center",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "state": "Central District",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sheba Medical Center",
+          "status": "RECRUITING",
+          "city": "Ramat Gan",
+          "state": "HA Merkaz",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sourasky Medical Center",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "state": "TELL ABĪB",
+          "country": "Israel"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia IRCCS",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Aichi Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Chuo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC - Manati Office",
+          "status": "RECRUITING",
+          "city": "Manati",
+          "state": "United States",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC - Bayamón Office",
+          "status": "RECRUITING",
+          "city": "Bayamón",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona [barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid, Comunidad de",
+          "country": "Spain"
+        },
+        {
+          "facility": "Complexo Hospitalario Universitario de Ourense",
+          "status": "RECRUITING",
+          "city": "Ourense",
+          "state": "Ourense [orense]",
+          "country": "Spain"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D013274",
+          "term": "Stomach Neoplasms"
+        },
+        {
+          "id": "C562730",
+          "term": "Adenocarcinoma Of Esophagus"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D013272",
+          "term": "Stomach Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,183 @@
+{
+  "id": "NCT06909500",
+  "title": "A Digital Intervention (ACT on Vaping App) for Vaping Cessation in Young Adult E-Cigarette Users",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "NA",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Nicotine Dependence",
+    "Tobacco-Related Carcinoma"
+  ],
+  "conditionGroups": [
+    "other-condition"
+  ],
+  "meshTerms": [
+    "Tobacco Use Disorder"
+  ],
+  "keywords": [],
+  "interventionNames": [
+    "Smartphone app",
+    "Text Message",
+    "Survey Administration"
+  ],
+  "summaryExcerpt": "This clinical trial evaluates a smartphone application (app) called Acceptance and Commitment Therapy (ACT) on Vaping for helping young adults quit using electronic cigarettes (e-cigarettes). E-cigarettes pose numerous risks, particularly…",
+  "leadSponsor": {
+    "id": "fred-hutchinson-cancer-center",
+    "name": "Fred Hutchinson Cancer Center",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 1178,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": {
+    "value": 30,
+    "unit": "YEARS"
+  },
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": true,
+  "siteCount": 1,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-09-08",
+  "statusVerified": "2026-09",
+  "notes": [],
+  "officialTitle": "ACT on Vaping: Digital Therapeutic for Young Adult Vaping Cessation",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06909500",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This clinical trial evaluates a smartphone application (app) called Acceptance and Commitment Therapy (ACT) on Vaping for helping young adults quit using electronic cigarettes (e-cigarettes). E-cigarettes pose numerous risks, particularly to youth and young adults. Addressing the high prevalence of e-cigarette use by young adults requires effective and accessible treatments to support current users to quit. Research shows this group prefers and benefits from newer methods of treatment delivery such as digital interventions. ACT on Vaping is a digital therapeutic intended to deliver behavioral therapy to young adults who vape to motivate and support abstinence from all nicotine and tobacco products. The app contains sessions that promote awareness of cues that trigger tobacco use and teach skills for responding to these triggers in a way that is tailored for the participant's readiness to quit. Receiving access to the ACT on Vaping app may be effective in helping young adults quit vaping.",
+  "detailedDescription": "OUTLINE: Participants are randomized to 1 of 2 arms.\n\nARM I: Participants use the ACT on Vaping app (Version A) and receive a text messaging program to motivate and support quitting. Participants also receive incentivized text message check-ins at 2 weeks, 2 months, and 4 months to assess their vaping status.\n\nARM II: Participants use the ACT on Vaping app (Version B) and receive incentivized text message check-ins at 2 weeks, 2 months, and 4 months to assess their vaping status.\n\nAfter completion of study intervention, participants are followed up at 3, 5.5, and 6 months.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18-30\n* Current weekly user of e-cigarette product(s) for the last 30 days\n* Has a smartphone; either an Android (running version 12 or higher) or iPhone (running iOS version 17 or higher, iPhone 11 or more recent)\n* Experience downloading and using one or more apps on their smartphone\n* Have a mobile data plan and/or access to WiFi to support the use of the ACT on Vaping app\n* Has access to text messaging\n* Has an email address\n* United States (US) resident, with a US mailing address\n* Willing to complete all study procedures\n* Comfortable reading and writing in English\n\nExclusion Criteria:\n\n* Currently using other tobacco cessation treatments at the time of screening, including pharmacotherapy or behavioral support (note: use of these treatment is allowable during trial participation)\n* Member of the same household as another research participant\n* Currently in prison\n* Google voice number as sole phone number, due to its association with fraudulent study entry attempts\n* Is ineligible per fraud prevention protocol\n* Employees/family of investigator or study center",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "masking": "DOUBLE",
+    "maskedParties": [
+      "PARTICIPANT",
+      "OUTCOMES_ASSESSOR"
+    ],
+    "primaryPurpose": "PREVENTION"
+  },
+  "arms": [
+    {
+      "label": "Arm I (ACT on Vaping app (Version A) + incentivized texts + intervention texts)",
+      "type": "EXPERIMENTAL",
+      "description": "Participants receive access to the ACT on Vaping app utilizing Acceptance and Commitment Therapy. Participants also receive text message intervention content, as well as incentivized text message check-ins at 2 weeks, 2 months, and 4 months to assess changes in vaping on study."
+    },
+    {
+      "label": "Arm II (ACT on Vaping app (Version B) + incentivized texts)",
+      "type": "SHAM_COMPARATOR",
+      "description": "Participants receive access to the ACT on Vaping app including health education content. Participants receive incentivized text message check-ins at 2 weeks, 2 months, and 4 months to assess changes in vaping on study."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Smartphone app",
+      "type": "BEHAVIORAL",
+      "description": "Receive access to the ACT on Vaping app",
+      "otherNames": [
+        "ACT on Vaping (Version A)"
+      ],
+      "armLabels": [
+        "Arm I (ACT on Vaping app (Version A) + incentivized texts + intervention texts)"
+      ]
+    },
+    {
+      "name": "Smartphone app",
+      "type": "BEHAVIORAL",
+      "description": "Receive access to the ACT on Vaping app",
+      "otherNames": [
+        "ACT on Vaping (Version B)"
+      ],
+      "armLabels": [
+        "Arm II (ACT on Vaping app (Version B) + incentivized texts)"
+      ]
+    },
+    {
+      "name": "Text Message",
+      "type": "OTHER",
+      "description": "Receive incentivized text messages to access vaping status",
+      "otherNames": [
+        "SMS Text"
+      ],
+      "armLabels": [
+        "Arm I (ACT on Vaping app (Version A) + incentivized texts + intervention texts)",
+        "Arm II (ACT on Vaping app (Version B) + incentivized texts)"
+      ]
+    },
+    {
+      "name": "Text Message",
+      "type": "OTHER",
+      "description": "Receive intervention text messages",
+      "otherNames": [
+        "SMS Text"
+      ],
+      "armLabels": [
+        "Arm I (ACT on Vaping app (Version A) + incentivized texts + intervention texts)"
+      ]
+    },
+    {
+      "name": "Survey Administration",
+      "type": "OTHER",
+      "description": "Ancillary studies",
+      "otherNames": [],
+      "armLabels": [
+        "Arm I (ACT on Vaping app (Version A) + incentivized texts + intervention texts)",
+        "Arm II (ACT on Vaping app (Version B) + incentivized texts)"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Cotinine-confirmed 30-day point prevalence abstinence from all nicotine and tobacco",
+      "timeFrame": "At 6 months post-randomization"
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "national-institute-on-drug-abuse-nida",
+      "name": "National Institute on Drug Abuse (NIDA)",
+      "class": "NIH"
+    }
+  ],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutch/University of Washington Cancer Consortium",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 1
+    }
+  ],
+  "startDate": {
+    "value": "2026-05-20",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2027-11-15",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2027-11-15",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-04-03",
+  "hasResults": false
+}

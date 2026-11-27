@@ -1,0 +1,1206 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07544654",
+      "briefTitle": "DAREON®-NEC-1: A Study in People With Advanced Extrapulmonary Neuroendocrine Cancer (epNEC) to Compare Obrixtamig Plus Carboplatin and Etoposide Treatment With Standard Chemotherapy",
+      "officialTitle": "A Phase III, Multi-center, Open-label, Randomised, Controlled Trial of Intravenous Obrixtamig in Combination With Carboplatin and Etoposide vs. Carboplatin and Etoposide as First-line Therapy in DLL3-positive Patients With Unresectable Locally Advanced or Metastatic Extrapulmonary Neuroendocrine Carcinomas"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-07-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-12-13",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-12-13",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-04-16",
+      "studyFirstSubmitQcDate": "2026-04-16",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is open to adults with advanced extrapulmonary neuroendocrine cancer. The purpose of this study is to find out if a study medicine called obrixtamig plus standard chemotherapy (carboplatin and etoposide) improves survival when compared to standard chemotherapy (carboplatin and etoposide) alone. Obrixtamig is an antibody-like molecule that may help the immune system fight cancer. Another purpose of the study is to test a medical device being developed to measure levels of the tumour marker delta-like ligand 3 (DLL3).\n\nParticipants are put into 2 groups randomly, which means by chance. One group (treatment arm) receives obrixtamig and standard chemotherapy followed by obrixtamig alone for up to 3 years. The other group (control arm) receives standard chemotherapy without obrixtamig for about 4 months. All treatments are given as infusions into a vein.\n\nDuring the study, participants in both groups visit the study site regularly. Participants in the treatment arm stay overnight at the study site following the first 2 obrixtamig treatments. The doctors regularly check participants' health and take note of any unwanted effects. At some of the visits, doctors check the size of the tumour(s). The results are compared between the 2 groups to see whether the treatment works."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extrapulmonary Neuroendocrine Cancer (epNEC)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 390,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Obrixtamig + carboplatin + etoposide",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment arm",
+          "interventionNames": [
+            "Drug: Obrixtamig",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Device: Ventana DLL3 RxDx assay"
+          ]
+        },
+        {
+          "label": "Carboplatin + etoposide",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Control arm",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Device: Ventana DLL3 RxDx assay"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Obrixtamig",
+          "description": "Obrixtamig",
+          "armGroupLabels": [
+            "Obrixtamig + carboplatin + etoposide"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin",
+          "description": "Carboplatin",
+          "armGroupLabels": [
+            "Carboplatin + etoposide",
+            "Obrixtamig + carboplatin + etoposide"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Etoposide",
+          "description": "Etoposide",
+          "armGroupLabels": [
+            "Carboplatin + etoposide",
+            "Obrixtamig + carboplatin + etoposide"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Ventana DLL3 RxDx assay",
+          "description": "Ventana DLL3 RxDx assay",
+          "armGroupLabels": [
+            "Carboplatin + etoposide",
+            "Obrixtamig + carboplatin + etoposide"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall survival (OS)",
+          "description": "defined as the time from randomisation until death from any cause",
+          "timeFrame": "Up to 38 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients with poorly differentiated unresectable locally advanced or metastatic extrapulmonary neuroendocrine carcinoma (epNEC) with Ki-67 \\>20% or mitotic rate mitotic rate with number of mitoses \\>20 per 2 mm2, regardless of primary site (including site of unknown origin)\n2. Patients with tumours with mixed histologies are eligible only if neuroendocrine carcinoma component is predominant and represents more than 70% of the overall tumour tissue\n3. No prior systemic treatment for unresectable locally advanced or metastatic epNEC (except for the completed one cycle of standard platinum + etoposide). Prior peri-operative chemotherapy or -radiation for curative intention is allowed if at least 6 months have elapsed between completion of this therapy and diagnosis of unresectable locally advanced or metastatic disease\n4. Patients who have finished one cycle of standard platinum + etoposide regimen as first-line treatment (Cycle 0: etoposide with carboplatin or cisplatin, administered at a minimum dose of cisplatin 75 mg/m2 or carboplatin area under the curve (AUC) 5 and etoposide 80 mg/m2) prior to randomisation\n5. Patients must comply with criteria for receiving further chemotherapy treatment as first-line standard of care (SoC) treatment within 28 days after the start of the initial chemotherapy (Cycle 0)\n6. Adequate archival Formalin-Fixed Paraffin-Embedded (FFPE) tumour tissue, as specified in the Laboratory Manual, must be available for central laboratory analysis of Delta-like ligand 3 (DLL3) expression status. Tumours must be positive (as defined in the diagnostic study protocol) for DLL3 expression status assessed by investigational VENTANA DLL3 (SP347) RxDx Assay\n7. Eastern Cooperative Oncology Group (ECOG) score of 0 or 1\n8. Male or female participants ≥18 years old and at least at the legal age of consent in countries where it is greater than 18 years at the time of signature of the informed consent form (ICF) Further inclusion criteria apply.\n\nExclusion Criteria:\n\n1. Presence of leptomeningeal disease and/or carcinomatous meningitis\n2. Patients with diagnosis of Merkel cell carcinoma or medullary thyroid carcinoma\n3. Patients with neuroendocrine prostate cancer\n4. Patients with well-differentiated neuroendocrine tumours of any grade according to the world health organization (WHO) classification, 5th edition\n5. Patients with a history of well differentiated Neuroendocrine tumour (NET) tumour that transformed into poorly differentiated Neuroendocrine carcinoma (NEC)\n6. Previous treatment with obrixtamig or other DLL3-targeting therapies (e.g. T-cell engager (TcEs), cell therapies, antibody-drug conjugates, or radiopharmaceuticals)\n7. Previous treatment with anti-PD-1 or programmed death ligand 1 (PD-L1) therapies during the one cycle of standard platinum + etoposide first-line chemotherapy (Cycle 0)\n8. Toxicity from previous treatments that has not resolved to ≤ Common Terminology Criteria for Adverse Events (CTCAE) Grade 1 or grade prior to Cycle 0. Participants with alopecia any grade, CTCAE ≤Grade 2 asthenia/fatigue, amenorrhea/menstrual disorders any grade, CTCAE ≤Grade 2 peripheral neuropathy, and/or CTCAE ≤Grade 2 endocrinopathies controlled by replacement therapy, and toxicities, which are considered irreversible but stable for at least 4 weeks, per Investigator judgement may be eligible Further exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope-Duarte-56419",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Francisco",
+          "status": "NOT_YET_RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Florida",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Chicago Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "The Skip Viragh Outpatient Cancer Research Building",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic, Rochester",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan-Kettering Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University Wexner Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Tennessee",
+          "status": "RECRUITING",
+          "city": "Knoxville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt-Ingram Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor University Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Centro Medico Reumatologico - OMI",
+          "status": "RECRUITING",
+          "city": "CABA",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Britanico de Buenos Aires",
+          "status": "RECRUITING",
+          "city": "CABA",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto Medico Especializado Alexander Fleming",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ciudad Autónoma de Bs As",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Clinica Privada Independencia",
+          "status": "RECRUITING",
+          "city": "Munro",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Sanatorio Parque S.A.",
+          "status": "RECRUITING",
+          "city": "Rosario",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Royal North Shore Hospital",
+          "status": "RECRUITING",
+          "city": "St Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Flinders Medical Centre",
+          "status": "RECRUITING",
+          "city": "Bedford Park",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Fiona Stanley Hospital",
+          "status": "RECRUITING",
+          "city": "Murdoch",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Medical University of Graz",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Graz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Medical University of Vienna",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Cliniques Universitaires Saint-Luc",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Antwerpen",
+          "status": "RECRUITING",
+          "city": "Edegem",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Leuven",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Liège",
+          "status": "RECRUITING",
+          "city": "Liège",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Hospital de Amor",
+          "status": "RECRUITING",
+          "city": "Barretos",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Instituto D'Or de Pesquisa E Ensino - Pe",
+          "status": "RECRUITING",
+          "city": "Recife",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Fundacao Faculdade Regional de Medicina de Sao Jose do Rio Preto",
+          "status": "RECRUITING",
+          "city": "São José do Rio Preto",
+          "country": "Brazil"
+        },
+        {
+          "facility": "ICESP - Instituto do Cancer do Estado de Sao Paulo",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "A.C. Camargo",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Arthur J. E. Child Comprehensive Cancer Centre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Ottawa Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Sunnybrook Health Sciences Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Instituto Oncologico FALP",
+          "status": "RECRUITING",
+          "city": "Providencia",
+          "country": "Chile"
+        },
+        {
+          "facility": "Bradford Hill- Centro de Investigacion Clinica",
+          "status": "RECRUITING",
+          "city": "Recoleta",
+          "country": "Chile"
+        },
+        {
+          "facility": "Clinica Alemana de Santiago S.A.",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Beijing Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Beijing GoBroad Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "The First Hospital of Jilin University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Changchun",
+          "country": "China"
+        },
+        {
+          "facility": "Xiangya Hospital, Central South University",
+          "status": "RECRUITING",
+          "city": "Changsha",
+          "country": "China"
+        },
+        {
+          "facility": "Hunan Province Tumor Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Changsha",
+          "country": "China"
+        },
+        {
+          "facility": "Sichuan Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "country": "China"
+        },
+        {
+          "facility": "West China Hospital, Sichuan University",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "country": "China"
+        },
+        {
+          "facility": "Chongqing University Affiliated Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Chongqing",
+          "country": "China"
+        },
+        {
+          "facility": "Fujian Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital,Sun Yat-sen University",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Sir Run Run Shaw Hospital, Zhejiang University, School of Medicine",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Harbin",
+          "country": "China"
+        },
+        {
+          "facility": "Qilu Hospital, Shangdong University",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "country": "China"
+        },
+        {
+          "facility": "Shandong Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "country": "China"
+        },
+        {
+          "facility": "Linyi Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Linyi",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Henan University of Science and Technology",
+          "status": "RECRUITING",
+          "city": "Luoyang",
+          "country": "China"
+        },
+        {
+          "facility": "The Affiliated Cancer Hospital, Guangxi Medical University",
+          "status": "RECRUITING",
+          "city": "Nanning",
+          "country": "China"
+        },
+        {
+          "facility": "Shanghai General Hospital",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Hubei Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "country": "China"
+        },
+        {
+          "facility": "First Affiliated Hospital of Xi'an JiaoTong University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Xi'an",
+          "country": "China"
+        },
+        {
+          "facility": "First Affiliated Hospital of Xiamen University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Xiamen",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Zhengzhou University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Zhengzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Masaryk Memorial Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Brno",
+          "country": "Czechia"
+        },
+        {
+          "facility": "University Hospital Hradec Kralove (FNHK)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Hradec Králové",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Aarhus University Hospital",
+          "status": "RECRUITING",
+          "city": "Aarhus N",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Odense University Hospital",
+          "status": "RECRUITING",
+          "city": "Odense C",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Helsinki University Hospital",
+          "status": "RECRUITING",
+          "city": "Helsinki",
+          "country": "Finland"
+        },
+        {
+          "facility": "KYS Sädesairaala",
+          "status": "RECRUITING",
+          "city": "Kuopio",
+          "country": "Finland"
+        },
+        {
+          "facility": "Tampere University Hospital",
+          "status": "RECRUITING",
+          "city": "Tampere",
+          "country": "Finland"
+        },
+        {
+          "facility": "Turku University Hospital / TYKS",
+          "status": "RECRUITING",
+          "city": "Turku",
+          "country": "Finland"
+        },
+        {
+          "facility": "Hopital Beaujon",
+          "status": "RECRUITING",
+          "city": "Clichy",
+          "country": "France"
+        },
+        {
+          "facility": "HOP François Mitterrand",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Edouard Herriot",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "INS Paoli-Calmettes",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "HOP Haut-Leveque",
+          "status": "RECRUITING",
+          "city": "Pessac",
+          "country": "France"
+        },
+        {
+          "facility": "CTR Eugène Marquis",
+          "status": "RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Rangueil - CHU de Toulouse",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "DRK Kliniken Berlin Köpenick",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Bonn AöR",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bonn",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Köln (AöR)",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Technische Universität Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Düsseldorf",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Düsseldorf",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Erlangen",
+          "status": "RECRUITING",
+          "city": "Erlangen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Freiburg",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Freiburg im Breisgau",
+          "country": "Germany"
+        },
+        {
+          "facility": "Asklepios Klinik St Georg",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Heidelberg",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsmedizin der Johannes Gutenberg-Universität Mainz",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Mainz",
+          "country": "Germany"
+        },
+        {
+          "facility": "Westfälische Wilhelms-Universität Münster",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Münster",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Tübingen",
+          "status": "RECRUITING",
+          "city": "Tübingen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Würzburg AÖR",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Würzburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Prince of Wales Hospital-Hong Kong-20715",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Queen Mary Hospital",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Soroka Univ. Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Beersheba",
+          "country": "Israel"
+        },
+        {
+          "facility": "Rambam Health Care Campus",
+          "status": "RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Hadassah Medical Center, Ein-Karem",
+          "status": "RECRUITING",
+          "city": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sourasky Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "A. O. Universitaria Careggi",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale IRCCS Tumori Fondazione Pascale",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Policlinico Paolo Giaccone",
+          "status": "RECRUITING",
+          "city": "Palermo",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Campus Bio-medico",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Centro Ricerche Cliniche di Verona S.r.l.",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Aichi Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Aichi, Nagoya",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chiba, Kashiwa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shikoku Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ehime, Matsuyama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyushu University Hospital",
+          "status": "RECRUITING",
+          "city": "Fukuoka, Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hokkaido University Hospital",
+          "status": "RECRUITING",
+          "city": "Hokkaido, Sapporo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanazawa University Hospital",
+          "status": "RECRUITING",
+          "city": "Ishikawa, Kanazawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanagawa Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kanagawa, Yokohama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyoto University Hospital",
+          "status": "RECRUITING",
+          "city": "Kyoto, Kyoto",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tohoku University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Miyagi, Sendai",
+          "country": "Japan"
+        },
+        {
+          "facility": "Okayama University Hospital",
+          "status": "RECRUITING",
+          "city": "Okayama, Okayama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka International Cancer Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Osaka, Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shizuoka Cancer Center",
+          "status": "RECRUITING",
+          "city": "Shizuoka, Sunto-gun",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo, Chuo-ku",
+          "country": "Japan"
+        },
+        {
+          "facility": "Centro Medico Nacional de Occidente/ Centro De Investigacion Biomedica De Occidente",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Guadalajara, Jalisco",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Health Pharma Professional Research S.A. de C.V.",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Mexico City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Centro Oncologico Personalizado",
+          "status": "RECRUITING",
+          "city": "México",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Centro Oncologico Estatal ISSEMYM",
+          "status": "RECRUITING",
+          "city": "Toluca",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Instituto Jaliciense de Cancerología",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Zapopan",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Nederlands Kanker Instituut - Antoni van Leeuwenhoek Amsterdam (METC AVL)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Universitair Medisch Centrum Groningen",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Groningen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Maastricht University Medisch Centrum",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Maastricht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus Medisch Centrum",
+          "status": "RECRUITING",
+          "city": "Rotterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Auckland City Hospital",
+          "status": "RECRUITING",
+          "city": "Grafton / Auckland",
+          "country": "New Zealand"
+        },
+        {
+          "facility": "Haukeland Universitetssykehus",
+          "status": "RECRUITING",
+          "city": "Bergen",
+          "country": "Norway"
+        },
+        {
+          "facility": "Oslo Universitetssykehus HF, Radiumhospitalet",
+          "status": "RECRUITING",
+          "city": "Oslo",
+          "country": "Norway"
+        },
+        {
+          "facility": "Helse Stavanger, Stavanger Universitetssykehus",
+          "status": "RECRUITING",
+          "city": "Stavanger",
+          "country": "Norway"
+        },
+        {
+          "facility": "St. Olavs Hospital, Universitetssykehuset i Trondheim",
+          "status": "RECRUITING",
+          "city": "Trondheim",
+          "country": "Norway"
+        },
+        {
+          "facility": "Medical University Gdansk",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Silesian Medical University in Katowice",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Katowice",
+          "country": "Poland"
+        },
+        {
+          "facility": "IPO Lisboa Francisco Gentil, EPE",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Hospital Lusiadas Lisboa",
+          "status": "RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Unidade Local de Saúde Santa Maria",
+          "status": "RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Hospital CUF Porto",
+          "status": "RECRUITING",
+          "city": "Porto",
+          "country": "Portugal"
+        },
+        {
+          "facility": "IPO Porto Francisco Gentil, EPE",
+          "status": "RECRUITING",
+          "city": "Porto",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Institut Català d'Oncologia de Badalona",
+          "status": "RECRUITING",
+          "city": "Badalona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Duran i Reynals",
+          "status": "NOT_YET_RECRUITING",
+          "city": "L'Hospitalet Del Llobregat",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramon Y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Regional Universitario de Malaga",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario de Navarra",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Marqués de Valdecilla",
+          "status": "RECRUITING",
+          "city": "Santander",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen del Rocio",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico De Valencia (INCLIVA)",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Sahlgrenska Universitetsjukhuset",
+          "status": "RECRUITING",
+          "city": "Gothenburg",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Skånes universitetssjukhus",
+          "status": "RECRUITING",
+          "city": "Lund",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Uppsala University Hospital",
+          "status": "RECRUITING",
+          "city": "Uppsala",
+          "country": "Sweden"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Chang Gung Memorial Hospital, Linkou",
+          "status": "RECRUITING",
+          "city": "Taoyuan City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Addenbrooke's Hospital",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Western General Hospital",
+          "status": "RECRUITING",
+          "city": "Edinburgh",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

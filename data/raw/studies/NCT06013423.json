@@ -1,0 +1,548 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06013423",
+      "briefTitle": "Cord Blood Transplant, Cyclophosphamide, Fludarabine, and Total-Body Irradiation in Treating Patients With High-Risk Hematologic Diseases",
+      "officialTitle": "Optimized Cord Blood Transplantation for the Treatment of High-Risk Hematologic Malignancies in Adults and Pediatrics"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-07-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2031-10-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-10-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-08-22",
+      "studyFirstSubmitQcDate": "2023-08-22",
+      "studyFirstPostDateStruct": {
+        "date": "2023-08-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cord Blood Network",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies how well giving an umbilical cord blood transplant together with cyclophosphamide, fludarabine, and total-body irradiation (TBI) works in treating patients with hematologic diseases. Giving chemotherapy, such as cyclophosphamide, fludarabine and thiotepa, and TBI before a donor cord blood transplant (CBT) helps stop the growth of cancer and abnormal cells and helps stop the patient's immune system from rejecting the donor's stem cells. When the healthy stem cells from a donor are infused into the patient they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets. Sometimes the transplanted cells from a donor can make an immune response against the body's normal cells. Giving cyclosporine and mycophenolate mofetil after transplant may stop this from happening in patients with high-risk hematologic diseases.",
+      "detailedDescription": "OUTLINE: Patients are assigned to 1 of 2 arms.\n\nARM I: Patients aged 6 months through 30 years old receive myeloablative conditioning comprising fludarabine intravenously (IV) over 30 minutes on days -8 to -6, cyclophosphamide IV on days -7 and -6, and undergo high-dose TBI twice daily (BID) on days -4 to -1. Patients then undergo UCBT on day 0. Patients undergo blood sample collection throughout the study. Patients undergo echocardiography (ECHO) or multigated acquisition scan (MUGA) and diagnostic imaging during screening and as clinically indicated on study. Patients also undergo blood sample collection throughout the study and bone marrow aspirate during screening and on study.\n\nARM II: Patients aged 6 months through 65 years old receive myeloablative conditioning comprising fludarabine IV over 30-60 minutes on days -6 to -2, cyclophosphamide IV on day -6, thiotepa IV over 2-4 hours on days -5 and -4, and middle-intensity TBI once daily (QD) on days -2 and -1. Patients then undergo UCBT on day 0. Patients undergo ECHO or MUGA and diagnostic imaging during screening and as clinically indicated on study. Patients also undergo blood sample collection throughout the study and bone marrow aspirate during screening and on study.\n\nAll patients receive GVHD prophylaxis comprising cyclosporine IV over 1 hour every 8 or 12 hours, then cyclosporine orally (PO) (if tolerated), on days -3 to 100 with taper on day 101. Patients also receive mycophenolate mofetil IV every 8 hours on days 0 to 14 and then PO (if tolerated) three times daily (TID) on days 15-30. Mycophenolate mofetil is tapered to BID on day 30 or 7 days after engraftment if there is no acute GVHD, and then tapered over 2-3 weeks beginning on day 45 (or 15 days after engraftment if engraftment occurred \\> day 30) after engraftment if there continues to be no evidence of acute GVHD.\n\nAfter completion of study treatment, patients are followed up at day 180, 1 year, and 2 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Leukemia of Ambiguous Lineage",
+        "Acute Lymphoblastic Leukemia",
+        "Acute Myeloid Leukemia",
+        "Blastic Plasmacytoid Dendritic Cell Neoplasm",
+        "Hematopoietic and Lymphatic System Neoplasm",
+        "Mixed Phenotype Acute Leukemia",
+        "Myelodysplastic Syndrome",
+        "Myeloproliferative Neoplasm",
+        "Non-Hodgkin Lymphoma",
+        "Chronic Myeloid Leukemia, BCR-ABL1 Positive"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 54,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (myeloablative UCBT)",
+          "type": "EXPERIMENTAL",
+          "description": "See detailed description.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Aspirate",
+            "Drug: Cyclophosphamide",
+            "Drug: Cyclosporine",
+            "Procedure: Diagnostic Imaging Testing",
+            "Procedure: Echocardiography Test",
+            "Drug: Fludarabine Phosphate",
+            "Procedure: Multigated Acquisition Scan",
+            "Drug: Mycophenolate Mofetil",
+            "Other: Survey Administration",
+            "Radiation: Total-Body Irradiation",
+            "Procedure: Umbilical Cord Blood Transplantation"
+          ]
+        },
+        {
+          "label": "Arm II (myeloablative UCBT)",
+          "type": "EXPERIMENTAL",
+          "description": "See detailed description.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Aspirate",
+            "Drug: Cyclophosphamide",
+            "Drug: Cyclosporine",
+            "Procedure: Diagnostic Imaging Testing",
+            "Procedure: Echocardiography Test",
+            "Drug: Fludarabine Phosphate",
+            "Procedure: Multigated Acquisition Scan",
+            "Drug: Mycophenolate Mofetil",
+            "Other: Survey Administration",
+            "Drug: Thiotepa",
+            "Radiation: Total-Body Irradiation",
+            "Procedure: Umbilical Cord Blood Transplantation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspirate",
+          "description": "Undergo bone marrow aspirate",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "BONE MARROW, LIQUID",
+            "Human Bone Marrow Aspirate"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "(-)-Cyclophosphamide",
+            "2H-1,3,2-Oxazaphosphorine, 2-[bis(2-chloroethyl)amino]tetrahydro-, 2-oxide, monohydrate",
+            "Carloxan",
+            "Ciclofosfamida",
+            "Ciclofosfamide",
+            "Cicloxal",
+            "Clafen",
+            "Claphene",
+            "CP monohydrate",
+            "CTX",
+            "CYCLO-cell",
+            "Cycloblastin",
+            "Cycloblastine",
+            "Cyclophospham",
+            "Cyclophosphamid monohydrate",
+            "Cyclophosphamide Monohydrate",
+            "Cyclophosphamidum",
+            "Cyclophosphan",
+            "Cyclophosphane",
+            "Cyclophosphanum",
+            "Cyclostin",
+            "Cyclostine",
+            "Cytophosphan",
+            "Cytophosphane",
+            "Cytoxan",
+            "Fosfaseron",
+            "Genoxal",
+            "Genuxal",
+            "Ledoxina",
+            "Mitoxan",
+            "Neosar",
+            "Revimmune",
+            "Syklofosfamid",
+            "WR- 138719",
+            "Asta B 518",
+            "B-518",
+            "WR-138719",
+            "Frindovyx"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclosporine",
+          "description": "Given IV or PO",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "27-400",
+            "Ciclosporin",
+            "CsA",
+            "Cyclosporin",
+            "Cyclosporin A",
+            "Cyclosporine Modified",
+            "Gengraf",
+            "Neoral",
+            "OL 27-400",
+            "Sandimmune",
+            "SangCya"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Diagnostic Imaging Testing",
+          "description": "Undergo diagnostic imaging",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "Diagnostic Imaging",
+            "Medical Imaging"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Echocardiography Test",
+          "description": "Undergo ECHO",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "EC",
+            "Echocardiography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine Phosphate",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "2-F-ara-AMP",
+            "9H-Purin-6-amine, 2-fluoro-9-(5-O-phosphono-.beta.-D-arabinofuranosyl)-",
+            "Beneflur",
+            "Fludara",
+            "SH T 586"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Multigated Acquisition Scan",
+          "description": "Undergo MUGA",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "Blood Pool Scan",
+            "Equilibrium Radionuclide Angiography",
+            "Gated Blood Pool Imaging",
+            "Gated Heart Pool Scan",
+            "MUGA",
+            "MUGA Scan",
+            "Multi-Gated Acquisition Scan",
+            "Radionuclide Ventriculogram Scan",
+            "Radionuclide Ventriculography",
+            "RNVG",
+            "SYMA Scanning",
+            "Synchronized Multigated Acquisition Scanning"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Mycophenolate Mofetil",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "CellCept",
+            "MMF"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Thiotepa",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "1,1',1''-Phosphinothioylidynetrisaziridine",
+            "Girostan",
+            "N,N', N''-Triethylenethiophosphoramide",
+            "Oncotiotepa",
+            "STEPA",
+            "Tepadina",
+            "TESPA",
+            "Tespamin",
+            "Tespamine",
+            "Thio-Tepa",
+            "Thiofosfamide",
+            "Thiofozil",
+            "Thiophosphamide",
+            "Thiophosphoramide",
+            "Thiotef",
+            "Tifosyl",
+            "TIO TEF",
+            "Tio-tef",
+            "Triethylene Thiophosphoramide",
+            "Triethylenethiophosphoramide",
+            "Tris(1-aziridinyl)phosphine sulfide",
+            "TSPA",
+            "WR 45312",
+            "SH105"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Total-Body Irradiation",
+          "description": "Undergo high-dose or middle-intensity TBI",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "SCT_TBI",
+            "TBI",
+            "Total Body Irradiation",
+            "Whole Body",
+            "Whole Body Irradiation",
+            "Whole-Body Irradiation"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Umbilical Cord Blood Transplantation",
+          "description": "Undergo UCBT",
+          "armGroupLabels": [
+            "Arm I (myeloablative UCBT)",
+            "Arm II (myeloablative UCBT)"
+          ],
+          "otherNames": [
+            "Cord Blood",
+            "Cord Blood Transplantation",
+            "UCB transplantation",
+            "UMBILICAL CORD BLOOD TRANSPLANT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "description": "Will be assessed after optimized cord blood transplant (CBT) in adults and children with hematologic malignancies. Will be calculated using the Kaplan-Meier method.",
+          "timeFrame": "At 1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients aged 6 months to =\\< 65 years at time of consent.\n* Acute myelogenous leukemia (AML):\n\n  * Complete first remission (CR1), complete second remission (CR2) or greater (CR2+), must have \\< 5% marrow blasts at the time of transplant.\n  * Patients in morphologic remission with persistent cytogenetic, flow cytometric, or molecular aberrations are eligible.\n* Acute lymphoblastic leukemia (ALL):\n\n  * Complete first remission (CR1) at high risk for relapse such as any of the following:\n\n    * Presence of any high-risk cytogenetic abnormalities such as t(9;22), t(1;19), t(4;11) or other MLL rearrangements (11q23) or other high-risk molecular abnormality.\n    * Failure to achieve MRD- complete remission after induction therapy.\n    * Persistence or recurrence of minimal residual disease on therapy.\n    * Any patient unable to tolerate consolidation and/or maintenance chemotherapy as would have been deemed appropriate by the treating physician.\n    * Other high-risk features not defined above.\n  * Complete second remission (CR2) or greater (CR2+).\n\n    * Note: ALL with less than 5% blasts at time of transplant but persistent cytogenetic, flow cytometric or molecular aberrations are eligible.\n* Other acute leukemias: Acute leukemias of ambiguous lineage or mixed phenotype with less than 5% blasts. Leukemias in morphologic remission with persistent cytogenetic, flow cytometric or molecular aberrations are eligible.\n* Chronic Myeloid Leukemia (CML): Excluding refractory blast crisis. To be eligible in first chronic phase (CP1) patient must have failed or be intolerant to tyrosine kinase inhibitor therapy.\n* Myelodysplastic syndromes (MDS) and myeloproliferative disorders (MPD) other than myelofibrosis:\n\n  * MDS/MPD overlap syndromes without myelofibrosis.\n  * MDS/ MPD patients must have less than 10% bone marrow myeloblasts and absolute neutrophil count (ANC) \\> 0.2 (growth factor supported if necessary) at transplant work-up.\n* Non-Hodgkin lymphoma (NHL) at high-risk of relapse or progression if not in remission:\n\n  * Eligible patients with aggressive histology (such as, but not limited to, diffuse large B-cell NHL, mantle cell NHL, and T-cell histology) in CR by PET/CT imaging.\n  * Eligible patients with indolent B-cell NHL (such as, but not limited to, follicular, small cell or marginal zone NHL) will have 2nd or subsequent progression with PR or CR by PET/CT imaging.\n* Blastic plasmacytoid dendritic cell neoplasm (BPDCN) in morphologic remission.\n* Only for adult patients, to prevent graft rejection, patients who received only non-lymphodepleting agents for their malignancy (hypomethylating agents, venetoclax, hydroxyurea, TKIs etc.), or patients who received lymphodepleting chemotherapy \\> 3 months prior to scheduled admission, may receive fludarabine 25 mg/m\\^2 daily x 3 days for lymphodepletion 14-42 days (aiming for 2-4 weeks) at the discretion of the principal investigator (PI).\n* For patients \\> 16 years old, Karnofsky score ≥ 70%. For patients =\\< 16 years old, Lansky score ≥ 50%.\n* Calculated creatinine clearance \\> 70 ml/min.\n* Bilirubin \\< 1.5 mg/dL (unless benign congenital hyperbilirubinemia or hemolysis).\n* Alanine transaminase (ALT) \\< 3 x upper limit of normal (ULN).\n* For patients \\> 18 years old, pulmonary function (spirometry and corrected diffusing capacity for carbon monoxide \\[DLCO\\]) \\> 60% predicted. For patients =\\< 18 years old, or any patient unable to perform pulmonary function tests, O2 saturation \\> 92% on room air.\n* Left ventricular ejection fraction \\> 50%.\n* Albumin \\> 3.0 g/dL.\n* For patients \\> 18 years old, Hematopoietic Cell Transplantation Comorbidity index (HCT-CI) =\\< 5.\n* UCB units will be selected according to current umbilical cord blood graft selection algorithm. One or two UCB units may be used to achieve the required cell dose.\n* The UCB graft is matched at 4-6 HLA-A, B, DRB1 antigens with the recipient. This may include 0-2 antigen mismatches at the A or B or DRB1 loci. Unit selection based on cryopreserved nucleated cell dose and HLA-A, B, DRB1 using intermediate resolution A, B antigen and DRB1 allele typing.\n\nExclusion Criteria:\n\n* Diagnosis of myelofibrosis or other malignancy with moderate-severe bone marrow fibrosis.\n* Patients persistent with central nervous system (CNS) involvement in cerebrospinal fluid (CSF) or CNS imaging at time of screening0\n* Prior checkpoint inhibitors/ blockade in the last 12 months.\n* Two prior stem cell transplants of any kind.\n* One prior autologous stem cell transplant within the preceding 12 months.\n* Prior allogeneic transplantation.\n* Prior involved field radiation therapy that would preclude safe delivery of 400cGy total body irradiation (TBI) in the opinion of radiation oncology.\n* Active and uncontrolled infection at time of transplantation.\n* HIV infection.\n* Inadequate performance status/ organ function.\n* Pregnancy or breast feeding.\n* Patient or guardian unable to give informed consent or unable to comply with the treatment protocol including appropriate supportive care, long-term follow-up, and research tests.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "6 Months",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015456",
+          "term": "Leukemia, Biphenotypic, Acute"
+        },
+        {
+          "id": "D054198",
+          "term": "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+        },
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D000099067",
+          "term": "Blastic Plasmacytoid Dendritic Cell Neoplasm"
+        },
+        {
+          "id": "D009190",
+          "term": "Myelodysplastic Syndromes"
+        },
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D015464",
+          "term": "Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D015620",
+          "term": "Histiocytic Disorders, Malignant"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

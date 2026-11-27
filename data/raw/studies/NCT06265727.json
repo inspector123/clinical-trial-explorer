@@ -1,0 +1,541 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06265727",
+      "briefTitle": "A Phase 1/2 Study to Investigate CRB-701 in Solid Tumors",
+      "officialTitle": "A Phase 1/2 Study to Investigate the Safety, Pharmacokinetics, and Efficacy of CRB-701, an Antibody-drug Conjugate Targeting Nectin-4, in Patients With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-01",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-04-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-01-16",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-01-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-02-08",
+      "studyFirstSubmitQcDate": "2024-02-12",
+      "studyFirstPostDateStruct": {
+        "date": "2024-02-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-01-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Corbus Pharmaceuticals Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "CSPC Zhongnuo Pharmaceutical (Shijiazhuang) Co., Ltd.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to define a safe and effective dose of CRB-701 for participants with solid tumors that are expressing a protein called nectin-4.\n\nThe main questions it aims to answer are:\n\nWhat is the the safe and effective dose of CRB-701? What cancers can be treated effectively with CRB-701?\n\nParticipants will be asked to attend clinic and be given a intravenous infusion of CRB-701. They will have blood tests, CT or MRI Scans, and other assessments to measure whether CRB-701 has an effect on tumors.",
+      "detailedDescription": "This is a three-part open-label, Phase 1/2 clinical trial designed to evaluate the safety, PK, and efficacy of CRB-701 in participants with advanced solid tumors expressing nectin-4.\n\nPart A will include solid tumor types known to express nectin-4. Dose escalation will be guided by the Bayesian optimal interval (BOIN) design to determine the Maximum Tolerated Dose (MTD) of CRB-701. Four (4) dose groups are pre-determined. Dose escalation/de-escalation decisions are made based on the occurrence of DLT.\n\nPart B will evaluate two dose levels of CRB-701 alone and in combination with anti-PD-1 by using a time-to-event Bayesian optimal Phase 2 study design to optimize the dose of CRB-701 in one or more separate cohorts of participants with nectin-4-positive tumors.\n\nDuring Part C, the recommended dose level of CRB-701 for further exploration defined in Part B will explore CRB-701 alone or combined with anti-PD-1 in up to seven separate cohorts of participants with advanced tumors known to express Nectin-4."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor, Adult"
+      ],
+      "keywords": [
+        "nectin-4"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "A three part study",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 348,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part A Dose Escalation - CRB-701 Dose Level 1",
+          "type": "EXPERIMENTAL",
+          "description": "CRB-701 Dose level 1, intravenous infusion over 30 mins, Dose schedule 1",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part A Dose Escalation - CRB-701 Dose Level 2",
+          "type": "EXPERIMENTAL",
+          "description": "CRB-701 Dose Level 2, intravenous infusion over 30 mins, Dose schedule 1",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part A Dose Escalation - CRB-701 Dose Level 3",
+          "type": "EXPERIMENTAL",
+          "description": "CRB-701 Dose Level 3, intravenous infusion over 30 mins, dose schedule 1",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part A Dose Escalation - CRB-701 Dose Level 4",
+          "type": "EXPERIMENTAL",
+          "description": "CRB-701 Dose Level 4, intravenous infusion over 30 mins, dose schedule 1",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part B Dose Optimization: CRB-701 High dose",
+          "type": "EXPERIMENTAL",
+          "description": "Selected high dose of CRB-701, intravenous infusion over 30 mins, dose schedule 1",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part B Dose Optimization: CRB-701 low dose",
+          "type": "EXPERIMENTAL",
+          "description": "Selected Low dose of CRB-701, intravenous infusion over 30 mins",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 1",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins followed by infusion with anti-PD-1",
+          "interventionNames": [
+            "Drug: CRB-701",
+            "Drug: Anti-PD-1"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 2",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 3",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins followed by infusion with anti-PD-1",
+          "interventionNames": [
+            "Drug: CRB-701",
+            "Drug: Anti-PD-1"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 4",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 5",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins followed by infusion with anti-PD-1",
+          "interventionNames": [
+            "Drug: CRB-701",
+            "Drug: Anti-PD-1"
+          ]
+        },
+        {
+          "label": "Part B Dose Optimization: CRB-701 high dose combined with anti-PD-1",
+          "type": "EXPERIMENTAL",
+          "description": "Selected high dose of CRB-701, intravenous infusion over 30 mins followed by infusion with anti-PD-1",
+          "interventionNames": [
+            "Drug: CRB-701",
+            "Drug: Anti-PD-1"
+          ]
+        },
+        {
+          "label": "Part B Dose Optimization: CRB-701 low dose combined with anti-PD-1",
+          "type": "EXPERIMENTAL",
+          "description": "Selected low dose of CRB-701, intravenous infusion over 30 mins followed by infusion with anti-PD-1",
+          "interventionNames": [
+            "Drug: CRB-701",
+            "Drug: Anti-PD-1"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 6",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins",
+          "interventionNames": [
+            "Drug: CRB-701"
+          ]
+        },
+        {
+          "label": "Part C Dose Expansion - Cohort 7",
+          "type": "EXPERIMENTAL",
+          "description": "Recommended CRB-701 dose and schedule, intravenous infusion over 30 mins followed by infusion with anti-PD-1",
+          "interventionNames": [
+            "Drug: CRB-701",
+            "Drug: Anti-PD-1"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CRB-701",
+          "description": "Nectin-4 targeted Antibody Drug Conjugate (ADC)",
+          "armGroupLabels": [
+            "Part A Dose Escalation - CRB-701 Dose Level 1",
+            "Part A Dose Escalation - CRB-701 Dose Level 2",
+            "Part A Dose Escalation - CRB-701 Dose Level 3",
+            "Part A Dose Escalation - CRB-701 Dose Level 4",
+            "Part B Dose Optimization: CRB-701 High dose",
+            "Part B Dose Optimization: CRB-701 high dose combined with anti-PD-1",
+            "Part B Dose Optimization: CRB-701 low dose",
+            "Part B Dose Optimization: CRB-701 low dose combined with anti-PD-1",
+            "Part C Dose Expansion - Cohort 1",
+            "Part C Dose Expansion - Cohort 2",
+            "Part C Dose Expansion - Cohort 3",
+            "Part C Dose Expansion - Cohort 4",
+            "Part C Dose Expansion - Cohort 5",
+            "Part C Dose Expansion - Cohort 6",
+            "Part C Dose Expansion - Cohort 7"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Anti-PD-1",
+          "description": "checkpoint inhibitor",
+          "armGroupLabels": [
+            "Part B Dose Optimization: CRB-701 high dose combined with anti-PD-1",
+            "Part B Dose Optimization: CRB-701 low dose combined with anti-PD-1",
+            "Part C Dose Expansion - Cohort 1",
+            "Part C Dose Expansion - Cohort 3",
+            "Part C Dose Expansion - Cohort 5",
+            "Part C Dose Expansion - Cohort 7"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part A: To confirm the safety and tolerability and determine MTD and PADR for CRB-701",
+          "description": "Occurrence of Dose Limiting Toxicities as defined in the protocol",
+          "timeFrame": "21 days"
+        },
+        {
+          "measure": "Part B & C: To evaluate efficacy in terms of Objective Response Rate (ORR)",
+          "description": "ORR is the percentage of participants that achieve a response (CR + PR) using RECIST 1.1",
+          "timeFrame": "Up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed diagnosis of select advanced or metastatic nectin-4 expressing solid tumors that have progressed having exhausted all appropriate lines of therapy or have no other standard therapy with proven clinical benefit. In Part C, HNSCC participants may enroll as first-line therapy.\n\nExclusion Criteria:\n\n* Active of uncontrolled CNS metastases\n* History of solid tumors other than the diseases under study\n* History of and/or current cardiovascular events or conditions in the previous 6 months\n* Pre-existing \\>/= Grade 2 neuropathy\n* Hemoglobin A1C (HbA1C) \\>/= 8%, uncontrolled diabetes mellitus or know diabetic neuropathy\n* Active ocular disease at baseline\n* Chronic severe liver disease or live cirrhosis\n* Interstitial lung disease or pneumonitis within 6 months on initiating treatment on study\n* Other significant cormorbidities.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "O'Neal Comprehensive Cancer Center at University of Alabama-Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Moores Cancer Centre at UC San Diego Health",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Helen Diller Family Comprehensive Cancer Center - UCSF",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centres",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Hope and Healing Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hinsdale",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Faber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Hematology Oncology",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Lincoln",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Carolina BioOncology Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Huntersville",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology",
+          "status": "RECRUITING",
+          "city": "Tyler",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center at University of Washington",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "ICM-Val d'Aurelle",
+          "status": "RECRUITING",
+          "city": "Montpellier",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Poitiers",
+          "status": "RECRUITING",
+          "city": "Poitiers",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de Cancerologie de l'Ouest",
+          "status": "RECRUITING",
+          "city": "Saint-Herblain",
+          "country": "France"
+        },
+        {
+          "facility": "Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Careggi University Hospital",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "country": "Italy"
+        },
+        {
+          "facility": "European Institute of Oncology IRCCS",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Gemelli, IRCCS",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "Centro Richerche Cliniche di Verona",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Institute of Oncology/ARENSIA Exploratory Medicine",
+          "status": "WITHDRAWN",
+          "city": "Chisinau",
+          "country": "Moldova"
+        },
+        {
+          "facility": "Aresnsia Research Clinic Bucharest",
+          "status": "RECRUITING",
+          "city": "Bucharest",
+          "country": "Romania"
+        },
+        {
+          "facility": "Aresnsia Research Clinic Cluj-Napoca",
+          "status": "RECRUITING",
+          "city": "Cluj-Napoca",
+          "country": "Romania"
+        },
+        {
+          "facility": "Centrul de Oncologie Sf. Nectarie",
+          "status": "RECRUITING",
+          "city": "Iași",
+          "country": "Romania"
+        },
+        {
+          "facility": "Centrul de Oncologie Euroclinic",
+          "status": "RECRUITING",
+          "city": "Iași",
+          "country": "Romania"
+        },
+        {
+          "facility": "Barcelona IOB Hospital Quironsalud (NEXT)",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Vall d-Hebron Institut d'Oncologia",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Fundacion Jimenez Diaz (START)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "University of Birmingham NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University of Cambridge NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Velindre Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Cardiff",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leeds University Hospitals NHS Trust",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Guy's and St Thomas' Clinical Research Facility",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Imperial Experimental Cancer Medicine Centre",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie Hospital",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University of Liverpool - Clatterbridge Medical Centre",
+          "status": "RECRUITING",
+          "city": "Metropolitan Borough of Wirral",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University of Southampton",
+          "status": "RECRUITING",
+          "city": "Southampton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

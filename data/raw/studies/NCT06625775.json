@@ -1,0 +1,654 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06625775",
+      "briefTitle": "Open-Label Study of BBO-10203 in Subjects With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1a/1b Open-Label Study Evaluating the Safety, Tolerability, Pharmacokinetics, and Efficacy of BBO-10203 in Subjects With Advanced Solid Tumors (The BREAKER-101 Study)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-10-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-11",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-11",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-10-01",
+      "studyFirstSubmitQcDate": "2024-10-01",
+      "studyFirstPostDateStruct": {
+        "date": "2024-10-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "TheRas, Inc., d/b/a BBOT (BridgeBio Oncology Therapeutics)",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "First in human study to evaluate the safety, tolerability, and pharmacokinetics (PK) of BBO-10203, a PI3Kα:RAS breaker, alone and in combination with other anti-cancer agents in patients with advanced solid tumors.",
+      "detailedDescription": "This is an open-label, multi-center Phase 1a/1b study designed to evaluate the safety, tolerability, preliminary antitumor activity, and PK of BBO-10203 as a single agent and in combination with Trastuzumab, Fulvestrant +/- Ribociclib, or FOLFOX + Bevacizumab in patients with locally advanced unresectable or metastatic (ie, advanced) solid tumors. The study includes a dose escalation phase and an expansion phase."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor, Adult",
+        "Metastatic Breast Cancer",
+        "Advanced Breast Cancer",
+        "HER2 Mutation-Related Tumors",
+        "HER2-positive Metastatic Breast Cancer",
+        "KRAS Mutant Metastatic Colorectal Cancer",
+        "Metastatic Lung Cancer",
+        "Metastatic Colorectal Cancer",
+        "Advanced Lung Cancer",
+        "HR-positive, HER2-negative Advanced Breast Cancer",
+        "HER2-positive Advanced Breast Cancer"
+      ],
+      "keywords": [
+        "BREAKER-101",
+        "BridgeBio Oncology Therapeutics",
+        "BBOT",
+        "Phase1",
+        "Phase 1a/1b",
+        "Trastuzumab",
+        "Breast",
+        "Colorectal",
+        "Non-Small Cell Lung Cancer",
+        "CRC",
+        "NSCLC",
+        "Metastatic Cancer",
+        "Advanced Cancer",
+        "HER2-positive",
+        "HR-positive",
+        "HR-positive, HER2-negative",
+        "HER2-negative"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 392,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "BBO-10203",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-10203 tablets orally (different dose levels will be evaluated) once daily as monotherapy. This cohort will enroll patients with HER2-positive advanced breast cancer, HR-positive HER2-negative advanced breast cancer, advanced colorectal cancer, and advanced lung cancer.",
+          "interventionNames": [
+            "Drug: BBO-10203"
+          ]
+        },
+        {
+          "label": "BBO-10203 + Trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-10203 tablets orally in combination with trastuzumab. This cohort will enroll patients with HER2-positive advanced breast cancer.",
+          "interventionNames": [
+            "Drug: BBO-10203",
+            "Drug: Trastuzumab"
+          ]
+        },
+        {
+          "label": "BBO-10203 + Fulvestrant",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-10203 tablets orally in combination with fulvestrant. This cohort will enroll patients with HR-positive, HER2-negative advanced breast cancer.",
+          "interventionNames": [
+            "Drug: BBO-10203",
+            "Drug: Fulvestrant",
+            "Drug: Ribociclib"
+          ]
+        },
+        {
+          "label": "BBO10203 + Fulvestrant + Ribociclib",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-10203 tablets orally in combination with fulvestrant and ribociclib as determined in the dose escalation. This cohort will enroll patients with HR-positive, HER2-negative advanced breast cancer.",
+          "interventionNames": [
+            "Drug: BBO-10203",
+            "Drug: Fulvestrant",
+            "Drug: Ribociclib"
+          ]
+        },
+        {
+          "label": "BBO10203 + FOLFOX + Bevacizumab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-10203 tablets orally in combination with FOLFOX and bevacizumab. This cohort will enroll patients with KRAS-mutant advanced colorectal cancer.",
+          "interventionNames": [
+            "Drug: BBO-10203",
+            "Drug: FOLFOX",
+            "Drug: Bevacizumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BBO-10203",
+          "description": "Participants will receive assigned dose of BBO-10203 orally once daily",
+          "armGroupLabels": [
+            "BBO-10203",
+            "BBO-10203 + Fulvestrant",
+            "BBO-10203 + Trastuzumab",
+            "BBO10203 + FOLFOX + Bevacizumab",
+            "BBO10203 + Fulvestrant + Ribociclib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab",
+          "description": "Participants will receive trastuzumab as infusion or subcutaneous injection every 21 days",
+          "armGroupLabels": [
+            "BBO-10203 + Trastuzumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fulvestrant",
+          "description": "Patients will receive Fulvestrant as an intramuscular injection every 28 days (additional dose on C1D15)",
+          "armGroupLabels": [
+            "BBO-10203 + Fulvestrant",
+            "BBO10203 + Fulvestrant + Ribociclib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ribociclib",
+          "description": "Patients will receive Ribociclib orally once a day (21 days on treatment, 7 days off)",
+          "armGroupLabels": [
+            "BBO-10203 + Fulvestrant",
+            "BBO10203 + Fulvestrant + Ribociclib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "FOLFOX",
+          "description": "Patients will receive FOLFOX as infusion every 14 days",
+          "armGroupLabels": [
+            "BBO10203 + FOLFOX + Bevacizumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab",
+          "description": "Patients will receive bevacizumab as infusion every 28 days",
+          "armGroupLabels": [
+            "BBO10203 + FOLFOX + Bevacizumab"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of BBO-10203 as a single agent",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "measure": "Percentage of patients with treatment-emergent adverse events (TEAEs), serious adverse events (SAEs), and dose-limiting toxicities (DLTs)",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "measure": "Recommended BBO-10203 dose in combination with trastuzumab, fulvestrant +/- ribociclib, and FOLFOX + bevacizumab",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Locally advanced and unresectable or metastatic HER2-positive advanced breast cancer (aBC), HR-positive/HER2-negative advanced breast cancer, KRAS mutant advanced colorectal cancer (aCRC), or KRAS mutant advanced non-small cell lung cancer (aNSCLC)\n* Measurable disease by RECIST v1.1 (except for HR-positive HER2-negative aBC where evaluable bone-only disease is permitted)\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0-1\n* Adequate LVEF assessed by ECHO or MUGA (BBO-10203 + Trastuzumab cohorts only)\n* Stable brain metastases\n* Patients with HER2-positive aBC: Must have had at least 2 prior lines of anti-HER2-directed therapy. Only 1 prior line is acceptable where there is no other regionally available standard of care (SoC)\n* Monotherapy Cohort patients with HR-positive, HER2-negative aBC, KRAS mutant aCRC or aNSCLC: Must have progression on, or disease recurrence after at least one line of SOC treatment or in the opinion of the investigator, would be unlikely to tolerate or derive clinically meaningful benefit from SoC therapy\n* BBO-10203 + Fulvestrant combination cohort patients with HR-positive, HER2-negative aBC: confirmed PIK3CA mutation, must have been treated with a CDK4/6i\n* BBO-10203 + Fulvestrant + ribociclib combination cohort patients with HR-positive, HER2-negative aBC: confirmed PIK3CA mutation, no prior systemic therapy in the aBC setting permitted\n* BBO-10203 + FOLFOX + Bevacizumab combination cohort patients with KRAS mutant aCRC: One prior line of irinotecan-containing therapy for locally advanced or metastatic CRC is allowed but not required\n\nExclusion Criteria:\n\n* Patients with KRAS mutant aCRC who have KRAS G12R mutation, BRAFV600E mutation, HER2amp, or dMMR/MSI-H tumors\n* Patients with KRAS mutant aNSCLC who have KRAS G12R mutation, or tumors with other targetable driver mutations (eg, EGFR, anaplastic lymphoma kinase, ROS1/BRAF/RET/MET/EGFR exon20 insertion/NTRK/HER2)\n* Patients with untreated and/or non-stable brain metastases\n\nOther inclusion/exclusion criteria are specified in the protocol",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Helen Diller Family Comprehensive Cancer Center",
+          "status": "WITHDRAWN",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University Simon Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Insitute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Lukes Hospital of Kansas City",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Irving Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI at Mary Crowley",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas San Antonio (UTSA)",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Wisconsin Institute for Medical Research",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Scientia Clinical Research",
+          "status": "RECRUITING",
+          "city": "Randwick",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Liga Contra o Câncer",
+          "status": "RECRUITING",
+          "city": "Natal",
+          "state": "Rio Grande do Norte",
+          "country": "Brazil"
+        },
+        {
+          "facility": "FUTTURA Oncologia",
+          "status": "RECRUITING",
+          "city": "Porto Alegre",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital São Lucas da PUCRS",
+          "status": "RECRUITING",
+          "city": "Porto Alegre",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Instituto do Câncer do Estado de São Paulo - ICESP",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Clinica de Pesquisas e Centro de Estudos Em Oncologia Ginecologica e Mamaria Ltda",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "IEPE - Unimed Sorocaba",
+          "status": "RECRUITING",
+          "city": "Sorocaba",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Institut régional du Cancer de Montpellier - Val d'Aurelle",
+          "status": "RECRUITING",
+          "city": "Montpellier",
+          "state": "Occitanie",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Curie - René-Huguenin Hospital",
+          "status": "RECRUITING",
+          "city": "Saint-Cloud",
+          "state": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "lnstitut de Cancérologie de l'Ouest - Site Saint-Herblain",
+          "status": "RECRUITING",
+          "city": "Saint-Herblain",
+          "state": "Pays de la Loire Region",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Bergonie",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "state": "Île-de-France Region",
+          "country": "France"
+        },
+        {
+          "facility": "Asan Medical Center (AMC)",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitario Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Catalonia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Beata Maria Ana",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Quiron Madrid - NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "Pozuelo de Alarcón",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "IOB Institute of Oncology - Hospital Quironsalud Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "START Barcelona - HM Nou Delfos Hospital",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Arnau de Vilanova",
+          "status": "RECRUITING",
+          "city": "Lleida",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundación Jiménez Díaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari i Politècnic La Fe",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

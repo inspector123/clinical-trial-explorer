@@ -1,0 +1,251 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07021898",
+      "briefTitle": "A Study of ERAS-4001 in Patients With Advanced or Metastatic Solid Tumors.",
+      "officialTitle": "A Phase 1 First-in-Human Open-label Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Preliminary Efficacy of ERAS-4001 Monotherapy and in Combination in Patients With Advanced Solid Tumors",
+      "acronym": "BOREALIS-1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-08-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-06-06",
+      "studyFirstSubmitQcDate": "2025-06-06",
+      "studyFirstPostDateStruct": {
+        "date": "2025-06-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Erasca, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The main purpose of the study is to assess whether the study drug, ERAS-4001, is safe and tolerable when administered to patients with advanced or metastatic solid tumors with certain KRAS mutations. ERAS-4001 will be given alone or in combination with other treatments.",
+      "detailedDescription": "This is a first-in-human, Phase 1/1b, open-label, multicenter clinical study of ERAS-4001 as a monotherapy and in combination with other cancer therapies. The study will commence with dose optimization of ERAS-4001 monotherapy, followed by dose optimization of ERAS-4001 in combination with other cancer therapies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Solid Tumors"
+      ],
+      "keywords": [
+        "Solid Tumor",
+        "Advanced Solid Tumor",
+        "Solid malignancies",
+        "Targeted therapy",
+        "Molecular alterations",
+        "pembrolizumab",
+        "Keytruda",
+        "panitumumab",
+        "Vectibix",
+        "Metastatic solid tumor",
+        "Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ERAS-4001 Monotherapy Dose Optimization.",
+          "type": "EXPERIMENTAL",
+          "description": "Escalating doses of ERAS-4001 administered orally.",
+          "interventionNames": [
+            "Drug: ERAS-4001"
+          ]
+        },
+        {
+          "label": "ERAS-4001 Combination Dose Optimization",
+          "type": "EXPERIMENTAL",
+          "description": "ERAS-4001 administered orally with another investigational agent.",
+          "interventionNames": [
+            "Drug: ERAS-4001 in combination"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ERAS-4001",
+          "description": "ERAS-4001 Administered orally",
+          "armGroupLabels": [
+            "ERAS-4001 Monotherapy Dose Optimization."
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ERAS-4001 in combination",
+          "description": "ERAS-4001 Administered orally and in combination with either Keytruda (pembrolizumab) via IV administration or Vectibix (panitumumab) via IV administration.",
+          "armGroupLabels": [
+            "ERAS-4001 Combination Dose Optimization"
+          ],
+          "otherNames": [
+            "Keytruda (pembrolizumab)",
+            "Vectibix (panitumumab)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose Limiting Toxicities (DLT)",
+          "description": "Based on toxicities observed",
+          "timeFrame": "Study Day 1 up to Day 21"
+        },
+        {
+          "measure": "Maximum tolerated dose (MTD)",
+          "description": "Based on toxicities observed",
+          "timeFrame": "Study Day 1 up to Day 21"
+        },
+        {
+          "measure": "Recommended dose for expansion (RDE)",
+          "description": "Based on toxicities observed",
+          "timeFrame": "Study Day 1 up to Day 21"
+        },
+        {
+          "measure": "Adverse Events",
+          "description": "Incidence and severity of treatment-emergent AEs and serious AEs",
+          "timeFrame": "Study Day 1 up to Day 21"
+        },
+        {
+          "measure": "Plasma concentration (Cmax)",
+          "description": "Maximum plasma concentration of ERAS-4001",
+          "timeFrame": "Study Day 1 up to Day 65"
+        },
+        {
+          "measure": "Time to achieve Cmax (Tmax)",
+          "description": "Time of achieve maximum plasma concentration of ERAS-4001",
+          "timeFrame": "Study Day 1 up to Day 65"
+        },
+        {
+          "measure": "Area under the curve",
+          "description": "Area under the plasma concentration-time curve of ERAS-4001",
+          "timeFrame": "Study Day 1 up to Day 65"
+        },
+        {
+          "measure": "Half-life",
+          "description": "Half-life of ERAS-4001",
+          "timeFrame": "Study Day 1 up to Day 65"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Willing and able to give written informed consent\n* Pathological documentation of tumor type and mutation prior to the first dose of study drug(s)\n* There is no available standard systemic therapy available for the patient's tumor histology and/or molecular biomarker profile; or standard therapy is intolerable, not effective, or not accessible; or patient has refused standard therapy\n* Able to swallow oral medication\n* Have Eastern Cooperative Oncology Group Performance Status (ECOG PS) of 0 or 1\n* Adequate cardiovascular, hematological, liver, and renal function\n* Willing to comply with all protocol-required visits, assessments, and procedures\n\nExclusion Criteria:\n\n* Previous treatment with a RAS inhibitor\n* Is currently receiving another study therapy or has participated in a study of an investigational agent and received study therapy within 4 weeks of the first dose of ERAS-4001\n* Received prior palliative radiation within 14 days of Cycle 1, Day 1\n* Have primary central nervous system (CNS) tumors\n* Prior surgery (e.g., gastric bypass surgery, gastrectomy) or gastrointestinal dysfunction (e.g., Crohn's disease, ulcerative colitis, short gut syndrome) that may affect drug absorption\n* Have any underlying medical condition, psychiatric condition, or social situation that, in the opinion of the Investigator, would compromise study administration as per protocol or compromise the assessment of AEs\n* Are pregnant or breastfeeding or expecting to conceive or father children within the projected duration of the trial",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "99 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Sarah Cannon Research Institute (SCRI) Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "Irving",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

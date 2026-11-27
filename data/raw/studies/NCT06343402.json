@@ -1,0 +1,529 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06343402",
+      "briefTitle": "Open-label Study of BBO-8520 in Adult Subjects With KRASG12C Non-small Cell Lung Cancer",
+      "officialTitle": "A Phase 1a/1b Open-Label Study Evaluating the Safety, Tolerability, Pharmacokinetics, and Efficacy of BBO-8520 in Subjects With Advanced KRASG12C Mutant Non-Small Cell Lung Cancer - The ONKORAS-101 Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2024-05-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2031-04",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-03-22",
+      "studyFirstSubmitQcDate": "2024-04-01",
+      "studyFirstPostDateStruct": {
+        "date": "2024-04-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "TheRas, Inc., d/b/a BBOT (BridgeBio Oncology Therapeutics)",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "A first in human study to evaluate the safety and preliminary antitumor activity of BBO-8520, a KRAS G12C (ON and OFF) inhibitor, as a single agent and in combination with pembrolizumab and BBO-10203 in subjects with locally advanced and unresectable or metastatic non-small cell lung cancer with a KRAS (Kirsten rat sarcoma) G12C mutation.",
+      "detailedDescription": "This is an open-label, multi-center, Phase 1 study designed to evaluate the safety, tolerability, pharmacokinetics, and efficacy of BBO-8520, a direct inhibitor of KRASG12C (ON and OFF), alone and in combination with the ICI pembrolizumab and BBO-10203 in subjects with locally advanced and unresectable or metastatic non-small cell lung cancer with a KRAS (Kirsten rat sarcoma) G12C mutation. The study includes dose escalation phase and dose expansion phase"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-small Cell Lung Cancer",
+        "Metastatic Non-Small Cell Lung Cancer",
+        "NSCLC",
+        "KRAS G12C",
+        "Metastatic Lung Cancer",
+        "Advanced Lung Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Phase 1a: sequential/parallel, Phase 1b: parallel",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 350,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1a - Dose Escalation/Dose Finding Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 (different dose levels will be evaluated) once a day (QD) as monotherapy",
+          "interventionNames": [
+            "Drug: BBO-8520"
+          ]
+        },
+        {
+          "label": "Cohort 1b - Dose Escalation/Dose Finding Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 (different dose levels will be evaluated) once a day (QD) in combination with pembrolizumab infusion (IV)",
+          "interventionNames": [
+            "Drug: BBO-8520",
+            "Drug: Pembrolizumab"
+          ]
+        },
+        {
+          "label": "Cohort 2a - Dose Expansion Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 once a day (QD) as monotherapy",
+          "interventionNames": [
+            "Drug: BBO-8520"
+          ]
+        },
+        {
+          "label": "Cohort 2b - Dose Expansion Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 once a day (QD) in combination with pembrolizumab infusion (IV)",
+          "interventionNames": [
+            "Drug: BBO-8520",
+            "Drug: Pembrolizumab"
+          ]
+        },
+        {
+          "label": "Cohort 1b Safety Lead-In - Dose Expansion Doublet Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 once a day (QD) in combination with BBO-10203 once a day (QD)",
+          "interventionNames": [
+            "Drug: BBO-8520",
+            "Drug: BBO-10203"
+          ]
+        },
+        {
+          "label": "Cohort 1b - Dose Expansion Doublet Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 once a day (QD) in combination with BBO-10203 once a day (QD)",
+          "interventionNames": [
+            "Drug: BBO-8520",
+            "Drug: BBO-10203"
+          ]
+        },
+        {
+          "label": "Cohort 1b Safety Lead-In - Dose Expansion Triplet Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 once a day (QD) in combination with BBO-10203 once a day (QD) and pembrolizumab infusion (IV)",
+          "interventionNames": [
+            "Drug: BBO-8520",
+            "Drug: Pembrolizumab",
+            "Drug: BBO-10203"
+          ]
+        },
+        {
+          "label": "Cohort 1b - Dose Expansion Triplet Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants enrolled in this cohort will receive BBO-8520 once a day (QD) in combination with BBO-10203 once a day (QD) and pembrolizumab infusion (IV)",
+          "interventionNames": [
+            "Drug: BBO-8520",
+            "Drug: Pembrolizumab",
+            "Drug: BBO-10203"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BBO-8520",
+          "description": "Participants will receive assigned dose of BBO-8520 orally (PO), QD",
+          "armGroupLabels": [
+            "Cohort 1a - Dose Escalation/Dose Finding Monotherapy",
+            "Cohort 1b - Dose Escalation/Dose Finding Combination Therapy",
+            "Cohort 1b - Dose Expansion Doublet Combination Therapy",
+            "Cohort 1b - Dose Expansion Triplet Combination Therapy",
+            "Cohort 1b Safety Lead-In - Dose Expansion Doublet Combination Therapy",
+            "Cohort 1b Safety Lead-In - Dose Expansion Triplet Combination Therapy",
+            "Cohort 2a - Dose Expansion Monotherapy",
+            "Cohort 2b - Dose Expansion Combination Therapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab",
+          "description": "Patients will receive IV pembrolizumab",
+          "armGroupLabels": [
+            "Cohort 1b - Dose Escalation/Dose Finding Combination Therapy",
+            "Cohort 1b - Dose Expansion Triplet Combination Therapy",
+            "Cohort 1b Safety Lead-In - Dose Expansion Triplet Combination Therapy",
+            "Cohort 2b - Dose Expansion Combination Therapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "BBO-10203",
+          "description": "Participants will receive assigned dose of BBO-8520 orally (PO), QD",
+          "armGroupLabels": [
+            "Cohort 1b - Dose Expansion Doublet Combination Therapy",
+            "Cohort 1b - Dose Expansion Triplet Combination Therapy",
+            "Cohort 1b Safety Lead-In - Dose Expansion Doublet Combination Therapy",
+            "Cohort 1b Safety Lead-In - Dose Expansion Triplet Combination Therapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Adverse Events",
+          "description": "Incidence and severity of treatment emergent adverse events (TEAEs) and serious adverse events (SAEs)",
+          "timeFrame": "approximately 3 years"
+        },
+        {
+          "measure": "Dose-limiting toxicities (DLTs)",
+          "description": "Number of participants with dose limiting toxicities",
+          "timeFrame": "approximately 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically documented locally advanced and unresectable or metastatic non-small cell lung cancer with a KRAS G12C mutation\n* Measurable disease by RECIST v1.1\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0-1\n\nExclusion Criteria:\n\n* Patients with malignancy within the last 2 years as specified in the protocol\n* Patients with untreated or unstable brain metastases\n* Patients with known hypersensitivity to BBO-8520 or its excipients\n* For Cohorts 1b and 2b:\n* Patients with a known hypersensitivity to pembrolizumab or its excipients\n* Patients with active autoimmune disease of history of autoimmune disease that might recur\n* Patients with a history of interstitial lung disease/pneumonitis that required steroids, or current interstitial lung disease/pneumonitis\n\nOther inclusion/exclusion criteria may apply",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "O'Neal Comprehensive Cancer Center at UAB",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California - San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Health - Santa Monica Cancer Care",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Cancer Center",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Norwalk Hospital",
+          "status": "RECRUITING",
+          "city": "Norwalk",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "OSF Saint Francis Medical Center",
+          "status": "RECRUITING",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Medical Center",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland Marlene & Stewart Greenebaum Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer - Detroit",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Perlmutter Cancer Center - NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "USOR - Oncology Associates of Oregon, P.C",
+          "status": "RECRUITING",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Consultants Texas Medical Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "USOR - Texas Oncology - (DFW) Waco",
+          "status": "RECRUITING",
+          "city": "Waco",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Kinghorn Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Darlinghurst",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Flinders Medical Centre",
+          "status": "RECRUITING",
+          "city": "Bedford Park",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Queen Elizabeth Hospital",
+          "status": "RECRUITING",
+          "city": "Woodville South",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peninsula & South Eastern Hematology and Oncology Group (PAS)",
+          "status": "RECRUITING",
+          "city": "Frankston",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Linear Clinical Research",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cross Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Juravinski Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Princess Margaret Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Jewish General Hospital",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Vall d'Hebron University Hospital",
+          "status": "RECRUITING",
+          "city": "Horta-Guinardó",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "START Barcelona - Hospital HM Nou Delfos",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "START Madrid - Hospital Universitario Fundación Jiménez Díaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Quirónsalud Madrid",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

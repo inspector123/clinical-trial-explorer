@@ -1,0 +1,225 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06525298",
+      "briefTitle": "EIS-12656 as Single Agent and in Combination in Patients With Specified Solid Tumors",
+      "officialTitle": "A Phase 1/2, Open Label Trial to Investigate the Safety, Tolerability, and Preliminary Efficacy of EIS-12656 as Single Agent and in Combination With a Poly-ADP Ribose Polymerase (PARP) Inhibitor, Trastuzumab Deruxtecan (T-DXd), or Darolutamide in Patients With Specified Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-09-09",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-17",
+      "studyFirstSubmitQcDate": "2024-07-24",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Eisbach Bio GmbH",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "M.D. Anderson Cancer Center",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial investigates a new drug, EIS-12656, in participants with specified advanced solid tumors carrying pre-specified mutations. The trial consists of a dose escalation part (Phase 1) and a dose expansion part (Phase 2).",
+      "detailedDescription": "The trial is a Phase 1/2, open label, uncontrolled trial to investigate the safety and preliminary efficacy of EIS-12656 alone or in combination with a PARPi, T-DXd or darolutamide in patients with specified advanced or metastatic solid tumors with homologous recombination deficient (HRD) mutations.\n\nIn the Phase 1 dose escalation phase participants will receive ascending doses of EIS-12656 to evaluate the safety and tolerability and to determine an effective and safe dose for the Phase 2 part.\n\nIn the Phase 2 dose expansion phase participants will either receive EIS-12656 monotherapy at the recommended Phase 2 dose (RP2D) (Module 1) or EIS-12656 in combination with a PARPi (Module 2), or T-DXd (Modules 3), or darolutamide (Module 4). The objective is to evaluate the safety and tolerability and anti-tumor activity of EIS-12656 alone or in combination."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor",
+        "Homologous Recombination Deficiency",
+        "HRR Deficiency"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 240,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "EIS-12656 Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: EIS-12656"
+          ]
+        },
+        {
+          "label": "Dose Expansion Module 1 (EIS-12656 Monotherapy)",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: EIS-12656"
+          ]
+        },
+        {
+          "label": "Dose Expansion Module 2 (EIS-12656 + PARPi)",
+          "type": "EXPERIMENTAL",
+          "description": "EIS-12656 will be given in combination with PARPi",
+          "interventionNames": [
+            "Drug: EIS-12656",
+            "Drug: PARPi"
+          ]
+        },
+        {
+          "label": "Dose Expansion Module 3 (EIS-12656 + T-DXd)",
+          "type": "EXPERIMENTAL",
+          "description": "EIS-12656 will be given in combination with Trastuzumab deruxtecan",
+          "interventionNames": [
+            "Drug: EIS-12656",
+            "Drug: Trastuzumab deruxtecan"
+          ]
+        },
+        {
+          "label": "Dose Expansion Module 4 (EIS-12656 + darolutamide + ADT)",
+          "type": "EXPERIMENTAL",
+          "description": "EIS-12656 will be given in combination with darolutamide and androgen deprivation therapy (ADT)",
+          "interventionNames": [
+            "Drug: EIS-12656",
+            "Drug: Darolutamide (BAY 1841788)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EIS-12656",
+          "description": "EIS-12656 tablets given daily",
+          "armGroupLabels": [
+            "Dose Expansion Module 1 (EIS-12656 Monotherapy)",
+            "Dose Expansion Module 2 (EIS-12656 + PARPi)",
+            "Dose Expansion Module 3 (EIS-12656 + T-DXd)",
+            "Dose Expansion Module 4 (EIS-12656 + darolutamide + ADT)",
+            "EIS-12656 Dose Escalation"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "PARPi",
+          "description": "as per USPI/SmPC",
+          "armGroupLabels": [
+            "Dose Expansion Module 2 (EIS-12656 + PARPi)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab deruxtecan",
+          "description": "as per USPI/SmPC",
+          "armGroupLabels": [
+            "Dose Expansion Module 3 (EIS-12656 + T-DXd)"
+          ],
+          "otherNames": [
+            "Enhertu"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Darolutamide (BAY 1841788)",
+          "description": "as per USPI/SmPC",
+          "armGroupLabels": [
+            "Dose Expansion Module 4 (EIS-12656 + darolutamide + ADT)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number and percentage of participants experiencing treatment-emergent adverse events (TEAEs)",
+          "description": "Number and percentage of participants with adverse events, serious adverse events, adverse events of special interest including changes in safety lab parameters, physical examinations, vital signs, and electrocardiogram (ECG)",
+          "timeFrame": "From screening until end of treatment follow-up (45 days after last dose) (up to 7 months)"
+        },
+        {
+          "measure": "Number and percentage of participants experiencing a dose limiting toxicity (DLT) (dose escalation part only)",
+          "description": "A DLT is defined as an EIS-12656 related adverse event during the first treatment cycle that meets the criteria outlined in the study protocol",
+          "timeFrame": "Within 21 days of first dose"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Recurrent locally advanced or metastatic solid tumors\n* Homologous recombination deficient mutations\n* Progressed on at least on prior line of treatment or intolerant to additional effective standard therapy\n* Measurable disease (RECIST 1.1 Criteria)\n* Adequate organ and bone marrow function\n* ECOG Performance Status 0 or 1\n* Life expectancy \\> 3 months\n\nExclusion Criteria:\n\n* History or evidence of any clinically relevant gastrointestinal disease\n* Radiation therapy within ≤2 weeks\n* Significant cardiovascular disease\n* Uncontrolled, active, symptomatic brain metastases",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "LSU Health Sciences Center- Shreveport",
+          "status": "RECRUITING",
+          "city": "Shreveport",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

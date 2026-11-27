@@ -1,0 +1,383 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04812366",
+      "briefTitle": "Genomic Biomarker-Selected Umbrella Neoadjuvant Study for High Risk Localized Prostate Cancer",
+      "officialTitle": "Genomic Biomarker-Selected Umbrella Neoadjuvant Study for High Risk Localized Prostate Cancer",
+      "acronym": "GUNS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-09-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-06-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-03-12",
+      "studyFirstSubmitQcDate": "2021-03-19",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of British Columbia",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Janssen Inc.",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "University Health Network, Toronto",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The objective of this study is to see if providing an appropriate therapy based on the genomic testing of prostate tumour tissue will result in an improved clinical response.\n\nEach participant will be treated with 8 weeks of a luteinizing hormone-releasing hormone agonist (LHRHa) plus apalutamide (APA) while genome sequence characterization is being done. Participants with biopsy specimens deemed unevaluable for genomic testing will remain on LHRHa plus APA for an additional 16 weeks.\n\nParticipants with evaluable tissue will be assigned to one of the open-label sub-studies on the basis of genomic profiling results. Within each group, they will be randomized to a specific treatment arm either LHRHa plus APA alone or adding abiraterone acetate and prednisone, docetaxel or niraparib.\n\nThe study will evaluate the response rate and outcomes after radical prostatectomy in each arm of the trial.",
+      "detailedDescription": "This is a multi-centre adaptive multi-arm phase II study. Participants are treated with an induction period of at least 8 weeks of LHRH agonist/antagonist (LHRHa) plus apalutamide (APA) while genome sequence characterization is being done.\n\nGenomic sequencing analysis will be performed centrally by Tempus, a CLIA (Clinical Laboratory Improvement Amendments)-certified laboratory. For the DNA gene profiling, formalin-fixed paraffin-embedded (FFPE) prostate cancer and surrounding healthy tissue from diagnostic biopsies will be used for genetic analysis. Copy number profiling will be performed using array Comparative Genomic Hybridisation (aCGH). Targeted sequencing using MiSeq (Illumina) and Ion Proton (Life Technologies) platforms will be performed to identify mutations in a panel of 648 genes.\n\nBased on previous studies, we conservatively expect up to 25% of unevaluable needle biopsy specimens with inadequate/insufficient tumor tissue for genome sequencing. The patients with unevaluable tissue will continue on the master protocol (LHRHa + APA) for an additional 16 weeks followed by radical prostatectomy.\n\nThe genomically evaluable patients will be assigned to a specific sub-protocol according to the results of the genomic profile and randomized to a treatment arm within the sub-protocol for 16 weeks, with additional inclusion and exclusion criteria specified in dedicated sub-protocols. Radical prostatectomy will follow sub-protocol treatment.\n\nSub-protocol 1 - AR axis: No targetable actionable aberration; presence of TMPRSS2-ERG fusion, CHD1 loss or SPOP mutations: (\\~50% expected prevalence in study population) randomized to:\n\n1. LHRHa + APA for 16 weeks or\n2. LHRHa + APA + AAP (Abiraterone Acetate + Prednisone) for 16 weeks\n\nSub-protocol 2 - Loss of tumour suppressor genes - PTEN, TP53 or TB loss (\\~40%, bad prognosis) randomized to:\n\n1. LHRHa + AAP for 16 weeks or\n2. LHRHa + AAP + docetaxel for 6 cycles\n\nSub-protocol 3 - DNA damage response alterations (e.g. BRCA1/2, ATM, FANCONI, CDK12) in 6-8% assigned to:\n\n* LHRHa + AAP + PARP (Poly \\[ADP-ribose\\] polymerase) inhibitors (niraparib) for 16 weeks\n\nSub-protocol 4 - Hypermutation, microsatellite instability (MSI), Lynch syndrome or CDK12 in less than 5% assigned to:\n\n1. LHRHa + APA plus PD-L1 inhibitor (atezolizumab) for 16 weeks\n\n   * This arm is closed to enrollment\n\nSub-Protocol 5 - cancers primed for lineage plasticity: Loss of function DNA alteration in TP53 or RB1 and/or evidence of stem cell or neuroendocrine (NE) features (\\~20%) assigned to:\n\na. LHRHa + AAP + tazemetostat for 16 weeks\n\n\\*\\*\\*This arm is closed to enrollment\n\nSub-protocol 6 - favorable genomic alterations as defined in SP-1, or PTENdef/AKTgain alterations (20%), will be assigned to SP-6a and SP-6b respectively, and receive\n\na. LHRHa + AAP + capivasertib (CAPIVA) for 16 weeks"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prostate Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 315,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group 1a",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus apalutamide.",
+          "interventionNames": [
+            "Drug: Apalutamide 60mg Tab"
+          ]
+        },
+        {
+          "label": "Group 1b",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus apalutamide plus abiraterone acetate plus prednisone.",
+          "interventionNames": [
+            "Drug: Apalutamide 60mg Tab",
+            "Drug: Abiraterone Acetate 250mg",
+            "Drug: Prednisone 5mg Tab"
+          ]
+        },
+        {
+          "label": "Group 2a",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus abiraterone acetate plus prednisone.",
+          "interventionNames": [
+            "Drug: Abiraterone Acetate 250mg",
+            "Drug: Prednisone 5mg Tab"
+          ]
+        },
+        {
+          "label": "Group 2b",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus abiraterone acetate plus prednisone plus docetaxel.",
+          "interventionNames": [
+            "Drug: Abiraterone Acetate 250mg",
+            "Drug: Prednisone 5mg Tab",
+            "Drug: Docetaxel"
+          ]
+        },
+        {
+          "label": "Group 3",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus abiraterone acetate plus prednisone plus niraparib",
+          "interventionNames": [
+            "Drug: Abiraterone Acetate 250mg",
+            "Drug: Prednisone 5mg Tab",
+            "Drug: Niraparib 100mg Oral Capsule"
+          ]
+        },
+        {
+          "label": "Group 4",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus apalutamide plus atezolizumab",
+          "interventionNames": [
+            "Drug: Apalutamide 60mg Tab",
+            "Drug: Atezolizumab"
+          ]
+        },
+        {
+          "label": "Group 5",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus abiraterone acetate plus prednisone plus tazemetostat",
+          "interventionNames": [
+            "Drug: Abiraterone Acetate 250mg",
+            "Drug: Prednisone 5mg Tab",
+            "Drug: Tazemetostat Pill"
+          ]
+        },
+        {
+          "label": "Group 6",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "LHRHa plus abiraterone acetate plus prednisone plus Capivasertib",
+          "interventionNames": [
+            "Drug: Abiraterone Acetate 250mg",
+            "Drug: Prednisone 5mg Tab",
+            "Drug: Capivasertib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Apalutamide 60mg Tab",
+          "description": "4 tablets by mouth once a day for 24 weeks",
+          "armGroupLabels": [
+            "Group 1a",
+            "Group 1b",
+            "Group 4"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Abiraterone Acetate 250mg",
+          "description": "4 tablets by mouth on an empty stomach once a day for 16 weeks",
+          "armGroupLabels": [
+            "Group 1b",
+            "Group 2a",
+            "Group 2b",
+            "Group 3",
+            "Group 5",
+            "Group 6"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Prednisone 5mg Tab",
+          "description": "1 tablet by mouth once daily while taking abiraterone acetate",
+          "armGroupLabels": [
+            "Group 1b",
+            "Group 2a",
+            "Group 2b",
+            "Group 3",
+            "Group 5",
+            "Group 6"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Docetaxel",
+          "description": "Infusion every 3 weeks for 6 cycles (each cycle has 3 weeks)",
+          "armGroupLabels": [
+            "Group 2b"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Niraparib 100mg Oral Capsule",
+          "description": "3 capsules by mouth once daily for 16 weeks",
+          "armGroupLabels": [
+            "Group 3"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Atezolizumab",
+          "description": "1200mg infusion every 3 weeks for 6 cycles",
+          "armGroupLabels": [
+            "Group 4"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tazemetostat Pill",
+          "description": "200 mg 4 tablets by mouth twice daily with or without food for 16 weeks",
+          "armGroupLabels": [
+            "Group 5"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Capivasertib",
+          "description": "200 mg 2 tablets by mouth twice a day with or without food on an intermittent dosing schedule (days 1-4, then 3 days off) each week for 16 weeks",
+          "armGroupLabels": [
+            "Group 6"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Complete Pathologic Response (pCR)",
+          "description": "Pathological Minimal Residual Disease (pMRD): pathological minimal residual disease (pMRD) is defined as residual tumour 5mm or less.",
+          "timeFrame": "6 years"
+        },
+        {
+          "measure": "Pathological Minimal Residual Disease (pMRD)",
+          "description": "Pathological minimal residual disease is defined as residual tumour 5 mm or less.",
+          "timeFrame": "6 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\ni. Males ≥ 18 years of age. ii. Histologically confirmed adenocarcinoma of the prostate without pathologic evidence of small cell differentiation at the time of initial diagnosis. Screening biopsy must be performed within 4 months of the screening visit.\n\niii. High-risk localized prostate cancer as defined by at least one of the following:\n\n* Any combination of Gleason Score 4+3=7 and Gleason Score 8 (4+4 or 5+3) in ≥6 systematic cores (with ≥1 core Gleason Score 8 \\[4+4 or 5+3\\] included);\n* Any combination of Gleason Score 4+3 and Gleason Score 8 (4+4 or 5+3) in ≥3 systematic cores and PSA ≥20 ng/mL (with at least 1 core Gleason Score 8 \\[4+4 or 5+3\\] included);\n* Gleason Score ≥9 in at least 1 systematic or targeted core;\n* At least 2 systematic or targeted cores with Gleason Score ≥8, each with at least 80% involvement\"; or\n* Gleason Score 4+3=7 in at least 6 systematic or targeted cores and PSA ≥20 ng/mL iv. Participants must provide consent blood collection and evaluation of diagnostic prostate tissue for genetic testing at registration and prior to assignment by a central reference laboratory.\n\n  v. No prior systemic or localized treatment for prostate cancer (exception: up to 12 weeks of luteinizing hormone-releasing hormone agonist or antagonist (LHRHa) and bicalutamide is allowable prior to registration).\n\nvi. Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1 (Appendix II) and a life expectancy of ≥ 3 years in the opinion of the treating oncologist.\n\nvii. Laboratory Requirements: Participants must have adequate end-organ function and all laboratory tests must be performed within 8 weeks prior to registration into master protocol (Table 1).\n\nviii. Patient consent must be appropriately obtained in accordance with applicable local and regulatory requirements. Each patient must sign a consent form prior to registration in the trial to document their willingness to participate.\n\nix. Archival tissue must be available for genetic analysis.\n\nExclusion Criteria:\n\nParticipants will be excluded if ANY of the following criteria are met:\n\ni. Received more than 12 weeks of LHRHa prior to registration. ii. Stage T4 prostate cancer by clinical examination or radiologic evaluation. iii. Hypogonadism or severe androgen deficiency as determined by the treating physician, or screening serum testosterone less than 50 ng/dL (1.7 nmol/L) iv. Participants with serious illnesses or medical conditions which could cause unacceptable safety risks or would not permit the participant to be managed according to the protocol. This includes but is not limited to:\n\n* Active infection or chronic liver disease requiring systemic therapy;\n* Active or known human immunodeficiency virus (HIV) with detectable viral load;\n* Participants with uncontrolled hypertension or diabetes.\n* Uncontrolled or recent clinically significant cardiac disease, including history of any of the following within 12 months prior to screening:\n\n  * Severe or unstable angina, symptomatic pericarditis, symptomatic congestive heart failure, arterial or venous thromboembolic events (e.g., pulmonary embolism, cerebrovascular accident including transient ischemic attacks), clinically significant ventricular arrhythmias or New York Heart Association Class II to IV heart disease, coronary artery bypass grafting, coronary angioplasty, stenting, or myocardial infarction; uncomplicated deep vein thrombosis is not considered exclusionary).\n  * History of any cardiac arrhythmias that preclude prostatectomy or treatment with study drugs, e.g. ventricular, supraventricular, nodal arrhythmias, or conduction abnormality.\n\n    v. Participants who are unable to swallow oral medication and/or have impairment of gastrointestinal (GI) function or GI disease that may significantly alter the absorption of the study drugs (e.g. ulcerative diseases, uncontrolled nausea, vomiting, diarrhea, malabsorption syndrome, or small bowel resection).\n\nvi. Participants with a history of hypersensitivity to any of the study drugs or any excipient.\n\nvii. Participants with a history of non-compliance to medical regimens. viii. Severe concurrent disease, infection, or co-morbidity that, in the judgment of the Investigator, would make the participant inappropriate for registration or prostatectomy.\n\nix. Prior androgen deprivation, chemotherapy, surgery, or radiation for prostate cancer.\n\nx. Receiving concurrent androgens, estrogens, or progestational agents, or received any of these agents within the 6 months prior to registration.\n\nxi. M1 by conventional imaging (CT, bone scan) or PSMA-PET. Participants with oligometastatic (\\<3) metastases by PSMA imaging only who are deemed candidates for radical prostatectomy are eligible.",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "genderBased": true,
+      "genderDescription": "This is a prostate cancer study",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California Davis",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute / Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "U.T. MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Vancouver Prostate Centre",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "London Health Sciences Centre",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Ottawa Hospital Research Institute (OHRI)",
+          "status": "RECRUITING",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "University Health Network",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

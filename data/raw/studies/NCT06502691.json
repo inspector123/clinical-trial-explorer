@@ -1,0 +1,324 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06502691",
+      "briefTitle": "[18F]FTT Positron Emission Tomography for the Measurement of PARP Tumor Expression in Patients With Metastatic Breast Cancer",
+      "officialTitle": "[18F]FTT Positron Emission Tomography (PET) in Patients With Metastatic Breast Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-02-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-08",
+      "studyFirstSubmitQcDate": "2024-07-08",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Breast Cancer Research Foundation",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies how well fluorine F 18 fluorthanatrace (\\[18F\\]FTT) positron emission tomography (PET) works in imaging patients with breast cancer that has spread from where it first started (primary site) to other places in the body (metastatic) who are receiving standard of care (SOC) poly (ADP-ribose) polymerase (PARP) inhibitors with or without immune checkpoint inhibitors (ICI) to be able to detect clinical response to PARP inhibitor ± ICI treatment. \\[18F\\]FTT is a radiotracer that targets and binds to PARP1 which can potentially be used for the imaging of PARP1 expression using PET. Once administered, \\[18F\\]FTT targets and binds to PARP1. Upon PET, PARP1-expressing tumor cells can be visualized. PET is an established imaging technique that utilizes small amounts of radioactivity attached to very minimal amounts of tracer, in the case, \\[18F\\]FTT. Because some cancers take up \\[18F\\]FTT it can be seen with PET. PARP inhibitors work as a targeted therapy by blocking an enzyme involved in repairing cell damage. It may cause tumor cells to die. ICI may help the body's immune system attack the cancer and may interfere with the ability of tumor cells to grow and spread. Combining \\[18F\\]FTT with a PET scan may help detect tumor cells better in patients with metastatic breast cancer who are receiving standard of care PARP inhibitors with our without ICI treatment.",
+      "detailedDescription": "OUTLINE: Patients are assigned to 1 of 2 arms.\n\nArm I: Patients receive \\[18F\\]FTT intravenously (IV) and undergo PET scan 60-75 minutes later on day 1 of initiating SOC PARP inhibitor ± ICI therapy and again at 12 weeks. At least 1-7 days later, patients undergo SOC FDG PET/computed tomography (CT) and follow up scans at 12 weeks and 6 months. Patients may also undergo tissue biopsy during screening and during follow up.\n\nArm II: Patients receive \\[18F\\]FTT IV and undergo PET scan 60-75 minutes later on day 1 of initiating SOC PARP inhibitor ± ICI therapy. At least 1-7 days later, patients undergo SOC FDG PET/CT and follow up scans at 12 weeks and 6 months. Patients may also undergo tissue biopsy during screening.\n\nAfter initial \\[18F\\]FTT PET imaging, patients are followed-up to 6 months or until disease progression."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anatomic Stage IV Breast Cancer AJCC v8",
+        "Metastatic Breast Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive \\[18F\\]FTT IV and undergo PET scan 60-75 minutes later on day 1 of initiating SOC PARP inhibitor ± ICI therapy and again at 12 weeks. At least 1-7 days later, patients undergo SOC FDG PET/CT and follow up scans at 12 weeks and 6 months. Patients may also undergo tissue biopsy during screening and during follow up.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Procedure: Biopsy of Breast",
+            "Procedure: Computed Tomography",
+            "Other: Electronic Health Record Review",
+            "Other: Fludeoxyglucose F-18",
+            "Radiation: Fluorine F 18 Fluorthanatrace",
+            "Drug: Immune Checkpoint Inhibitor",
+            "Drug: Poly (ADP-Ribose) Polymerase Inhibitor",
+            "Procedure: Positron Emission Tomography"
+          ]
+        },
+        {
+          "label": "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive \\[18F\\]FTT IV and undergo PET scan 60-75 minutes later on day 1 of initiating SOC PARP inhibitor ± ICI therapy. At least 1-7 days later, patients undergo SOC FDG PET/CT and follow up scans at 12 weeks and 6 months. Patients may also undergo tissue biopsy during screening.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Procedure: Biopsy of Breast",
+            "Procedure: Computed Tomography",
+            "Other: Electronic Health Record Review",
+            "Other: Fludeoxyglucose F-18",
+            "Radiation: Fluorine F 18 Fluorthanatrace",
+            "Drug: Immune Checkpoint Inhibitor",
+            "Drug: Poly (ADP-Ribose) Polymerase Inhibitor",
+            "Procedure: Positron Emission Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Receive of standard care",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy of Breast",
+          "description": "Undergo breast biopsy",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "Breast Biopsy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo FDG PET/CT",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Fludeoxyglucose F-18",
+          "description": "Given FDG",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "18FDG",
+            "FDG",
+            "Fludeoxyglucose (18F)",
+            "fludeoxyglucose F 18",
+            "Fludeoxyglucose F18",
+            "Fluorine-18 2-Fluoro-2-deoxy-D-Glucose",
+            "Fluorodeoxyglucose F18"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Fluorine F 18 Fluorthanatrace",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "[18F]FluorThanatrace",
+            "[18F]FTT",
+            "FLUORTHANATRACE F-18"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Immune Checkpoint Inhibitor",
+          "description": "Receive ICI treatment",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "ICI"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Poly (ADP-Ribose) Polymerase Inhibitor",
+          "description": "Receive PARP inhibitor treatment",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "PARP Inhibitor",
+            "Poly(ADP-Ribose) Polymerase Inhibitor"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo \\[18F\\]FTT PET",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo FDG PET/CT",
+          "armGroupLabels": [
+            "Arm I ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)",
+            "Arm II ([18F]FTT PET, FDG PET/CT, PARP inhibitor, ICI)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall response rate (ORR)",
+          "description": "Will be assessed using Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria on poly (ADP-ribose) polymerase (PARP) inhibitor ± immune checkpoint inhibitor (ICI) treatment. Will use a boxplot to illustrate the difference of standard uptake value (SUV)max and SUVmean between responders and non-responders.",
+          "timeFrame": "Baseline up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically confirmed invasive breast cancer with metastatic disease\n* Patients must be candidates for treatment with PARP inhibitor as a single agent or for PARP inhibitor in combination with an ICI per treating physician discretion\n* Patients must have evaluable disease or at least one measurable lesion that can be assessed at baseline by CT (or magnetic resonance imaging \\[MRI\\]) per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1\n* Age \\>= 18 years\n* Karnofsky performance status (KPS) \\>= 50% or Eastern Cooperative Oncology Group (ECOG) performance status 0-2\n* Archival tissue (formalin-fixed paraffin-embedded \\[FFPE\\]) from at least one metastatic site biopsy should be available prior to study enrollment; if archival tissue is not available, then a metastatic site biopsy will be required during the study screening period\n* Patient must be willing to proceed with an on-treatment biopsy of metastatic site if an on-treatment \\[18F\\]FTT PET will be performed (at 12 ± 4 weeks after starting PARP inhibitor ± ICI treatment)\n* For women of childbearing potential, a negative serum pregnancy test is required within 7 days prior to \\[18F\\]FTT PET imaging on day 1. For women who obtain on-treatment (12-week) \\[18F\\]FTT imaging, a negative serum pregnancy test will be required within 7 days prior to \\[18F\\]FTT PET imaging\n* Men and women of reproductive potential need to agree to employ two highly effective and acceptable forms of contraception throughout their participation in the study\n* Patient is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations\n* Ability to understand and the willingness to sign a written informed consent document. Informed consent must be provided prior to any study specific procedures\n\nExclusion Criteria:\n\n* Patients with prior myelodysplastic syndrome or acute myeloid leukemia due to rare risk associated with PARP inhibitor therapy\n* Pregnant or breastfeeding women\n* Patient with a known hypersensitivity to the proposed PARP inhibitor product\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Patients unable to swallow orally administered medication and patients with gastrointestinal disorders likely to interfere with absorption of PARP inhibitor therapy (per investigator's discretion)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

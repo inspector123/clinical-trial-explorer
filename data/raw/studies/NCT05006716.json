@@ -1,0 +1,1079 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05006716",
+      "briefTitle": "A Dose-Escalation and Expansion Study of Tacabrutideg (BGB-16673) in Participants With B-Cell Malignancies",
+      "officialTitle": "A Phase 1/2, Open-Label, Dose-Escalation and -Expansion Study of the Bruton Tyrosine Kinase Targeted Protein Degrader BGB-16673 in Patients With B-Cell Malignancies",
+      "acronym": "CaDAnCe-101"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-09-13",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-08-09",
+      "studyFirstSubmitQcDate": "2021-08-09",
+      "studyFirstPostDateStruct": {
+        "date": "2021-08-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BeOne Medicines",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Study consists of two main parts to explore tacabrutideg recommended dosing, a Phase 1 monotherapy dose finding comprised of monotherapy dose escalation and monotherapy safety expansion of selected doses, and a Phase 2 (expansion cohorts)",
+      "detailedDescription": "A B-cell malignancy is a type of cancer that starts in white blood cells called B-cells. These cancers can affect the lymph nodes, bone marrow, blood, spleen, and other organs. Examples of these cancers include chronic lymphocytic leukemia/small lymphocytic lymphoma, marginal zone lymphoma, follicular lymphoma, Waldenström macroglobulinemia, mantle cell lymphoma, and diffuse large B cell lymphoma.\n\nTacabrutideg is a type of medicine called a BTK degrader. BTK (Bruton's tyrosine kinase) is a protein that helps cancer cells survive. Tacabrutideg is designed to attach to the BTK protein and tag it for removal, so that the body's own cellular \"clean-up\" system breaks it down and clears it away. When more BTK is removed from the body, it interferes with the signals needed for the cancer cells to multiply and survive and may also reduce the chance of the cancer becoming resistant to treatment.\n\nThe purpose of this study is to test whether tacabrutideg is safe and if it can treat B-cell malignancies. The main goals are to ensure the drug is safe by monitoring side effects and to understand how well patients respond to the treatment and whether their cancers shrink or disappear.\n\nThis study consists of two parts: dose escalation and dose expansion. During the dose escalation part, the study doctors will test different doses of the study drug to find the recommended dose that people can take without having serious side effects. During the dose expansion part, the study doctors will test the study drug in a larger number of people using the dose or doses identified from dose escalation. The study is open label, which means that the participants and the study doctors will know what treatment is received.\n\nThis study will enroll approximately 689 participants with B-cell malignancies at multiple centers worldwide.\n\nThe overall time to participate in this study is approximately 3 years. Participants will make regular visits to the clinic for treatment, health checks, blood tests, and tumor and imaging tests.\n\nOur company, previously known as BeiGene, is now officially BeOne Medicines. Because some of our older studies were sponsored under the name BeiGene, you may see both names used for this study on this website."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "B-cell Malignancy",
+        "Marginal Zone Lymphoma",
+        "Follicular Lymphoma",
+        "Non-Hodgkin Lymphoma",
+        "Waldenström Macroglobulinemia",
+        "Chronic Lymphocytic Leukemia",
+        "Small Lymphocytic Lymphoma",
+        "Mantle Cell Lymphoma",
+        "Diffuse Large B Cell Lymphoma",
+        "Richter Transformation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 689,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1a (Monotherapy Dose Escalation)",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation in specific subtypes of non-Hodgkin lymphoma (NHL), including relapsed or refractory (R/R) marginal zone lymphoma (MZL), R/R follicular lymphoma (FL) Grades 1, 2, and 3a, R/R mantle cell lymphoma (MCL), R/R chronic lymphocytic leukemia/small lymphocytic lymphoma (CLL/SLL), R/R diffuse large B-cell lymphoma (DLBCL), R/R Richter's transformation (RT), and R/R Waldenström macroglobulinemia (WM), to evaluate the safety and tolerability of tacabrutideg.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        },
+        {
+          "label": "Part 1b (Monotherapy Safety Expansion)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with R/R MZL, MCL, CLL/SLL, and WM will be enrolled at selected doses to help determine the recommended dose(s) for expansion (RDFE(s)) for tacabrutideg.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        },
+        {
+          "label": "Part 1c (Additional Monotherapy Safety Expansion)",
+          "type": "EXPERIMENTAL",
+          "description": "Additional safety data will be collected from participants with R/R MZL, WM, RT, DLBCL, or FL to confirm the RDFE(s) of tacabrutideg for those with non-CLL/SLL/MCL histologies.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        },
+        {
+          "label": "Part 1d (Additional Monotherapy Safety Expansion in R/R CLL/SLL)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with R/R CLL/SLL will be enrolled at selected RDFE(s) to generate additional safety and efficacy data for tacabrutideg.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        },
+        {
+          "label": "Part 1e (Japan-only Cohort)",
+          "type": "EXPERIMENTAL",
+          "description": "Japanese participants with R/R MZL, FL, MCL, CLL/SLL, and WM will be enrolled at selected RDFE(s) to assess the safety and tolerability of tacabrutideg.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        },
+        {
+          "label": "Part 1f (Additional Monotherapy Safety Expansion in BTKi Naive B-Cell Malignancies)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with CLL/SLL, MCL, WM, MZL, or Richter's transformation to DLBCL who have not received a prior BTKi (either covalent or noncovalent) will be enrolled at selected dose levels.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        },
+        {
+          "label": "Phase 2 (Monotherapy Expansion)",
+          "type": "EXPERIMENTAL",
+          "description": "Cohorts of participants with R/R CLL/SLL, R/R MCL, R/R WM, R/R MZL, R/R FL, R/R RT, and R/R DLBCL will be enrolled to receive the RDFE(s) identified in Phase 1 to further evaluate the safety and efficacy of tacabrutideg.",
+          "interventionNames": [
+            "Drug: Tacabrutideg"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tacabrutideg",
+          "description": "Orally administered",
+          "armGroupLabels": [
+            "Part 1a (Monotherapy Dose Escalation)",
+            "Part 1b (Monotherapy Safety Expansion)",
+            "Part 1c (Additional Monotherapy Safety Expansion)",
+            "Part 1d (Additional Monotherapy Safety Expansion in R/R CLL/SLL)",
+            "Part 1e (Japan-only Cohort)",
+            "Part 1f (Additional Monotherapy Safety Expansion in BTKi Naive B-Cell Malignancies)",
+            "Phase 2 (Monotherapy Expansion)"
+          ],
+          "otherNames": [
+            "BGB-16673"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 1: Number of Participants with Adverse Events (AEs)",
+          "description": "Number of participants with Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs) including results from laboratory assessments, electrocardiograms (ECGs), and physical examinations, and that meet protocol-defined dose-limiting toxicities (DLTs); as graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) v5.0.",
+          "timeFrame": "From the first dose of tacabrutideg until 30 days after the last dose of the study drug or before the initiation of a new anticancer therapy, whichever occurs first (Up to 47 weeks)"
+        },
+        {
+          "measure": "Phase 1: Maximum Tolerated Dose (MTD) or Maximum Administered Dose (MAD) of Tacabrutideg",
+          "description": "MTD is defined as the highest evaluated dose with an estimated toxicity rate closest to the target, while MAD is the highest dose given if MTD is not reached.",
+          "timeFrame": "Approximately 28 days"
+        },
+        {
+          "measure": "Phase 1: Recommended dose(s) for Expansion (RDFE) of tacabrutideg",
+          "description": "RDFE of tacabrutideg alone will be determined based upon the MTD or MAD.",
+          "timeFrame": "Approximately 3 years"
+        },
+        {
+          "measure": "Phase 2: Overall response rate (ORR)",
+          "description": "Defined as the percentage of participants achieving a best overall response of partial response (PR) or better, assessed by the Independent Review Committee for participants with R/R CLL/SLL and R/R WM (in participants with WM, this is also referred to as major response rate) and by the investigator for other cohorts (R/R MCL, R/R MZL, R/R FL, R/R non-GCB DLBCL, R/R Richter's transformation to DLBCL), evaluated using the Lugano criteria for NHL and SLL, International Workshop of Chronic Lymphocytic Leukemia (iwCLL) criteria for CLL, and the 11th International Workshop on Waldenstrom's Macroglobulinemia (IWWM-11) criteria for WM.",
+          "timeFrame": "approximately 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria :\n\n1. Confirmed diagnosis (per World Health Organization (WHO) guidelines, unless otherwise noted) of one of the following: Marginal Zone Lymphoma (MZL), R/R follicular lymphoma (FL), mantle cell lymphoma (MCL), chronic lymphocytic leukemia and small lymphocytic lymphoma (CLL/SLL), Waldenström macroglobulinemia (WM), R/R diffuse large B-cell lymphoma (DLBCL), or Richter's transformation to DLBCL.\n2. Participants who have previously received a covalently-binding Bruton´s tyrosine kinase (BTK) inhibitor (BTKi) in any line of therapy must have received treatment with the BTK inhibitor for ≥ 8 weeks (unless reason for discontinuation is intolerance).\n3. For dose-finding and dose-expansion, participants who had previously received a covalently-binding BTK inhibitor as monotherapy or in combination with other anticancer agents are eligible for the study if they meet any of the following criteria: discontinued the previous BTK inhibitor due to disease progression, experienced disease progression after completing treatment with a BTK inhibitor or discontinued the BTK inhibitor due to toxicity or intolerance.\n4. Measurable disease by radiographic assessment or serum IgM level (WM only)\n5. Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 to 2\n6. Participants enrolling in the dose finding phase of the study may be previously treated with a BTKi or may be naïve to BTKi therapy depending on the diagnosis and country of enrollment; participants with MCL enrolling in the expansion cohorts (Phase 2) must have been treated with a BTKi in a prior line of therapy; CLL/SLL participants, in addition to being treated with a BTKi in a prior line of therapy, must also have received a Bcl-2 inhibitor in a prior line of therapy as well (Phase 2).\n\nExclusion Criteria:\n\n1. Prior malignancy (other than the disease under study) within the past 2 years, except in situ malignancies that have been curatively resected, localized breast cancer treated with curative intent with no evidence of breast active disease for more than 3 years and receiving adjuvant hormonal therapy, localized Gleason score ≤ 6 prostate cancer undergoing observation or treatment with androgen depravation, or any other cancer treated with curative intent, not on adjuvant treatment, and in the opinion of the investigator is unlikely to recur.\n2. Requires ongoing systemic treatment for any other malignancy\n3. Requires ongoing systemic (defined as ≥ 10 mg/day of prednisone or equivalent) corticosteroid treatment.\n4. Current or history of central nervous system involvement including the brain, spinal cord, leptomeninges, and cerebrospinal fluid (as documented by imaging, cytology, or biopsy) by B-cell malignancy, regardless of whether participants had received treatment for central nervous system disease\n5. Known active plasma cell neoplasm, prolymphocytic leukemia, T-cell lymphoma, Burkitt lymphoma, acquired immunodeficiency syndrome (AIDS)-related B-cell lymphoma, Castleman disease, post-transplant lymphoproliferative disorders, hairy cell leukemia, germinal center B-cell (GCB), DLBCL, EBV+ DLBCL NOS, primary DLBCL of the central nervous system (CNS), primary cutaneous DLBCL - leg type, DLBCL associated with chronic inflammation, primary mediastinal (thymic) large B-cell lymphoma, intravascular large B-cell lymphoma, ALK+ large B-cell lymphoma, primary effusion lymphoma, high-grade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements, high-grade B-cell lymphoma - NOS, B-cell lymphoma unclassifiable with features intermediate between DLBCL and classical Hodgkin lymphoma, or history of or currently suspected transformation of an indolent lymphoma to an aggressive histology (except for participants with Richter Transformation to DLBCL are eligible for Part 1a, 1c, or Phase 2 and participants with history of follicular lymphoma transforming to non-GCB DLBCL who are eligible for Part 1a, 1c, or Phase 2).\n\nNote: Other protocol defined Inclusion/Exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama At Birmingham Hospital",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Phoenix",
+          "status": "COMPLETED",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Honor Health Research Institute",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arizona Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Diego (Ucsd) Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Medicine",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Santa Monica Cancer Care",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Uchealth North",
+          "status": "RECRUITING",
+          "city": "Fort Collins",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Medical Center Braman Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Tampa General Hospital Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Augusta University",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Southeastern Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Newnan",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Midwestern Regional Medical Center",
+          "status": "COMPLETED",
+          "city": "Zion",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa Hospitals and Clinics",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Norton Cancer Institute Pavilion",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Bird Perkins Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "American Oncology Partners of Maryland Pa",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Comprehensive Cancer Centers of Nevada",
+          "status": "RECRUITING",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Cornell Medical College Newyork Presbyterian Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center Mskcc",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennesse Oncology Chattanooga Downtown",
+          "status": "RECRUITING",
+          "city": "Chattanooga",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology, Pllc Nashville",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Md Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth University Massey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Concord Repatriation General Hospital",
+          "status": "RECRUITING",
+          "city": "Concord",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Calvary Mater Newcastle",
+          "status": "RECRUITING",
+          "city": "Waratah",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Princess Alexandra Hospital",
+          "status": "RECRUITING",
+          "city": "Woolloongabba",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "St Vincents Hospital Melbourne",
+          "status": "RECRUITING",
+          "city": "Fitzroy",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Austin Health",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter Maccallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Alfred Hospital",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Linear Clinical Research",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Perth Blood Institute",
+          "status": "RECRUITING",
+          "city": "West Perth",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Hospital Sirio Libanes Brasilia",
+          "status": "RECRUITING",
+          "city": "Brasília",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital Erasto Gaertner",
+          "status": "RECRUITING",
+          "city": "Curitiba",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Centro Gaucho Integrado de Oncologia Hospital Mae de Deus",
+          "status": "RECRUITING",
+          "city": "Porto Alegre",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Real E Benemerita Associacao Portuguesa de Sao Paulo",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Instituto Dor de Pesquisa E Ensino Sao Paulo",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital Nove de Julho Dasa",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Arthur Je Child Comprehensive Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Cross Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "British Columbia Cancer Agency the Vancouver Centre",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Chu de Quebec Universite Laval, Hopital de Lenfant Jesus, Centre Integre de Cancerologie (Cic)",
+          "status": "RECRUITING",
+          "city": "Québec",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Peking Union Medical College Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Nanfang Hospital, Southern Medical University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Zhengzhou",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Yichang Central Peoples Hospitaljiangnan Branch",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Yichang",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Rui Jin Hospital Shanghai Jiao Tong University School of Medicine",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciencestuanbo Branch",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tianjin",
+          "state": "Tianjin Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Wenzhou Medical University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Wenzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Centre de Lutte Contre Le Cancer Institut Bergonie",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Estaing",
+          "status": "RECRUITING",
+          "city": "ClermontFerrand",
+          "country": "France"
+        },
+        {
+          "facility": "Chu Henri Mondor",
+          "status": "RECRUITING",
+          "city": "Créteil",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Claude Huriez Chu Lille",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Leon Berard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Paoli Calmettes",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Chu Montpellier Hopital Saint Eloi",
+          "status": "RECRUITING",
+          "city": "Montpellier",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital de La Pitie Salpetriere",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Henri Becquerel",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "country": "France"
+        },
+        {
+          "facility": "Arensia Exploratory Medicine Llc",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "Uniklinik Koeln (Aoer)",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitatsklinikum Carl Gustav Carus An Der Technischen Universitat Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitares Krebszentrum Leipzig",
+          "status": "RECRUITING",
+          "city": "Leipzig",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Schleswig Holstein Campus Luebeck",
+          "status": "RECRUITING",
+          "city": "Lübeck",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Johannes Gutenberg Universitaet Mainz",
+          "status": "RECRUITING",
+          "city": "Mainz",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Grosshadern Ludwig Maximilians Universitat Munchen",
+          "status": "RECRUITING",
+          "city": "München",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Ulm",
+          "status": "RECRUITING",
+          "city": "Ulm",
+          "country": "Germany"
+        },
+        {
+          "facility": "Policlinico Sorsola Malpighi, Aou Di Bologna",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale San Raffaele",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo Di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Niguarda Cancer Center Division of Hematology",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Agostino Gemelli",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Centroricerche Cliniche Di Verona Srl",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Aichi Cancer Center Hospital Clinical Oncology",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Chiba Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chiba",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Cancer Institute Hospital of Jfcr",
+          "status": "RECRUITING",
+          "city": "Kotoku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Yokohama Municipal Citizens Hospital",
+          "status": "RECRUITING",
+          "city": "Yokohama",
+          "country": "Japan"
+        },
+        {
+          "facility": "The Institute of Oncology, Arensia Exploratory Medicine",
+          "status": "RECRUITING",
+          "city": "Chisinau",
+          "country": "Moldova"
+        },
+        {
+          "facility": "Pusan National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seogu",
+          "state": "Busan Gwang'Yeogsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "GangnamGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University of Korea, Seoul St Marys Hospital",
+          "status": "RECRUITING",
+          "city": "SeochoGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "SeodaemunGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "SongpaGu",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitario Vall Dhebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Maranon",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Md Anderson Cancer Center Madrid Spain",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Puerta de Hierro Majadahonda",
+          "status": "RECRUITING",
+          "city": "Majadahonda",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Sahlgrenska University Hospital Hematology",
+          "status": "RECRUITING",
+          "city": "Gothenburg",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Karolinska Universitetssjukhuset Solna",
+          "status": "RECRUITING",
+          "city": "Stockholm",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Dokuz Eylul University",
+          "status": "RECRUITING",
+          "city": "Balçova",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Erciyes University",
+          "status": "RECRUITING",
+          "city": "Kayseri",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Sakarya Training and Research Hospital",
+          "status": "RECRUITING",
+          "city": "Sakarya",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Ondokuz Mayis University",
+          "status": "RECRUITING",
+          "city": "Samsun",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Edinburgh Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Edinburgh",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Jamess University Hospital",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Freeman Hospital",
+          "status": "RECRUITING",
+          "city": "Newcastle upon Tyne",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Genesiscare Cambridge",
+          "status": "RECRUITING",
+          "city": "Newmarket",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Norfolk and Norwich University Hospitals Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Norwich",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Nottingham University Hospitals Nhs Trust",
+          "status": "RECRUITING",
+          "city": "Nottingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Derriford Hospital",
+          "status": "RECRUITING",
+          "city": "Plymouth",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018442",
+          "term": "Lymphoma, B-Cell, Marginal Zone"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008258",
+          "term": "Waldenstrom Macroglobulinemia"
+        },
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        },
+        {
+          "id": "D020522",
+          "term": "Lymphoma, Mantle-Cell"
+        },
+        {
+          "id": "D016403",
+          "term": "Lymphoma, Large B-Cell, Diffuse"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

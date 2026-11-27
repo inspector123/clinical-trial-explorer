@@ -1,0 +1,246 @@
+{
+  "id": "NCT06479135",
+  "title": "Study of Navtemadlin add-on to Ruxolitinib in JAK Inhibitor-Naïve Patients With Myelofibrosis Who Have a Suboptimal Response to Ruxolitinib",
+  "acronym": "POIESIS",
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE3",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Myelofibrosis",
+    "Post-PV MF",
+    "Post-ET Myelofibrosis",
+    "Primary Myelofibrosis",
+    "MF"
+  ],
+  "conditionGroups": [
+    "mds-mpn"
+  ],
+  "meshTerms": [
+    "Primary Myelofibrosis"
+  ],
+  "keywords": [
+    "Navtemadlin",
+    "KRT-232",
+    "Ruxolitinib",
+    "POIESIS",
+    "TP53",
+    "Suboptimal response",
+    "Sub-optimal response"
+  ],
+  "interventionNames": [
+    "Navtemadlin",
+    "Navtemadlin placebo",
+    "Ruxolitinib"
+  ],
+  "summaryExcerpt": "This clinical trial is evaluating whether addition of navtemadlin to ruxolitinib treatment will provide more clinical benefit than ruxolitinib alone for patients with Myelofibrosis who have a suboptimal response to ruxolitinib treatment…",
+  "leadSponsor": {
+    "id": "kartos-therapeutics-inc",
+    "name": "Kartos Therapeutics, Inc.",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 600,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 215,
+  "countryCount": 19,
+  "lastUpdatePosted": "2025-09-25",
+  "statusVerified": "2024-10",
+  "notes": [
+    "STATUS_NOT_VERIFIED_12_MONTHS"
+  ],
+  "officialTitle": "A Phase 3, Randomized, Double-blind, Add-on Study Evaluating the Safety and Efficacy of Navtemadlin Plus Ruxolitinib vs Placebo Plus Ruxolitinib in JAK Inhibitor-Naïve Patients With Myelofibrosis Who Have a Suboptimal Response to Ruxolitinib",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06479135",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This clinical trial is evaluating whether addition of navtemadlin to ruxolitinib treatment will provide more clinical benefit than ruxolitinib alone for patients with Myelofibrosis who have a suboptimal response to ruxolitinib treatment alone.\n\nSubjects will start by receiving ruxolitinib alone in the run-in period. Those who demostrate a suboptimal response from ruxolitinib alone will then be randomized 2:1 to receive navtemadlin or navtemadlin placebo as add-on treatment to their ongoing ruxolitinib. Randomized means that subjects will be assigned to a group by chance, like a flip of a coin. The study is blinded, meaning the subjects, doctors, central endpoint assessors and sponsor will not know which add on treatment (navtemadlin or navtemadlin placebo) the subject is receiving.",
+  "detailedDescription": null,
+  "eligibilityCriteria": "Inclusion Criteria for Ruxolitinib Alone Period:\n\n* Confirmed diagnosis of PMF, post-PV MF, or post-ET MF, as assessed by the treating physician according to the World Health Organization (WHO) criteria\n* High, Intermediate-1, Intermediate-2 risk category International Prognosis System Score (IPSS)\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 2\n* JAK-inhibitor treatment naive\n\nExclusion Criteria for Ruxolitinib Alone Period:\n\n* Prior Splenectomy\n* Splenic irradiation within 3 months prior to the first dose\n* Prior BCL-XL, BET, MDM2, PI3K, PIM, or XPO1 inhibitors therapy or p53-directed therapy\n* Eligible for Bone Marrow Transplant\n* Peripheral blood or bone marrow blast count ≥ 10 percent\n\nInclusion Criteria for Randomized Period:\n\n* PMF, post-PV MF, or post-ET MF that is TP53WT as assessed by central testing\n* ECOG performance status of 0 to 2\n* Treatment with a stable dose of ruxolitinib\n* Suboptimal response to run-in ruxolitinib treatment\n\nExclusion Criteria for Randomized Period:\n\n* Elevated white blood cell count that doubles (or more) during ruxolitinib treatment and exceeds 50 × 10\\^9/L\n* Peripheral blood or bone marrow blast count ≥ 10 percent",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "masking": "QUADRUPLE",
+    "maskedParties": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+    ],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "Arm 1",
+      "type": "EXPERIMENTAL",
+      "description": "Navtemadlin administered orally once daily on Days 1-7, off treatment on Days 8-28, in 28-day treatment cycles. Ruxolitinib administered orally twice a day."
+    },
+    {
+      "label": "Arm 2",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "Navtemadlin placebo administered orally once daily on Days 1-7, off treatment on Days 8-28, in 28-day treatment cycles. Ruxolitinib administered orally twice a day."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Navtemadlin",
+      "type": "DRUG",
+      "description": "Navtemadlin is an investigational MDM2 inhibitor",
+      "otherNames": [
+        "KRT-232"
+      ],
+      "armLabels": [
+        "Arm 1"
+      ]
+    },
+    {
+      "name": "Navtemadlin placebo",
+      "type": "DRUG",
+      "description": "Navtemadlin placebo",
+      "otherNames": [
+        "KRT-232"
+      ],
+      "armLabels": [
+        "Arm 2"
+      ]
+    },
+    {
+      "name": "Ruxolitinib",
+      "type": "DRUG",
+      "description": "Ruxolitinib is a janus kinase 1/2 inhibitor",
+      "otherNames": [
+        "Jakafi",
+        "Jakavi"
+      ],
+      "armLabels": [
+        "Arm 1",
+        "Arm 2"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "To compare spleen volume reduction (SVR35) between Arm 1 and Arm 2",
+      "timeFrame": "24 weeks"
+    },
+    {
+      "measure": "To compare total symptom score reduction (TSS50) between Arm 1 and Arm 2",
+      "timeFrame": "24 weeks"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Centre",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 58
+    },
+    {
+      "country": "Italy",
+      "siteCount": 18
+    },
+    {
+      "country": "France",
+      "siteCount": 14
+    },
+    {
+      "country": "Germany",
+      "siteCount": 14
+    },
+    {
+      "country": "United Kingdom",
+      "siteCount": 14
+    },
+    {
+      "country": "Poland",
+      "siteCount": 12
+    },
+    {
+      "country": "Spain",
+      "siteCount": 12
+    },
+    {
+      "country": "Australia",
+      "siteCount": 11
+    },
+    {
+      "country": "South Korea",
+      "siteCount": 9
+    },
+    {
+      "country": "Austria",
+      "siteCount": 7
+    },
+    {
+      "country": "Croatia",
+      "siteCount": 7
+    },
+    {
+      "country": "Georgia",
+      "siteCount": 6
+    },
+    {
+      "country": "Belgium",
+      "siteCount": 5
+    },
+    {
+      "country": "Czechia",
+      "siteCount": 5
+    },
+    {
+      "country": "Greece",
+      "siteCount": 5
+    },
+    {
+      "country": "Portugal",
+      "siteCount": 5
+    },
+    {
+      "country": "Romania",
+      "siteCount": 5
+    },
+    {
+      "country": "Hungary",
+      "siteCount": 4
+    },
+    {
+      "country": "Serbia",
+      "siteCount": 4
+    }
+  ],
+  "startDate": {
+    "value": "2024-06-03",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2026-12-31",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2028-12-31",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2024-06-28",
+  "hasResults": false
+}

@@ -1,0 +1,363 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07096778",
+      "briefTitle": "Inobrodib, Pomalidomide and Dexamethasone in Relapsed or Refractory Multiple Myeloma",
+      "officialTitle": "A Phase II, Open-Label, Multicenter Study of Inobrodib in Combination With Pomalidomide and Dexamethasone in Patients With Relapsed or Refractory Multiple Myeloma",
+      "acronym": "DOMMINO-1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-01-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-12-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-12-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-24",
+      "studyFirstSubmitQcDate": "2025-07-24",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "CellCentric Ltd.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to learn more about the anti-cancer activity of inobrodib, when given in combination with pomalidomide and dexamethasone, in patients with multiple myeloma that has come back following treatment and which no longer responds to available therapies. The study treatment will not be compared to any other treatment and patients will know what treatment they are receiving. This study will also further explore the side effects of inobrodib in combination with these other medicines.",
+      "detailedDescription": "This is a Phase II, open-label, multicenter study to evaluate the efficacy and safety of inobrodib in combination with pomalidomide and dexamethasone (InoPd) in patients with relapsed and refractory multiple myeloma (RRMM).\n\nPatients must be 18 years or older and be refractory to least one proteosome inhibitor (PI), one anti-CD38 monoclonal antibody (mAb) and pomalidomide. Patients must also be previously treated with an approved bispecific T-cell engager \\[TCE\\].\n\nApproximately 100 patients will be treated with 20 mg of inobrodib administered orally twice daily (b.i.d.) 4 days on / 3 days off for each 28-day cycle. Pomalidomide and dexamethasone will be administered as per standard of care (SoC), i.e., with a starting dose of 4 mg orally once daily on Day 1 to 21 of each 28-day cycle for pomalidomide, and 40 mg orally once daily on Days 1, 8, 15 and 22 for each 28-day cycle for dexamethasone. Study treatment should be continued until disease progression, initiation of new anticancer therapy, unacceptable toxicity or the patient meets any criteria for withdrawal from the study.\n\nThe primary objective is to assess the efficacy of InoPd in terms of objective response rate (ORR) based on International Myeloma Working Group (IMWG) criteria and assessed by Independent Review Committee (IRC)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma Refractory",
+        "Multiple Myeloma in Relapse"
+      ],
+      "keywords": [
+        "Inobrodib",
+        "Pomalidomide",
+        "Pomalyst",
+        "Imnovid",
+        "Dexamethasone",
+        "p300-CBP Transcription Factors"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Inobrodib in combination with pomalidomide and dexamethasone",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Inobrodib",
+            "Drug: Pomalidomide",
+            "Drug: Dexamethasone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Inobrodib",
+          "description": "20 mg orally twice daily (b.i.d.) 4 days on / 3 days off for each 28-day cycle.",
+          "armGroupLabels": [
+            "Inobrodib in combination with pomalidomide and dexamethasone"
+          ],
+          "otherNames": [
+            "CCS1477"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pomalidomide",
+          "description": "4 mg orally once daily on Day 1 to 21 of each 28-day cycle",
+          "armGroupLabels": [
+            "Inobrodib in combination with pomalidomide and dexamethasone"
+          ],
+          "otherNames": [
+            "Pomalyst",
+            "Imnovid"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Dexamethasone",
+          "description": "40 mg orally once daily on Days 1, 8, 15 and 22 for each 28-day cycle",
+          "armGroupLabels": [
+            "Inobrodib in combination with pomalidomide and dexamethasone"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Objective Response Rate, defined as the percentage of patients with a confirmed partial response (PR) or better, based on IMWG criteria and assessed by Independent Review Committee (IRC)",
+          "timeFrame": "Assessed from enrollment to date of progressive disease or death from any cause, until the end of study (up to 48 months)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female ≥18 years of age\n* Prior diagnosis of MM as defined according to IMWG criteria and relapsed or refractory to the last line of therapy\n* Eastern Co-operative Oncology Group (ECOG) performance status of 0 to 2\n* Adequate hematological, renal and hepatic function\n* Willingness to use highly effective contraceptive measures (if sexually active) with all sexual partners\n\nExclusion Criteria:\n\n* Use of any investigational agent, chemotherapy, immunotherapy or anticancer agent from a previous clinical study within 14 days or 5 half-lives of first dose of study treatment, whichever is shortest\n* Prior treatment with p300/CBP bromodomain inhibitors\n* Known or suspected severe allergies to any active or inactive ingredients in the study medications (inobrodib, pomalidomide, dexamethasone) or any prior immunomodulatory drug (lenalidomide, thalidomide)\n* Treatment with medicines or herbal supplements or foods (e.g. strong CYP3A4 inducers or inhibitors) that would interfere with treatment\n* Major surgery within 4 weeks of the first dose of study treatment\n* Live vaccine within 4 weeks of study treatment\n* Active or unresolved adverse events\n* Active malignancies (progressing or requiring change in treatment) in the last 24 months other than multiple myeloma\n* Female patients who are pregnant or breast-feeding at any time during the study\n* Any illness or medical history that would impact safety or compliance with study requirements or impact ability to interpret study data",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "H Lee Moffitt Cancer Center & Research Institute",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa Health Care",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "American Oncology Partners, PA",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Wake Forest University Health Sciences",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania, Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Hospital & the Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Withington",
+          "state": "Greater Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Marsden NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "state": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital of Wales",
+          "status": "RECRUITING",
+          "city": "Cardiff",
+          "state": "Wales",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Clatterbridge Cancer Centre NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Bebington",
+          "state": "Wirral",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Western General Hospital",
+          "status": "RECRUITING",
+          "city": "Edinburgh",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Barts Health NHS Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "King's College Hospital NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Imperial College Healthcare NHS Trust, Hammersmith Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Oxford University Hospitals NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital Southampton NHS Trust, Southampton General Hospital",
+          "status": "RECRUITING",
+          "city": "Southampton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

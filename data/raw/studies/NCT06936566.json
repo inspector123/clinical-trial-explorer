@@ -1,0 +1,264 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06936566",
+      "briefTitle": "MAGIC Ruxolitinib for aGVHD",
+      "officialTitle": "Phase 2 Study of Ruxolitinib-Based Primary Treatment for Acute GVHD",
+      "acronym": "MAGIC V"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-03",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-05-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-04-14",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-04-12",
+      "studyFirstSubmitQcDate": "2025-04-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-04-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "John Levine",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Incyte Corporation",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial will study ruxolitinib-based treatment of acute graft-versus-host-disease (GVHD) that developed following allogeneic hematopoietic cell transplant. Acute GVHD occurs when donor cells attack the healthy tissue of the body. The most common symptoms are skin rash, jaundice, nausea, vomiting, and/or diarrhea. The standard treatment for GVHD is high dose steroids such as prednisone or methylprednisolone, which suppresses the donor cells, but sometimes there can be either no response or the response does not last. In these cases, the GVHD can become dangerous or even life threatening. High dose steroid treatment can also cause serious complications. Researchers have developed a system, called the Minnesota risk system, to help predict how well the GVHD will respond to steroids based on the symptoms present at the time of diagnosis. The Minnesota risk system classifies patients with newly diagnosed acute GVHD into two groups with highly different responses to standard steroid treatment and long-term outcomes. This protocol maximizes efficiency because all patients with grade II-IV GVHD are eligible for screening and treatment is assigned according to patient risk. Patients with lower risk GVHD, Minnesota standard risk, have high response rates to steroid treatment. In this trial the researchers will test whether ruxolitinib alone is as effective (non-inferior) as steroid-free therapy and safe. Patients will be randomized to two different doses of ruxolitinib to identify the dose which maximizes efficacy while minimizing toxicities such as hematologic and infectious toxicities. Patients with higher risk GVHD, Minnesota high risk, have unacceptable outcomes with systemic corticosteroid treatment alone and the researchers will test whether adding ruxolitinib, a proven effective second line GVHD treatment, can improve outcomes when added to systemic corticosteroids as first line treatment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Graft-versus-host Disease",
+        "Allogeneic Bone Marrow Transplantation",
+        "Adverse Effects"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 98,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Minnesota Standard Risk lower dose",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive lower dose ruxolitinib orally (PO) twice daily (BID) for 56 days then begin taper PO once daily (QD) for 1 week in the absence of disease progression or unacceptable toxicity",
+          "interventionNames": [
+            "Drug: Ruxolitinib"
+          ]
+        },
+        {
+          "label": "Minnesota Standard Risk higher dose",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive higher dose ruxolitinib PO BID for 56 days then begin taper PO BID for 1 week, followed by PO QD for 1 week in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Ruxolitinib"
+          ]
+        },
+        {
+          "label": "Minnesota High Risk",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive higher dose ruxolitinib PO BID for 56 days then begin taper PO BID for 1 week, followed by PO QD for 1 week in the absence of disease progression or unacceptable toxicity. Patients also receive systemic corticosteroid (methylprednisolone or similar) for a minimum of 3 days, then taper dose every 3-5 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Ruxolitinib",
+            "Drug: Methylprednisolone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib",
+          "description": "Ruxolitinib twice daily for 56 days followed by a short taper Given orally",
+          "armGroupLabels": [
+            "Minnesota High Risk",
+            "Minnesota Standard Risk higher dose",
+            "Minnesota Standard Risk lower dose"
+          ],
+          "otherNames": [
+            "Jakafi"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Methylprednisolone",
+          "description": "Starting dose 2 mg/kg/d for at least three days, then taper Given IV or orally",
+          "armGroupLabels": [
+            "Minnesota High Risk"
+          ],
+          "otherNames": [
+            "Depo-Medrol",
+            "Medrol",
+            "Solu-Medrol"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Day 28 Treatment Response",
+          "description": "Day 28 response to treatment defined as complete (CR), very good partial (VGPR), or partial (PR) response without intervening therapy or death to ruxolitinib monotherapy.\n\nCR - All evaluable organs (skin, liver, GI tract) stage 0. For a response to be scored as CR, the patient must be in CR on the date of assessment and have had no intervening additional GVHD therapy.\n\nVGPR - Stage 0 liver and GI and residual stage 1 skin GVHD. For a response to be scored as VGPR, the patient must be in VGPR on the date of assessment and have had no intervening additional GVHD therapy.\n\nPR - An improvement by one or more stages in one or more organ involved with GVHD symptoms without worsening in others. For a response to be scored as PR, the patient must be in PR on the date of assessment and have had no intervening additional GVHD therapy.",
+          "timeFrame": "28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Standard risk cohort: Minnesota standard risk GVHD (except patients with grade I \\[\\<50% BSA rash\\])\n* High risk cohort: Minnesota high risk GVHD 3 GVHD that developed after DLI for mixed chimerism or poor graft function is allowed\n* No prior systemic acute GVHD treatment. Topical or non-absorbed steroids are permitted.\n* All donor types, HLA-matches, conditioning regimens, or GVHD prophylaxis strategies are acceptable\n* ≥18 years of age\n* Standard risk cohort: Hematopoietic engraftment with absolute neutrophil count (ANC) ≥ 1000/μL and platelet count ≥20,000. Use of growth factor supplementation and transfusions to maintain adequate hematologic parameters are allowed.\n* High risk cohort: Hematopoietic engraftment with ANC ≥ 500/uL and platelet count ≥20,000. Use of growth factor supplementation and transfusions to maintain adequate hematologic parameters are allowed.\n\nExclusion Criteria:\n\n* Systemic treatment with ruxolitinib or any other JAK inhibitor within 7 days of study entry\n* Prior use of ruxolitinib to treat GVHD at any time\n* Relapsed, progressing or persistent malignancy requiring withdrawal of systemic immunosuppression\n* Relapse prior to development of GVHD unless subsequently in remission for at least 3 months\n* GVHD that developed after DLI for relapse is not allowed without study PI or medical monitor approval\n* Uncontrolled infection (i.e., progressive symptoms related to infection despite treatment or persistently positive microbiological cultures despite treatment or any other evidence of severe sepsis)\n* Severe organ dysfunction within 3 days of enrollment including requirement for dialysis, mechanical ventilation, continuous BiPAP, or continuous high flow oxygen by nasal cannula, or total bilirubin ≥ 3x upper limit of normal not due to GVHD.\n* A clinical presentation resembling de novo chronic GVHD or overlap syndrome developing before or present at the time of enrollment (except for mild oral or ocular GVHD)\n* Corticosteroids \\>10 mg/day methylprednisolone (or other methylprednisolone equivalent, MPE) for any indication within 5 days before the onset of acute GVHD except for adrenal insufficiency or premedication for transfusions/IV meds\n* Participation in clinical trials using experimental agents not approved by the FDA for any indication within 14 days of enrollment or five half-lives, whichever is longer provided any prior adverse events have improved to ≤grade 1\n* Patients who are pregnant or nursing\n* History of allergic reaction to ruxolitinib or any JAK inhibitor",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute, Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Kansas University Medical Center",
+          "status": "RECRUITING",
+          "city": "Fairway",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

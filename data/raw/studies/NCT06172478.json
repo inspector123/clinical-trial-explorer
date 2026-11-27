@@ -1,0 +1,1037 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06172478",
+      "briefTitle": "A Study of HER3-DXd in Subjects With Locally Advanced or Metastatic Solid Tumors",
+      "officialTitle": "HERTHENA-PanTumor01 (U31402-277): A Phase 2, Multicenter, Multicohort, Open-Label, Proof of Concept Study of Patritumab Deruxtecan (HER3-DXd; U3-1402) in Subjects With Locally Advanced or Metastatic Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-02-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-11-19",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-08-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-12-07",
+      "studyFirstSubmitQcDate": "2023-12-07",
+      "studyFirstPostDateStruct": {
+        "date": "2023-12-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Daiichi Sankyo",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Merck Sharp & Dohme LLC",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a proof-of-concept study designed to investigate HER3-DXd monotherapy in locally advanced unresectable or metastatic solid tumors. The study is enrolling cohorts of participants with melanoma \\[cutaneous/acral\\], squamous cell carcinomas of the head and neck (SCCHN), HER2-negative gastric cancer ovarian carcinoma, cervical cancer, endometrial cancer, bladder cancer, esophageal squamous cell carcinoma, pancreatic carcinoma, prostate cancer, second-line gastric cancer, lung cancer, breast, and cervical second-line/third-line (cervical 2L/3L) cancer.",
+      "detailedDescription": "This study is designed to assess the safety and efficacy of HER3-DXd monotherapy in participants with refractory locally advanced unresectable or metastatic solid tumors who have been previously treated with ≥1 prior line of systemic anticancer therapy.\n\nThe primary objective of the study is to assess the efficacy of HER3-DXd monotherapy for each type of indicated locally advanced unresectable or metastatic tumor. Secondary objectives include the assessment of safety and tolerability, efficacy, and pharmacokinetics of HER3-DXd monotherapy for each type of indicated locally advanced unresectable or metastatic tumor. HER3 protein expression in tumor tissue and its relationship with HER3-DXd efficacy will also be evaluated."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor",
+        "Melanoma",
+        "Head and Neck Cancer",
+        "Gastric Cancer",
+        "Ovarian Carcinoma",
+        "Cervical Cancer",
+        "Endometrial Cancer",
+        "Bladder Cancer",
+        "Pancreatic Carcinoma",
+        "Prostate Cancer",
+        "Non-small Cell Lung Cancer (NSCLC)",
+        "Lung Cancer",
+        "Breast Cancer",
+        "Esophageal Squamous Cell Carcinoma"
+      ],
+      "keywords": [
+        "Advanced Solid Tumor",
+        "Melanoma",
+        "Head and Neck Cancer",
+        "Gastric Cancer",
+        "Ovarian carcinoma",
+        "Cervical cancer",
+        "Endometrial cancer",
+        "Bladder cancer",
+        "Esophageal carcinoma",
+        "Pancreatic carcinoma",
+        "Prostate cancer",
+        "Patritumab Deruxtecan",
+        "HER3-DXd",
+        "U3-1402",
+        "Lung Cancer",
+        "Breast Cancer",
+        "Cervical 2L/3L"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 890,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "HER3-DXd Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with locally advanced unresectable or metastatic cancer (melanoma, head and neck, gastric cancer, ovarian carcinoma, cervical cancer, endometrial cancer, bladder cancer, esophageal carcinoma, pancreatic carcinoma, prostate cancer, second-line gastric cancer, lung cancer, breast cancer, and cervical 2L/3L cancer) will receive an intravenous infusion of HER3-DXd monotherapy 5.6 milligrams per kilogram (mg/kg) every 3 weeks (Q3W).",
+          "interventionNames": [
+            "Drug: HER3-DXd"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "HER3-DXd",
+          "description": "Intravenous infusion 5.6 mg/kg administered Q3W on Day 1 of each 21-day cycle",
+          "armGroupLabels": [
+            "HER3-DXd Monotherapy"
+          ],
+          "otherNames": [
+            "Patritumab Deruxtecan",
+            "U3-1402"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants With Objective Response Rate Assessed by Investigator Following HER3-DXd Monotherapy (All Cohorts Except Prostate Cancer Cohort)",
+          "description": "Confirmed objective response rate (ORR) is defined as the sum of the complete response (CR) rate and partial response (PR) rate based on investigator by Response Evaluation Criteria In Solid Tumors (RECIST) v1.1.",
+          "timeFrame": "Baseline up until documented progressive disease, death, lost to follow-up, or withdrawal by the participant, up to approximately 27 months"
+        },
+        {
+          "measure": "Proportion of Participants Achieving a ≥50% Decrease in Prostate-specific Antigen (PSA) (Prostate Cancer Cohort Only)",
+          "description": "The proportion of participants achieving a ≥50% decrease in PSA from baseline to any postbaseline PSA result, confirmed by a consecutive PSA assessment ≥3 weeks later.",
+          "timeFrame": "Baseline, each cycle before infusion (each cycle is 21 days), and end of treatment, up to approximately 27 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\nParticipants must meet all of the following criteria to be eligible for enrollment into the study:\n\n1. Sign and date the informed consent form prior to the start of any study-specific qualification procedures. A separate tissue screening consent will be obtained from all participants to meet the baseline tumor tissue requirement.\n2. Participants aged greater than or equal to (≥)18 years (follow local regulatory requirements if the legal age of consent for study participation is greater than \\>18 years old).\n3. Has locally advanced unresectable or metastatic disease (not curable by surgery or radiation) as follows:\n\n   Cutaneous (acral and non-acral) melanoma\n   1. Histologically or cytologically confirmed cutaneous (acral or non-acral) melanoma.\n   2. Disease progression while on or after having received treatment with ≥1 prior line of anti-programmed cell death protein (PD-1) or anti-programmed death-ligand 1 (PD-L1) based therapy (previous use of other immune checkpoint inhibitors \\[ICIs\\] \\[ie, anti-CTLA4, anti- LAG-3\\] is acceptable). Prior anti-PD-(L)1 therapy in the adjuvant setting is allowed if there is recurrence within 12 weeks of the last dose. If the participant had BRAFm melanoma, they must have had disease progression on BRAF/MEK inhibitor therapy as well.\n\n      Squamous cell carcinomas of the head and neck\n   3. Squamous cell carcinoma of the head and neck (with a primary location of oral cavity,oropharynx, larynx, hypopharynx) that is human papillomavirus (HPV) positive or negative (as determined by local standard). Excludes tumor location in the nasopharynx, nasal cavity, paranasal sinuses, and unknown primary locations.\n   4. Disease progression after having received treatment with ≥1 and less than (\\<)3 prior lines of systemic therapy in the unresectable recurrent or metastatic setting.\n\n      Must have had disease progression on anti-PD-(L)1 (either as monotherapy or in combination with chemotherapy or other therapies). Must also have had disease progression on a platinum-based chemotherapy (PBC) regimen either in the recurrent or metastatic setting or in the locally advanced setting with curative intent.\n\n      Gastric or Gastroesophageal Junction (GEJ) adenocarcinoma\n   5. Tumor tissue must be confirmed as negative for HER2 expression (immunohistochemistry \\[IHC\\] 0/1+ or IHC 2+/in situ hybridization negative) as classified by American Society of Clinical Oncology/College of American Pathologists (ASCO-CAP) guidelines and determined prior to enrollment by assessment in a local laboratory that is Clinical Laboratory Improvement Amendments certified (US sites) or accredited based on specific country regulations.\n   6. Disease progression after having received treatment with ≥2 prior lines of therapy that include PBC with or without anti-PD-1 therapy.\n\n      Ovarian Carcinoma\n   7. Pathologically documented high-grade serous epithelial ovarian cancer, primary peritoneal cancer, or fallopian tube cancer.\n   8. Documented disease progression ≥4 weeks after the last dose of PBC and \\<6 months of last dose of PBC in the advanced or metastatic setting. Prior use of folate reductase alpha targeting antibody-drug conjugate (ADC) (ie, mirvetuximab soravtansine) is allowed.\n\n      Cervical Cancer\n   9. Pathologically or cytologically documented recurrent or persistent squamous, adenosquamous, or adenocarcinoma of the uterine cervix.\n   10. Disease progression after having received ≥1 line of systemic therapy in the recurrent or metastatic setting. This may include prior anti-PD-(L)1 treatment and/or tissue factor directed ADC (tisotumab vedotin) per regional standard of care.\n\n       Endometrial Cancer\n   11. Pathologically or cytologically documented endometrial cancer (carcinoma of any histological sub-type or endometrial carcinosarcoma), irrespective of microsatellite instability (MSI) or mismatch repair (MMR) status.\n   12. Documented disease progression after having received ≥1 prior line of therapy (maximum of 3) PBC containing systemic treatment and an anti-PD(L)-1 therapy-containing regimen (combined or sequential) in the advanced/metastatic setting.\n\n       Bladder Cancer\n   13. Pathologically or cytologically documented locally advanced/unresectable or metastatic urothelial carcinoma of the bladder, renal pelvis, ureter, or urethra. Histological variants are allowed if urothelial histology is predominant. Small cell/neuroendocrine tumors are not allowed even if mixed histology.\n   14. Relapsed or progressed after treatment with ≥1 prior line of therapy (maximum of 3) that contains anti-PD-(L)1 therapy in the perioperative or metastatic setting. At least 1 line of therapy must also contain one of the following treatment modalities: chemotherapy or enfortumab vedotin. Prior fibroblast growth factor receptor (FGFR)-inhibitor treatment for those who are eligible are allowed.\n\n       * Required treatments can be given in combination or sequentially.\n       * Prior cisplatin-based therapy or PD-(L)1 inhibitor therapy given for the treatment of muscle invasive urothelial carcinoma is counted as 1 line of therapy.\n       * The same regimen administered twice in different disease settings will be counted as 1 line of prior therapy\n       * Participants in the second-line setting who have previously received enfortumab vedotin and pembrolizumab in combination can be enrolled.\n\n       Esophageal Carcinoma\n   15. Pathologically or cytologically documented esophageal squamous cell carcinoma.\n   16. Must have documented disease progression after having received exactly 2 prior lines of therapy including previous PBC with or without an anti-PD-1 therapy-containing regimen (combined or sequential) in the advanced/metastatic setting.\n\n       Pancreatic Carcinoma\n   17. Pathologically or cytologically documented unresectable or metastatic pancreatic adenocarcinoma.\n   18. Relapsed or disease progression after having received 1 prior line of systemic therapy in the locally advanced/metastatic setting.\n\n       Prostate Cancer\n   19. Pathologically or cytologically documented unresectable locally advanced or metastatic castration-resistant prostate cancer (CRPC).\n   20. Adenocarcinoma of the prostate without neuroendocrine differentiation or small cell histology.\n   21. Surgically or medically castrated, with testosterone levels of \\<50 ng/dL.\n   22. Documented objective progression as determined by radiographic progression for participants with measurable disease after androgen deprivation.\n   23. Relapsed or disease progression after having received treatment with ≥1 of the following novel hormonal agents: abiraterone, enzalutamide, apalutamide, or darolutamide.\n   24. Relapsed or disease progression after having received ≥1 cytotoxic chemotherapy regimen that included a taxane.\n\n       Gastric Cancer 2L\n   25. Must have had gastric or GEJ adenocarcinoma confirmed as negative for HER2 expression (IHC 0/1+ or IHC 2+/in situ hybridization negative) as classified by American Society of Clinical Oncology/College of American Pathologists (ASCO-CAP) guidelines and determined prior to enrollment by assessment in a local laboratory that is Clinical Laboratory Improvement Amendments certified (US sites) or accredited based on specific country regulations.\n   26. Disease progression after having received treatment with only 1 prior line of systemic anticancer therapy that includes 5-FU-based chemotherapy with or without an anti-PD-1 therapy. For participants whose tumors are claudin (CLDN) 18.2 positive, treatment with 5-FU based chemotherapy with CLDN18.2 directed therapy in the first-line setting is allowed.\n\n   Non-small Cell Lung Cancer aa. Histologically or cytologically documented metastatic or locally advanced nonsquamous NSCLC not amenable to curative surgery or radiation.\n\n   bb. Documentation of absence of actionable driver mutation (ie, ALK rearrangement, BRAF V600E mutation, EGFR-activating mutations \\[exon 19 deletion or L858R mutation\\], EGFR exon 20 insertion mutation, HER2 mutation, KRAS G12C mutation, MET exon 14 skipping mutation, NTRK 1/2/3 gene fusion, RET rearrangement, or ROS1 rearrangement). If the participant has been tested for these genomic alterations previously and confirmed negative, new testing is not required for Screening.\n\n   cc. Relapsed or disease progression after receiving both anti-PD-(L)1 and PBC (ie, platinum doublet regimen) administered in combination or sequentially for locally advanced, unresectable, or metastatic disease. CTLA-4 inhibitors, bevacizumab, and pemetrexed are permitted only when administered as part of the same treatment regimen with anti-PD-(L)1 therapy and/or PBC. Anti-PD-(L)1 bispecific antibodies (eg, ivonescimab) are not permitted.\n\n   Breast Cancer dd. Pathologically documented breast cancer that is assessed as HER2 negative (IHC2+/ISH-, IHC1+, or IHC0 per ASCO/CAP guidelines), and HR positive (either ER and/or PgR positive \\[ER or PgR ≥1%\\] per ASCO/CAP guidelines). The HER2 and HR results must be from a tumor sample obtained in the metastatic setting.\n\n   ee. Participant must have received one line of chemotherapy for mBC, but not more than one line and must have a clinically or radiologically documented evidence of tumor progression on or after CDK 4/6 inhibitor combined with endocrine therapy; previous treatments with phosphoinositide 3-kinase (PI3K) inhibitors, mammalian target of rapamycin (mTOR) inhibitors, protein kinase B (PKB) inhibitors also known as AKT-inhibitors and poly ADP ribose polymerase (PARP)-inhibitors are allowed.\n\n   Cervical Cancer 2L/3L ff. Pathologically or cytologically documented recurrent and/or metastatic squamous, adenosquamous, or adenocarcinoma of the uterine cervix.\n\n   gg. Disease progression after having received 1 or 2 lines of systemic therapy in the recurrent or metastatic setting. This may include prior anti-PD-(L)1 treatment and/or tissue factor-directed ADC tisotumab vedotin per regional standard of care (a maximum of 30 participants who have previously received tisotumab vedotin will be enrolled).\n4. Has ≥1 measurable lesion on CT or MRI as per RECIST v1.1 by investigator assessment. Prostate cancer participants with bone only disease may be eligible.\n5. Provides a pretreatment tumor tissue sample that meets 1 of the following collection requirements:\n\n   1. Tumor biopsy from ≥1 lesion not previously irradiated and performed since progression with the most recent systemic cancer therapy regimen and prior to signature of the tissue ICF (ARCHIVAL PRETREATMENT sample).\n\n      OR\n   2. Newly obtained pretreatment tumor biopsy from ≥1 lesion not previously irradiated and amenable to sampling, after signature of tissue ICF (FRESH PRETREATMENT sample).\n6. Has Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 or 1 at screening.\n\nExclusion Criteria\n\nParticipants who meet any of the following criteria will be disqualified from entering the study:\n\n1. Has HER2-positive gastric cancer as classified by ASCO-CAP guidelines and determined prior to enrollment by assessment in a local laboratory that is Clinical Laboratory Improvement Amendments certified (US sites) or accredited based on specific country regulations.\n2. Has nasopharyngeal cancer.\n3. Has mucosal or uveal melanoma.\n4. Has a history of interstitial lung disease (ILD), irrespective of steroid use, or current ILD, or suspected ILD or ILD that cannot be ruled out by imaging at screening.\n5. Has clinically severe respiratory compromise (based on the investigator's assessment) resulting from intercurrent pulmonary illnesses.\n6. Is receiving chronic systemic corticosteroids dosed at \\>10 mg prednisone daily or equivalent anti-inflammatory activity or any form of immunosuppressive therapy prior to Cycle 1 Day 1.\n\n   Participants who require use of bronchodilators, inhaled or topical steroids, or local steroid injections may be included in the study.\n7. Had prior treatment with an anti-HER3 antibody and/or ADC that consists of an exatecan derivative that is a topoisomerase I inhibitor (eg, trastuzumab deruxtecan).\n8. Has history of other active malignancy within 3 years prior to Cycle 1 Day 1, except the following:\n\n   1. Adequately treated nonmelanoma skin cancer\n   2. Adequately treated intraepithelial carcinoma of the cervix\n   3. Any other curatively treated in situ disease\n9. Has any evidence of severe or uncontrolled diseases (eg, active bleeding diatheses, active serious infection) psychiatric illness/social situations, geographical factors, substance abuse, or other factors that, in the investigator's opinion, make it high risk for the subject to participate in the study or that would jeopardize compliance with the protocol.\n10. Has previously received topoisomerase-1 inhibitors (e.g., irinotecan) treatment in the advanced or metastatic disease setting.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth Medical Group Oncology Research at Celebration",
+          "status": "RECRUITING",
+          "city": "Kissimmee",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Low Country Cancer Care",
+          "status": "RECRUITING",
+          "city": "Savannah",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins University",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology, PA",
+          "status": "RECRUITING",
+          "city": "Rockville",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Health Partners Frauenshuh Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Health Partners Cancer Center at Regions Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University, School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute IDS",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "COMPLETED",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Chris O'Brien Lifehouse",
+          "status": "RECRUITING",
+          "city": "Camperdown",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre Chermside",
+          "status": "RECRUITING",
+          "city": "Chermside",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Medical Centre Clayton",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre Hobart",
+          "status": "RECRUITING",
+          "city": "Hobart",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre Townsville",
+          "status": "RECRUITING",
+          "city": "Hyde Park",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cliniques Universitaires Saint-Luc",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZA",
+          "status": "RECRUITING",
+          "city": "Edegem",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Gent",
+          "status": "RECRUITING",
+          "city": "Ghent",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Brussel",
+          "status": "RECRUITING",
+          "city": "Jette",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Leuven",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Cross Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Sunnybrook Research Institute",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Centre",
+          "status": "COMPLETED",
+          "city": "Toronto",
+          "country": "Canada"
+        },
+        {
+          "facility": "BC Cancer - Vancouver",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "country": "Canada"
+        },
+        {
+          "facility": "West China Hospital, Sichuan University",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "country": "China"
+        },
+        {
+          "facility": "Sun Yat-sen University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Chu Bordeaux",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Georges Franăois Leclerc",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Claude Huriez - Chu Lille",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Hăpital de La Timone",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Chu Nantes - Hătel Dieu",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Claudius Regaud",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "ICL - Alexis Vautrin",
+          "status": "RECRUITING",
+          "city": "Vandœuvre-lès-Nancy",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Krankenhaus Nordwest GmbH",
+          "status": "RECRUITING",
+          "city": "Frankfurt",
+          "country": "Germany"
+        },
+        {
+          "facility": "Bacs-Kiskun Varmegyei Oktatokorhaz",
+          "status": "RECRUITING",
+          "city": "Kecskemét",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Humanitas Gavazzeni",
+          "status": "RECRUITING",
+          "city": "Bergamo",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Ospedale Policlinico San Martino",
+          "status": "RECRUITING",
+          "city": "Genova",
+          "country": "Italy"
+        },
+        {
+          "facility": "AOU Federico II - Oncologia Clinica",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Centro Ricerche Cliniche di Verona s.r.l.",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Saitama Medical University International Medical Center",
+          "status": "RECRUITING",
+          "city": "Hidaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "HAKUAIKAI Social Medical Corporation Sagara Hospital",
+          "status": "RECRUITING",
+          "city": "Kagoshima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanagawa Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa-shi",
+          "country": "Japan"
+        },
+        {
+          "facility": "NHO Shikoku Cancer Center",
+          "status": "RECRUITING",
+          "city": "Matsuyama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shizuoka Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nagaizumi-cho",
+          "country": "Japan"
+        },
+        {
+          "facility": "Aichi Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital",
+          "status": "RECRUITING",
+          "city": "Osakasayama-shi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Saitama Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saitama",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Cancer Institute Hospital of JFCR",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "SHOWA Medical University Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Yokohama City University Medical Center",
+          "status": "RECRUITING",
+          "city": "Yokohama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Amsterdam UMC locatie Vumc",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Universitair Medisch Centrum Groningen",
+          "status": "RECRUITING",
+          "city": "Groningen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Leids Universitair Medisch Centrum",
+          "status": "RECRUITING",
+          "city": "Leiden",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Maastricht University Medical Center",
+          "status": "RECRUITING",
+          "city": "Maastricht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Radboud University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nijmegen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Akershus universitetssykehus",
+          "status": "COMPLETED",
+          "city": "Lørenskog",
+          "country": "Norway"
+        },
+        {
+          "facility": "Haukeland universitetssjukehus",
+          "status": "COMPLETED",
+          "city": "Lørenskog",
+          "country": "Norway"
+        },
+        {
+          "facility": "Oslo Universitetssykehus HF, Radiumhospitalet",
+          "status": "RECRUITING",
+          "city": "Oslo",
+          "country": "Norway"
+        },
+        {
+          "facility": "Kyungpook National University Chilgok Hospital",
+          "status": "RECRUITING",
+          "city": "Daegu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "National Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Cha Bundang Medical Center, Cha University",
+          "status": "RECRUITING",
+          "city": "Seongnam",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital",
+          "status": "RECRUITING",
+          "city": "Seongnam",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitari Vall D'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinic de Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital de La Santa Creu I Sant Pau",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañon",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramon Y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "HOSPITAL REGIONAL UNIVERSITARIO de MALAGA AVDA.",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen Macarena",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Kaohsiung Chang Gung Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Kaohsiung City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taichung Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "MacKay Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Koo Foundation Sun Yat-Sen Cancer Center",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Chang Gung Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Taoyuan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Addenbrooke's Hospital",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital Coventry",
+          "status": "RECRUITING",
+          "city": "Coventry",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Barts Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Free Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Altnagelvin Area Hospital",
+          "status": "RECRUITING",
+          "city": "Londonderry",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Nottingham City Hospital Campus",
+          "status": "RECRUITING",
+          "city": "Nottingham",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D013274",
+          "term": "Stomach Neoplasms"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D002583",
+          "term": "Uterine Cervical Neoplasms"
+        },
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        },
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        },
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        },
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D000077277",
+          "term": "Esophageal Squamous Cell Carcinoma"
+        },
+        {
+          "id": "D004938",
+          "term": "Esophageal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D013272",
+          "term": "Stomach Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D002577",
+          "term": "Uterine Cervical Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D018307",
+          "term": "Neoplasms, Squamous Cell"
+        },
+        {
+          "id": "D004935",
+          "term": "Esophageal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

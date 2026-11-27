@@ -1,0 +1,355 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07091019",
+      "briefTitle": "A Real-world Chronic Myelogenous Leukemia (CML) Patient Disease Registry to Describe Patient Experience and Clinical Outcomes Among Patients With CML Receiving Approved First or Second Line Tyrosine Kinase Inhibitor (TKI) Therapy",
+      "officialTitle": "A Real-world Chronic Myelogenous Leukemia (CML) Patient Disease Registry to Describe Patient Experience and Clinical Outcomes Among Patients With CML Receiving Approved First or Second Line Tyrosine Kinase Inhibitor (TKI) Therapy",
+      "acronym": "ASC4REAL-2"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2033-04-20",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2033-04-20",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-14",
+      "studyFirstSubmitQcDate": "2025-07-28",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This CML disease registry (ASC4REAL-2) aims to gather evidence on the tolerability, safety, effectiveness, and patient-reported outcomes (PRO) in real-world healthcare from patients with Ph+-CML-CP treated with TKIs approved for 1L and 2L, including prospective follow-up for 5 years identifying and describing long-term treatment outcomes."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Myelogenous Leukemia - Chronic Phase"
+      ],
+      "keywords": [
+        "CML,",
+        "CMP-CP,",
+        "ASC4REAL,",
+        "ASC4REAL-2,",
+        "chronic phase,",
+        "BCR-ABL, MMR,",
+        "TKI,",
+        "Tyrosine Kinase Inhibitor,",
+        "molecular response,",
+        "adult,",
+        "registry,",
+        "PRO,",
+        "patient reported outcome,",
+        "QOL,",
+        "quality of life,",
+        "asciminib,",
+        "bosutinib,",
+        "imatinib,",
+        "nilotinib,",
+        "dasatinib"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "5 Years",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 1000,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Asciminib",
+          "description": "Patients who started their 1L or 2L asciminib following FDA approval on or after Oct-2024 OR Patients who have exited an asciminib interventional study in US for 1L/2L CML and are continuing treatment with asciminib in routine medical care",
+          "interventionNames": [
+            "Other: TKIs"
+          ]
+        },
+        {
+          "label": "Bosutinib",
+          "description": "Patients who started 1L or 2L bosutinib on or after Oct-2021",
+          "interventionNames": [
+            "Other: TKIs"
+          ]
+        },
+        {
+          "label": "Dasatinib",
+          "description": "Patients who started 1L or 2L dasatinib on or after Oct-2021",
+          "interventionNames": [
+            "Other: TKIs"
+          ]
+        },
+        {
+          "label": "Imatinib",
+          "description": "Patients who started 1L or 2L imatinib on or after Oct-2021",
+          "interventionNames": [
+            "Other: TKIs"
+          ]
+        },
+        {
+          "label": "Nilotinib",
+          "description": "Patients who started 1L or 2L nilotinib on or after Oct-2021",
+          "interventionNames": [
+            "Other: TKIs"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "TKIs",
+          "description": "There is no treatment allocation for NIS trials. Patients administered TKI (asciminib, bosutinib, dasatinib, imatinib, nilotinib) by prescription will be enrolled.",
+          "armGroupLabels": [
+            "Asciminib",
+            "Bosutinib",
+            "Dasatinib",
+            "Imatinib",
+            "Nilotinib"
+          ],
+          "otherNames": [
+            "Scemblix, Bosulif, Sprycel, Gleevec, Tasigna"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rate of discontinuation of index TKI due to AEs",
+          "description": "Rate of discontinuation of index Tyrosine kinase inhibitor (TKI) due to Adverse Events (AEs)",
+          "timeFrame": "Up to 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years or older at the time of Ph+-CML-CP diagnosis.\n* Receiving TKI treatment (asciminib, bosutinib, dasatinib, imatinib, or nilotinib) in routine medical care either as initial therapy or after 1 prior TKI therapy.\n* Receiving treatment at US and US territories (i.e., Puerto Rico) medical practice (e.g. community-based, office-based, hospital-based, academic).\n* Signed informed consent form (ICF) prior to participation in the study including agreement to be tokenized so that the patient's anonymized RWD (EMRs and/or claims data) can be accessed.\n\nExclusion Criteria:\n\n* Active participation in an interventional trial that may influence the management of their Ph+-CML-CP disease.\n* Currently being treated with a CML TKI in 3L or beyond.\n* Known presence of T315I mutation.\n* Currently in TFR phase and are not on active CML TKI therapy.\n* Previously received treatment with a prior stem cell transplant\n* Pregnant or nursing (lactating) female.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "100 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with Ph+-CML-CP who, at enrollment, are receiving 1 of 5 TKI treatments included in this registry either as initial therapy or after 1 prior TKI therapy.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Stockton Hematology Oncology Medical Group Inc",
+          "status": "RECRUITING",
+          "city": "Stockton",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Lundquist Inst BioMed at Harbor",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stamford Hospital",
+          "status": "RECRUITING",
+          "city": "Stamford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Sacred Heart Medical Oncology",
+          "status": "RECRUITING",
+          "city": "Pensacola",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Specialists of Central Illinois",
+          "status": "RECRUITING",
+          "city": "Decatur",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "St Agnes Hospital",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Truman Medical Center",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "NY Cancer and Blood Specialists",
+          "status": "RECRUITING",
+          "city": "East Setauket",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "SUNY Upstate Medical University",
+          "status": "RECRUITING",
+          "city": "Syracuse",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Tri-County Hematology and Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Oncology Specialists Salem",
+          "status": "RECRUITING",
+          "city": "Salem",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Avera Cancer",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor Scott and White Research",
+          "status": "RECRUITING",
+          "city": "Temple",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "MultiCare Health System Institute",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015466",
+          "term": "Leukemia, Myeloid, Chronic-Phase"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015464",
+          "term": "Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+        },
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

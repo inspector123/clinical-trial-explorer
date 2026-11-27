@@ -1,0 +1,525 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07226843",
+      "briefTitle": "A Study of LY4584180 in Adult Participants With Previously Treated Blood Cancers",
+      "officialTitle": "NOVA-BCL6-1, A First-in-Human, Multicenter Phase 1a/1b Study to Investigate Safety, Tolerability, Pharmacokinetics, and Efficacy of LY4584180 in Adult Participants With Previously Treated Hematologic Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-04-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-11-07",
+      "studyFirstSubmitQcDate": "2025-11-07",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The main purpose of this study is to evaluate safety and efficacy, and measure how much LY4584180 gets into the bloodstream and how long it takes the body to eliminate it in patients with previously treated blood cancers. For each participant, the study could last about 9 months or possibly longer including screening."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lymphoma, Non-Hodgkin's",
+        "Lymphoma, Diffuse Large B-Cell",
+        "Follicular Lymphoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 460,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1a-Monotherapy Dose Escalation (Cohort A1)",
+          "type": "EXPERIMENTAL",
+          "description": "LY4584180 monotherapy administered orally",
+          "interventionNames": [
+            "Drug: LY4584180"
+          ]
+        },
+        {
+          "label": "Phase 1a-Monotherapy Dose Optimization (Cohort A2)",
+          "type": "EXPERIMENTAL",
+          "description": "LY4584180 monotherapy administered orally",
+          "interventionNames": [
+            "Drug: LY4584180"
+          ]
+        },
+        {
+          "label": "Phase 1b-Dose Expansion-Monotherapy (Cohort B1-B3)",
+          "type": "EXPERIMENTAL",
+          "description": "LY4584180 monotherapy administered orally",
+          "interventionNames": [
+            "Drug: LY4584180"
+          ]
+        },
+        {
+          "label": "Phase 1b-Dose Expansion-Combination (Cohort B4)",
+          "type": "EXPERIMENTAL",
+          "description": "LY4584180 administered orally in combination with rituximab administered through IV infusion",
+          "interventionNames": [
+            "Drug: LY4584180",
+            "Drug: Rituximab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "LY4584180",
+          "description": "administered orally",
+          "armGroupLabels": [
+            "Phase 1a-Monotherapy Dose Escalation (Cohort A1)",
+            "Phase 1a-Monotherapy Dose Optimization (Cohort A2)",
+            "Phase 1b-Dose Expansion-Combination (Cohort B4)",
+            "Phase 1b-Dose Expansion-Monotherapy (Cohort B1-B3)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rituximab",
+          "description": "administered through IV infusion",
+          "armGroupLabels": [
+            "Phase 1b-Dose Expansion-Combination (Cohort B4)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Dose-Limiting Toxicities (DLTs) and DLT-Equivalent Toxicities",
+          "description": "Number of Dose-Limiting Toxicities (DLTs) and DLT-Equivalent Toxicities",
+          "timeFrame": "Baseline up to Day 28"
+        },
+        {
+          "measure": "Number of Participants with One or More Serious Adverse Events (SAEs) Considered by the Investigator to be Related to Study Drug Administration",
+          "description": "Number of Participants with One or More Serious Adverse Events (SAEs) Considered by the Investigator to be Related to Study Drug Administration",
+          "timeFrame": "Baseline up to 3 Years"
+        },
+        {
+          "measure": "To Evaluate the Preliminary Antitumor Activity of LY4584180: Objective Response Rate (ORR)",
+          "description": "To Evaluate the Preliminary Antitumor Activity of LY4584180: Objective Response Rate (ORR)",
+          "timeFrame": "Baseline up to 3 Years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Has been treated for the following blood cancers and has received at least 2 prior lines of systemic therapy or not eligible for available therapy:\n\n  * Diffuse large B-cell lymphoma - not otherwise specified\n  * High-grade B-cell lymphoma\n  * Diffuse large B-cell lymphoma - transformed from indolent lymphomas\n  * Follicular large B-cell lymphoma\n  * Follicular lymphoma\n  * Other non-Hodgkin lymphoma\n* Has measurable disease\n* Has discontinued all previous treatments for cancer and has recovered from the immediate effects of therapy\n\nExclusion Criteria:\n\n* Has an active second cancer\n* Has known central nervous system (CNS) involvement by systemic lymphoma. Patients with previous treatment for CNS involvement who are neurologically stable and without evidence of active CNS disease may be eligible and enrolled if a compelling clinical rationale is provided by the Investigator and with documented Sponsor approval.\n* Has known Cytomegalovirus infection. Participants with negative status are eligible\n* Has known hepatitis B or C infection or uncontrolled HIV\n* Has known significant heart disease",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic - Scottsdale",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Los Angeles (UCLA) - Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco (UCSF) - Helen Diller Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Colorado Blood Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami - Sylvester Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - Sarasota",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University (OSU)",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University (OHSU)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - DFW (Sammons CC)",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor College of Medicine",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Healthcare",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington - Fred Hutchinson Cancer Center (Seattle Cancer Care Alliance)",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Hospital and the Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "CHU de Nantes - Hotel-Dieu",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Curie",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Bordeaux - Hopital Haut-Leveque - Centre Francois Magendie",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pessac",
+          "country": "France"
+        },
+        {
+          "facility": "HCL Centre Hospitalier Lyon Sud",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pierre-Bénite",
+          "country": "France"
+        },
+        {
+          "facility": "Oncopole Claudius Regaud",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Charite Universitaetsmedizin Berlin",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Koeln (AoeR)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Essen",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Frankfurt am Main",
+          "country": "Germany"
+        },
+        {
+          "facility": "IRCCS Azienda Ospedaliero-Universitaria di Bologna - Policlinico di Sant Orsola",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Okayama University Hospital",
+          "status": "RECRUITING",
+          "city": "Okayama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Cancer Institute Hospital of JFCR",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Pratia Onkologia Katowice",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Katowice",
+          "country": "Poland"
+        },
+        {
+          "facility": "Pratia MCM Krakow",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Krakow",
+          "country": "Poland"
+        },
+        {
+          "facility": "AIDPORT Sp. z o.o.",
+          "status": "RECRUITING",
+          "city": "Skorzewo",
+          "country": "Poland"
+        },
+        {
+          "facility": "Instytut Hematologii i Transfuzjologii w Warszawie",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Institut Catala d'Oncologia - L'Hospitalet",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "South Texas Accelerated Research Therapeutics (START) Madrid - Hospital Fundacion Jimenez Diaz",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "King's College Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden NHS Foundation Trust",
+          "status": "NOT_YET_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Nottingham City Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nottingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Derriford Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Plymouth",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital Southampton NHS Foundation Trust",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Southampton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D016403",
+          "term": "Lymphoma, Large B-Cell, Diffuse"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

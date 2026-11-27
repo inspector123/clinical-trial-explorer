@@ -1,0 +1,431 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06444815",
+      "briefTitle": "A Study of VET3-TGI in Patients With Solid Tumors",
+      "officialTitle": "A Phase 1/1b Study of VET3-TGI Administered Alone and in Combination With Atezolizumab in Patients With Advanced Solid Tumors",
+      "acronym": "STEALTH-001"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-04",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-09-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-09-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-05-30",
+      "studyFirstSubmitQcDate": "2024-05-30",
+      "studyFirstPostDateStruct": {
+        "date": "2024-06-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "KaliVir Immunotherapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "VET3-TGI is an oncolytic immunotherapy designed to treat advanced cancers. VET3-TGI has not been given to human patients yet, and the current study is designed to find a safe and effective dose of VET3-TGI when administered by direct injection into tumor(s) (called an intratumoral injection) or when given intravenously (into the vein) both alone and in combination with atezolizumab in patients with solid tumors (STEALTH-001).",
+      "detailedDescription": "VET3-TGI was changed in a laboratory to infect and kill cancer cells, leaving healthy cells alone. This is a Phase 1 dose escalation (and expansion) study with VET3-TGI administered by direct injection into tumor(s) or by intravenous infusion. The dose escalation has 4 groups: the first group (Group A) will determine the highest tolerated dose of VET3-TGI when injected into tumor(s); the second group (Group C) will determine the highest tolerated dose of VET3-TGI when infused into the vein. The third and fourth groups (Group B and D) will combine VET3-TGI with atezolizumab. These groups will begin at the highest tolerated dose determined in Group B and Group D, respectively.\n\nOnce the highest tolerated dose is found for each of these groups, that dose may be expanded to up to 15 additional patients to better examine the efficacy of VET3-TGI."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor, Adult",
+        "Microsatellite Stable Colorectal Cancer",
+        "Head and Neck Squamous Cell Carcinoma",
+        "Cervical Cancer",
+        "Kidney Cancer",
+        "Renal Cell Carcinoma",
+        "Melanoma Stage IV",
+        "Merkel Cell Carcinoma of Skin",
+        "Mesothelioma",
+        "Non-small Cell Lung Cancer",
+        "Cutaneous Squamous Cell Carcinoma (CSCC)",
+        "Urothelial Carcinoma Bladder",
+        "Squamous Cell Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group A: VET3-TGI alone intratumoral",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation of VET3-TGI alone administered by direct injection into tumor(s) x 4. Booster injections of VET3-TGI are permitted for up to 2 years.",
+          "interventionNames": [
+            "Drug: VET3-TGI"
+          ]
+        },
+        {
+          "label": "Group B: VET3-TGI intratumoral in combination with atezolizumab",
+          "type": "EXPERIMENTAL",
+          "description": "VET3-TGI will be given in combination with atezolizumab at the highest tolerated dose from Group A. Atezolizumab will be administered via intravenous (IV) infusion for up to 2 years.",
+          "interventionNames": [
+            "Drug: VET3-TGI",
+            "Drug: Atezolizumab"
+          ]
+        },
+        {
+          "label": "Group C: VET3-TGI alone intravenous",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation of VET3-TGI alone administered by IV infusion x 6. Booster infusions of VET3-TGI are permitted for up to 2 years.",
+          "interventionNames": [
+            "Drug: VET3-TGI"
+          ]
+        },
+        {
+          "label": "Group D: VET3-TGI intravenous in combination with atezolizumab",
+          "type": "EXPERIMENTAL",
+          "description": "VET3-TGI will be given in combination with atezolizumab at the highest tolerated dose from Group C. Atezolizumab will be administered via intravenous (IV) infusion for up to 2 years.",
+          "interventionNames": [
+            "Drug: VET3-TGI",
+            "Drug: Atezolizumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VET3-TGI",
+          "description": "Oncolytic vaccinia virus engineered with immunomodulatory transgenes",
+          "armGroupLabels": [
+            "Group A: VET3-TGI alone intratumoral",
+            "Group B: VET3-TGI intratumoral in combination with atezolizumab",
+            "Group C: VET3-TGI alone intravenous",
+            "Group D: VET3-TGI intravenous in combination with atezolizumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Atezolizumab",
+          "description": "anti-pd-L1 antibody",
+          "armGroupLabels": [
+            "Group B: VET3-TGI intratumoral in combination with atezolizumab",
+            "Group D: VET3-TGI intravenous in combination with atezolizumab"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of adverse events with VET3-TGI alone or in combination with atezolizumab",
+          "description": "Percentage of patients with adverse events by grade as determined by NCI CTCAE v5.0",
+          "timeFrame": "108 months"
+        },
+        {
+          "measure": "Incidence of dose limiting toxicities reported with VET3-TGI alone or in combination with atezolizumab",
+          "description": "Number of dose limiting toxicities, as defined in the protocol, by dose group",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Determine the recommended Phase 2 dose",
+          "description": "he highest dose of VET3-TGI in each group that can be administered where fewer than 2 patients have a dose-limiting safety event alone or when combined with atezolizumab as assessed by NCI CTCAE v.5.0 during the Phase 1 dose escalation",
+          "timeFrame": "4 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Have pathologically confirmed, advanced, unresectable, or metastatic solid tumors. Preferred indications include, but are not limited to, breast carcinoma, bladder carcinoma, cervical squamous carcinoma, colorectal carcinoma, esophageal carcinoma, head and neck squamous carcinoma, renal cell carcinoma, ovarian carcinoma, sarcoma, thymoma, and uterine carcinoma.\n* Failed, intolerant to, or refused potentially curative treatment options, including but not limited to, standard of care molecularly targeted agents, immunotherapy (e.g., anti -pembrolizumab/PDL1 antibodies), and chemotherapy\n* Measurable disease as per RECIST 1.1 criteria\n* At least one tumor amenable to safe ITu injections and/or biopsies\n* ECOG performance status 0 or 1\n* Demonstrate adequate organ function\n* Must be willing to comply with all protocol procedures and adhere to post-treatment care instructions\n\nAdditional Inclusion criteria exist\n\nKey Exclusion Criteria:\n\n* Prior systemic therapy washout (dependent upon the therapy)\n* Requires use of anti-platelet or anti-coagulant therapy that cannot be safely suspended for per protocol biopsies or intra-tumoral injections.\n* CNS metastases and/or carcinomatous meningitis that have not been completely resected or completely irradiated.\n* Prior history of myocarditis\n* Known HIV/AIDS, active HBV or HCV infection.\n* Receiving high dose immunosuppressive medication or has a significant immunodeficiency (e.g. transplant recipient, etc).\n\nAdditional Exclusion criteria exist",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "USC/Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Health Network",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC- Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Crowley Cancer Research/Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington, Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077195",
+          "term": "Squamous Cell Carcinoma of Head and Neck"
+        },
+        {
+          "id": "D002583",
+          "term": "Uterine Cervical Neoplasms"
+        },
+        {
+          "id": "D007680",
+          "term": "Kidney Neoplasms"
+        },
+        {
+          "id": "D002292",
+          "term": "Carcinoma, Renal Cell"
+        },
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D008654",
+          "term": "Mesothelioma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D002577",
+          "term": "Uterine Cervical Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D000236",
+          "term": "Adenoma"
+        },
+        {
+          "id": "D018301",
+          "term": "Neoplasms, Mesothelial"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D018307",
+          "term": "Neoplasms, Squamous Cell"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

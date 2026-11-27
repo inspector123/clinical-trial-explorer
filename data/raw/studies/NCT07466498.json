@@ -1,0 +1,347 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07466498",
+      "briefTitle": "Estrogen to Improve Quality of Life for Men With Newly Diagnosed or Recurrent Metastatic Hormone Sensitive Prostate Cancer, EQUIP Trial",
+      "officialTitle": "Estrogen for Quality-of-Life and Immune Modulation in Prostate Cancer (EQUIP)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-06-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-06-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-02-23",
+      "studyFirstSubmitQcDate": "2026-03-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Institute for Prostate Cancer Research (IPCR)",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial compares giving estrogen with an androgen receptor signaling inhibitor to standard of care luteinizing hormone-releasing hormone (LHRH) analogues with an androgen receptor signaling inhibitor for improving quality of life for patients with hormone sensitive prostate cancer that is newly diagnosed or that has come back after a period of improvement (recurrent) and has spread from where it first started (primary site) to other places in the body (metastatic). Standard prostate cancer treatment decreases hormone levels, specifically estrogen, in the body which can lead to hot flashes, fatigue, decreased bone health, and cardiovascular and metabolic dysfunction. Transdermal estrogen may help to alleviate these symptoms. Androgen receptor signaling inhibitors work by blocking the effects of androgen (a male reproductive hormone) to stop the growth and spread of tumor cells. LHRH analogues are a type of androgen deprivation therapy that blocks the use of androgen by the tumor cells. Giving estrogen with androgen receptor signaling inhibitor may improve quality of life in men with newly diagnosed or recurrent metastatic hormone sensitive prostate cancer.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 cohorts.\n\nCOHORT 1: Patients receive standard of care LHRH agonist or LHRH antagonist according to the Food and Drug Administration approved dose and schedule in the absence of disease progression or unacceptable toxicity. Starting 4 weeks after initiation of LHRH agonist/antagonist, patients also receive androgen receptor signaling inhibitor (ARSI) per physician's choice for a minimum of 12 weeks in the absence of disease progression or unacceptable toxicity. Patients with a median daily hot flash score ≥ 6 after 12 weeks of therapy may crossover to cohort 2. Patients undergo computed tomography (CT) scan or magnetic resonance imaging (MRI), bone scan, dual x-ray absorptiometry (DEXA) scan and blood sample collection throughout the study.\n\nCOHORT 2: Patients receive estrogen via four transdermal patches twice weekly (BIW) on days 1, 4, 8, 12, 16, 20, 24 and 28 of cycle 1. Once castrate levels of testosterone are confirmed (\\< 20 ng/dL), patients receive three patches BIW on days 1, 4, 8, 12, 16, 20, 24 and 28 of cycles thereafter. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity. Patients whose testosterone levels rise above castrate levels at any time while receiving three patches BIW then increase to four patches BIW. Starting 4 weeks after initiation of transdermal estrogen, patients also receive ARSI per physician's choice for a minimum of 12 weeks in the absence of disease progression or unacceptable toxicity. Patients undergo CT scan or MRI, bone scan, DEXA scan and blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up at 30 days and every 6 months for 2 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Castration-Sensitive Prostate Adenocarcinoma",
+        "Metastatic Castration-Sensitive Prostate Adenocarcinoma",
+        "Stage IVB Prostate Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Patients in cohort 1 with a median daily hot flash score ≥ 6 after 12 weeks of therapy may cross-over to cohort 2.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive standard of care LHRH agonist or LHRH antagonist according to the Food and Drug Administration approved dose and schedule in the absence of disease progression or unacceptable toxicity. Starting 4 weeks after initiation of LHRH agonist/antagonist, patients also receive ARSI per physician's choice for a minimum of 12 weeks in the absence of disease progression or unacceptable toxicity. Patients with a median daily hot flash score ≥ 6 after 12 weeks of therapy may crossover to cohort 2. Patients undergo CT scan or MRI, bone scan, DEXA scan and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Drug: Androgen Receptor Pathway Inhibitor",
+            "Procedure: Bone Scan",
+            "Procedure: Computed Tomography",
+            "Procedure: Dual X-ray Absorptiometry",
+            "Biological: Gonadotropin-releasing Hormone Analog",
+            "Procedure: Magnetic Resonance Imaging",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Cohort 2 (Estrogen and ARSI)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive estrogen via four transdermal patches BIW on days 1, 4, 8, 12, 16, 20, 24 and 28 of cycle 1. Once castrate levels of testosterone are confirmed (\\< 20 ng/dL), patients receive three patches BIW on days 1, 4, 8, 12, 16, 20, 24 and 28 of cycles thereafter. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity. Patients whose testosterone levels rise above castrate levels at any time while receiving three patches BIW then increase to four patches BIW. Starting 4 weeks after initiation of transdermal estrogen, patients also receive ARSI per physician's choice for a minimum of 12 weeks in the absence of disease progression or unacceptable toxicity. Patients undergo CT scan or MRI, bone scan, DEXA scan and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Drug: Androgen Receptor Pathway Inhibitor",
+            "Drug: Transdermal Estrogen",
+            "Procedure: Bone Scan",
+            "Procedure: Computed Tomography",
+            "Procedure: Dual X-ray Absorptiometry",
+            "Procedure: Magnetic Resonance Imaging",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Androgen Receptor Pathway Inhibitor",
+          "description": "Given per standard of care",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "Androgen Receptor Signaling Inhibitor",
+            "AR Pathway Inhibitor",
+            "AR Signaling Inhibitor",
+            "AR Signaling Pathway Inhibitor",
+            "ARPI",
+            "ARSI"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Transdermal Estrogen",
+          "description": "Given via transdermal patch",
+          "armGroupLabels": [
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "Divigel",
+            "Estrodiol Gel",
+            "EstroGel"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Scan",
+          "description": "Undergo bone scan",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "Bone Scintigraphy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT scan",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Dual X-ray Absorptiometry",
+          "description": "Undergo DEXA scan",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "BMD scan",
+            "bone mineral density scan",
+            "DEXA",
+            "DEXA (Bone Density)",
+            "DEXA Scan",
+            "dual energy x-ray absorptiometric scan",
+            "Dual Energy X-ray Absorptiometry",
+            "Dual X-Ray Absorptometry",
+            "DXA",
+            "DXA SCAN"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Gonadotropin-releasing Hormone Analog",
+          "description": "Given per standard of care",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)"
+          ],
+          "otherNames": [
+            "GnRH Agonist",
+            "GnRH Analog",
+            "Gonadotropin-Releasing Hormone Agonist",
+            "Gonadotropin-Releasing Hormone Analogue",
+            "LH-RH agonist",
+            "LH-RH Analogs",
+            "LHRH Agonist",
+            "luteinizing hormone-releasing hormone agonist",
+            "Luteinizing Hormone-Releasing Hormone Analog"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Cohort 1 (LHRH agonist/antagonist and ARSI)",
+            "Cohort 2 (Estrogen and ARSI)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in mean daily hot flash score",
+          "description": "As measured by Mayo Clinic Hot Flash Daily score. Will determine the analysis end time as the final dose of the study drug or 12 weeks whichever occurs first (efficacy analysis) or the 12-week dose (effectiveness analysis). Will then calculate the difference between the first hot flash score after the analysis end time and the baseline hot flash score for each patient, and then use difference-in-difference analysis to compare the mean changes between cohorts 1 and 2 using a two-sample t-test.",
+          "timeFrame": "From baseline to a minimum of 12 weeks combination therapy"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Must be willing to provide informed consent prior to any study specific procedures\n* Age ≥ 18 years\n* Documented histologically confirmed adenocarcinoma of the prostate\n* Patients must have evidence of newly diagnosed or relapsed metastatic hormone sensitive prostate cancer on CT, positron emission tomography (PET), MRI or bone scan\n* No prior chemotherapy for the treatment of hormone sensitive prostate cancer\n* No prior therapy with an LHRH analogue or next-generation androgen receptor-signaling inhibitor (e.g. abiraterone, enzalutamide, etc.). Participants may have initiated on a first-generation androgen receptor (AR) antagonist (e.g. bicalutamide) prior to enrollment\n* Hemoglobin ≥ 9 g/dL with no blood transfusion in the past 28 days (measured within 30 days prior to administration of study treatment)\n* Platelet count ≥ 100 x 10\\^9/L (measured within 30 days prior to administration of study treatment)\n* Absolute neutrophil count (ANC) ≥ 1.5 x 10\\^9/L (measured within 30 days prior to administration of study treatment)\n* Aspartate aminotransferase (AST) or serum glutamic oxaloacetic transaminase (SGOT)/alanine aminotransferase (ALT) or serum glutamic pyruvate transaminase (SGPT) ≤ 2.5 x institutional upper limit of normal (measured within 30 days prior to administration of study treatment)\n* Patient must have creatinine clearance estimated using the Cockcroft-Gault equation (measured within 30 days prior to administration of study treatment)\n* Total bilirubin ≤ 1.5 x institutional upper limit of normal (ULN) with exception for Gilbert's syndrome (measured within 30 days prior to administration of study treatment)\n* Eastern Cooperative Oncology Group (ECOG) performance status ≤ 2\n* Patients must have a life expectancy ≥ 16 weeks\n* Patients must be willing and able to comply with protocol for the duration of the study including undergoing treatment and scheduled visits and examinations\n* At least one lesion (measurable and/or non-measurable) that can be accurately assessed at baseline by CT, MRI and/or bone scan and is suitable for repeated assessment. Subjects without bone metastases must have measurable disease per Response Evaluation Criteria in Solid Tumors (RECIST) version (v) 1.1\n* Male patients and their partners, who are sexually active and of childbearing potential, must agree to the use of two highly effective forms of contraception in combination, throughout the period of taking study treatment and for 6 months after last dose of study drug(s) to prevent pregnancy in a partner\n\nExclusion Criteria:\n\n* Involvement in the planning and/or conduct of the study\n* Other malignancy unless curatively treated with no evidence of disease for ≥ 2 years. Exceptions include adequately treated non-melanoma skin cancer or non-muscle invasive bladder cancer\n* Patients with symptomatic uncontrolled brain metastases. A scan to confirm the absence of brain metastases is not required. Patient with spinal cord compression unless considered to have received definitive therapy for this and evidence of clinically stable disease for 28 days\n* Patients considered inappropriate to receive docetaxel chemotherapy by their treating provider\n* Use of corticosteroids at a dose equivalent to \\> 10 mg of prednisone daily\n* Planning to receive concurrent treatment with another systemic cancer therapy, aside from an LHRH analogue\n* Major surgery within 2 weeks of starting study treatment and patients must have recovered from any effects of any major surgery\n* Patients considered a poor medical risk due to a serious, uncontrolled medical disorder, non-malignant systemic disease or active, uncontrolled infection. Examples include, but are not limited to, uncontrolled ventricular arrhythmia, uncontrolled major seizure disorder, uncontrolled hypertension (blood pressure \\[BP\\] ≥ 165/100), unstable spinal cord compression, superior vena cava syndrome or extensive interstitial lung disease\n* Patients with a known hypersensitivity to transdermal estradiol, LHRH analogue, ARSIs or any of the excipients of these products\n* Patients with known active hepatitis (i.e., hepatitis B or C) due to risk of transmitting the infection through body or other body fluids\n* History of deep vein thrombosis, pulmonary embolism, myocardial infarction, angina, stroke or transient ischemic attack within 5 years of enrollment to the study\n* Known history of protein C, protein S, antithrombin deficiency or other known thrombophilic disorders\n* History of breast cancer\n* History of viral hepatitis unless treated with curative intent and with a documented negative viral load\n* History of systemic lupus erythematosus\n* Evidence of serious and/or unstable pre-existing medical, psychiatric or other condition (including laboratory abnormalities) that could interfere with patient safety or provision of informed consent to participate in this study\n* Any psychological, familial, sociological or geographical condition that could potentially interfere with compliance with the study protocol and follow-up schedule\n* Evidence of a pre-existing condition that, in the opinion of the investigator, would put the patient at risk from estradiol therapy.\n\n  * Some examples include: history of blood clotting disorder, migraines with aura or other focal neurological symptom, angina (New York Heart Association grade III or higher)\n* Prior history of deep venous thrombosis or pulmonary embolism within 5 years prior to enrollment in the study and not currently on systemic anticoagulation\n\n  * Excluded due to risk of venous thromboembolism from hormone supplementation\n* Patients with New York Heart Association (NYHA) class III or IV heart failure or history of a prior myocardial infarction (MI) or cerebrovascular accident (stroke or transient ischemic attack) within 5 years of enrollment to the study\n\n  * Excluded due to increased risk of cardiovascular events with estradiol supplementation",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

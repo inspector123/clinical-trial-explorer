@@ -1,0 +1,180 @@
+{
+  "id": "NCT07021898",
+  "title": "A Study of ERAS-4001 in Patients With Advanced or Metastatic Solid Tumors.",
+  "acronym": "BOREALIS-1",
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Metastatic Solid Tumors"
+  ],
+  "conditionGroups": [
+    "several-or-unspecified-cancers"
+  ],
+  "meshTerms": [
+    "Neoplasm Metastasis",
+    "Neoplasms"
+  ],
+  "keywords": [
+    "Solid Tumor",
+    "Advanced Solid Tumor",
+    "Solid malignancies",
+    "Targeted therapy",
+    "Molecular alterations",
+    "pembrolizumab",
+    "Keytruda",
+    "panitumumab",
+    "Vectibix",
+    "Metastatic solid tumor",
+    "Neoplasms"
+  ],
+  "interventionNames": [
+    "ERAS-4001",
+    "ERAS-4001 in combination"
+  ],
+  "summaryExcerpt": "The main purpose of the study is to assess whether the study drug, ERAS-4001, is safe and tolerable when administered to patients with advanced or metastatic solid tumors with certain KRAS mutations. ERAS-4001 will be given alone or in…",
+  "leadSponsor": {
+    "id": "erasca-inc",
+    "name": "Erasca, Inc.",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 200,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": {
+    "value": 99,
+    "unit": "YEARS"
+  },
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 5,
+  "countryCount": 1,
+  "lastUpdatePosted": "2025-12-03",
+  "statusVerified": "2025-12",
+  "notes": [],
+  "officialTitle": "A Phase 1 First-in-Human Open-label Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Preliminary Efficacy of ERAS-4001 Monotherapy and in Combination in Patients With Advanced Solid Tumors",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT07021898",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "The main purpose of the study is to assess whether the study drug, ERAS-4001, is safe and tolerable when administered to patients with advanced or metastatic solid tumors with certain KRAS mutations. ERAS-4001 will be given alone or in combination with other treatments.",
+  "detailedDescription": "This is a first-in-human, Phase 1/1b, open-label, multicenter clinical study of ERAS-4001 as a monotherapy and in combination with other cancer therapies. The study will commence with dose optimization of ERAS-4001 monotherapy, followed by dose optimization of ERAS-4001 in combination with other cancer therapies.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Willing and able to give written informed consent\n* Pathological documentation of tumor type and mutation prior to the first dose of study drug(s)\n* There is no available standard systemic therapy available for the patient's tumor histology and/or molecular biomarker profile; or standard therapy is intolerable, not effective, or not accessible; or patient has refused standard therapy\n* Able to swallow oral medication\n* Have Eastern Cooperative Oncology Group Performance Status (ECOG PS) of 0 or 1\n* Adequate cardiovascular, hematological, liver, and renal function\n* Willing to comply with all protocol-required visits, assessments, and procedures\n\nExclusion Criteria:\n\n* Previous treatment with a RAS inhibitor\n* Is currently receiving another study therapy or has participated in a study of an investigational agent and received study therapy within 4 weeks of the first dose of ERAS-4001\n* Received prior palliative radiation within 14 days of Cycle 1, Day 1\n* Have primary central nervous system (CNS) tumors\n* Prior surgery (e.g., gastric bypass surgery, gastrectomy) or gastrointestinal dysfunction (e.g., Crohn's disease, ulcerative colitis, short gut syndrome) that may affect drug absorption\n* Have any underlying medical condition, psychiatric condition, or social situation that, in the opinion of the Investigator, would compromise study administration as per protocol or compromise the assessment of AEs\n* Are pregnant or breastfeeding or expecting to conceive or father children within the projected duration of the trial",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "ERAS-4001 Monotherapy Dose Optimization.",
+      "type": "EXPERIMENTAL",
+      "description": "Escalating doses of ERAS-4001 administered orally."
+    },
+    {
+      "label": "ERAS-4001 Combination Dose Optimization",
+      "type": "EXPERIMENTAL",
+      "description": "ERAS-4001 administered orally with another investigational agent."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "ERAS-4001",
+      "type": "DRUG",
+      "description": "ERAS-4001 Administered orally",
+      "otherNames": [],
+      "armLabels": [
+        "ERAS-4001 Monotherapy Dose Optimization."
+      ]
+    },
+    {
+      "name": "ERAS-4001 in combination",
+      "type": "DRUG",
+      "description": "ERAS-4001 Administered orally and in combination with either Keytruda (pembrolizumab) via IV administration or Vectibix (panitumumab) via IV administration.",
+      "otherNames": [
+        "Keytruda (pembrolizumab)",
+        "Vectibix (panitumumab)"
+      ],
+      "armLabels": [
+        "ERAS-4001 Combination Dose Optimization"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Dose Limiting Toxicities (DLT)",
+      "timeFrame": "Study Day 1 up to Day 21"
+    },
+    {
+      "measure": "Maximum tolerated dose (MTD)",
+      "timeFrame": "Study Day 1 up to Day 21"
+    },
+    {
+      "measure": "Recommended dose for expansion (RDE)",
+      "timeFrame": "Study Day 1 up to Day 21"
+    },
+    {
+      "measure": "Adverse Events",
+      "timeFrame": "Study Day 1 up to Day 21"
+    },
+    {
+      "measure": "Plasma concentration (Cmax)",
+      "timeFrame": "Study Day 1 up to Day 65"
+    },
+    {
+      "measure": "Time to achieve Cmax (Tmax)",
+      "timeFrame": "Study Day 1 up to Day 65"
+    },
+    {
+      "measure": "Area under the curve",
+      "timeFrame": "Study Day 1 up to Day 65"
+    },
+    {
+      "measure": "Half-life",
+      "timeFrame": "Study Day 1 up to Day 65"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 5
+    }
+  ],
+  "startDate": {
+    "value": "2025-08-06",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2028-08",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2028-12",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-06-15",
+  "hasResults": false
+}

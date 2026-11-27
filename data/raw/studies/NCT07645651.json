@@ -1,0 +1,191 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07645651",
+      "briefTitle": "Samuraciclib for the Treatment of Patients With Resectable, Borderline Resectable, or Locally Advanced Basal Pancreatic Cancer",
+      "officialTitle": "Phase 1b Window-of-Opportunity Study Evaluating CDK7 Inhibition in Patients With Localized Basal Pancreatic Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-14",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-11-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-06-05",
+      "studyFirstSubmitQcDate": "2026-06-08",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Lopker Family Foundation",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Carrick Therapeutics Limited",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "The V Foundation for Cancer Research",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of samuraciclib in patients with localized pancreatic cancer.",
+      "detailedDescription": "This is a single-institution, single-arm, open-label, Phase 1 study designed to evaluate whether samuraciclib, a cyclin dependent kinase 7 inhibitor (CDK7), alters the cellular functioning of the pancreatic tumor cells.\n\nOUTLINE:\n\nPatients will receive samuraciclib orally (PO) once daily (QD) for 14 days on study following their diagnosis of pancreatic cancer and before starting chemotherapy or undergoing surgery for their cancer. Patients will undergo an endoscopic ultrasound (EUS) with fine needle biopsy (FNB) while on study.\n\nAfter completion of study treatment, patients are followed up at 30 and 90 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Resectable Pancreatic Ductal Adenocarcinoma",
+        "Borderline Resectable Pancreatic Ductal Adenocarcinoma",
+        "Locally Advanced Pancreatic Ductal Adenocarcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (Samuraciclib)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive samuraciclib PO QD for 14 days on study. Treatment continues in the absence of disease progression or unacceptable toxicity. Patients will have a research EUS/FNB on study. Patients also undergo CT scans during screening and blood sample collection on study.",
+          "interventionNames": [
+            "Drug: Samuraciclib",
+            "Procedure: Computed Tomography",
+            "Procedure: Endoscopic Ultrasound Biopsy",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Samuraciclib",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (Samuraciclib)"
+          ],
+          "otherNames": [
+            "CDK7 Inhibitor CT7001",
+            "CT 7001",
+            "CT-7001",
+            "CT7001"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT",
+          "armGroupLabels": [
+            "Treatment (Samuraciclib)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Endoscopic Ultrasound Biopsy",
+          "description": "Undergo EUS/FNB",
+          "armGroupLabels": [
+            "Treatment (Samuraciclib)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (Samuraciclib)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in ribonucleic acid polymerase II serine levels",
+          "description": "Will be assessed by pharmacodynamic changes in primary tumor cells. Pre and post measurements will be compared using a paired t-test at the 2-sided 5% level. Data will be transformed as necessary (e.g. using log-transformation).",
+          "timeFrame": "Within 72 hours post versus pre-samuraciclib treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically proven basal pancreatic adenocarcinoma. Histologies other than adenocarcinoma, or any mixed histologies, will NOT be eligible.\n\n  * Basal tumors are defined as GATA6- and HMGA2+. Tumor cores are considered positive for GATA6 or HMGA2 if greater than 10% of tumor epithelial cells had positive nuclei\n* Resectable, borderline resectable, or locally advanced pancreatic ductal adenocarcinoma (PDA) at diagnosis based on contrast-enhanced CT or magnetic resonance imaging (MRI) (CT or MRI without contrast as part of positron emission tomography (PET)/CT or PET/MRI is NOT acceptable; CT or MRI with contrast as part PET/CT or PET/MRI is acceptable) of the chest, abdomen, and pelvis. The institutional radiologist must review the scans. Resectable, borderline resectable, and locally advanced will be defined by National Comprehensive Cancer Network (NCCN) guidelines version 2.2025.\n\n  * There must be no evidence of metastatic disease\n* Must be 18 years or older\n* Ability to understand and willingness to sign a written informed consent document\n* Archival biopsy specimen collected within 3 months must be available. If not available, a diagnostic EUS/FNB will be performed during screening\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-1\n* Absolute neutrophil count (ANC) ≥ 1,500/mcL (within 14 days prior to study drug)\n* Platelets ≥ 100,000/mcL (within 14 days prior to study drug)\n* Hemoglobin ≥ 9 g/dL (within 14 days prior to study drug)\n* Creatinine clearance ≥ 50 ml/min by Cockcroft-Gault\n* Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) both ≤ 2.5X ULN (within 14 days prior to study drug)\n* Total bilirubin ≤ 1.5X ULN (within 14 days prior to study drug)\n* Participants must not be pregnant or nursing. Women of childbearing potential (WOCBP) must have a negative urine pregnancy test within 72 hours of treatment initiation, where WOCBP are defined as all female participants between 18 - 55 years of age. Participants of child-bearing potential must be willing to employ two highly effective and acceptable forms of contraception for up to 6 months after the final administered dose of investigational agent. A woman is considered to be of reproductive potential if she has had menses at any time in the preceding 12 consecutive months\n* HIV-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months are eligible for this trial\n\nExclusion Criteria:\n\n* Prior radiation\n* Unable to tolerate oral medication, per assessment of the principal investigator (PI)\n* Participants who are receiving other investigational agents\n* Concomitant mediation use should only exclude patients from trial participation when clinically relevant known or predicted drug-drug interactions or potential overlapping toxicities will impact safety or efficacy\n* Uncontrolled or concurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Refractory nausea and vomiting, chronic gastrointestinal diseases or previous significant bowel resection with clinically significant sequelae that precluded adequate absorption of samuraciclib\n* Uncontrolled seizures\n* Active infection\n* Active bleeding diatheses\n* Known active hepatitis B or hepatitis C infection\n* Breastfeeding or pregnancy\n* Receipt of systemic corticosteroids within 14 days before the first dose of study medication\n* Receipt of St. John's Wort within 21 days before the first dose of study medication or of another concomitant medication, herbal supplement, or food that was a strong inhibitor or inducer of CYP3A4, CYP2C19, CYP2D6, or P-glycoprotein activity within 21 days before the first dose of samuraciclib\n* Known hypersensitivity to samuraciclib or any excipient of the product",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

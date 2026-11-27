@@ -1,0 +1,211 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07052630",
+      "briefTitle": "Patient Navigation and the Planning Advance Care Together Website to Improve Goals of Care Conversations in Hematopoietic Cell Transplant Survivors, IMPACT-HCT Trial",
+      "officialTitle": "Improving Goals of Care Conversations With Hematopoietic Cell Transplant Survivors (IMPACT - HCT)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-10-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-02-28",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-06-24",
+      "studyFirstSubmitQcDate": "2025-07-01",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial evaluates the impact of patient navigation and the Planning Advance Care Together (PACT) website, either alone or in combination with one another, on advanced care planning (ACP) in patients with blood cancers who received a hematopoietic cell transplant (HCT). Engagement in ACP, including having goals of care conversations, improves quality of care at the end of life and supporting this should be included in all cancer survivorship care. Patient navigation is a healthcare service that is designed to guide a patient through the healthcare system and reduce barriers to timely screening follow-up, diagnosis, treatment, and supportive care. PACT is a web-based tool that provides information about ACP, assistance with documents for advanced directives, a supportive network and a forum for discussions about ACP. Patients who engage in ACP are more likely to have higher quality of life at the end of life, receive the care they want, die where they prefer, utilize hospice effectively, and are less likely to receive futile, aggressive care at the end of life. For HCT survivors at ongoing risk of death and other disease-related complications, having a plan in place for care they want is critical. Patient navigation and/or the PACT website may improve ACP, including completion of advance care directives and goals of care conversations, in patients with blood cancers who received an HCT.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 4 conditions.\n\nCONDITION 1 (PACT + PATIENT NAVIGATION): Patients interact with the PACT website over 4 weeks and receive a navigation session over 45-60 minutes with a trained health coach to review ACP.\n\nCONDITION 2 (PATIENT NAVIGATION ONLY): Patients receive a navigation session over 45-60 minutes with a trained health coach to review ACP.\n\nCONDITION 3 (PACT ONLY): Patients interact with the PACT website over 4 weeks.\n\nCONDITION 4 (NO PACT/NO PATIENT NAVIGATION): Patients receive standard/usual care for 4 weeks on study.\n\nAfter completion of study intervention, patients are followed up at 4 and 12 weeks."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic and Lymphatic System Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "FACTORIAL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Condition 1 (PACT, patient navigation)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients interact with the PACT website over 4 weeks and receive a navigation session over 45-60 minutes with a trained health coach to review ACP.",
+          "interventionNames": [
+            "Other: Internet-Based Intervention",
+            "Behavioral: Patient Navigation",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Condition 2 (patient navigation)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive a navigation session over 45-60 minutes with a trained health coach to review ACP.",
+          "interventionNames": [
+            "Behavioral: Patient Navigation",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Condition 3 (PACT)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients interact with the PACT website over 4 weeks.",
+          "interventionNames": [
+            "Other: Internet-Based Intervention",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Condition 4 (standard/usual care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive standard/usual care for 4 weeks on study.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: Survey Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Internet-Based Intervention",
+          "description": "Interact with PACT website",
+          "armGroupLabels": [
+            "Condition 1 (PACT, patient navigation)",
+            "Condition 3 (PACT)"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Patient Navigation",
+          "description": "Receive a patient navigation session",
+          "armGroupLabels": [
+            "Condition 1 (PACT, patient navigation)",
+            "Condition 2 (patient navigation)"
+          ],
+          "otherNames": [
+            "Patient Navigator Program"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Receive standard/usual care",
+          "armGroupLabels": [
+            "Condition 4 (standard/usual care)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Condition 1 (PACT, patient navigation)",
+            "Condition 2 (patient navigation)",
+            "Condition 3 (PACT)",
+            "Condition 4 (standard/usual care)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Feasibility (Rate of enrollment)",
+          "description": "Descriptive statistics will be run, including means and standard deviations for continuous data and frequencies and proportions for categorical data. Feasibility cutoffs will be based on prior research and include \\>= 50% of eligible patients will enroll in the study.",
+          "timeFrame": "At baseline"
+        },
+        {
+          "measure": "Feasibility (Rate of completion of intervention components)",
+          "description": "For the patient navigation component, this means that patients participate in the single patient navigation session with a health coach. For the Planning Advance Care Together (PACT) condition, this means that patients set up an account with the PACT website and engage in at least accessing the website. Feasibility cutoffs will be based on prior research and include \\>= 50% of enrolled patients will adhere to and complete assigned intervention components and study-related assessments.",
+          "timeFrame": "At 12 weeks post intervention"
+        },
+        {
+          "measure": "Feasibility (Rate of completion of study assessments)",
+          "description": "Descriptive statistics will be run, including means and standard deviations for continuous data and frequencies and proportions for categorical data. Feasibility cutoffs will be based on prior research and include \\>= 50% of enrolled patients will adhere to and complete assigned intervention components and study-related assessments.",
+          "timeFrame": "At baseline, and at 4 and 12 weeks post intervention"
+        },
+        {
+          "measure": "Acceptability of intervention",
+          "description": "Will be measured using the 4-item Acceptability of Intervention Measure. Items are rated on a 5-point Likert scale. Acceptability will be defined as a median score of \\>= 4.",
+          "timeFrame": "At 4 weeks post intervention"
+        },
+        {
+          "measure": "Completion of advance directives",
+          "description": "Questions asking patients whether they have completed a do not resuscitate (DNR) order, living will or identified a health care proxy. This item is scored as having no advance directives (0) to all advance directives completed (3). In addition to the primary outcome of advance directives (0 to 3 score), investigators will also examine each outcome separately (e.g., yes/no to completing a health care proxy) as secondary measures.",
+          "timeFrame": "At baseline, and at 4 and 12 weeks post intervention"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Received a transplant for a hematologic malignancy\n* Current age 18 years of age or older\n* Currently 1 to 5 years after HCT\n* Ability to speak and read English\n* Has not completed all advance directives and/or had a goals of care (GOC) conversation with their physician\n* Access to the internet (via computer, tablet, or mobile device)\n\nExclusion Criteria:\n\n* Unable to provide informed consent\n* Uncontrolled psychiatric conditions (confirmed through electronic health record \\[EHR\\] by study staff)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

@@ -1,0 +1,184 @@
+{
+  "id": "NCT06525298",
+  "title": "EIS-12656 as Single Agent and in Combination in Patients With Specified Solid Tumors",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1_PHASE2",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Advanced Solid Tumor",
+    "Homologous Recombination Deficiency",
+    "HRR Deficiency"
+  ],
+  "conditionGroups": [
+    "several-or-unspecified-cancers"
+  ],
+  "meshTerms": [],
+  "keywords": [],
+  "interventionNames": [
+    "EIS-12656",
+    "PARPi",
+    "Trastuzumab deruxtecan",
+    "Darolutamide (BAY 1841788)"
+  ],
+  "summaryExcerpt": "This trial investigates a new drug, EIS-12656, in participants with specified advanced solid tumors carrying pre-specified mutations. The trial consists of a dose escalation part (Phase 1) and a dose expansion part (Phase 2).",
+  "leadSponsor": {
+    "id": "eisbach-bio-gmbh",
+    "name": "Eisbach Bio GmbH",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 240,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 4,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-11-10",
+  "statusVerified": "2026-11",
+  "notes": [],
+  "officialTitle": "A Phase 1/2, Open Label Trial to Investigate the Safety, Tolerability, and Preliminary Efficacy of EIS-12656 as Single Agent and in Combination With a Poly-ADP Ribose Polymerase (PARP) Inhibitor, Trastuzumab Deruxtecan (T-DXd), or Darolutamide in Patients With Specified Solid Tumors",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06525298",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "text",
+  "briefSummary": "This trial investigates a new drug, EIS-12656, in participants with specified advanced solid tumors carrying pre-specified mutations. The trial consists of a dose escalation part (Phase 1) and a dose expansion part (Phase 2).",
+  "detailedDescription": "The trial is a Phase 1/2, open label, uncontrolled trial to investigate the safety and preliminary efficacy of EIS-12656 alone or in combination with a PARPi, T-DXd or darolutamide in patients with specified advanced or metastatic solid tumors with homologous recombination deficient (HRD) mutations.\n\nIn the Phase 1 dose escalation phase participants will receive ascending doses of EIS-12656 to evaluate the safety and tolerability and to determine an effective and safe dose for the Phase 2 part.\n\nIn the Phase 2 dose expansion phase participants will either receive EIS-12656 monotherapy at the recommended Phase 2 dose (RP2D) (Module 1) or EIS-12656 in combination with a PARPi (Module 2), or T-DXd (Modules 3), or darolutamide (Module 4). The objective is to evaluate the safety and tolerability and anti-tumor activity of EIS-12656 alone or in combination.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Recurrent locally advanced or metastatic solid tumors\n* Homologous recombination deficient mutations\n* Progressed on at least on prior line of treatment or intolerant to additional effective standard therapy\n* Measurable disease (RECIST 1.1 Criteria)\n* Adequate organ and bone marrow function\n* ECOG Performance Status 0 or 1\n* Life expectancy \\> 3 months\n\nExclusion Criteria:\n\n* History or evidence of any clinically relevant gastrointestinal disease\n* Radiation therapy within ≤2 weeks\n* Significant cardiovascular disease\n* Uncontrolled, active, symptomatic brain metastases",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "EIS-12656 Dose Escalation",
+      "type": "EXPERIMENTAL",
+      "description": null
+    },
+    {
+      "label": "Dose Expansion Module 1 (EIS-12656 Monotherapy)",
+      "type": "EXPERIMENTAL",
+      "description": null
+    },
+    {
+      "label": "Dose Expansion Module 2 (EIS-12656 + PARPi)",
+      "type": "EXPERIMENTAL",
+      "description": "EIS-12656 will be given in combination with PARPi"
+    },
+    {
+      "label": "Dose Expansion Module 3 (EIS-12656 + T-DXd)",
+      "type": "EXPERIMENTAL",
+      "description": "EIS-12656 will be given in combination with Trastuzumab deruxtecan"
+    },
+    {
+      "label": "Dose Expansion Module 4 (EIS-12656 + darolutamide + ADT)",
+      "type": "EXPERIMENTAL",
+      "description": "EIS-12656 will be given in combination with darolutamide and androgen deprivation therapy (ADT)"
+    }
+  ],
+  "interventions": [
+    {
+      "name": "EIS-12656",
+      "type": "DRUG",
+      "description": "EIS-12656 tablets given daily",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Expansion Module 1 (EIS-12656 Monotherapy)",
+        "Dose Expansion Module 2 (EIS-12656 + PARPi)",
+        "Dose Expansion Module 3 (EIS-12656 + T-DXd)",
+        "Dose Expansion Module 4 (EIS-12656 + darolutamide + ADT)",
+        "EIS-12656 Dose Escalation"
+      ]
+    },
+    {
+      "name": "PARPi",
+      "type": "DRUG",
+      "description": "as per USPI/SmPC",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Expansion Module 2 (EIS-12656 + PARPi)"
+      ]
+    },
+    {
+      "name": "Trastuzumab deruxtecan",
+      "type": "DRUG",
+      "description": "as per USPI/SmPC",
+      "otherNames": [
+        "Enhertu"
+      ],
+      "armLabels": [
+        "Dose Expansion Module 3 (EIS-12656 + T-DXd)"
+      ]
+    },
+    {
+      "name": "Darolutamide (BAY 1841788)",
+      "type": "DRUG",
+      "description": "as per USPI/SmPC",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Expansion Module 4 (EIS-12656 + darolutamide + ADT)"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Number and percentage of participants experiencing treatment-emergent adverse events (TEAEs)",
+      "timeFrame": "From screening until end of treatment follow-up (45 days after last dose) (up to 7 months)"
+    },
+    {
+      "measure": "Number and percentage of participants experiencing a dose limiting toxicity (DLT) (dose escalation part only)",
+      "timeFrame": "Within 21 days of first dose"
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "m-d-anderson-cancer-center",
+      "name": "M.D. Anderson Cancer Center",
+      "class": "OTHER"
+    }
+  ],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 4
+    }
+  ],
+  "startDate": {
+    "value": "2024-09-09",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2028-09",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2028-12",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2024-07-29",
+  "hasResults": false
+}

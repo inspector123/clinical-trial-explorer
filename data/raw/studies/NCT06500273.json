@@ -1,0 +1,891 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06500273",
+      "briefTitle": "Consolidation of First-Line MRD+ Remission With Cema-cel in Patients With LBCL",
+      "officialTitle": "A Randomized, Open-label Study Evaluating the Efficacy and Safety of Cemacabtagene Ansegedleucel in Participants With Minimal Residual Disease After Response to First Line Therapy for Large B-cell Lymphoma",
+      "acronym": "ALPHA3"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-06-26",
+      "studyFirstSubmitQcDate": "2024-07-11",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Allogene Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Foresight Diagnostics, Inc.",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Natera, Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, open-label study in adult patients who have completed standard first line therapy for large B-cell lymphoma (LBCL) and achieved a complete response or partial response suitable for observation, but who have minimal residual disease (MRD) as detected by the Foresight CLARITY™ Investigational Use Only (IUO) MRD test, powered by PhasED-Seq™. The purpose of the trial is to assess the efficacy and safety of consolidation with cemacabtagene ansegedleucel (cema-cel), an allogeneic CD19 CAR T product, as compared to standard of care observation.\n\nIn this study, participants with MRD are randomized 1:1 to treatment with cema-cel or an observation arm. Treatment includes cema-cel following a lymphodepletion regimen of fludarabine and cyclophosphamide.\n\nPrior to August 2025, participants may also have received an anti-CD52 monoclonal antibody, ALLO-647, as part of their lymphodepletion regimen."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Large B-cell Lymphoma"
+      ],
+      "keywords": [
+        "Diffuse large B-cell lymphoma",
+        "DLBCL",
+        "Primary mediastinal B-cell lymphoma",
+        "LBCL",
+        "High grade B-cell lymphoma",
+        "HGBCL",
+        "Double-hit lymphoma",
+        "High-risk lymphoma",
+        "Minimal Residual Disease",
+        "MRD",
+        "CAR T",
+        "Allogeneic CAR T",
+        "CD19",
+        "cema-cel",
+        "cemacabtagene ansegedleucel",
+        "PMBCL",
+        "Consolidation",
+        "First-line",
+        "Front-line",
+        "Frontline",
+        "PhasED-Seq™",
+        "CLARITY™",
+        "AlloCAR T™"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 250,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "cemacabtagene ansegedleucel",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive cemacabtagene ansegedleucel following lymphodepletion regimen comprised of fludarabine and cyclophosphamide.",
+          "interventionNames": [
+            "Genetic: cemacabtagene ansegedleucel",
+            "Drug: Fludarabine",
+            "Drug: Cyclophosphamide",
+            "Device: Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™"
+          ]
+        },
+        {
+          "label": "Observation",
+          "type": "OTHER",
+          "description": "Participants do not receive any study treatments. They are observed as per the current standard of care.",
+          "interventionNames": [
+            "Device: Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "cemacabtagene ansegedleucel",
+          "description": "An allogeneic CAR T cell therapy targeting CD19",
+          "armGroupLabels": [
+            "cemacabtagene ansegedleucel"
+          ],
+          "otherNames": [
+            "cema-cel"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Chemotherapy for lymphodepletion",
+          "armGroupLabels": [
+            "cemacabtagene ansegedleucel"
+          ],
+          "otherNames": [
+            "Fludara®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Chemotherapy for lymphodepletion",
+          "armGroupLabels": [
+            "cemacabtagene ansegedleucel"
+          ],
+          "otherNames": [
+            "Cytoxan®"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™",
+          "description": "A diagnostic test intended to identify patients with minimal residual disease at the end of first line treatment for LBCL.",
+          "armGroupLabels": [
+            "Observation",
+            "cemacabtagene ansegedleucel"
+          ],
+          "otherNames": [
+            "Foresight Lymphoma MRD Therapy Selection Test"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Event-free survival per independent review committee assessment",
+          "timeFrame": "Up to 60 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n1. LBCL per WHO 2017 including diffuse large B-cell lymphoma, high-grade B-cell lymphoma, and primary mediastinal B-cell lymphoma histologically confirmed by pathology report.\n2. Participant has completed a full course of standard first line therapy (e.g., R-CHOP, dose-adjusted EPOCH-R, Pola-R-CHP) as intended. Participants cannot have received additional lines of therapy.\n3. Participant achieved CR, or PR suitable for observation, at the end of first line therapy based on PET/CT evaluation\n4. Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™, is positive.\n5. Adult participants ≥18 years of age.\n6. Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 or 1.\n7. Adequate hematological, renal, hepatic, pulmonary, and cardiac function\n8. Non-hematologic toxicities related to prior therapy must be recovered to baseline or grade ≤1.\n\nKey Exclusion Criteria:\n\n1. LBCL with history of central nervous system involvement, transformed from other malignancy (e.g., transformed follicular lymphoma or marginal zone lymphoma, Richter's transformation), or T-cell/histiocyte rich LBCL.\n2. Prior treatment with anti-CD19 targeted therapies.\n3. Anti-cancer treatment, including radiation, after end of treatment PET/CT and/or MRD testing is performed.\n4. Active and clinically significant autoimmune disease.\n5. Active systemic bacterial, fungal, or viral infections requiring systemic treatment.\n6. History of another primary malignancy or bone marrow disorder (e.g., myelofibrosis, smoldering multiple myeloma) within 3 years prior to enrollment.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesis Cancer and Blood Institute",
+          "status": "RECRUITING",
+          "city": "Hot Springs",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Alta Bates Summit Medical Center",
+          "status": "RECRUITING",
+          "city": "Berkeley",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Diego",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "MedStar Georgetown University Hospital",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Cancer Institute at Baptist Health, Inc.",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Advent Health Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Orlando Health Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute - Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Augusta University Georgia Cancer Center",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Southeastern Regional Medical Center, Inc. dba City of Hope Atlanta",
+          "status": "RECRUITING",
+          "city": "Newnan",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University - Feinberg School of Medicine",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Rush University Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Midwestern Regional Medical Center Inc. dba City of Hope Chicago",
+          "status": "RECRUITING",
+          "city": "Zion",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Fort Wayne Medical Oncology and Hematology",
+          "status": "RECRUITING",
+          "city": "Fort Wayne",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "IU Simon Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana Blood and Marrow Transplantation",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Kansas Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky Medical Center",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Louisville Health Brown Cancer Center",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Norton Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland Greenebaum Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "The Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota Medical Center",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Missouri - Ellis Fischel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "MidAmerica Cancer Care",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Associates",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine - Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Astera Cancer Care",
+          "status": "RECRUITING",
+          "city": "East Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Irving Medical Center and New York-Presbyterian Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester Medical Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Novant Health Cancer Institute- Hematology",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Blood Cancer Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Care - Kenwood",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Associates of Oregon",
+          "status": "RECRUITING",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "West Penn Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Eastside",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Avera Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Central South",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Dallas Fort Worth",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Transplant Institute",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Tyler",
+          "status": "RECRUITING",
+          "city": "Tyler",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute, University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Health LDS Hospital",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates - Norfolk",
+          "status": "RECRUITING",
+          "city": "Norfolk",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Calvary Mater Newcastle",
+          "status": "RECRUITING",
+          "city": "Waratah",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre Wesley",
+          "status": "RECRUITING",
+          "city": "Auchenflower",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal Hobart Hospital",
+          "status": "RECRUITING",
+          "city": "Hobart",
+          "state": "Tasmania",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Health",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "St. Vincent's Hospital Melbourne",
+          "status": "RECRUITING",
+          "city": "Fitzroy",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Austin Health",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Hollywood Private Hospital",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Arthur JE Child Comprehensive Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Queen Elizabeth II Health Sciences Centre",
+          "status": "RECRUITING",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Centre - University Health Network",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Integre Universitaire de Sante et Services Sociaux de L'Est de I'lle de Montreal / installation Hopital Maisonneuve-Rosemont",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHUM - University of Montreal Hospital Centre",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Hopital de'L'Enfant-Jesus",
+          "status": "RECRUITING",
+          "city": "Québec",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Pusan National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seogu",
+          "state": "Busan",
+          "country": "South Korea"
+        },
+        {
+          "facility": "National Cancer Center",
+          "status": "RECRUITING",
+          "city": "Goyang-si",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Ajou University Hospital",
+          "status": "RECRUITING",
+          "city": "Suwon",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Chonnam National University, Hwasun Hospital",
+          "status": "RECRUITING",
+          "city": "Hwasun",
+          "state": "Jeollanam-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University of Korea, Yeouido St. Mary's Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul",
+          "country": "South Korea"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016403",
+          "term": "Lymphoma, Large B-Cell, Diffuse"
+        },
+        {
+          "id": "D018365",
+          "term": "Neoplasm, Residual"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

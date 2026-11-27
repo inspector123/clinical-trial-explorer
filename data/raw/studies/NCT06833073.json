@@ -1,0 +1,846 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06833073",
+      "briefTitle": "A Clinical Study of Intismeran Autogene (V940) and BCG in People With Bladder Cancer (V940-011/INTerpath-011)",
+      "officialTitle": "A Phase 2 Open-label Randomized Study of V940 in Combination With BCG Versus BCG Monotherapy in Participants With High-risk Non-muscle Invasive Bladder Cancer (INTerpath-011)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-03-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2031-09-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-09-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-02-04",
+      "studyFirstSubmitQcDate": "2025-02-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-02-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Merck Sharp & Dohme LLC",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "ModernaTX, Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Researchers are looking for new ways to treat people with high-risk non-muscle invasive bladder cancer (HR NMIBC). NMIBC is cancer in the tissue that lines the inside of the bladder but has not spread to the bladder muscle or outside of the bladder. High-risk means NMIBC may have a high chance of getting worse or coming back after treatment. HR NMIBC can also include carcinoma in situ (CIS). CIS is bladder cancer that appears flat and is only in the inner layer (surface) of the bladder. CIS is not raised and is not growing toward the center of the bladder.\n\nThe standard treatment for HR NMIBC is a procedure to remove the tumor called transurethral resection of the bladder tumor (TURBT) followed by Bacillus Calmette-Guerin (BCG). Standard treatment is something that is considered the first line of treatment for a condition. BCG is an immunotherapy, which is a treatment that helps the immune system fight cancer. However, BCG may not work to treat HR NMIBC in some people. Researchers want to learn if adding intismeran autogene, the study treatment, to standard treatment can help treat HR NMIBC. Intismeran autogene is designed to help a person's immune system attack their specific cancer.\n\nThe goal of this study is to learn if people who receive V940 with BCG live longer and without the cancer growing, spreading, or coming back compared to people who receive BCG alone.",
+      "detailedDescription": "As of Amendment 03 (effective 01/05/2026), outcome measures associated with the Intismeran autogene Monotherapy Arm (Cohort B) are no longer considered primary or secondary outcome measures."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Urinary Bladder Neoplasms",
+        "Non-Muscle Invasive Bladder Neoplasms",
+        "Carcinoma in Situ"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Participants allocated to receive BCG will be randomized 1:1 to the intismeran autogene+BCG arm and the BCG arm (Cohort A).\n\nParticipants allocated to receive intismeran autogene monotherapy will be allocated to the single intismeran autogene monotherapy arm (Cohort B).",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 308,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Intismeran autogene + BCG",
+          "type": "EXPERIMENTAL",
+          "description": "Participants in Cohort A receive 1 mg of intismeran autogene via intramuscular (IM) injection every 3 weeks (Q3W) for 9 doses. Participants also receive 50 mg of TICE® BCG once weekly for 6 weeks, then once weekly on weeks 13-15, 25-27, 49-51, and 73-75.",
+          "interventionNames": [
+            "Biological: Intismeran autogene",
+            "Biological: BCG"
+          ]
+        },
+        {
+          "label": "BCG",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants in Cohort A receive 50 mg of TICE® BCG once weekly for 6 weeks, then once weekly on weeks 13-15, 25-27, 49-51, and 73-75",
+          "interventionNames": [
+            "Biological: BCG"
+          ]
+        },
+        {
+          "label": "Intismeran autogene",
+          "type": "EXPERIMENTAL",
+          "description": "Participants in Cohort B receive 1 mg of intismeran autogene via intramuscular (IM) injection every 3 weeks (Q3W) for 9 doses.",
+          "interventionNames": [
+            "Biological: Intismeran autogene"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Intismeran autogene",
+          "description": "IM injection",
+          "armGroupLabels": [
+            "Intismeran autogene",
+            "Intismeran autogene + BCG"
+          ],
+          "otherNames": [
+            "mRNA-4157",
+            "V940"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "BCG",
+          "description": "Intravesicular instillation. BCG is a preparation of Bacillus Calmette-Guerin.",
+          "armGroupLabels": [
+            "BCG",
+            "Intismeran autogene + BCG"
+          ],
+          "otherNames": [
+            "BCG Live",
+            "TICE®",
+            "TheraCys®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Cohort A: Event-free Survival (EFS)",
+          "description": "EFS is defined as the time from randomization to any of the following events, as determined by blinded independent central review (BICR): High-grade (HG) non-invasive papillary carcinoma (Ta) or carcinoma in situ (CIS) in the bladder at the 24-week assessment or later; Any T1 stage disease in the bladder; Any T2 stage or greater in the bladder, including transurethral prostate stromal invasion of urothelial carcinoma (UC); High-risk disease (defined as HG Ta, CIS, ≥T1) of the urethra or upper tract (ureters, renal pelvis); Metastatic UC \\[defined as regional lymph node metastasis of UC (stage N1 or greater), or distant metastasis of UC including non-regional lymph nodes (stage M1)\\]; Or death due to any cause. The EFS for BCG-treated participants will be presented.",
+          "timeFrame": "Up to approximately 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nThe main inclusion criteria include but are not limited to the following:\n\n\\- Is an individual whose most recent TURBT was performed within 12 weeks before randomization/allocation and showed BICR-confirmed high-risk NMIBC histology\n\nCohort A:\n\n* Has high-risk non-muscle invasive (HG Ta, T1, and/or CIS) UC of the bladder\n* Is BCG-naïve defined as either having never received BCG or having received BCG more than 2 years before high-risk NMIBC recurrence. Recurrence must be at least 24 months from the last exposure to BCG with evidence of complete response during the 2-year period post BCG\n\nCohort B:\n\n* Has CIS +/-papillary non-muscle invasive UC of the bladder\n* Is ineligible for, or refusing, any IVESIC therapy\n* Is either BCG-naïve (as defined above) or BCG-exposed but did not receive protocol-specified minimum dosing of BCG and experienced recurrence of high-risk NMIBC within 2 years of the last dose of BCG\n* Human immunodeficiency virus (HIV)-infected individuals must have well controlled HIV on antiretroviral therapy (ART)\n\nExclusion Criteria:\n\nThe main exclusion criteria include but are not limited to the following:\n\n* Has a history of or concurrent locally-advanced (ie, T2, T3, T4) or metastatic UC\n* Has concurrent extravesical (ie, urethra, ureter, renal pelvis) non-muscle invasive UC or a history of extravesical non-muscle invasive UC that recurred within the last 2 years, with certain exceptions\n* Has a known additional malignancy that is progressing or has required active treatment within the last 3 years\n* Has had a myocardial infarction within 6 months of randomization/allocation\n* Has received any systemic anticancer therapy including investigational agents within 4 weeks before randomization/allocation\n* Has received prior treatment with a cancer vaccine\n* Has immunodeficiency or is receiving chronic systemic steroid therapy\n* Has active autoimmune disease that has required systemic treatment in the last 2 years\n* Has any contraindication to IV contrast and gadolinium or is otherwise unable to have imaging with either computerized tomography urogram (CTU) or Magnetic resonance urography (MRU)\n\nCohort A:\n\n* Has current active tuberculosis\n* Has a known history of HIV infection\n\nCohort B:\n\n\\- HIV-infected individuals with a history of Kaposi's sarcoma and/or Multicentric Castleman's Disease",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Michael G Oefelein Clinical Trials ( Site 0138)",
+          "status": "RECRUITING",
+          "city": "Bakersfield",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesis Research, LLC ( Site 0141)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Los Alamitos",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC Norris Comprehensive Cancer Center ( Site 0123)",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesis Healthcare-Torrance ( Site 0140)",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesis Research LLC ( Site 0118)",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Urology Associates ( Site 0144)",
+          "status": "RECRUITING",
+          "city": "Littleton",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Urological Research Network ( Site 0133)",
+          "status": "RECRUITING",
+          "city": "Hialeah",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Associated Urological Specialists - Chicago Ridge ( Site 0139)",
+          "status": "RECRUITING",
+          "city": "Chicago Ridge",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern Urology, LLC ( Site 0145)",
+          "status": "RECRUITING",
+          "city": "Lafayette",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Missouri Health Care ( Site 0126)",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "NHO Revive Research Institute, LLC ( Site 0137)",
+          "status": "RECRUITING",
+          "city": "Lincoln",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone Health ( Site 0111)",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "TriState Urologic Services PSC Inc. dba The Urology Group ( Site 0122)",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OHSU Knight Cancer Institute - South Waterfront ( Site 0110)",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "MidLantic Urology ( Site 0102)",
+          "status": "RECRUITING",
+          "city": "Bala-Cynwyd",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "The Conrad Pearson Clinic ( Site 0143)",
+          "status": "RECRUITING",
+          "city": "Germantown",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology-Austin Central ( Site 0107)",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Urology Austin, PLLC ( Site 0109)",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Urology of Virginia ( Site 0125)",
+          "status": "RECRUITING",
+          "city": "Virginia Beach",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington - Fred Hutchinson Cancer Center ( Site 0100)",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Hospital Italiano de Buenos Aires ( Site 0307)",
+          "status": "RECRUITING",
+          "city": "CABA",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto Alexander Fleming ( Site 0306)",
+          "status": "RECRUITING",
+          "city": "Ciudad Autónoma de Buenos Aires",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto de Investigaciones Clinicas Mar de Plata ( Site 0305)",
+          "status": "RECRUITING",
+          "city": "Mar del Plata",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Asociación de Beneficencia Hospital Sirio Libanés ( Site 0303)",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "state": "Buenos Aires F.D.",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Fundacion Estudios Clinicos ( Site 0304)",
+          "status": "RECRUITING",
+          "city": "Rosario",
+          "state": "Santa Fe Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Sanatorio Parque ( Site 0300)",
+          "status": "RECRUITING",
+          "city": "Rosario",
+          "state": "Santa Fe Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Fundación CORI para la Investigación y Prevención del Cáncer ( Site 0301)",
+          "status": "RECRUITING",
+          "city": "La Rioja",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Macquarie University ( Site 1801)",
+          "status": "RECRUITING",
+          "city": "Macquarie University",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Fiona Stanley Hospital ( Site 1803)",
+          "status": "RECRUITING",
+          "city": "Perth",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Instituto do Câncer e Transplante de Curitiba ( Site 0402)",
+          "status": "RECRUITING",
+          "city": "Curitiba",
+          "state": "Paraná",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital de Clínicas de Passo Fundo ( Site 0406)",
+          "status": "RECRUITING",
+          "city": "Passo Fundo",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Fundação Pio XII - Hospital de Câncer de Barretos ( Site 0400)",
+          "status": "RECRUITING",
+          "city": "Barretos",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Fundação Faculdade Regional de Medicina de São José do Rio Preto ( Site 0410)",
+          "status": "RECRUITING",
+          "city": "São Jose Do Rio Preto",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "The Moncton Hospital-Oncology ( Site 0200)",
+          "status": "RECRUITING",
+          "city": "Moncton",
+          "state": "New Brunswick",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre intégré universitaire de santé et de services sociaux de l'Estrie - Centre Hospitalier Univer ( Site 0204)",
+          "status": "RECRUITING",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Oncocentro Valdivia ( Site 0507)",
+          "status": "RECRUITING",
+          "city": "Valdivia",
+          "state": "Los Ríos Region",
+          "country": "Chile"
+        },
+        {
+          "facility": "Fundación Arturo López Pérez ( Site 0500)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Pontificia Universidad Catolica de Chile ( Site 0502)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Bradfordhill ( Site 0501)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "ONCOCENTRO APYS ( Site 0505)",
+          "status": "RECRUITING",
+          "city": "Viña del Mar",
+          "state": "Valparaiso",
+          "country": "Chile"
+        },
+        {
+          "facility": "Bradford Hill Norte ( Site 0503)",
+          "status": "RECRUITING",
+          "city": "Antofagasta",
+          "country": "Chile"
+        },
+        {
+          "facility": "Promotora Médica Las Américas S.A. ( Site 0600)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Medellín",
+          "state": "Antioquia",
+          "country": "Colombia"
+        },
+        {
+          "facility": "Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia-Center Investigator ( Site 0603)",
+          "status": "RECRUITING",
+          "city": "Bogotá",
+          "state": "Bogota D.C.",
+          "country": "Colombia"
+        },
+        {
+          "facility": "IMAT S.A.S ( Site 0601)",
+          "status": "RECRUITING",
+          "city": "Montería",
+          "state": "Departamento de Córdoba",
+          "country": "Colombia"
+        },
+        {
+          "facility": "Oncólogos del Occidente S.A.S. - Sede Pereira ( Site 0604)",
+          "status": "RECRUITING",
+          "city": "Pereira",
+          "state": "Risaralda Department",
+          "country": "Colombia"
+        },
+        {
+          "facility": "Clínica Imbanaco S.A.S ( Site 0602)",
+          "status": "RECRUITING",
+          "city": "Cali",
+          "state": "Valle del Cauca Department",
+          "country": "Colombia"
+        },
+        {
+          "facility": "Herlev and Gentofte Hospital ( Site 3101)",
+          "status": "RECRUITING",
+          "city": "Herlev",
+          "state": "Capital Region",
+          "country": "Denmark"
+        },
+        {
+          "facility": "CHU Dijon Bourgogne ( Site 0802)",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "state": "Cote-d Or",
+          "country": "France"
+        },
+        {
+          "facility": "Bordeaux University Hospital - Pellegrin ( Site 0806)",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "state": "Gironde",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Rouen- urology ( Site 0803)",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "state": "Haute-Normandie",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Foch-Urology department ( Site 0801)",
+          "status": "RECRUITING",
+          "city": "Suresnes",
+          "state": "Hauts-de-Seine",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint-Louis ( Site 0807)",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "state": "Île-de-France Region",
+          "country": "France"
+        },
+        {
+          "facility": "Klinikum Stuttgart - Katharinenhospital ( Site 0909)",
+          "status": "RECRUITING",
+          "city": "Stuttgart",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum der Universität München Großhadern ( Site 0910)",
+          "status": "RECRUITING",
+          "city": "Munich",
+          "state": "Bavaria",
+          "country": "Germany"
+        },
+        {
+          "facility": "Marienhospital Herne ( Site 0907)",
+          "status": "RECRUITING",
+          "city": "Herne",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Halle ( Site 0902)",
+          "status": "RECRUITING",
+          "city": "Halle",
+          "state": "Saxony-Anhalt",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Jena ( Site 0903)",
+          "status": "RECRUITING",
+          "city": "Jena",
+          "state": "Thuringia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Henry Dunant Hospital ( Site 1005)",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attica",
+          "country": "Greece"
+        },
+        {
+          "facility": "Metropolitan General Hospital ( Site 1001)",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attica",
+          "country": "Greece"
+        },
+        {
+          "facility": "ATTIKON GENERAL UNIVERSITY HOSPITAL ( Site 1000)",
+          "status": "RECRUITING",
+          "city": "Chaidari/Athens",
+          "state": "Attica",
+          "country": "Greece"
+        },
+        {
+          "facility": "European Interbalkan Medical Center-Oncology Department ( Site 1008)",
+          "status": "RECRUITING",
+          "city": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Szegedi Tudomanyegyetem ( Site 1113)",
+          "status": "RECRUITING",
+          "city": "Szeged",
+          "state": "Csongrád megye",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Gyor- Moson- Sopron Varmegyei Petz Aladar Egyetemi Oktato Korhaz ( Site 1116)",
+          "status": "RECRUITING",
+          "city": "Győr",
+          "state": "Győr-Moson-Sopron",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Heves Vármegyei Markhot Ferenc Oktatókórház és Rendelőintézet ( Site 1118)",
+          "status": "RECRUITING",
+          "city": "Eger",
+          "state": "Heves County",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Szabolcs-Szatmar-Bereg Varmegyei Oktatokorhaz Nyiregyhazi Josa Andras Tagkorhaza ( Site 1117)",
+          "status": "RECRUITING",
+          "city": "Nyíregyháza",
+          "state": "Szabolcs-Szatmár-Bereg",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Debreceni Egyetem Klinikai Kozpont ( Site 1112)",
+          "status": "RECRUITING",
+          "city": "Debrecen",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori ( Site 1202)",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "state": "Lombardy",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale Tumori Regina Elena ( Site 1201)",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "state": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda USL 8 di Arezzo ( Site 1203)",
+          "status": "RECRUITING",
+          "city": "Arezzo",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS - Università Cattolica del Sacro Cuore ( Site 1200)",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Rijnstate ( Site 1307)",
+          "status": "RECRUITING",
+          "city": "Arnhem",
+          "state": "Gelderland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus MC ( Site 1300)",
+          "status": "RECRUITING",
+          "city": "Rotterdam",
+          "state": "South Holland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Oncosalud ( Site 0701)",
+          "status": "RECRUITING",
+          "city": "Lima",
+          "state": "Lima Province",
+          "country": "Peru"
+        },
+        {
+          "facility": "IPOR Instituto Peruano de Oncología & Radioterapia ( Site 0702)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "San Isidro",
+          "state": "Lima region",
+          "country": "Peru"
+        },
+        {
+          "facility": "Hospital Militar Central Luis Arias Schereiber ( Site 0700)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Lima",
+          "country": "Peru"
+        },
+        {
+          "facility": "Clinical Research Center Spółka z ograniczoną odpowiedzialnością MEDIC-R Sp.k ( Site 1402)",
+          "status": "RECRUITING",
+          "city": "Poznan",
+          "state": "Greater Poland Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Szpital Wojewódzki im. Świętego Lukasza SP ZOZ w Tarnowie ( Site 1404)",
+          "status": "RECRUITING",
+          "city": "Tarnów",
+          "state": "Lesser Poland Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie - P-Klinika Nowotworów Układu Moczowego ( Site 1401)",
+          "status": "COMPLETED",
+          "city": "Warszawa",
+          "state": "Lesser Poland Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Hospital Universitari Parc Tauli ( Site 1505)",
+          "status": "RECRUITING",
+          "city": "Sabadell",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Insular de Gran Canaria ( Site 1502)",
+          "status": "RECRUITING",
+          "city": "Las Palmas de Gran Canaria",
+          "state": "Canary Islands",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico San Carlos... ( Site 1500)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre ( Site 1507)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "HOSPITAL UNIVERSITARIO QUIRONSALUD MADRID ( Site 1506)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen Macarena ( Site 1504)",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Bangkok Metropolitan Administration Medical College and Vajira Hospital ( Site 3002)",
+          "status": "RECRUITING",
+          "city": "Dusit",
+          "state": "Bangkok",
+          "country": "Thailand"
+        },
+        {
+          "facility": "Faculty of Medicine - Khon Kaen University ( Site 3001)",
+          "status": "RECRUITING",
+          "city": "Muang",
+          "state": "Changwat Khon Kaen",
+          "country": "Thailand"
+        },
+        {
+          "facility": "Gartnavel General Hospital ( Site 1702)",
+          "status": "RECRUITING",
+          "city": "Glasgow",
+          "state": "Glasgow City",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Bartholomew s Hospital ( Site 1700)",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "London, City of",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Torbay Hospital ( Site 1701)",
+          "status": "RECRUITING",
+          "city": "Torquay",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        },
+        {
+          "id": "D000093284",
+          "term": "Non-Muscle Invasive Bladder Neoplasms"
+        },
+        {
+          "id": "D002278",
+          "term": "Carcinoma in Situ"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

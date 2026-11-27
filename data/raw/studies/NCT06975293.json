@@ -1,0 +1,299 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06975293",
+      "briefTitle": "STC-15 as a Part of Combination Therapy With Toripalimab in Selected Advanced Cancers and as Monotherapy in Participants With Selected Sarcomas",
+      "officialTitle": "Open-label, Non-randomized, Multi-cohort, Phase 1b/2 Trial Investigating the Safety, Tolerability, and Antitumor Activity of STC-15 (a METTL3 Inhibitor) as a Part of Combination Therapy With Toripalimab in Participants With Selected Advanced Cancers and as Monotherapy in Participants With Selected Sarcomas"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-05-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-29",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-06-29",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-04-14",
+      "studyFirstSubmitQcDate": "2025-05-14",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "STORM Therapeutics LTD",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Coherus Oncology, Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This early phase oncology trial will be conducted at various study centers to investigate the safety, tolerability, and antitumor activity of STC-15 (a METTL3 inhibitor) in combination with toripalimab (anti- programmed cell death 1 \\[PD-1\\]) in advanced unresectable or metastatic tumors.\n\nThe Phase 2 Monotherapy part is an open-label, non-randomized, multicenter Simon's 2-stage design that investigates the safety, tolerability, and antitumor activity of STC-15 in participants with selected, relapsed sarcomas subtypes, dedifferentiated (DD) liposarcoma and leiomyosarcoma (uterine and non-uterine)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor",
+        "Sarcoma",
+        "Leiomyosarcoma",
+        "Dedifferentiated Liposarcoma"
+      ],
+      "keywords": [
+        "STC-15",
+        "Toripalimab"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 107,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1 dose escalation",
+          "type": "EXPERIMENTAL",
+          "description": "Phase 1b 3+3 trial design of dose escalation of STC-15 in combination with toripalimab",
+          "interventionNames": [
+            "Drug: STC-15 in combination with toripalimab"
+          ]
+        },
+        {
+          "label": "Phase 2 Stage 1 Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "STC-15 in patients with DD liposarcoma or leiomyosarcoma",
+          "interventionNames": [
+            "Drug: STC-15 monotherapy"
+          ]
+        },
+        {
+          "label": "Phase 2 Stage 2 Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "STC-15 in patients with DD liposarcoma or leiomyosarcoma",
+          "interventionNames": [
+            "Drug: STC-15 monotherapy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "STC-15 in combination with toripalimab",
+          "description": "STC-15 in combination with toripalimab in 21-day cycles",
+          "armGroupLabels": [
+            "Phase 1 dose escalation"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "STC-15 monotherapy",
+          "description": "STC-15 monotherapy in 21-day cycles",
+          "armGroupLabels": [
+            "Phase 2 Stage 1 Monotherapy",
+            "Phase 2 Stage 2 Monotherapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Combination Cohorts: Safety and tolerability of STC-15 in combination with toripalimab",
+          "description": "Incidence of adverse events graded according to CTCAE v5.0",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Phase 2 Monotherapy Cohorts: Antitumor activity of STC-15 monotherapy",
+          "description": "ORR according to RECIST",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Estimated life expectancy ≥ 3 months.\n* ECOG performance status 0 or 1.\n* Measurable disease according to RECIST v1.1 as assessed by the local site investigator/radiology.\n* Documented radiologic assessment of progression on the prior therapy before study entry.\n* Have adequate organ function.\n* Have the ability to swallow, retain, and absorb oral medication.\n\nInclusion Criteria (Phase 2 Monotherapy Cohorts):\n\n* Have histologic or cytologic confirmation of advanced sarcoma of the selected histologic subtype that is not amenable to local curative therapy. Participant must have received at least 2, but no more than 4 prior lines of systemic therapy.\n* Pre-treatment and on-treatment biopsy if medically feasible.\n\nKey Exclusion Criteria:\n\n* Pregnant and lactating women.\n* Received prior systemic anticancer therapy including investigational agents within 4 weeks or 5 half-lives, whichever is shorter, prior to first IMP administration.\n* Participants who have not recovered from all AEs due to previous therapies to Grade ≤ 1 or baseline, according to NCI-CTCAE v5.0. Exceptions include: alopecia, Grade ≤ 2 neuropathy, and endocrine-related AEs Grade ≤ 2 who are stable on treatment or hormone replacement.\n* History of (non-infectious) pneumonitis/interstitial lung disease that required steroids or the presence of ongoing pneumonitis/interstitial lung disease).\n* Clinically significant cardiovascular disease or condition.\n* Known active CNS metastases and/or leptomeningeal disease.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California, San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami-Sylvester Comprehensive Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "START Midwest",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Houston",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Dallas",
+          "status": "RECRUITING",
+          "city": "Irving",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The START Center",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012509",
+          "term": "Sarcoma"
+        },
+        {
+          "id": "D007890",
+          "term": "Leiomyosarcoma"
+        },
+        {
+          "id": "D008080",
+          "term": "Liposarcoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018204",
+          "term": "Neoplasms, Connective and Soft Tissue"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009379",
+          "term": "Neoplasms, Muscle Tissue"
+        },
+        {
+          "id": "D018205",
+          "term": "Neoplasms, Adipose Tissue"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

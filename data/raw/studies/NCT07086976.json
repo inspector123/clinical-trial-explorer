@@ -1,0 +1,857 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07086976",
+      "briefTitle": "A Study to Investigate the Efficacy, Safety, and Pharmacokinetics of Oral Rilzabrutinib Compared With Placebo in Participants 18 Years of Age and Older With Warm Autoimmune Hemolytic Anemia",
+      "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Study With an Open-label Period and Long-term Extension to Assess the Efficacy and Safety of Rilzabrutinib in Participants With Warm Autoimmune Hemolytic Anemia (wAIHA)",
+      "acronym": "LUMINA 3"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-08-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-05-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-12-26",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-17",
+      "studyFirstSubmitQcDate": "2025-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Sanofi",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a parallel-group, Phase 3, double-blind, 2-arm study to investigate the efficacy, safety, PK and PD of oral rilzabrutinib in achieving durable Hb response (DHR) compared with placebo in approximately 90 male and female participants ≥ 18 years of age with a confirmed diagnosis of primary wAIHA.\n\nFollowing a 4-week screening period, eligible participants will be randomized in a 2:1 ratio to receive rilzabrutinib or placebo in primary analysis period (PAP) for a duration of up to 24 weeks. All participants who completed PAP will then continue in open-label period (OLP) to receive rilzabrutinib for a duration of 28 weeks. Upon the completion of OLP, only participants who demonstrate Hb increase during the last 8 weeks of OLP per specified criteria in the protocol will be eligible to continue in long-term extension (LTE) of the study. The duration of the LTE period will be from the first-participant-in (FPI)-LTE until the last participant completes 52 weeks in LTE. The safety follow-up period of this study following treatment completion or discontinuation will be 2 weeks."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Autoimmune Haemolytic Anaemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "rilzabrutinib",
+          "type": "EXPERIMENTAL",
+          "description": "Oral rilzabrutinib BID",
+          "interventionNames": [
+            "Drug: rilzabrutinib"
+          ]
+        },
+        {
+          "label": "placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Oral placebo BID",
+          "interventionNames": [
+            "Drug: placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "rilzabrutinib",
+          "description": "Pharmaceutical form:tablet-Route of administration:oral",
+          "armGroupLabels": [
+            "rilzabrutinib"
+          ],
+          "otherNames": [
+            "SAR444671"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "Pharmaceutical form:tablet-Route of administration:oral",
+          "armGroupLabels": [
+            "placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of participants achieving DHR. DHR is defined as an increase of Hb by ≥2 g/dL from baseline on at least two thirds of evaluable scheduled visits between Week 12 and Week 24 (inclusive) in the PAP",
+          "description": "DHR is defined as an increase of Hb by ≥2 g/dL from baseline on at least two thirds of evaluable scheduled visits between Week 12 and Week 24 (inclusive) in the PAP in the absence of rescue medication and transfusion.",
+          "timeFrame": "By Week 24"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male and female participants with a documented (confirmed) diagnosis of primary wAIHA for at least 6 months.\n* Participants who have previously failed to maintain a sustained response after treatment with CS (CS-resistance \\[defined as failure to obtain hemoglobin response within 3 weeks on at least 1 mg/kg or 60 mg prednisone or equivalent per day\\], CS-dependent wAIHA \\[defined as need to continue on prednisone or equivalent at a dose of \\>10 mg/day to maintain a response\\]), or are intolerant or ineligible to CS (defined as with contraindications, pre-existing medical conditions or CS-related complications that may render CS intolerant or ineligible per the best clinical judgement of the investigators).\n* Participants with Eastern Cooperative Oncology Group (ECOG) performance status Grade 2 or lower.\n* Contraceptive use by men and women should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies.\n\nExclusion Criteria:\n\n* Participants with clinically significant medical history or ongoing chronic illness that would jeopardize the safety of the participant or compromise the quality of the data derived from his or her participation in the study as determined by the Investigator.\n* Participants with medical history of lymphoma, leukemia, or any malignancy within the past 5 years except for basal cell or squamous epithelial carcinomas of the skin that have been resected with no evidence of metastatic disease for the past 3 years.\n* Participants with symptomatic herpes zoster within 3 months prior to screening.\n* Participants with mixed wAIHA, or secondary wAIHA from any cause including drugs, Evans Syndrome, lymphoproliferative disorders (low count monoclonal B-cell lymphocytosis is allowed), infectious or autoimmune disease, or active hematologic malignancies. Participants with positive antinuclear antibodies but without a definitive diagnosis of an autoimmune disease are allowed.\n* Participants with history of myelodysplastic syndrome.\n* Participants with uncontrolled or active HBV infection or Active HCV infection.\n* HIV infection.\n* Participants with history of solid organ transplant.\n* Participants with a history of active or latent tuberculosis (TB).\n* Splenectomy within 12 weeks before screening and planned surgery during the PAP.\n* Concurrent treatment with other experimental/investigational drugs within 30 days or 5 half-lives, whichever is longer, prior to treatment start. Participants who previously received treatment with BTK inhibitors for wAIHA before Day 1 (randomization) are not eligible.\n* Sensitivity to any of the study interventions, or components thereof, or drug or other allergy that, in the opinion of the Investigator, contraindicates participation in the study.\n\nThe above information is not intended to contain all considerations relevant to a participant's potential participation in a clinical trial.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic in Arizona - Phoenix- Site Number : 8400032",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Noble Clinical Research- Site Number : 8400003",
+          "status": "COMPLETED",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Comprehensive Cancer Center- Site Number : 8400023",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer and Blood Specialty Clinic - Los Alamitos- Site Number : 8400038",
+          "status": "RECRUITING",
+          "city": "Los Alamitos",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC Norris Comprehensive Cancer Center- Site Number : 8400007",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford University Medical Center- Site Number : 8400026",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Lundquist Institute for Biomedical Innovation at Harbor - UCLA Medical Center- Site Number : 8400006",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University School of Medicine- Site Number : 8400027",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "MedStar Georgetown University Hospital- Site Number : 8400004",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Hialeah Hospital- Site Number : 8400009",
+          "status": "RECRUITING",
+          "city": "Hialeah",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center- Site Number : 8400031",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospital and Medical Center- Site Number : 8400005",
+          "status": "RECRUITING",
+          "city": "Tamarac",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Tulane University School of Medicine- Site Number : 8400037",
+          "status": "RECRUITING",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital- Site Number : 8400001",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center - Boston- Site Number : 8400034",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health System - Ann Arbor- Site Number : 8400014",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Hospital- Site Number : 8400012",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Rochester - Minnesota- Site Number : 8400008",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center - Einstein Campus- Site Number : 8400011",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic - Cleveland- Site Number : 8400029",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Hospital East- Site Number : 8400020",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center - Philadelphia- Site Number : 8400019",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Brown University Health - Rhode Island Hospital- Site Number : 8400028",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Memorial Hospital- Site Number : 8400018",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Health - San Antonio- Site Number : 8400015",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center- Site Number : 8400016",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Gundersen Health System - La Crosse Medical Center- Site Number : 8400033",
+          "status": "RECRUITING",
+          "city": "La Crosse",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Investigational Site Number : 0320001",
+          "status": "RECRUITING",
+          "city": "Rosario",
+          "state": "Santa Fe Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Investigational Site Number : 0320003",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Investigational Site Number : 0320002",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Investigational Site Number : 0400001",
+          "status": "RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Investigational Site Number : 0400002",
+          "status": "RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Hemoes - Centro Estadual de Hemoterapia e Hematologia Marcos Daniel Santos- Site Number : 0760002",
+          "status": "RECRUITING",
+          "city": "Vitória",
+          "state": "Espírito Santo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Universidade Federal de Goias- Site Number : 0760001",
+          "status": "RECRUITING",
+          "city": "Goiânia",
+          "state": "Goiás",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital das Clinicas da Faculdade de Medicina da Universidade de Sao Paulo- Site Number : 0760003",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Investigational Site Number : 1560001",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560007",
+          "status": "RECRUITING",
+          "city": "Chengde",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560011",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560005",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560009",
+          "status": "RECRUITING",
+          "city": "Hohhot",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560003",
+          "status": "RECRUITING",
+          "city": "Nanchang",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560012",
+          "status": "RECRUITING",
+          "city": "Nanchang",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560004",
+          "status": "RECRUITING",
+          "city": "Suzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560002",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560010",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560006",
+          "status": "RECRUITING",
+          "city": "Xi'an",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560008",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 2030001",
+          "status": "RECRUITING",
+          "city": "Brno",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Investigational Site Number : 2030002",
+          "status": "RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Investigational Site Number : 2080003",
+          "status": "RECRUITING",
+          "city": "Aarhus",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Investigational Site Number : 2080002",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Investigational Site Number : 2080001",
+          "status": "RECRUITING",
+          "city": "Odense",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Investigational Site Number : 2760003",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Investigational Site Number : 2760001",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Investigational Site Number : 2760004",
+          "status": "RECRUITING",
+          "city": "Frankfurt",
+          "country": "Germany"
+        },
+        {
+          "facility": "Investigational Site Number : 2760006",
+          "status": "RECRUITING",
+          "city": "Leipzig",
+          "country": "Germany"
+        },
+        {
+          "facility": "Investigational Site Number : 3000002",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "country": "Greece"
+        },
+        {
+          "facility": "Investigational Site Number : 3000001",
+          "status": "RECRUITING",
+          "city": "Exochi",
+          "country": "Greece"
+        },
+        {
+          "facility": "Investigational Site Number : 3000005",
+          "status": "RECRUITING",
+          "city": "Larissa",
+          "country": "Greece"
+        },
+        {
+          "facility": "Investigational Site Number : 3000004",
+          "status": "RECRUITING",
+          "city": "Pátrai",
+          "country": "Greece"
+        },
+        {
+          "facility": "Investigational Site Number : 3000003",
+          "status": "RECRUITING",
+          "city": "Pátrai",
+          "country": "Greece"
+        },
+        {
+          "facility": "Investigational Site Number : 3480004",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Investigational Site Number : 3480002",
+          "status": "RECRUITING",
+          "city": "Debrecen",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Investigational Site Number : 3760001",
+          "status": "RECRUITING",
+          "city": "Afula",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760007",
+          "status": "RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760005",
+          "status": "RECRUITING",
+          "city": "Kefar Sava",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760008",
+          "status": "RECRUITING",
+          "city": "Safed",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760002",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3800004",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "state": "Firenze",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800010",
+          "status": "RECRUITING",
+          "city": "Genoa",
+          "state": "Genova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800001",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "state": "Milano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800005",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "state": "Napoli",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800002",
+          "status": "RECRUITING",
+          "city": "Meldola",
+          "state": "Reggio Emilia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800009",
+          "status": "RECRUITING",
+          "city": "Novara",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800006",
+          "status": "RECRUITING",
+          "city": "Palermo",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800007",
+          "status": "RECRUITING",
+          "city": "Trieste",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800008",
+          "status": "RECRUITING",
+          "city": "Varese",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800003",
+          "status": "RECRUITING",
+          "city": "Vicenza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3920007",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920013",
+          "status": "RECRUITING",
+          "city": "Tsuchiura",
+          "state": "Ibaraki",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920006",
+          "status": "RECRUITING",
+          "city": "Kanazawa",
+          "state": "Ishikawa-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920012",
+          "status": "RECRUITING",
+          "city": "Fujisawa",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920003",
+          "status": "RECRUITING",
+          "city": "Suita",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920001",
+          "status": "RECRUITING",
+          "city": "Iruma",
+          "state": "Saitama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920010",
+          "status": "RECRUITING",
+          "city": "Kofu",
+          "state": "Yamanashi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920015",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920002",
+          "status": "RECRUITING",
+          "city": "Fukushima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920014",
+          "status": "RECRUITING",
+          "city": "Kyoto",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920008",
+          "status": "RECRUITING",
+          "city": "Okayama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920004",
+          "status": "RECRUITING",
+          "city": "Tokushima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 3920005",
+          "status": "RECRUITING",
+          "city": "Yamagata",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 5280002",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Investigational Site Number : 5280003",
+          "status": "RECRUITING",
+          "city": "Leiden",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Investigational Site Number : 6160005",
+          "status": "RECRUITING",
+          "city": "Bydgoszcz",
+          "state": "Kuyavian-Pomeranian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Investigational Site Number : 6160006",
+          "status": "RECRUITING",
+          "city": "Lodz",
+          "state": "Lódzkie",
+          "country": "Poland"
+        },
+        {
+          "facility": "Investigational Site Number : 6820004",
+          "status": "RECRUITING",
+          "city": "Jeddah",
+          "country": "Saudi Arabia"
+        },
+        {
+          "facility": "Investigational Site Number : 6820003",
+          "status": "RECRUITING",
+          "city": "Riyadh",
+          "country": "Saudi Arabia"
+        },
+        {
+          "facility": "Investigational Site Number : 7240003",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "state": "Andalusia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7240005",
+          "status": "RECRUITING",
+          "city": "Bizkaia",
+          "state": "Basque Country",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7240001",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Catalunya [Cataluña]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7240007",
+          "status": "RECRUITING",
+          "city": "Majadahonda",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7240004",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7520004",
+          "status": "RECRUITING",
+          "city": "Gothenburg",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Investigational Site Number : 7520001",
+          "status": "RECRUITING",
+          "city": "Huddinge",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Investigational Site Number : 7520003",
+          "status": "RECRUITING",
+          "city": "Malmö",
+          "country": "Sweden"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000744",
+          "term": "Anemia, Hemolytic, Autoimmune"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000743",
+          "term": "Anemia, Hemolytic"
+        },
+        {
+          "id": "D000740",
+          "term": "Anemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

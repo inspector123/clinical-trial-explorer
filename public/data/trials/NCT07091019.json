@@ -1,0 +1,166 @@
+{
+  "id": "NCT07091019",
+  "title": "A Real-world Chronic Myelogenous Leukemia (CML) Patient Disease Registry to Describe Patient Experience and Clinical Outcomes Among Patients With CML Receiving Approved First or Second Line Tyrosine Kinase Inhibitor (TKI) Therapy",
+  "acronym": "ASC4REAL-2",
+  "studyType": "OBSERVATIONAL",
+  "phase": "NOT_COLLECTED",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Chronic Myelogenous Leukemia - Chronic Phase"
+  ],
+  "conditionGroups": [
+    "leukemia",
+    "mds-mpn"
+  ],
+  "meshTerms": [
+    "Leukemia, Myeloid, Chronic-Phase"
+  ],
+  "keywords": [
+    "CML,",
+    "CMP-CP,",
+    "ASC4REAL,",
+    "ASC4REAL-2,",
+    "chronic phase,",
+    "BCR-ABL, MMR,",
+    "TKI,",
+    "Tyrosine Kinase Inhibitor,",
+    "molecular response,",
+    "adult,",
+    "registry,",
+    "PRO,",
+    "patient reported outcome,",
+    "QOL,",
+    "quality of life,",
+    "asciminib,",
+    "bosutinib,",
+    "imatinib,",
+    "nilotinib,",
+    "dasatinib"
+  ],
+  "interventionNames": [
+    "TKIs"
+  ],
+  "summaryExcerpt": "This CML disease registry (ASC4REAL-2) aims to gather evidence on the tolerability, safety, effectiveness, and patient-reported outcomes (PRO) in real-world healthcare from patients with Ph+-CML-CP treated with TKIs approved for 1L and 2L,…",
+  "leadSponsor": {
+    "id": "novartis-pharmaceuticals",
+    "name": "Novartis Pharmaceuticals",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 1000,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": {
+    "value": 100,
+    "unit": "YEARS"
+  },
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 17,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-07-20",
+  "statusVerified": "2026-07",
+  "notes": [],
+  "officialTitle": "A Real-world Chronic Myelogenous Leukemia (CML) Patient Disease Registry to Describe Patient Experience and Clinical Outcomes Among Patients With CML Receiving Approved First or Second Line Tyrosine Kinase Inhibitor (TKI) Therapy",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT07091019",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This CML disease registry (ASC4REAL-2) aims to gather evidence on the tolerability, safety, effectiveness, and patient-reported outcomes (PRO) in real-world healthcare from patients with Ph+-CML-CP treated with TKIs approved for 1L and 2L, including prospective follow-up for 5 years identifying and describing long-term treatment outcomes.",
+  "detailedDescription": null,
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years or older at the time of Ph+-CML-CP diagnosis.\n* Receiving TKI treatment (asciminib, bosutinib, dasatinib, imatinib, or nilotinib) in routine medical care either as initial therapy or after 1 prior TKI therapy.\n* Receiving treatment at US and US territories (i.e., Puerto Rico) medical practice (e.g. community-based, office-based, hospital-based, academic).\n* Signed informed consent form (ICF) prior to participation in the study including agreement to be tokenized so that the patient's anonymized RWD (EMRs and/or claims data) can be accessed.\n\nExclusion Criteria:\n\n* Active participation in an interventional trial that may influence the management of their Ph+-CML-CP disease.\n* Currently being treated with a CML TKI in 3L or beyond.\n* Known presence of T315I mutation.\n* Currently in TFR phase and are not on active CML TKI therapy.\n* Previously received treatment with a prior stem cell transplant\n* Pregnant or nursing (lactating) female.",
+  "design": {
+    "studyType": "OBSERVATIONAL",
+    "observationalModel": "COHORT",
+    "timePerspective": "PROSPECTIVE"
+  },
+  "arms": [
+    {
+      "label": "Asciminib",
+      "type": null,
+      "description": "Patients who started their 1L or 2L asciminib following FDA approval on or after Oct-2024 OR Patients who have exited an asciminib interventional study in US for 1L/2L CML and are continuing treatment with asciminib in routine medical care"
+    },
+    {
+      "label": "Bosutinib",
+      "type": null,
+      "description": "Patients who started 1L or 2L bosutinib on or after Oct-2021"
+    },
+    {
+      "label": "Dasatinib",
+      "type": null,
+      "description": "Patients who started 1L or 2L dasatinib on or after Oct-2021"
+    },
+    {
+      "label": "Imatinib",
+      "type": null,
+      "description": "Patients who started 1L or 2L imatinib on or after Oct-2021"
+    },
+    {
+      "label": "Nilotinib",
+      "type": null,
+      "description": "Patients who started 1L or 2L nilotinib on or after Oct-2021"
+    }
+  ],
+  "interventions": [
+    {
+      "name": "TKIs",
+      "type": "OTHER",
+      "description": "There is no treatment allocation for NIS trials. Patients administered TKI (asciminib, bosutinib, dasatinib, imatinib, nilotinib) by prescription will be enrolled.",
+      "otherNames": [
+        "Scemblix, Bosulif, Sprycel, Gleevec, Tasigna"
+      ],
+      "armLabels": [
+        "Asciminib",
+        "Bosutinib",
+        "Dasatinib",
+        "Imatinib",
+        "Nilotinib"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Rate of discontinuation of index TKI due to AEs",
+      "timeFrame": "Up to 5 years"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Research Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 17
+    }
+  ],
+  "startDate": {
+    "value": "2025-12-17",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2033-04-20",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2033-04-20",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-07-29",
+  "hasResults": false
+}

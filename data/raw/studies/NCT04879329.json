@@ -1,0 +1,1835 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04879329",
+      "briefTitle": "A Study of Disitamab Vedotin Alone or With Pembrolizumab in Urothelial Cancer That Expresses HER2",
+      "officialTitle": "A Phase 2 Multi-Cohort, Open-Label, Multi-Center Clinical Study Evaluating the Efficacy and Safety of Disitamab Vedotin (RC48-ADC) Alone or in Combination With Pembrolizumab in Subjects With Locally-Advanced Unresectable or Metastatic Urothelial Carcinoma That Expresses HER2"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-05-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-11",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-04-14",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-04-19",
+      "studyFirstSubmitQcDate": "2021-05-07",
+      "studyFirstPostDateStruct": {
+        "date": "2021-05-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Seagen, a wholly owned subsidiary of Pfizer",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Merck Sharp & Dohme LLC",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is being done to see if a drug called disitamab vedotin, alone or with pembrolizumab, works to treat HER2 expressing urothelial cancer. It will also test how safe the drug is for participants.\n\nParticipants will have cancer that has spread in the body near where it started (locally advanced) and cannot be removed (unresectable) or has spread through the body (metastatic).\n\nIt will also study what side effects happen when participants get the drug. A side effect is anything a drug does to your body besides treating the disease."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Urothelial Carcinoma"
+      ],
+      "keywords": [
+        "Urothelial Cancer",
+        "Bladder Cancer",
+        "HER2 Mutations",
+        "HER2 Overexpression",
+        "HER2 Amplification",
+        "RC48",
+        "Seattle Genetics"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Cohorts A, B, C, D, and G will enroll simultaneously. Cohort E will begin enrollment after Cohort D participants have completed the DLT evaluation period.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 372,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort A - DV monotherapy for HER2-positive tumor types",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin monotherapy",
+          "interventionNames": [
+            "Drug: disitamab vedotin"
+          ]
+        },
+        {
+          "label": "Cohort B - DV monotherapy for HER2-low tumor types",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin monotherapy",
+          "interventionNames": [
+            "Drug: disitamab vedotin"
+          ]
+        },
+        {
+          "label": "Cohort C - Non-randomized combination therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin + pembrolizumab",
+          "interventionNames": [
+            "Drug: disitamab vedotin",
+            "Drug: pembrolizumab"
+          ]
+        },
+        {
+          "label": "Cohort C - Randomized combination therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin + pembrolizumab",
+          "interventionNames": [
+            "Drug: disitamab vedotin",
+            "Drug: pembrolizumab"
+          ]
+        },
+        {
+          "label": "Cohort C - Randomized monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin monotherapy",
+          "interventionNames": [
+            "Drug: disitamab vedotin"
+          ]
+        },
+        {
+          "label": "Cohort D - DV monotherapy (Japan only)",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin monotherapy",
+          "interventionNames": [
+            "Drug: disitamab vedotin"
+          ]
+        },
+        {
+          "label": "Cohort E - DV combination therapy (Japan only)",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin + pembrolizumab",
+          "interventionNames": [
+            "Drug: disitamab vedotin",
+            "Drug: pembrolizumab"
+          ]
+        },
+        {
+          "label": "Cohort G - DV monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Disitamab vedotin",
+          "interventionNames": [
+            "Drug: disitamab vedotin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "disitamab vedotin",
+          "description": "Given into the vein (IV; intravenous) every 2 weeks.",
+          "armGroupLabels": [
+            "Cohort A - DV monotherapy for HER2-positive tumor types",
+            "Cohort B - DV monotherapy for HER2-low tumor types",
+            "Cohort C - Non-randomized combination therapy",
+            "Cohort C - Randomized combination therapy",
+            "Cohort C - Randomized monotherapy",
+            "Cohort D - DV monotherapy (Japan only)",
+            "Cohort E - DV combination therapy (Japan only)",
+            "Cohort G - DV monotherapy"
+          ],
+          "otherNames": [
+            "RC48-ADC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "pembrolizumab",
+          "description": "Given by IV on Day 1 of each 6-week cycle.",
+          "armGroupLabels": [
+            "Cohort C - Non-randomized combination therapy",
+            "Cohort C - Randomized combination therapy",
+            "Cohort E - DV combination therapy (Japan only)"
+          ],
+          "otherNames": [
+            "KEYTRUDA®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Confirmed Objective Response Rate (cORR) per Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 (v1.1) by blinded independent central review (BICR) (Cohorts A, B, C, and G)",
+          "description": "The proportion of participants with confirmed complete response (CR) or partial response (PR) according to RECIST v1.1",
+          "timeFrame": "Duration of treatment; approximately 2 years"
+        },
+        {
+          "measure": "Incidence of adverse events (AEs) (Cohorts D and E)",
+          "description": "Any untoward medical occurrence in a clinical investigational participant administered a medicinal product and which does not necessarily have a causal relationship with this treatment.",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Incidence of dose alterations (Cohorts D and E)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities (Cohorts D and E)",
+          "description": "To be summarized using descriptive statistics.",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Incidence of electrocardiogram (ECG) abnormalities (Cohorts D and E)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Change from baseline of left ventricular ejection fraction (LVEF) (Cohorts D and E)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Pharmacokinetic (PK) parameter - Area under the curve (AUC) (Cohorts D and E)",
+          "description": "To be summarized using descriptive statistics.",
+          "timeFrame": "Through 30-37 days following the last dose of DV; up to approximately 2 years"
+        },
+        {
+          "measure": "PK parameter - Maximum concentration (Cmax) (Cohorts D and E)",
+          "description": "To be summarized using descriptive statistics.",
+          "timeFrame": "Through 30-37 days following the last dose of DV; up to approximately 2 years"
+        },
+        {
+          "measure": "PK parameter - Time to maximum concentration (Tmax) (Cohorts D and E)",
+          "description": "To be summarized using descriptive statistics.",
+          "timeFrame": "Through 30-37 days following the last dose of DV; up to approximately 2 years"
+        },
+        {
+          "measure": "PK parameter - Trough concentration (Ctrough) (Cohorts D and E)",
+          "description": "To be summarized using descriptive statistics.",
+          "timeFrame": "Through 30-37 days following the last dose of DV; up to approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nCohorts A and B\n\n* Histopathologically-confirmed, locally-advanced, unresectable or metastatic urothelial cancer (LA/mUC), including UC originating from the renal pelvis, ureters, bladder, or urethra\n* Participants must have received only 1 or 2 lines of prior systemic treatment for LA/mUC, including 1 line of platinum-containing chemotherapy\n* At least one measurable lesion by investigator assessment based on RECIST version 1.1.\n* HER2-expression status determined by the central laboratory to be IHC 1+, 2+ or 3+, in the provided tumor sample\n* Eastern Cooperative Oncology Group (ECOG) performance status score of 0 or 1\n\nCohort C\n\n* Histopathologically-confirmed LA/mUC, including UC originating from the renal pelvis, ureters, bladder, or urethra\n* No prior systemic therapy for LA/mUC\n\n  * Neoadjuvant or adjuvant therapy, including PD-(L)1 inhibitors, is acceptable, if disease recurrence/progression occurred more than 12 months after the last dose of systemic therapy\n* At least one measurable lesion by investigator assessment based on RECIST v1.1.\n* Participant is eligible to receive cisplatin- or carboplatin- containing chemotherapy per investigator evaluation\n* HER2-expression status determined by the central laboratory to be IHC 1+, 2+ or 3+, on the provided tumor tissue sample\n* ECOG performance status of 0, 1, or 2\n\nCohort D\n\n* Histopathologically-confirmed LA/mUC, including UC originating from the renal pelvis, ureters, bladder, or urethra\n* Based on a participant's eligibility to receive treatment with standard of care therapies in Japan, participants must have received all of the following lines of therapy for LA/mUC:\n\n  * a. One prior line of platinum-containing chemotherapy.\n  * b. Prior therapy with PD-(L)1 inhibitors as (neo)adjuvant therapy, first-line maintenance therapy or as second line treatment.\n  * c. Prior enfortumab vedotin therapy.\n* At least one measurable lesion by investigator assessment based on RECIST v1.1.\n* ECOG performance status of 0 or 1\n\nCohort E\n\n* Histopathologically-confirmed LA/mUC, including UC originating from the renal pelvis, ureters, bladder, or urethra\n* No prior systemic therapy for LA/mUC\n\n  * Neoadjuvant or adjuvant therapy, including PD-(L)1 inhibitors, is acceptable, if disease recurrence/progression occurred more than 12 months after the last dose of systemic therapy.\n* At least one measurable lesion by investigator assessment based on RECIST v1.1.\n* Participant is eligible to receive cisplatin- or carboplatin- containing chemotherapy per investigator evaluation\n* HER2-expression status determined by the central laboratory to be IHC 1+, 2+ or 3+, in the provided tumor sample\n* ECOG performance status of 0 or 1\n\nCohort G\n\n* Histopathologically-confirmed, locally-advanced, unresectable or metastatic urothelial cancer (LA/mUC), including UC originating from the renal pelvis, ureters, bladder, or urethra\n* Participants must have received only 1 or 2 lines of prior systemic treatment for LA/mUC, including 1 line of therapy containing enfortumab vedotin as monotherapy or in combination with pembrolizumab\n\n  * The last administration of enfortumab vedotin must be 90 days from the start of study treatment. Intervening therapies are allowed between the final dose of enfortumab vedotin and the start of disitamab vedotin.\n* At least one measurable lesion by investigator assessment based on RECIST version 1.1.\n* HER2-expression status determined by the central laboratory to be IHC 1+, 2+ or 3+, in the provided tumor sample\n* Eastern Cooperative Oncology Group (ECOG) performance status score of 0 or 1\n\nExclusion Criteria:\n\nCohorts A and B\n\n* Known hypersensitivity to disitamab vedotin or any of their components\n* Prior antitumor treatment (including chemotherapy, radiotherapy, targeted therapy, immunotherapy etc.) within 2 weeks of start of study (defined as Cycle 1 Day 1 for Cohorts A and B)\n* Toxicity from a previous treatment has not returned to Grades 0 or 1 (except for Grade 2 alopecia)\n* Prior MMAE-based ADCs (eg, enfortumab vedotin) or HER2-directed therapy\n* Major surgery that has not fully recovered within 4 weeks prior to dose administration\n* Peripheral sensory or motor neuropathy ≥ Grade 2 at baseline\n\nCohort C\n\n* Known hypersensitivity to disitamab vedotin, pembrolizumab, or any of their components\n* Prior antitumor treatment (including chemotherapy, radiotherapy, targeted therapy, immunotherapy etc.) within 2 weeks of start of study defined as Cycle 1 Day 1 for the single-arm part of Cohort C and as randomization date for the randomized part of Cohort C)\n* Toxicity from a previous treatment has not returned to Grades 0 or 1 (except for Grade 2 alopecia)\n* Prior MMAE-based ADCs (eg, enfortumab vedotin) or HER2-directed therapy\n* Major surgery that has not fully recovered within 4 weeks prior to dose administration\n* Peripheral sensory or motor neuropathy ≥ Grade 2 at baseline\n* Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy within 7 days prior the first dose of study drug\n* Participants who have previously received any prior treatment with an agent directed to another stimulatory or co-inhibitory T cell receptor (including but not limited to CD137 agonists, CAR-T cell therapy, CTLA-4 inhibitors, or OX-40 agonists) are excluded.\n\nCohort D\n\n* Known hypersensitivity to disitamab vedotin or any of their components\n* Prior antitumor treatment (including chemotherapy, radiotherapy, targeted therapy, immunotherapy etc.) within 2 weeks of start of study (defined as Cycle 1 Day 1 for Cohort D)\n* Toxicity from a previous treatment has not returned to Grades 0 or 1 (except for Grade 2 alopecia)\n* Prior HER2-directed therapy\n* Any prior history of ≥ Grade 3 non-hematological AEs related to prior therapy\n* Major surgery that has not fully recovered within 4 weeks prior to dose administration\n* Peripheral sensory or motor neuropathy ≥ Grade 1 at baseline\n\nCohort E\n\n* Known hypersensitivity to disitamab vedotin, pembrolizumab, or any of their components\n* Prior antitumor treatment (including chemotherapy, radiotherapy, targeted therapy, immunotherapy etc.) within 2 weeks of start of study (defined as Cycle 1 Day 1 for Cohort E)\n* Toxicity from a previous treatment has not returned to Grades 0 or 1 (except for Grade 2 alopecia)\n* Any prior history of ≥ Grade 3 non-hematological AEs related to prior therapy\n* Prior MMAE-based ADCs (eg, enfortumab vedotin) or HER2-directed therapy\n* Major surgery that has not fully recovered within 4 weeks prior to dose administration\n* Peripheral sensory or motor neuropathy ≥ Grade 1 at baseline\n* Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy within 7 days prior the first dose of study drug\n\nCohort G\n\n* Known hypersensitivity to disitamab vedotin or any of their components\n* Prior antitumor treatment (including chemotherapy, radiotherapy, targeted therapy, immunotherapy etc.) within 2 weeks of start of study (defined as Cycle 1 Day 1 for Cohort G)\n* Toxicity from a previous treatment has not returned to Grades 0 or 1 (except for Grade 2 alopecia)\n* Prior HER2-directed therapy\n* Major surgery that has not fully recovered within 4 weeks prior to dose administration\n* Peripheral sensory or motor neuropathy ≥ Grade 2 at baseline\n\nThere are additional inclusion and exclusion criteria. The study center will determine if criteria for participation are met.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner Gateway Medical Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Banner MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Anaheim Kraemer Medical Offices",
+          "status": "RECRUITING",
+          "city": "Anaheim",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Foothill Cardioology",
+          "status": "RECRUITING",
+          "city": "Arcadia",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Baldwin Park Medical Center",
+          "status": "RECRUITING",
+          "city": "Baldwin Park",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Bellflower Medical Offices",
+          "status": "RECRUITING",
+          "city": "Bellflower",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Beverly Hills Multi-Specialties Practice",
+          "status": "RECRUITING",
+          "city": "Beverly Hills",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Saint Joseph Medical Center",
+          "status": "RECRUITING",
+          "city": "Burbank",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Burbank Cardiology",
+          "status": "RECRUITING",
+          "city": "Burbank",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Burbank",
+          "status": "RECRUITING",
+          "city": "Burbank",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope (City of Hope National Medical Center, City of Hope Medical Center)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Encino Specialty Care (Radiology)",
+          "status": "RECRUITING",
+          "city": "Encino",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncoclogy-Encino",
+          "status": "RECRUITING",
+          "city": "Encino",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Fontana Medical Center",
+          "status": "RECRUITING",
+          "city": "Fontana",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Foothill Cardiology Glendora",
+          "status": "RECRUITING",
+          "city": "Glendora",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente South Bay Medical center",
+          "status": "RECRUITING",
+          "city": "Harbor City",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Chao Family Comprehensive Cancer Center and Ambulatory Care",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Alton/Sand Canyon Medical Offices",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Downtown Los Angeles Primary & Specialty Care",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Los Angeles Medical Offices",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente West Los Angeles Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Valkyrie Clinical Trials",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Ronald Reagan UCLA Medical Center, Drug Information Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Cardiovascular Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology Oncology",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Westwood Specialty Care",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Santa Monica Cardiology",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Montecito Primary & Specialty Care",
+          "status": "RECRUITING",
+          "city": "Montecito",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Newport Diagnostics Center (Radiology)",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Ontario Medical Center",
+          "status": "RECRUITING",
+          "city": "Ontario",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Panorama City Medical Center, Medical Offices 3",
+          "status": "RECRUITING",
+          "city": "Panorama City",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Foothill Cardiology Pasadena",
+          "status": "RECRUITING",
+          "city": "Pasadena",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern California Heart Specialists",
+          "status": "RECRUITING",
+          "city": "Pasadena",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/ Oncology- Pasadena",
+          "status": "RECRUITING",
+          "city": "Pasadena",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology Oncology - Porter Ranch",
+          "status": "RECRUITING",
+          "city": "Porter Ranch",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Porter Ranch Primary & Specialty Care",
+          "status": "RECRUITING",
+          "city": "Porter Ranch",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Riverside Medical Center",
+          "status": "RECRUITING",
+          "city": "Riverside",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern California Permanente Medical Group (SCPMG)",
+          "status": "RECRUITING",
+          "city": "Riverside",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente San Diego Mission Road (Regulatory and Lab Supplies)",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Zion Medical Center",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Cancer Center MZ Phlebotomy",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Mount Zion Phlebotomy",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Parnassus Phlebotomy",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Investigational Drugs Pharmacy",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco | HDFCCC - Hematopoietic Malignancies",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Diagnostic Medical Group of Southern California (Radiology)",
+          "status": "RECRUITING",
+          "city": "San Gabriel",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern California Heart Centers",
+          "status": "RECRUITING",
+          "city": "San Gabriel",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - San Luis Obispo",
+          "status": "RECRUITING",
+          "city": "San Luis Obispo",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sierra Vista Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "San Luis Obispo",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente San Marcos Medical Offices",
+          "status": "RECRUITING",
+          "city": "San Marcos",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Santa Monica",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Simi Valley Alamo Specialty Care",
+          "status": "RECRUITING",
+          "city": "Simi Valley",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Twin Cities Community Hospital",
+          "status": "RECRUITING",
+          "city": "Templeton",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Thousand Oaks Primary & Specialty Care",
+          "status": "RECRUITING",
+          "city": "Thousand Oaks",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Torrance",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Torrance Lomita Specialty Care",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology-Oncology Clinic - Santa Clarita",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Santa Clarita Primary & Specialty Care",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Ventura",
+          "status": "RECRUITING",
+          "city": "Ventura",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Ventura Cardiology",
+          "status": "RECRUITING",
+          "city": "Ventura",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Westlake",
+          "status": "RECRUITING",
+          "city": "Westlake Village",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Woodland Hills Medical Center",
+          "status": "RECRUITING",
+          "city": "Woodland Hills",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Medstar Washington Hospital Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Bonita Springs",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Bradenton",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Bradenton",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Cape Coral",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Daytona Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fleming Island",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "N. Venice",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Port Charlotte",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists Sarasota Memorial Hospital (SAD)",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Stuart",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Tallahassee",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center McKinley Hospital",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Venice",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Venice",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Vero Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Wellington",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Georgia Oncology Centers, a Service of Tanner Medical Center Villa Rica",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Carrollton",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "West Georgia Infusion Center, a Service of Tanner Medical Center Villa Rica",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Carrollton",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Georgia Oncology Centers, a Service of WellStar Cobb Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Cartersville",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Georgia Oncology Centers, a Service of WellStar Cobb Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Douglasville",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Georgia Oncology Centers, a Service of WellStar Cobb Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hiram",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "WellStar Paulding Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Hiram",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Georgia Oncology Centers, a Service of WellStar Cobb Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Marietta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "UChicago Medicine - River East",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Accellacare - Deerfield",
+          "status": "RECRUITING",
+          "city": "Deerfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "UChicago Medicine at Ingalls - Flossmoor",
+          "status": "RECRUITING",
+          "city": "Flossmoor",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "UChicago Medicine Ingalls Memorial",
+          "status": "RECRUITING",
+          "city": "Harvey",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Comprehensive Cancer Center at Silver Cross Hospital",
+          "status": "RECRUITING",
+          "city": "New Lenox",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Chicago Medicine Center for Advanced Care Orland Park",
+          "status": "RECRUITING",
+          "city": "Orland Park",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "UChicago Medicine at Ingalls - Tinley Park",
+          "status": "RECRUITING",
+          "city": "Tinley Park",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "UMass Memorial Medical Center",
+          "status": "RECRUITING",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Massachusetts Chan Medical School",
+          "status": "RECRUITING",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cancer & Hematology Centers",
+          "status": "RECRUITING",
+          "city": "Big Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer - Detroit (Brigitte Harris Cancer Pavilion)",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute Weisberg Cancer Treatment Center",
+          "status": "RECRUITING",
+          "city": "Farmington Hills",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cancer & Hematology Centers",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer & Hematology Centers of Western Michigan, PC- Kit Storage",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cancer & Hematology Centers",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cancer & Hematology Centers",
+          "status": "RECRUITING",
+          "city": "Holland",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute at McLaren Greater Lansing",
+          "status": "RECRUITING",
+          "city": "Lansing",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cancer & Hematology Centers",
+          "status": "RECRUITING",
+          "city": "Norton Shores",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "MSK Basking Ridge",
+          "status": "RECRUITING",
+          "city": "Basking Ridge",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "MSK Monmouth",
+          "status": "RECRUITING",
+          "city": "Middletown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "MSK Bergen",
+          "status": "RECRUITING",
+          "city": "Montvale",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "MSK Commack",
+          "status": "RECRUITING",
+          "city": "Commack",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "MSK Wesrchester",
+          "status": "RECRUITING",
+          "city": "Harrison",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kattering Cancer Centre- Investigational Drug Service Pharmacy",
+          "status": "RECRUITING",
+          "city": "Long Island City",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - David H. Koch Center for Cancer Care (74th Street).",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Evelyn H. Lauder Breast and Imaging Centre (BAIC)",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - Main Campus",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Sidney Kimmel Center for Prostate and Urological Cancers - Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "SUNY Upstate Medical University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Syracuse",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "MSK nassau",
+          "status": "RECRUITING",
+          "city": "Uniondale",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "UNC Hospitals, The University of North Carolina at Chapel Hill",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "UNC Lineberger Comprehensive Cancer Center / University of North Carolina",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Carolinas Medical Center (biopsy only)",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Carolinas Medical Center Investigational Drug Services",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Mercy (biopsy only)",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health University City (biopsy only)",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute University",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute - Ballantyne",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Cabarrus (biopsy only)",
+          "status": "RECRUITING",
+          "city": "Concord",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute Concord",
+          "status": "RECRUITING",
+          "city": "Concord",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute- Gaston",
+          "status": "RECRUITING",
+          "city": "Gastonia",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Union (biopsy only)",
+          "status": "RECRUITING",
+          "city": "Monroe",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OSU Wexner Medical Center & James Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "The James Cancer Hospital & Solove Research Institute at The OSU Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "The James Outpatient Care West Campus",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OU Health Stephenson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "OU Medical Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Tennessee Medical Center",
+          "status": "RECRUITING",
+          "city": "Knoxville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor Scott and White Research Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor Scott & White Medical Center - Temple",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Temple",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Inova Schar Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Harborview Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Hospital/Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Centro de Investigaciones Médicas y Desarrollo LC S.R.L",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Buenos Aires",
+          "state": "Buenos Aires F.D.",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Clinica Viedma",
+          "status": "RECRUITING",
+          "city": "Viedma",
+          "state": "Río Negro Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Aleman",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto Medico Especializado Alexander Fleming",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Sirio Libanes - Buenos Aires",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Centro Medico Austral",
+          "status": "RECRUITING",
+          "city": "CABA",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Centro Oncologico Korben",
+          "status": "RECRUITING",
+          "city": "Caba",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto Oncologico de Cordoba",
+          "status": "RECRUITING",
+          "city": "Córdoba",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Cancer Care Research Pty Ltd (trading as GenesisCare)",
+          "status": "RECRUITING",
+          "city": "Alexandria",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "GenesisCare - North Shore",
+          "status": "RECRUITING",
+          "city": "St Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Macquarie University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sydney",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Metro South Hospital and Health Service",
+          "status": "RECRUITING",
+          "city": "Brisbane",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Mater Cancer Care Centre, Mater Misericordiae Limited",
+          "status": "RECRUITING",
+          "city": "South Brisbane",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peninsula & South Eastern Haematology and Oncology Group",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Frankston",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Lyell McEwin Hospital",
+          "status": "RECRUITING",
+          "city": "Elizabeth Vale",
+          "country": "Australia"
+        },
+        {
+          "facility": "AZ Maria Middelares",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ghent",
+          "country": "Belgium"
+        },
+        {
+          "facility": "CHU UCL Namur-Site de Saint Elisabeth",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Namur",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Arthur J.E. Child Comprehensive Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "BC Cancer - Vancouver Fairmont Medical Building",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "BC Cancer - Vancouver",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "CancerCare Manitoba",
+          "status": "RECRUITING",
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "country": "Canada"
+        },
+        {
+          "facility": "Jewish General Hospital",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre integre universitaire de sante et de services sociaux de l'Estrie",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centro de Estudios Clínicos IC La Serena Research",
+          "status": "RECRUITING",
+          "city": "La Serena",
+          "state": "Coquimbo Region",
+          "country": "Chile"
+        },
+        {
+          "facility": "Pontificia Universidad Catolica de Chile",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Providencia",
+          "country": "Chile"
+        },
+        {
+          "facility": "Oncovida SA",
+          "status": "RECRUITING",
+          "city": "Providencia",
+          "country": "Chile"
+        },
+        {
+          "facility": "Rambam Health Care Campus",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Rabin medical Center",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sheba Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "The Chaim Sheba Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "Tel Aviv Sourasky Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Ospedale San Raffaele",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Milan",
+          "state": "Lombardy",
+          "country": "Italy"
+        },
+        {
+          "facility": "Centro di Riferimento Oncologico Di Aviano",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Aviano",
+          "state": "Pordenone",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Roma",
+          "state": "ROME",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Ospedale San Raffaele, U.O. Farmacia Studi Clinici",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "IOV-Istituto Oncologico Veneto IRCCS-U.O. Oncologia Medica 1-SC Farmacia",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Padova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliero Universitaria Pisana",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Pisa",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera S. Maria di Terni",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Terni",
+          "country": "Italy"
+        },
+        {
+          "facility": "S.C. Farmacia Interna",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Terni",
+          "country": "Italy"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Kashiwa-shi",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Sapporo Medical University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sapporo",
+          "state": "Hokkaido",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Suita-shi",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tokushima University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tokushima",
+          "state": "Tokushima",
+          "country": "Japan"
+        },
+        {
+          "facility": "The Cancer Institute Hospital of JFCR",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Koto-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka Prefectural Hospital Organization - Osaka International Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hospital Universitari Parc Tauli Sabadell",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sabadell",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebrón",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "MD Anderson Cancer Center - Madrid",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "MD Anderson Cancer Center Madrid",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen del Rocío",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Ankara Universitesi Tip Fakultesi Hastaneleri - Cebeci Arastirma ve Uygulama Hastanesi",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Trakya Universitesi Tip Fakultesi Hastanesi (Saglik Arastirma ve Uygulama Merkezi)",
+          "status": "RECRUITING",
+          "city": "Edirne",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "T.C. Saglik Bakanligi Goztepe Prof. Dr. Suleyman Yalcin Sehir Hastanesi",
+          "status": "RECRUITING",
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Izmir Ekonomi Universitesi Medical Point Hastanesi",
+          "status": "RECRUITING",
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Beatson West of Scotland Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Glasgow",
+          "state": "Scotland",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Cambridge University Hospitals NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Barts Health NHS Trust, St Bartholomew's Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Guy's Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Charing Cross Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust - Christie Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Clatterbridge Cancer Centre NHS Foundation Trust, The Clatterbridge Cancer Centre - Wirral",
+          "status": "RECRUITING",
+          "city": "Merseyside",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002295",
+          "term": "Carcinoma, Transitional Cell"
+        },
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

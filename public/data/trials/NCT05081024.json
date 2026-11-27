@@ -1,0 +1,154 @@
+{
+  "id": "NCT05081024",
+  "title": "Establishing a ctDNA Biomarker to Improve Organ Preserving Strategies in Patients With Rectal Cancer",
+  "acronym": null,
+  "studyType": "OBSERVATIONAL",
+  "phase": "NOT_COLLECTED",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Rectal Adenocarcinoma",
+    "Stage II Rectal Cancer AJCC v8",
+    "Stage IIA Rectal Cancer AJCC v8",
+    "Stage IIB Rectal Cancer AJCC v8",
+    "Stage IIC Rectal Cancer AJCC v8",
+    "Stage III Rectal Cancer AJCC v8",
+    "Stage IIIA Rectal Cancer AJCC v8",
+    "Stage IIIB Rectal Cancer AJCC v8",
+    "Stage IIIC Rectal Cancer AJCC v8"
+  ],
+  "conditionGroups": [
+    "digestive"
+  ],
+  "meshTerms": [
+    "Rectal Neoplasms"
+  ],
+  "keywords": [],
+  "interventionNames": [
+    "Biopsy",
+    "Biospecimen Collection",
+    "Electronic Health Record Review"
+  ],
+  "summaryExcerpt": "This study measures the levels of circulating tumor DNA (ctDNA) in patients with stage II-III rectal cancer before, during, and after treatment to find out if the presence or absence of ctDNA in patient's blood using the Signatera test can…",
+  "leadSponsor": {
+    "id": "ohsu-knight-cancer-institute",
+    "name": "OHSU Knight Cancer Institute",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 50,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 2,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-09-16",
+  "statusVerified": "2026-09",
+  "notes": [],
+  "officialTitle": "Establishing a ctDNA Biomarker to Improve Organ Preserving Strategies in Patients With Rectal Cancer",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT05081024",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This study measures the levels of circulating tumor DNA (ctDNA) in patients with stage II-III rectal cancer before, during, and after treatment to find out if the presence or absence of ctDNA in patient's blood using the Signatera test can be used to gauge how different treatments may affect rectal cancer. ctDNA is DNA from the rectal cancer that is circulating in the blood. The purpose of this study is to understand if the way rectal tumors respond to standard treatment can be associated with varying levels of ctDNA.",
+  "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To estimate the percentage of participants that achieve complete clinical response.\n\nSECONDARY OBJECTIVES:\n\nI. To assess circulating tumor deoxyribonucleic acid (ctDNA) status among participants receiving total neoadjuvant therapy (TNT).\n\nII. To assess molecular residual disease (MRD i.e., ctDNA status). III. To assess the rate of transabdominal surgery. IV. To assess the rate pathological complete response after surgery. V. To assess the rate of watch and -wait (W\\&W) after TNT. VI. To assess disease-free survival (DFS). VII. To assess overall survival (OS).\n\nEXPLORATORY OBJECTIVES:\n\nI. To characterize ctDNA clearance or non-clearance patterns during TNT. II. To correlate ctDNA levels with a participant's pathological features. III. To preliminary assess the prognostic performance of ctDNA levels in relation to participant's clinical outcome.\n\nOUTLINE:\n\nPatients undergo collection of blood samples at baseline (before any neoadjuvant therapy), every 2 months while undergoing TNT, and then every 3 months for up to 3 years after completion of TNT. Patients' medical records are also reviewed. Patients may undergo collection of tissue sample if an archival tissue sample is not available.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant must provide written informed consent before any study-specific procedures or interventions are performed\n* Participants aged \\>= 18 years\n* Pathologically-confirmed stage II or III primary adenocarcinoma of the rectum:\n\n  * T3N0M0 - T4bN2M0\n\nExclusion Criteria:\n\n* Has radiologic evidence of distant metastases at the time of screening/enrollment\n* Has received prior treatment for their rectal adenocarcinoma\n* Requires or has received blood transfusion within 1 month of study enrollment",
+  "design": {
+    "studyType": "OBSERVATIONAL",
+    "observationalModel": "COHORT",
+    "timePerspective": "PROSPECTIVE"
+  },
+  "arms": [
+    {
+      "label": "Observational (biospecimen collection, medical record review)",
+      "type": null,
+      "description": "Patients undergo collection of blood samples at baseline (before any neoadjuvant therapy), every 2 months while undergoing TNT, and then every 3 months for up to 3 years after completion of TNT. Patients' medical records are also reviewed. Patients may undergo collection of tissue sample if an archival tissue sample is not available."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Biopsy",
+      "type": "PROCEDURE",
+      "description": "Undergo biopsy",
+      "otherNames": [
+        "BIOPSY_TYPE",
+        "Bx"
+      ],
+      "armLabels": [
+        "Observational (biospecimen collection, medical record review)"
+      ]
+    },
+    {
+      "name": "Biospecimen Collection",
+      "type": "PROCEDURE",
+      "description": "Undergo collection of blood and/or tissue samples",
+      "otherNames": [
+        "Biological Sample Collection"
+      ],
+      "armLabels": [
+        "Observational (biospecimen collection, medical record review)"
+      ]
+    },
+    {
+      "name": "Electronic Health Record Review",
+      "type": "OTHER",
+      "description": "Medical records are reviewed",
+      "otherNames": [],
+      "armLabels": [
+        "Observational (biospecimen collection, medical record review)"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Complete clinical response (cCR)",
+      "timeFrame": "From time of treatment start up to date of completing total neoadjuvant therapy (TNT), up to 3 months."
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "natera-inc",
+      "name": "Natera, Inc.",
+      "class": "INDUSTRY"
+    }
+  ],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutch",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 2
+    }
+  ],
+  "startDate": {
+    "value": "2021-09-03",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2027-09-03",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2027-09-03",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2021-10-18",
+  "hasResults": false
+}

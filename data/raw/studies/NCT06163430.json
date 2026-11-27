@@ -1,0 +1,661 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06163430",
+      "briefTitle": "A Clinical Study of MK-4208/TERN-701 in Participants With Chronic Myeloid Leukemia (CML) (MK-4208-003/Tern701-1012/CARDINAL)",
+      "officialTitle": "A Phase 1/2 Clinical Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, and Efficacy of TERN-701 in Participants With Chronic Myeloid Leukemia",
+      "acronym": "CARDINAL"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-03-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-11-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-05-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-11-08",
+      "studyFirstSubmitQcDate": "2023-11-30",
+      "studyFirstPostDateStruct": {
+        "date": "2023-12-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Terns, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Researchers are looking for a new way to treat a blood cancer called chronic myeloid leukemia (CML). Researchers want to learn if MK-4208 (Tern-701) can treat this type of blood cancer.\n\nThe goal of this study is to learn about the safety of different doses (amounts) of MK-4208 (Tern-701) and if people tolerate them. Researchers also want to find the highest dose of MK-4208 (Tern-701) that people can tolerate and may work to treat blood cancer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Leukemia, Myelogenous, Chronic, BCR-ABL Positive",
+        "Chronic Myeloid Leukemia, Chronic Phase",
+        "Chronic Myeloid Leukemia"
+      ],
+      "keywords": [
+        "allosteric inhibitor of BCR-ABL1",
+        "CML",
+        "TERN-701",
+        "chronic myeloid leukemia",
+        "T315I",
+        "T315I mutant",
+        "CARDINAL",
+        "HS-10382"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "A sequential Intervention Model was used for Part 1 Dose Escalation. In the Part 2 Randomized Dose Expansion, participants will be randomized to one of two selected doses in parallel for the duration of the study. Participants enrolled into Part 2m (mutational cohort) will receive the same selected dose. Participants in Part 3 will receive 500 mg of MK-4208 to evaluate the tolerability of efficacy of 500mg in previously untreated patients.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 330,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1 - MK-4208 160 mg once daily (QD)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK-4208 160 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 1- MK-4208 320 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK-4208 320 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 1- MK-4208 400 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK-4208 400 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 1- MK-4208 500 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK-4208 500 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 2 - MK-4208 320 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK4208 320 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 2 - MK-4208 500 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK4208 500 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 2m - MK-4208 320 mg twice per day (BID)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK4208 320 mg orally BID.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 2m - MK-4208 500 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK-4208 500 mg orally QD.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 2m - MK4208 500 mg BID",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK4208 500 mg orally BID.",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        },
+        {
+          "label": "Part 3 - MK-4208 500 mg QD",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive MK-4208 500 mg QD",
+          "interventionNames": [
+            "Drug: MK-4208"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MK-4208",
+          "description": "40 mg and 100 mg oral tablets",
+          "armGroupLabels": [
+            "Part 1 - MK-4208 160 mg once daily (QD)",
+            "Part 1- MK-4208 320 mg QD",
+            "Part 1- MK-4208 400 mg QD",
+            "Part 1- MK-4208 500 mg QD",
+            "Part 2 - MK-4208 320 mg QD",
+            "Part 2 - MK-4208 500 mg QD",
+            "Part 2m - MK-4208 320 mg twice per day (BID)",
+            "Part 2m - MK-4208 500 mg QD",
+            "Part 2m - MK4208 500 mg BID",
+            "Part 3 - MK-4208 500 mg QD"
+          ],
+          "otherNames": [
+            "Tern-701",
+            "HS-10382"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: Incidence of Dose Limiting Toxicities (DLTs) During the First Cycle of Intervention",
+          "description": "A DLT is any of a prespecified list of adverse events (AEs) of a pre-specified severity that occur during Cycle 1 (up to 28 days) if attributed to the study treatment and not attributed to any other clearly identifiable cause. The percentage of participants who experience DLTs will be reported. Each cycle is 28 days.",
+          "timeFrame": "Up to 28 days"
+        },
+        {
+          "measure": "Parts 1, 2m and 3: Number of Participants with at Least One AE",
+          "description": "An AE is any untoward medical occurrence in a participant, temporally associated with the use of trial intervention, whether or not considered related to the trial intervention. An AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding that is determined to be clinically significant by the investigator), symptom, or disease (new or exacerbated) temporally associated with the use of trial intervention. The number of participants with at least one AE will be reported.",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Parts 1, 2m and 3: Number of Participants with at Least One Serious Adverse Event (SAE)",
+          "description": "An SAE is defined as any untoward medical occurrence that, at any dose: Results in death; Is life-threatening; Requires in-patient hospitalization or prolongation of existing hospitalization; Results in persistent disability/incapacity; Is a congenital anomaly/birth defect; Other situations determined to be SAEs by the investigator. The number of participants with at least one SAE will be reported.",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Parts 1, 2m and 3: Number of Participants who Discontinued Study Intervention Due to an AE",
+          "description": "An AE is any untoward medical occurrence in a participant, temporally associated with the use of trial intervention, whether or not considered related to the trial intervention. An AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding that is determined to be clinically significant by the investigator), symptom, or disease (new or exacerbated) temporally associated with the use of trial intervention. The number of participants who discontinued study intervention due to an AE will be reported.",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Parts 2, 2m and 3: Number of Participants with a Complete Hematologic Response (CHR)",
+          "description": "The hematologic response will be evaluated by hematology and differential blood count. A CHR is defined by meeting all the following criteria and lasting for at least 4 weeks: Peripheral blood white blood cell count \\< 10 × 109/L ; Peripheral blood platelet count \\< 450 × 109/L; No immature cells in peripheral blood, such as myelocytes, promyelocytes, blasts and immature cells, and a basophil level \\< 5%; No symptoms or signs of the disease under trial, and the palpable splenomegaly has disappeared. The number of participants with a CHR will be reported.",
+          "timeFrame": "Baseline and up to 3 years"
+        },
+        {
+          "measure": "Parts 2, 2m and 3: Number of Participants with a Molecular response (MR)",
+          "description": "The MR will be evaluated for all participants, and peripheral blood will be collected and tested for breakpoint cluster region::Abelson (BCR::ABL1/ABLIS) using real-time quantitative polymerase chain reaction performed locally and centrally with validated polymerase chain reaction technology that has a sensitivity of at least 4.5 logs. An MR is defined as follows: MR1: BCR::ABL1IS \\> 1% to 10%; MR2: BCR::ABL1IS \\> 0.1% to 1%; MR3 (MMR): BCR::ABL1IS \\> 0.01% to 0.1%; MR4.0: BCR::ABL1IS \\> 0.0032% to 0.01%; MR4.5: BCR::ABL1IS \\> 0.001% to 0.0032%, MR5: ≤ 0.001%. The number of participants with a MR will be reported.",
+          "timeFrame": "Baseline and up to 3 years"
+        },
+        {
+          "measure": "Parts 2, 2m and 3: Number of Participants who had Best Categorical Shift in BCR-ABL1 Transcript Levels From Baseline",
+          "description": "The number of participants who had best categorical molecular response shift on treatment relative to baseline will be reported.",
+          "timeFrame": "Baseline and up to 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\nInclusion Criteria include but are not limited to:\n\n* Have an Eastern Cooperative Oncology Group (ECOG) performance status score of 0 to 2\n* Have an established cytopathologically confirmed diagnosis of breakpoint cluster region::Abelson (BCR-ABL1) positive Chronic Myeloid Leukemia (CML) in Chronic Phase\n* Have received treatment with at least one prior tyrosine kinase inhibitor (TKI) and have treatment failure, suboptimal response, or treatment intolerance\n* Prior treatment with asciminib is allowed\n* Adequate organ function, as assessed by local laboratory\n\nKey Exclusion Criteria:\n\nExclusion criteria include but are not limited to:\n\n* Systemic antineoplastic therapy (including prior TKIs, interferon-alfa, therapeutic antibodies, chemotherapy) or other experimental therapy 7 days before the first dose of MK-4208/TERN-701\n* Have completed previous anticancer therapy without resolution of all associated clinically significant toxicity (to ≤ Grade 2 or baseline)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama Medicine (UAB Medicine)",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Banner MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - South Region Research Office",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Affiliates - Ocala",
+          "status": "RECRUITING",
+          "city": "Ocala",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - North Region Research Office",
+          "status": "NOT_YET_RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - East Region Research Office",
+          "status": "NOT_YET_RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgia Cancer Center at Augusta University",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - Main Campus",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Willamette Valley Cancer Institute and Research Center",
+          "status": "RECRUITING",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University - Center City (Philadelphia)",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Tristar BMT",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas M.D. Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Royal Adelaide Hospital",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Medical Centre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal Perth Hospital",
+          "status": "RECRUITING",
+          "city": "Perth",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "state": "Auvergne-Rhône-Alpes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Bergonié",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Paoli Calmettes",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Nantes (University Hospital of Nantes) - Hôtel Dieu",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint Louis",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Lyon-Sud",
+          "status": "RECRUITING",
+          "city": "Pierre-Bénite",
+          "country": "France"
+        },
+        {
+          "facility": "Universitätsklinikum Aachen",
+          "status": "RECRUITING",
+          "city": "Aachen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charité Campus Virchow-Klinikum - Universitätsmedizin Berlin",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Frankfurt",
+          "status": "RECRUITING",
+          "city": "Frankfurt am Main",
+          "country": "Germany"
+        },
+        {
+          "facility": "Medizinische Hochschule Hannover",
+          "status": "RECRUITING",
+          "city": "Hanover",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Jena",
+          "status": "RECRUITING",
+          "city": "Jena",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Mannheim",
+          "status": "RECRUITING",
+          "city": "Mannheim",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum rechts der lsar der Technischen Universität München",
+          "status": "RECRUITING",
+          "city": "München",
+          "country": "Germany"
+        },
+        {
+          "facility": "Azienda Ospedaliero-Universitaria di Bologna - Policlinico di Sant'Orsola",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS San Gerardo dei Tintori - SC Centro di Ricerca Fase I",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS San Gerardo dei Tintori",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Auckland City Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        {
+          "facility": "Christchurch Hospital",
+          "status": "RECRUITING",
+          "city": "Christchurch",
+          "country": "New Zealand"
+        },
+        {
+          "facility": "Uijeorigbu Eulji Medical Center, Eulji University",
+          "status": "RECRUITING",
+          "city": "Uijeongbu-si",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hallym University Sacred Heart Hospital",
+          "status": "RECRUITING",
+          "city": "Anyang-si",
+          "state": "Gyeonggido",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Dong-A University hospital",
+          "status": "RECRUITING",
+          "city": "Busan",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Keimyung University Dongsan Hospital",
+          "status": "RECRUITING",
+          "city": "Daegu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebrón",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clínic de Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Germans Trias i Pujol (ICO Badalona)",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario de Gran Canaria Doctor Negrín",
+          "status": "RECRUITING",
+          "city": "Las Palmas",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario de La Princesa",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramón y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital de Día Quirónsalud Zaragoza",
+          "status": "RECRUITING",
+          "city": "Zaragoza",
+          "country": "Spain"
+        },
+        {
+          "facility": "Imperial College Healthcare NHS Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "England",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015464",
+          "term": "Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+        },
+        {
+          "id": "D015466",
+          "term": "Leukemia, Myeloid, Chronic-Phase"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

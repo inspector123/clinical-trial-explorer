@@ -1,0 +1,195 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07684170",
+      "briefTitle": "Study of CTX-471 in Patients With Neural Cell Adhesion Molecule (NCAM) Positive Neuroendocrine Neoplasms",
+      "officialTitle": "A Phase 2, Open-Label Study of CTX-471 in Patients With NCAM Positive Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-06-17",
+      "studyFirstSubmitQcDate": "2026-07-01",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Compass Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will enroll patients with central lab confirmed NCAM (CD56 IHC) positive metastatic neuroendocrine neoplasms that have progressed after standard of care treatment. CTX-471 to be administered as an intravenous (IV) infusion at either 0.3 mg/kg or 0.6 mg/kg every 2 weeks until disease progression or unacceptable toxicity. The study will be conducted in two stages. In Stage 1, 18 patients will be accrued for each dose level. If there are less than 2 objective responses in these 18 patients at either dose level, the dose level will be stopped. Otherwise, an additional 22 patients will be accrued in Stage 2 with 11 patients for each dose level."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Neuroendocrine Neoplasm",
+        "Neuroendocrine Carcinomas",
+        "Neuroendocrine Tumors"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 58,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Level 0.3 mg/kg",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: CTX-471"
+          ]
+        },
+        {
+          "label": "Dose Level 0.6 mg/kg",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: CTX-471"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CTX-471",
+          "description": "Patients will receive CTX-471 as an intravenous (IV) infusion every 2 weeks until disease progression or unacceptable toxicity.",
+          "armGroupLabels": [
+            "Dose Level 0.3 mg/kg",
+            "Dose Level 0.6 mg/kg"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evaluate the clinical activity of CTX-471",
+          "description": "Objective Response Rate (ORR) (Percentage of Participants With Objective Response) as per Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1",
+          "timeFrame": "Baseline until confirmed disease progression (up to 1 year)"
+        },
+        {
+          "measure": "Evaluate the safety of CTX-471",
+          "description": "Incidence of treatment emergent adverse events (TEAEs), treatment-related AEs (TREAEs), and serious adverse events (SAEs)",
+          "timeFrame": "From first dose of CTX-471 (Cycle 1 Day 1, Cycle = 2 weeks) until 30 days after the last dose of CTX-471"
+        },
+        {
+          "measure": "Determine the recommended phase 2 dose (RP2D) for CTX-471",
+          "description": "Efficacy, exposure, safety events, and markers of response will be aggregated to select a Phase 2 dose",
+          "timeFrame": "From first dose of CTX-471 (Cycle 1 Day 1, Cycle = 2 weeks) until 30 days after the last dose of CTX-471"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age 18 years or older.\n2. Positive immunohistochemical staining for NCAM (defined as ≥ 1% of malignant cells with membranous/cytoplasmic staining of any intensity) on an archived (≤ 3 months) or freshly taken biopsy specimen (centrally tested) with histologically confirmed diagnosis of metastatic tumors.\n3. Locally advanced unresectable or metastatic neuroendocrine neoplasm (NEN) defined by World Health Organization (WHO) (Rindi et al 2022) Grade 3 neuroendocrine tumor (NET) or neuroendocrine carcinoma (NEC) (Ki-67 \\> 20% and/or \\> 20 mitoses/10 hpf) and confirmed by histopathology or cytology (eg, gastroentero-pancreatic NECs (GEP-NEC) and lung NEC, other rare sites of origin such as genitourinary, gynecological, larynx, thyroid, or unknown origin).\n4. Patients must have received at least one prior line of chemotherapy and must have exhausted any other standard-of-care treatment option.\n\n   a. Patients with histologically confirmed prostate NEC are not required to have received prior androgen deprivation therapy (ADT) or castrated levels of testosterone.\n5. A washout period of 4 weeks or at least 5-fold half-life of the last dose (whichever is shorter) of prior systemic therapy prior to receiving the first dose of CTX-471.\n\n   • The eligibility of patients who received unapproved drugs will be determined by discussion with the Sponsor Medical Monitor.\n6. Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.\n7. At least one measurable lesion definable by MRI or CT scan per RECIST version 1.1 criteria.\n8. All toxicities related to previous anti-cancer therapies have resolved to (CTCAE) Grade 1 prior to trial treatment administration (except for alopecia, peripheral neuropathy, fatigue and endocrinopathies controlled by replacement therapy which must be CTCAE Grade 2 and amenorrhea/menstrual disorders which can be any grade).\n9. Adequate organ function and laboratory values:\n\n   * Adequate bone marrow function defined by absolute neutrophil (ANC) of ≥ 1.5×109/L, platelet count of ≥ 100.0×109/L, and hemoglobin of ≥ 9.0 g/dL (with or without transfusion).\n   * Adequate hepatic function defined as serum total bilirubin ≤ 1.5 × ULN, AST/ALT ≤ 2.5 × ULN (or ≤ 5 × ULN in patients with liver metastases or ≤3 x ULN for patients with Gilbert's syndrome).\n   * Adequate renal function defined as creatinine clearance ≥ 30 mL/min by Cockcroft-Gault equation.\n10. Females of childbearing potential (FOCBP) should have a negative serum pregnancy within 72 hours prior to receiving the first dose of study medication.\n11. FOCBP must agree to use adequate contraception as outlined in study documentation, starting with the first dose of study medication through 120 days after the last dose of study medication.\n12. Male patients of childbearing potential must agree to use an adequate method of contraception as outlined in study documentation, starting with the first dose of study medication through 120 days after the last dose of study medication.\n13. Capable of understanding and complying with protocol requirements.\n14. Signed and dated institutional review board (IRB) approved informed consent form (ICF) before any protocol-directed screening procedures are performed.\n\nExclusion Criteria:\n\n1. Diagnosis of well differentiated G1/G2 neuroendocrine neoplasm.\n2. Prior history of interstitial lung disease.\n3. Prior treatment of CD137 targeted therapy (investigational and approved).\n4. Symptomatic or uncontrolled central nervous system and brain metastasis or active leptomeningeal disease. Patients with equivocal findings or with confirmed brain metastases are eligible for the study provided that they are asymptomatic and radiologically and neurologically stable without the need for corticosteroid treatment or seizure prophylaxis for ≥4 weeks before the first dose of study drug. Prior treatment with either surgery or radiation is permitted and all patients with a history of central nervous system (CNS) or brain lesions require imaging during screening to confirm stability.\n5. Prior solid organ transplantation and/ or an allogeneic tissue transplant.\n6. Active hepatitis B virus (HBV), hepatitis C virus (HCV) or human immunodeficiency virus (HIV) infection or a positive serological test at Screening within 35 days of dosing with CTX-471.\n\n   * Hepatitis B surface antigen (HBsAg) positive patients are eligible if they have received HBV antiviral therapy for at least 4 weeks and have undetectable HBV viral load prior to randomization.\n   * HBV+ patients should remain on anti-viral therapy throughout study intervention and follow local guidelines for HBV anti-viral therapy post completion of study intervention.\n   * History of HCV infection is eligible if HCV viral load is undetectable at screening.\n   * HCV+ patients must have completed curative anti-viral therapy at least 4 weeks prior to randomization.\n7. HIV-infected patients must be on anti-retroviral therapy (ART) and have a well-controlled HIV infection/disease defined as:\n\n   * Patients on ART must have a CD4+ T-cell count \\< 350 cells/mm3 at time of screening.\n   * Patients on ART must have achieved and maintained virologic suppression defined as confirmed HIV RNA level below 50 copies/mL or the lower limit of qualification (below the limit of detection) using the locally available assay at the time of screening and for at least 12 weeks prior to screening.\n   * Patients on ART must have been on a stable regimen, without changes in drugs or dose modification, for at least 4 weeks prior to study entry (Day 1).\n8. Active autoimmune disease or medical conditions requiring chronic steroid (ie, \\> 10 mg/day prednisone or equivalent) or immunosuppressive therapy. Patients with a prior history of autoimmune disease may be eligible following discussion with the Medical Monitor.\n9. Systemic therapy with immunosuppressive agents within 7 days before the start of CTX-471 treatment. Topical, intranasal, intraocular, or inhaled corticosteroids and physiologic replacement for patients with adrenal insufficiency are allowed (≤ 10 mg/day prednisone or equivalent).\n10. Congestive heart failure (\\> New York Heart Association Class II), active coronary artery disease, unevaluated new onset angina within 3 months or unstable angina (angina symptoms at rest) or clinically significant cardiac arrhythmias.\n11. Other systemic conditions or organ abnormalities that in the opinion of the Investigator may interfere with the conduct and/or interpretation of the current study.\n12. Has received prior radiotherapy within 2 weeks of start of study treatment.\n\n    • Patients must have recovered from all radiation-related toxicities and not require corticosteroids.\n13. Has received a live or live-attenuated vaccine within 30 days prior to the first dose of study medication.\n\n    • Administration of killed vaccines are allowed.\n14. Has a known additional malignancy that is progressing or has required active treatment within the past 3 years.\n\n    * Patients with basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or carcinoma in situ, excluding carcinoma in situ of bladder, that have undergone potentially curative therapy are not excluded.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D018278",
+          "term": "Carcinoma, Neuroendocrine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

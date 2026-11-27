@@ -1,0 +1,437 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05413421",
+      "briefTitle": "Study of ORIC-944 in Patients With Metastatic Prostate Cancer",
+      "officialTitle": "An Open-Label, Phase 1/1b Study of ORIC-944 as a Single Agent or in Combination With an Androgen Receptor Pathway Inhibitor in Patients With Metastatic Prostate Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2022-06-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-04",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-06-07",
+      "studyFirstSubmitQcDate": "2022-06-07",
+      "studyFirstPostDateStruct": {
+        "date": "2022-06-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "ORIC Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to establish the safety and preliminary antitumor activity of ORIC-944 as a single agent and in combinations with ARPIs in patients with metastatic prostate cancer.",
+      "detailedDescription": "ORIC-944 is a potent, highly selective, allosteric, orally bioavailable, small molecule inhibitor of PRC2 via binding the embryonic ectoderm development (EED) subunit.\n\nThis is a first-in-human, open-label, multicenter, dose escalation study of ORIC-944 as a single agent (Part I) or in combination with an Androgen Receptor Pathway Inhibitor (ARPI) (Part II) to establish the safety and preliminary antitumor activity of ORIC-944 as a single agent and in combination with ARPIs in patients with metastatic prostate cancer. Part III of the protocol (dose optimization) will explore two potential dose levels of ORIC-944 selected from Part II in combination with ARPIs to select the final RP2D for each combination across two separate patient populations."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Prostate Cancer"
+      ],
+      "keywords": [
+        "PRC2 dysregulation",
+        "EED",
+        "CRPC",
+        "mCRPC",
+        "ARPI"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Interval 3+3 dose escalation design",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 275,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Single Agent Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "description": "ORIC-944 dosed orally on a continuous daily dosing regimen in 28-day cycles",
+          "interventionNames": [
+            "Drug: ORIC-944"
+          ]
+        },
+        {
+          "label": "Combination Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "description": "ORIC-944 dosed orally on a continuous daily dosing regimen in 28-day cycles in combinations with abiraterone, apalutamide, darolutamide, or enzalutamide",
+          "interventionNames": [
+            "Drug: ORIC-944",
+            "Drug: Abiraterone acetate (Zytiga®) 250 mg or 500 mg tablets",
+            "Drug: Apalutamide (Erleada™) 60 mg or 240 mg tablets",
+            "Drug: Darolutamide (Nubeqa®) 300 mg tablets",
+            "Drug: Enzalutamide (Xtandi®) 40 mg capsules or 40 mg and 80 mg tablets"
+          ]
+        },
+        {
+          "label": "Combination Dose Optimization",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort A and C: ORIC-944 dosed orally on a continuous daily dosing regimen in 28-day cycles in combination with apalutamide\n\nCohort B and D: ORIC-944 dosed orally on a continuous daily dosing regimen in 28-day cycles in combination with darolutamide\n\nCombinations with abiraterone or enzalutamide may be conducted in the future",
+          "interventionNames": [
+            "Drug: ORIC-944",
+            "Drug: Apalutamide (Erleada™) 60 mg or 240 mg tablets",
+            "Drug: Darolutamide (Nubeqa®) 300 mg tablets"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ORIC-944",
+          "description": "Oral, once daily, continuous",
+          "armGroupLabels": [
+            "Combination Dose Escalation",
+            "Combination Dose Optimization",
+            "Single Agent Dose Escalation"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Abiraterone acetate (Zytiga®) 250 mg or 500 mg tablets",
+          "description": "Oral, 1000 mg once daily, continuous",
+          "armGroupLabels": [
+            "Combination Dose Escalation"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Apalutamide (Erleada™) 60 mg or 240 mg tablets",
+          "description": "Oral, 240 mg once daily, continuous",
+          "armGroupLabels": [
+            "Combination Dose Escalation",
+            "Combination Dose Optimization"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Darolutamide (Nubeqa®) 300 mg tablets",
+          "description": "Oral, 600 mg twice daily, continuous",
+          "armGroupLabels": [
+            "Combination Dose Escalation",
+            "Combination Dose Optimization"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Enzalutamide (Xtandi®) 40 mg capsules or 40 mg and 80 mg tablets",
+          "description": "Oral, 160 mg once daily, continuous",
+          "armGroupLabels": [
+            "Combination Dose Escalation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Recommended Phase 2 Dose (RP2D)",
+          "description": "RP2D as determined by interval 3+3 dose escalation design",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Maximum plasma concentration (Cmax)",
+          "description": "PK of ORIC-944 single agent and in combination with an ARPI",
+          "timeFrame": "28 Days"
+        },
+        {
+          "measure": "Time to maximum observed concentration (Tmax)",
+          "description": "PK of ORIC-944 single agent and in combination with an ARPI",
+          "timeFrame": "28 Days"
+        },
+        {
+          "measure": "Area under the curve (AUC)",
+          "description": "PK of ORIC-944 single agent and in combination with an ARPI",
+          "timeFrame": "28 Days"
+        },
+        {
+          "measure": "Apparent plasma terminal elimination half-life (t1/2)",
+          "description": "PK of ORIC-944 single agent and in combination with an ARPI",
+          "timeFrame": "28 Days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with metastatic prostate cancer\n* Must have undergone bilateral orchiectomy or be willing to continue GnRH analogue or antagonist to maintain castrate levels of testosterone\n* Prior therapies:\n\nPart I (single agent ORIC-944 dose escalation): Any number of prior therapies are allowed, but must have progressed after at least one line of next generation ARPI (abiraterone, apalutamide, darolutamide, or enzalutamide) and must not have received more than 2 chemotherapy regimens in the mCRPC setting\n\nPart II (ARPI combination dose escalation): Must have received only 1 prior line of ARPI (abiraterone, apalutamide, darolutamide, or enzalutamide) in any setting; may have also received up to 1 prior line of chemotherapy in the mCSPC setting\n\nPart III (ARPI combination dose optimization): In addition to up to 1 prior line of chemotherapy in the mCSPC setting:\n\n* Cohorts A and B: received only one 1 prior line of abiraterone in any setting\n* Cohorts C and D: received only one 1 prior line of apalutamide, darolutamide, or enzalutamide in any setting:\n\n  * Evidence of progressive disease by PCWG3 criteria for study entry\n\n    * rising PSA, defined as a minimum of 2 rising values obtained a minimum of one week apart with the latest result being at least 2.0 ng/mL (or 1.0 ng/mL if PSA rise is the only indication of progression), or\n    * confirmation of 2 new bone lesions on last systemic therapy, or\n    * soft tissue progression per RECIST 1.1\n  * Measurable and/or evaluable disease by RECIST 1.1\n  * Agreement and ability to undergo on-study punch skin biopsies and core tumor biopsies\n  * ECOG performance status of 0 or 1\n  * Adequate organ function\n\nExclusion Criteria:\n\n* History or presence of CNS metastases, unless previously treated and stable\n* History of class III or IV congestive heart failure or severe non-ischemic cardiomyopathy, unstable or poorly controlled angina, myocardial infarction, or ventricular arrhythmia within the previous 6 months\n* Known, symptomatic human immunodeficiency virus (HIV) infection\n* Active symptomatic Hepatitis B or C infection; patients with well controlled disease are eligible\n* Active gastrointestinal disease (eg, Crohn's disease, ulcerative colitis, short gut syndrome, etc) or other malabsorption syndromes that would reasonably impact drug absorption per investigator judgement\n* Any other condition or circumstance (eg, clinical, psychological, familial, sociological, inability to swallow oral study drug) that, in the opinion of the investigator, may interfere with protocol compliance or contraindicates participation in the study",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Rocky Mountain Cancer Center",
+          "status": "RECRUITING",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "South Florida Oncology and Hematology",
+          "status": "RECRUITING",
+          "city": "Plantation",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Arlington Heights",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Comprehensive Urologic Care",
+          "status": "RECRUITING",
+          "city": "Lake Barrington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "First Urology",
+          "status": "RECRUITING",
+          "city": "Jeffersonville",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Marlene & Stewart Greenebaum Comprehensive Cancer Center, University of Maryland",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology Hematology",
+          "status": "RECRUITING",
+          "city": "Silver Spring",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology Hematology",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloane Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "MidLantic Urology",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bala-Cynwyd",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Keystone Urology Specialists",
+          "status": "RECRUITING",
+          "city": "Lancaster",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Amarillo Urology Research",
+          "status": "RECRUITING",
+          "city": "Amarillo",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Urology Clinics of North Texas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute, University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Norfolk",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington, Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Sydney Adventist Health",
+          "status": "RECRUITING",
+          "city": "Wahroonga",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Bendigo Health",
+          "status": "RECRUITING",
+          "city": "Bendigo",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peninsula Health",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Frankston",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Vall d'Hebron Institute of Oncology",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "NEXT Oncology",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Royal Marsden NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "state": "Surrey",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

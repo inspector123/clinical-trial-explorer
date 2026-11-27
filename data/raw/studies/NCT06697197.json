@@ -1,0 +1,342 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06697197",
+      "briefTitle": "A Study of BMS-986482 Alone or as Combination Therapy in Participants With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1/2 Study of BMS-986482 as Monotherapy or Combination Therapy in Participants With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-01-04",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-01-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-11-18",
+      "studyFirstSubmitQcDate": "2024-11-18",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Bristol-Myers Squibb",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to investigate the safety and efficacy of BMS-986482 alone and as combination therapy in participants with advanced solid tumors."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumors"
+      ],
+      "keywords": [
+        "Immuno-oncology",
+        "Regulatory T cells",
+        "Tregs"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 286,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1A",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986482"
+          ]
+        },
+        {
+          "label": "Part 1B1",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986482",
+            "Drug: Pumitamig"
+          ]
+        },
+        {
+          "label": "Part 1B2",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986482",
+            "Drug: Pumitamig"
+          ]
+        },
+        {
+          "label": "Part 1C",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986482"
+          ]
+        },
+        {
+          "label": "Part 2B1",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986482",
+            "Drug: Pumitamig"
+          ]
+        },
+        {
+          "label": "Part 2B2",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986482",
+            "Drug: Pumitamig"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMS-986482",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 1A",
+            "Part 1B1",
+            "Part 1B2",
+            "Part 1C",
+            "Part 2B1",
+            "Part 2B2"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pumitamig",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 1B1",
+            "Part 1B2",
+            "Part 2B1",
+            "Part 2B2"
+          ],
+          "otherNames": [
+            "BMS-986545",
+            "BNT327"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of participants with Adverse Events (AEs) as assessed by National Cancer Institute -Common Terminology Criteria for Adverse Events version 5.0 (NCI-CTCAE v5.0)",
+          "timeFrame": "Up to 135 days post last treatment visit"
+        },
+        {
+          "measure": "Number of participants with Serious AEs (SAEs) as assessed by NCI-CTCAE v5.0",
+          "timeFrame": "Up to 135 days post last treatment visit"
+        },
+        {
+          "measure": "Number of participants with AEs meeting protocol-defined Dose-Limiting Toxicity (DLT) criteria as assessed by NCI-CTCAE v5.0",
+          "timeFrame": "Up to Day 28"
+        },
+        {
+          "measure": "Number of participants with AEs leading to discontinuation as assessed by NCI-CTCAE v5.0",
+          "timeFrame": "Up to 135 days post last treatment visit"
+        },
+        {
+          "measure": "Number of deaths as assessed by NCI-CTCAE v5.0",
+          "timeFrame": "Through study completion (Up to 4 years)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* All participants must have a histologically or cytologically confirmed, advanced, unresectable/metastatic, solid malignancy measurable by RECIST v1.1, and have received, be refractory to, ineligible for, intolerant of, or refused existing therapy(ies) known to provide clinical benefit for the condition of the participant.\n* Participant must be ≥ 18 years or the legal age of consent in the jurisdiction in which the study is taking place, inclusive, at the time of signing the ICF.\n\nExclusion Criteria\n\n* History of life threatening immune mediated toxicity related to prior T-cell agonist or checkpoint inhibitor therapy, except those that are unlikely to re-occur with standard countermeasures.\n* Any significant acute or chronic medical illness which would interfere with study intervention or follow-up in the opinion of the investigator.\n* For participants in Part 1B1, 1B2, 2B1 and 2B2: active autoimmune disease or requirement for systemic immunosuppressive therapy.\n* For participants in Part 1B1, 1B2, 2B1 and 2B2: History of interstitial lung disease or pneumonitis requiring systemic steroids, or current/suspected ILD/pneumonitis.\n* For participants in Part 1B1, 1B2, 2B1 and 2B2: Significant risk of hemorrhage, including tumor invasion of major vessels or recent clinically significant bleeding.\n* Other protocol-defined Inclusion/Exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California, Irvine (UCI) Health - UC Irvine Medical Center",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Angeles Clinic and Research Institute - West Los Angeles Office",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0008",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health/ RJ Zuckerberg Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "UZ Gent",
+          "status": "RECRUITING",
+          "city": "Ghent",
+          "state": "Oost-Vlaanderen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "state": "Capital Region",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Assistance Publique Hôpitaux de Marseille - Hôpital de la Timone",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "state": "Bouches-du-Rhône",
+          "country": "France"
+        },
+        {
+          "facility": "Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "state": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "General Hospital of Athens \"Laiko\"",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attikí",
+          "country": "Greece"
+        },
+        {
+          "facility": "Papageorgiou General Hospital of Thessaloniki",
+          "status": "RECRUITING",
+          "city": "Thessaloniki",
+          "state": "Thessaloníki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "state": "Lombardy",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Clinico Humanitas",
+          "status": "RECRUITING",
+          "city": "Rozzano",
+          "state": "Milano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Nederlands Kanker Instituut Antoni van Leeuwenhoek (NKI AVL)",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "state": "North Holland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus Medisch Centrum",
+          "status": "RECRUITING",
+          "city": "Rotterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona [Barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "state": "Navarre",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario HM Sanchinarro",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Karolinska Universitetssjukhuset Solna",
+          "status": "RECRUITING",
+          "city": "Solna",
+          "state": "Stockholms Län [se-01]",
+          "country": "Sweden"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

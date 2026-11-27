@@ -1,0 +1,840 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07525206",
+      "briefTitle": "A Study to Access Intravenous (IV) Telisotuzumab Adizutecan in Combination With IV Bevacizumab Compared to Standard of Care IV Bevacizumabin Combination With Oral Trifluridine and Tipiracil in Adult Participants With Refractory Metastatic Colorectal Cancer",
+      "officialTitle": "An Open-Label, Randomized, Controlled, Global Phase 3 Study Comparing Telisotuzumab Adizutecan (ABBV-400) Plus Bevacizumab to LONSURF (Trifluridine and Tipiracil) Plus Bevacizumab in Subjects With Refractory Metastatic Colorectal Cancer",
+      "acronym": "AndroMETa-CRC"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-05-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-05",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-04-07",
+      "studyFirstSubmitQcDate": "2026-04-07",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "AbbVie",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Colorectal cancer (CRC) is the third most common type of cancer diagnosed worldwide. The purpose of this study is to assess the adverse events and change in disease activity of telisotuzumab adizutecan plus bevacizumab compared to standard of care (SOC) of LONSURF (trifluridine and tipiracil) plus bevacizumab in adult participants with refractory metastatic colorectal cancer (mCRC).\n\nTelisotuzumab adizutecan is an investigational drug being developed for the treatment of CRC. Participants will then be randomized into 2 groups called treatment arms. One group will receive telisotuzumab adizutecan with bevacizumab in different doses. Another group will receive standard of care (SOC), trifluridine and tipiracil (LONSURF), with Bevacizumab. Up to approximately 990 adult participants with refractory mCRC, will be enrolled in the study in approximately 125 sites globally.\n\nIn this Phase 3, one of two groups will receive doses of Intravenous (IV) telisotuzumab adizutecan + bevacizumab and other group will receive oral SOC of trifluridine/tipiracil (LONSURF)+ Intravenous (IV) bevacizumab. The study will run for a duration of approximately of 36 months.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at an approved institution (hospital or clinic). The effect of the treatment will be frequently checked by medical assessments, blood tests, questionnaires and side effects."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colorectal Cancer"
+      ],
+      "keywords": [
+        "Colorectal Cancer",
+        "Telisotuzumab Adizutecan",
+        "Bevacizumab",
+        "Trifluridine and Tipiracil",
+        "AndroMETa-CRC-560"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 990,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Ph 3: Telisotuzumab Adizutecan + Bevacizumab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive telisotuzumab adizutecan + Bevacizumab as part of an approximately 36 months study duration.",
+          "interventionNames": [
+            "Drug: Telisotuzumab adizutecan",
+            "Drug: Bevacizumab"
+          ]
+        },
+        {
+          "label": "Ph 3: SOC Trifluridine and Tipiracil + Bevacizumab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive standard of care (SOC) trifluridine and tipiracil +Bevacizumab as part of an an approximately 36 months study duration.",
+          "interventionNames": [
+            "Drug: Bevacizumab",
+            "Drug: Trifluridine/Tipiracil"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Telisotuzumab adizutecan",
+          "description": "Intravenous (IV)",
+          "armGroupLabels": [
+            "Ph 3: Telisotuzumab Adizutecan + Bevacizumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab",
+          "description": "Intravenous (IV)",
+          "armGroupLabels": [
+            "Ph 3: SOC Trifluridine and Tipiracil + Bevacizumab",
+            "Ph 3: Telisotuzumab Adizutecan + Bevacizumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trifluridine/Tipiracil",
+          "description": "Oral",
+          "armGroupLabels": [
+            "Ph 3: SOC Trifluridine and Tipiracil + Bevacizumab"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 3: Objective Response (OR) as assessed by Blinded Independent Central Review (BICR)",
+          "description": "Best overall response of confirmed complete response (CR) or confirmed partial response (PR) per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.",
+          "timeFrame": "Up to Approximately 15 Months"
+        },
+        {
+          "measure": "Phase 3: Overall Survival (OS)",
+          "description": "OS is defined as the time from date of randomization to the event of death from any cause.",
+          "timeFrame": "Up to Approximately 36 Months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Must voluntarily sign and date an informed consent, approved by an Ethics Committee (IEC)/ Institutional Review Board (IRB), prior to the initiation of any screening or study-specific procedures. Participants must have the capacity to consent in the opinion of the investigator.\n* Life expectancy \\>= 12 weeks per investigator assessment\n\nExclusion Criteria:\n\n* Prior systemic regimen containing c-Met targeting agent (e.g., antibody, antibody drug conjugate, bispecific) or any Top-1 inhibitor ADC.\n* History of intolerance, allergic reactions or hypersensitivity to bevacizumab or any of its excipients, or to compounds similar to trifluridine/tipiracil. This also includes patients with known rare hereditary problems of galactose intolerance, total lactase deficiency, or glucose-galactose malabsorption.\n* History of hypersensitivity to Chinese Hamster Ovary cell products or other recombinant human or humanized antibodies.\n* History of clinically significant (per investigator's judgment) drug or alcohol abuse within the last 6 months.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City Of Hope - Phoenix /ID# 279450",
+          "status": "RECRUITING",
+          "city": "Goodyear",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Highlands Oncology Group - Springdale /ID# 279444",
+          "status": "RECRUITING",
+          "city": "Springdale",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope National Medical Center /ID# 279449",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers - Aurora /ID# 280112",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University School of Medicine /ID# 279373",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center /ID# 279325",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "City Of Hope - Atlanta /ID# 280017",
+          "status": "RECRUITING",
+          "city": "Newnan",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center /ID# 279365",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Lukes Hospital of Kansas City /ID# 279513",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Astera Cancer Care /ID# 279532",
+          "status": "RECRUITING",
+          "city": "East Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health Center for Advanced Medicine. /ID# 279590",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center /ID# 279322",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Care - Blue Ash /ID# 280143",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Compass Oncology - Rose Quarter /ID# 280127",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Abilene - Antilley Road /ID# 280120",
+          "status": "RECRUITING",
+          "city": "Abilene",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center /ID# 279865",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Blue Ridge Cancer Care - Blacksburg /ID# 280115",
+          "status": "RECRUITING",
+          "city": "Blacksburg",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch Cancer Center /ID# 281451",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Imelda Ziekenhuis /ID# 279333",
+          "status": "RECRUITING",
+          "city": "Bonheiden",
+          "state": "Antwerpen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Antwerpen /ID# 279334",
+          "status": "RECRUITING",
+          "city": "Edegem",
+          "state": "Antwerpen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Institut Jules Bordet /ID# 279406",
+          "status": "RECRUITING",
+          "city": "Anderlecht",
+          "state": "Brussels Capital",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Cliniques Universitaires UCL Saint-Luc /ID# 279335",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "state": "Brussels Capital",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Brussel /ID# 279535",
+          "status": "RECRUITING",
+          "city": "Jette",
+          "state": "Brussels Capital",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Grand Hopital de Charleroi - Les Viviers /ID# 279336",
+          "status": "RECRUITING",
+          "city": "Charleroi",
+          "state": "Hainaut",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universite Catholique de Louvain-Namur - Centre Hospitalier Universitaire Dinant /ID# 280014",
+          "status": "RECRUITING",
+          "city": "Yvoir",
+          "state": "Namur",
+          "country": "Belgium"
+        },
+        {
+          "facility": "AZ Maria Middelares /ID# 280141",
+          "status": "RECRUITING",
+          "city": "Ghent",
+          "state": "Oost-Vlaanderen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Leuven /ID# 279330",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "state": "Vlaams-Brabant",
+          "country": "Belgium"
+        },
+        {
+          "facility": "AZ-Delta. /ID# 279329",
+          "status": "RECRUITING",
+          "city": "Roeselare",
+          "state": "West-Vlaanderen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Centro Gaucho Integrado De Oncologia, Hematologia, Ensino E Pesquisa /ID# 279572",
+          "status": "RECRUITING",
+          "city": "Porto Alegre",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Fundacao Faculdade Regional de Medicina de Sao Jose do Rio Preto /ID# 279574",
+          "status": "RECRUITING",
+          "city": "São José do Rio Preto",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Instituto D Or De Pesquisa E Ensino - Regional Sao Paulo /ID# 280679",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Beijing Hospital No. 2 /ID# 279666",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Beijing Friendship Hospital /ID# 279766",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Sun Yat-Sen University Cancer Center /ID# 279670",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Zhujiang Hospital /ID# 279667",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Guangxi Medical University Cancer Hospital /ID# 279707",
+          "status": "RECRUITING",
+          "city": "Nanning",
+          "state": "Guangxi",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital /ID# 279961",
+          "status": "RECRUITING",
+          "city": "Harbin",
+          "state": "Heilongjiang",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital /ID# 279678",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Union Hospital - Tongji Medical College /ID# 283649",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Hubei Cancer Hospital /ID# 279687",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Affiliated Hospital Of Jiangnan University(Wuxi Fourth People'S Hospital ) /ID# 280200",
+          "status": "RECRUITING",
+          "city": "Wuxi",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "China-Japan Union Hospital /ID# 279801",
+          "status": "RECRUITING",
+          "city": "Changchun",
+          "state": "Jilin",
+          "country": "China"
+        },
+        {
+          "facility": "The Fourth Affiliated Hospital of China Medical University /ID# 279799",
+          "status": "RECRUITING",
+          "city": "Shenyang",
+          "state": "Liaoning",
+          "country": "China"
+        },
+        {
+          "facility": "General Hospital Of Ningxia Medical University /ID# 279644",
+          "status": "RECRUITING",
+          "city": "Yinchuan",
+          "state": "Ningxia",
+          "country": "China"
+        },
+        {
+          "facility": "Jinan Central Hospital /ID# 279705",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "First Affiliated Hospital of Shanxi Medical University /ID# 279665",
+          "status": "RECRUITING",
+          "city": "Taiyuan",
+          "state": "Shanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Sichuan Provincial Peoples Hospital /ID# 279685",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "People's Hospital of Xinjiang Uygur Autonomous Region /ID# 279876",
+          "status": "RECRUITING",
+          "city": "Ürümqi",
+          "state": "Xinjiang",
+          "country": "China"
+        },
+        {
+          "facility": "Sir Run Run Shaw Hospital Zhejiang University School Of Medicine /ID# 279874",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Klinikum Am Steinenberg /ID# 279310",
+          "status": "RECRUITING",
+          "city": "Reutlingen",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum der Universitaet Muenchen Grosshadern /ID# 279304",
+          "status": "RECRUITING",
+          "city": "Munich",
+          "state": "Bavaria",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Frankfurt /ID# 279307",
+          "status": "RECRUITING",
+          "city": "Frankfurt am Main",
+          "state": "Hesse",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Essen /ID# 279300",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Gemeinschaftspraxis Haematologie - Onkologie /ID# 279309",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "state": "Saxony",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charite Universitaetsmedizin Berlin Campus Virchow-Klinikum /ID# 279302",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Asklepios Klinik Altona /ID# 279301",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Athens Medical Center - Psychikon Branch /ID# 279134",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attica",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital Attikon /ID# 279123",
+          "status": "RECRUITING",
+          "city": "Chaïdári",
+          "state": "Attica",
+          "country": "Greece"
+        },
+        {
+          "facility": "General Oncology Hospital of Kifisia Agioi Anargyroi /ID# 279133",
+          "status": "RECRUITING",
+          "city": "Nea Kifissia",
+          "state": "Attica",
+          "country": "Greece"
+        },
+        {
+          "facility": "Theagenio Cancer Hospital /ID# 279129",
+          "status": "RECRUITING",
+          "city": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Interbalkan Medical Center Of Thessaloniki /ID# 279288",
+          "status": "RECRUITING",
+          "city": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "National Cancer Center Hospital East /ID# 279917",
+          "status": "RECRUITING",
+          "city": "Kashiwa-shi",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Hospital Organization Shikoku Cancer Center /ID# 280224",
+          "status": "RECRUITING",
+          "city": "Matsuyama",
+          "state": "Ehime",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kobe City Medical Center General Hospital /ID# 280233",
+          "status": "RECRUITING",
+          "city": "Kobe",
+          "state": "Hyōgo",
+          "country": "Japan"
+        },
+        {
+          "facility": "St Marianna University School Of Medicine /ID# 279902",
+          "status": "RECRUITING",
+          "city": "Kawasaki-shi",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka International Cancer Institute /ID# 281810",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "The Cancer Institute Hospital Of Japanese Foundation for Cancer Research /ID# 282329",
+          "status": "RECRUITING",
+          "city": "Koto-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Unidade Local de Saude do Alto Ave /ID# 279703",
+          "status": "RECRUITING",
+          "city": "Guimarães",
+          "state": "Braga District",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Unidade Local de Saude de Loures-Odivelas /ID# 279636",
+          "status": "RECRUITING",
+          "city": "Loures",
+          "state": "Lisbon District",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Unidade Local de Saude de Almada-Seixal, EPE /ID# 279637",
+          "status": "RECRUITING",
+          "city": "Almada",
+          "state": "Setúbal District",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Unidade Local de Saude de Santa Maria /ID# 279624",
+          "status": "RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Instituto Portugues de Oncologia do Porto Francisco Gentil /ID# 279702",
+          "status": "RECRUITING",
+          "city": "Porto",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Dong-A University Medical Center /ID# 279610",
+          "status": "RECRUITING",
+          "city": "Busan",
+          "state": "Busan Gwang Yeogsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Gachon University Gil Medical Center /ID# 279592",
+          "status": "RECRUITING",
+          "city": "Incheon",
+          "state": "Gyeonggido",
+          "country": "South Korea"
+        },
+        {
+          "facility": "CHA Bundang Medical Center /ID# 279589",
+          "status": "RECRUITING",
+          "city": "Seongnam",
+          "state": "Gyeonggido",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University Of Korea St. Vincent's Hospital /ID# 279675",
+          "status": "RECRUITING",
+          "city": "Suwon",
+          "state": "Gyeonggido",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Chonnam National University Hwasun Hospital /ID# 279787",
+          "status": "RECRUITING",
+          "city": "Hwasun-gun",
+          "state": "Jeonranamdo",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital /ID# 282730",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center /ID# 282732",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul Teugbyeolsi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitario Vall de Hebron /ID# 279651",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital de la Santa Creu i Sant Pau /ID# 279642",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Reina Sofia /ID# 279682",
+          "status": "RECRUITING",
+          "city": "Córdoba",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Maranon /ID# 279650",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre /ID# 279659",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz /ID# 279664",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia /ID# 279645",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Miguel Servet /ID# 279653",
+          "status": "RECRUITING",
+          "city": "Zaragoza",
+          "country": "Spain"
+        },
+        {
+          "facility": "Taipei Medical University Hospital /ID# 280607",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "state": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "E-Da Cancer Hospital /ID# 279745",
+          "status": "RECRUITING",
+          "city": "Kaohsiung City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Medical University - Shuang Ho Hospital, Ministry of Health and Welfare /ID# 279708",
+          "status": "RECRUITING",
+          "city": "New Taipei City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Chi Mei Medical Center /ID# 279710",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Tri-Service General Hospital - Neihu Branch /ID# 279768",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Municipal Wan Fang Hospital /ID# 280285",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

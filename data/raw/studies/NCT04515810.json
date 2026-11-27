@@ -1,0 +1,377 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04515810",
+      "briefTitle": "Mobile Health Application (PACT) to Improve Engagement in Advance Care Planning",
+      "officialTitle": "Planning Advance Care Together (PACT) to Improve Engagement in Advance Care Planning"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-05-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-08-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-08-12",
+      "studyFirstSubmitQcDate": "2020-08-12",
+      "studyFirstPostDateStruct": {
+        "date": "2020-08-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial tests a new mobile health application (app) called Planning Advance Care Together (PACT) to help people with cancer talk about and plan for advance care planning (the care they would want if they were unable to communicate) with their loved ones and doctors. The development of the PACT mobile app may help future patients incorporate their social network (typically, but not exclusively, family) into the advance care planning process.",
+      "detailedDescription": "OUTLINE: Patients and support persons are randomized to 1 of 2 arms.\n\nARM I: Participants use PACT mHealth app for up to 4 weeks and receive one check-in call on study.\n\nARM II: Participants engage in standard care with no modifications for up to 4 weeks.\n\nAfter completion of study intervention, participants are followed up at 3 and 6 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Locally Advanced Malignant Solid Neoplasm",
+        "Metastatic Malignant Solid Neoplasm",
+        "Recurrent Hematologic Malignancy",
+        "Refractory Hematologic Malignancy"
+      ],
+      "keywords": [
+        "Advance Care Planning",
+        "Advance Directives",
+        "End-of-Life",
+        "Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 400,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (PACT)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants use PACT mHealth app for up to 4 weeks and receive one check-in call on study.",
+          "interventionNames": [
+            "Other: Internet-Based Intervention",
+            "Other: Telephone-Based Intervention",
+            "Other: Questionnaire Administration",
+            "Other: Post-intervention qualitative feedback interview"
+          ]
+        },
+        {
+          "label": "Arm II (standard care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants engage in standard care with no modifications for up to 4 weeks.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Internet-Based Intervention",
+          "description": "Use smartphone application",
+          "armGroupLabels": [
+            "Arm I (PACT)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Engage in standard care",
+          "armGroupLabels": [
+            "Arm II (standard care)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Telephone-Based Intervention",
+          "description": "Receive check-in call",
+          "armGroupLabels": [
+            "Arm I (PACT)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (PACT)",
+            "Arm II (standard care)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Post-intervention qualitative feedback interview",
+          "description": "Post-intervention qualitative feedback interview (with a subset of patients and support persons)",
+          "armGroupLabels": [
+            "Arm I (PACT)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Feasibility: Accrual rates [Patients]",
+          "description": "Will assess the percentage of eligible approached patients who consent to enroll in the study",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Feasibility: Accrual rates [Support persons]",
+          "description": "Will assess the percentage of eligible approached support persons who consent to enroll in the study",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Feasibility: Rates of intervention completion [Patients]",
+          "description": "Will assess the percentage of enrolled patients who complete the intervention",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Feasibility: Rates of intervention completion [Support persons]",
+          "description": "Will assess the percentage of enrolled support persons who complete the intervention",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Acceptability of the PACT application: Acceptability E-Scale [Patients]",
+          "description": "The Acceptability E-Scale is a 6-item scale, scored on a 5-point Likert scale (e.g., 1=very difficult; 5= very easy), with previously demonstrated good internal consistency (Cronbach's alpha=.76), with higher values indicating higher levels of acceptability.",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Acceptability of the PACT application: Acceptability E-Scale [Support persons]",
+          "description": "The Acceptability E-Scale is a 6-item scale, scored on a 5-point Likert scale (e.g., 1=very difficult; 5= very easy), with previously demonstrated good internal consistency (Cronbach's alpha=.76), with higher values indicating higher levels of acceptability.",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Usability of the PACT application: System Usability Scale (SUS) [Patients]",
+          "description": "Usability of the PACT application will be assessed among patients using the System Usability Scale (SUS). The SUS is a 10-item scale, scored on a 5-point Lilkert scale (1=strongly disagree; 5=strongly agree), with higher values indicating higher levels of usability",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "Usability of the PACT application: System Usability Scale (SUS) [Support persons]",
+          "description": "Usability of the PACT application will be assessed among support persons using the System Usability Scale (SUS). The SUS is a 10-item scale, scored on a 5-point Lilkert scale (1=strongly disagree; 5=strongly agree), with higher values indicating higher levels of usability",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "User satisfaction [Patients]",
+          "description": "User satisfaction: Patients will engage in an exit interview that assesses their overall satisfaction with the app on a Likert scale ranging from 1-10 (1=not at all satisfied; 10 = extremely satisfied), with higher values indicating higher levels of satisfaction",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "User satisfaction [Support persons]",
+          "description": "User satisfaction: Support persons will engage in an exit interview that assesses their overall satisfaction with the app on a Likert scale ranging from 1-10 (1=not at all satisfied; 10 = extremely satisfied), with higher values indicating higher levels of satisfaction",
+          "timeFrame": "At 3 months post-randomization"
+        },
+        {
+          "measure": "User engagement as measured by number of views [Patients]",
+          "description": "User engagement will be assessed through tracking of activity (i.e., number of views) over a 3-month period following randomization.",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "User engagement as measured by number of views [Support persons]",
+          "description": "User engagement will be assessed through tracking of activity (i.e., number of views) over a 3-month period following randomization.",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "User engagement as measured by time spent on app [Patients]",
+          "description": "User engagement will be assessed through tracking of activity (i.e., time spent on app) over a 3-month period following randomization.",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "User engagement as measured by time spent on app [Support persons]",
+          "description": "User engagement will be assessed through tracking of activity (i.e., time spent on app) over a 3-month period following randomization.",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "Change in level of engagement in advance care planning [Patients]",
+          "description": "Patients will be assessed using the reliable and valid Advance Care Planning Engagement Survey: Action Measures. This scale is composed of four sub scales with a total of 18 items. All items are rated on a yes=1 and no=0. Scores can range from 0 (no action taken) to 18 (all actions taken).",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "Change in level of engagement in advance care planning [Patients]",
+          "description": "Patients will be assessed using the reliable and valid Advance Care Planning Engagement Survey: Action Measures. This scale is composed of four sub scales with a total of 18 items. All items are rated on a yes=1 and no=0. Scores can range from 0 (no action taken) to 18 (all actions taken).",
+          "timeFrame": "Baseline to 6 months post-intervention"
+        },
+        {
+          "measure": "Change in level of engagement in advance care planning [Support persons]",
+          "description": "Support persons will be assessed using an adapted support person version of the reliable and valid Advance Care Planning Engagement Survey: Action Measures. This scale is composed of four sub scales with a total of 18 items. All items are rated on a yes=1 and no=0. Scores can range from 0 (no action taken) to 18 (all actions taken).",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "Change in level of engagement in advance care planning [Support persons]",
+          "description": "Support persons will be assessed using an adapted support person version of the reliable and valid Advance Care Planning Engagement Survey: Action Measures. This scale is composed of four sub scales with a total of 18 items. All items are rated on a yes=1 and no=0. Scores can range from 0 (no action taken) to 18 (all actions taken).",
+          "timeFrame": "Baseline to 6 months post-intervention"
+        },
+        {
+          "measure": "Change in documentation of advance care planning conversations [Patients]",
+          "description": "This will be measured using our previously utilized 8-item measure of discussing EoL care, living will, HCP, and DNR orders with family and doctor (all yes/no questions).",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "Change in documentation of advance care planning conversations [Patients]",
+          "description": "This will be measured using our previously utilized 8-item measure of discussing EoL care, living will, HCP, and DNR orders with family and doctor (all yes/no questions).",
+          "timeFrame": "Baseline to 6 months post-intervention"
+        },
+        {
+          "measure": "Change in documentation of advance care planning conversations [Support persons]",
+          "description": "This will be measured using our previously utilized 8-item measure of discussing EoL care, living will, HCP, and DNR orders with patient and patient's doctor) (all yes/no questions).",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "Change in documentation of advance care planning conversations [Support persons]",
+          "description": "This will be measured using our previously utilized 8-item measure of discussing EoL care, living will, HCP, and DNR orders with patient and patient's doctor) (all yes/no questions).",
+          "timeFrame": "Baseline to 6 months post-intervention"
+        },
+        {
+          "measure": "Change in completion of advance directives",
+          "description": "This will be assessed by asking patients whether they have completed a Do Not Resuscitate order (DNR), living will, or identified a Health Care Proxy (HCP). All yes/no questions.",
+          "timeFrame": "Baseline to 3 months post-intervention"
+        },
+        {
+          "measure": "Change in completion of advance directives",
+          "description": "This will be assessed by asking patients whether they have completed a Do Not Resuscitate order (DNR), living will, or identified a Health Care Proxy (HCP). All yes/no questions.",
+          "timeFrame": "Baseline to 6 months post-intervention"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* PATIENT: Diagnosis of poor prognosis advanced cancer defined as locally advanced or metastatic solid cancer and/or disease progression following at least first line systemic therapy and/or relapsed or refractory hematologic cancer.\n* PATIENT: Have internet access through a computer or a mobile device; the principal investigator (PI) will ensure that those who have access to a computer or mobile device have access to a computer or mobile device with internet access to ensure they can complete study procedures.\n* PATIENT: The ability to provide informed consent.\n* PATIENT: Identification of a loved support person if one is available; patients who are unable to identify a support person willing to participate with them will be allowed to continue in the study on their own.\n* PATIENT: 18 years of age or older.\n* SUPPORT PERSON: The person (family member or friend) whom the patient indicates being a support person.\n* SUPPORT PERSON: English speaking.\n* SUPPORT PERSON: 18 years of age or older and able to provide informed consent.\n* PROVIDER: Current clinical practice and/or research with advanced cancer patients.\n* PROVIDER: A history of 3+ years working with advanced cancer patients.\n* PROVIDER: 18 years of age or older. Providers across disciplines (e.g., social work, oncology) will be enrolled.\n\nExclusion Criteria:\n\n* PATIENT: Not fluent in English.\n* PATIENT: Severely cognitively impaired (as measured by Short Portable Mental Status Questionnaire scores of \\>= 6) to be delivered by trained study research staff during screening.\n* PATIENT: Too ill or weak to complete the interviews (as judged by the interviewer).\n* PATIENT: Currently receiving hospice at the time of enrollment.\n* PATIENT: Children and young adults under age 18.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Northwell Health",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Manhasset",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYP/Weill Cornell Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        },
+        {
+          "id": "D003643",
+          "term": "Death"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

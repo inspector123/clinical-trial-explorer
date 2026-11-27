@@ -1,0 +1,310 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06040762",
+      "briefTitle": "A Home-Based Prehabilitation Exercise Intervention for Improving Physical Function in Patients With Bladder Cancer and Upper Tract Urothelial Cancer, Get Moving Trial",
+      "officialTitle": "The \"Get Moving Trial\": A Phase I/II RCT of Home-Based (P)Rehabilitation With ExerciseRx in Bladder Cancer and Upper Tract Urothelial Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-12-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-04-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-04-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-08-21",
+      "studyFirstSubmitQcDate": "2023-09-12",
+      "studyFirstPostDateStruct": {
+        "date": "2023-09-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Bladder Cancer Advocacy Network",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Prehabilitation refers to the process of improving a patient's functional capabilities prior to a surgical procedure with the goal of decreasing post-surgical inactivity and physical decline. This clinical trial evaluates the utility of a personalized home-based prehabilitation exercise intervention for the improvement of physical function and surgical outcomes in patients with urothelial carcinoma undergoing definitive or consolidative surgery of the bladder (radical cystectomy) or upper tract (nephroureterectomy, ureterectomy) with or without preceding neoadjuvant/systemic therapy. The exercise intervention includes at-home exercise sessions focused on the improvement of core strength and balance as well as personalized step count goals, delivered to patients remotely via a smart-device-based application (ExerciseRx). Encouraging physical activity before surgery may improve physical function and surgical outcomes in patients who are scheduled to undergo surgery for their bladder or urothelial cancer.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms and are followed from enrollment through surgery, and for 90 days following surgery (total estimated time on study: \\~4-7 months).\n\nARM A: Starting at least 4 weeks prior to date of surgery, patients use the ExerciseRx application (app) to follow the (P)REHAB exercise program, which consists of four 20-30 minute home exercise sessions per week approximately 4-6 weeks prior to surgery and personalized step count goal setting and tracking, while receiving standard of care (SOC) chemotherapy, if applicable, prior to SOC surgery, and for 90 days following surgery. Patients also wear a FitBit and use the Google Health app on study.\n\nARM B: Patients receive SOC educational materials and, starting at least 4 weeks prior to date of surgery, patients wear a FitBit and use the Google Health app while receiving SOC chemotherapy, if applicable, prior to SOC surgery.\n\nAfter completion of study intervention, patients are followed up at 90 days following SOC surgery."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bladder Cancer",
+        "Urothelial Carcinoma",
+        "Upper Tract Urothelial Carcinoma",
+        "Renal Pelvis and Ureter Urothelial Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 128,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A ([P]REHAB intervention)",
+          "type": "EXPERIMENTAL",
+          "description": "Starting at least 4 weeks prior to date of surgery, patients use the ExerciseRx app to follow the (P)REHAB exercise program, which consists of four 20-30 minute home exercise sessions per week and personalized step count goal setting and tracking, while receiving SOC chemotherapy, if applicable, prior to SOC surgery and for 90 days following surgery (total \\~4-7 months). Patients also download the Google Health app and wear a FitBit throughout the study.",
+          "interventionNames": [
+            "Other: Exercise Intervention",
+            "Other: App-Based Intervention",
+            "Other: Interview",
+            "Other: Wearable Activity Tracker",
+            "Other: Physical Performance Testing",
+            "Other: Questionnaire Administration"
+          ]
+        },
+        {
+          "label": "Arm B (standard of care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive SOC educational materials and, starting at least 4 weeks prior to date of surgery, patients wear a FitBit and use the Google Health app while receiving SOC chemotherapy, if applicable, prior to SOC surgery.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: App-Based Intervention",
+            "Other: Wearable Activity Tracker",
+            "Other: Physical Performance Testing",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Receive SOC educational materials",
+          "armGroupLabels": [
+            "Arm B (standard of care)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Exercise Intervention",
+          "description": "Receive (P)REHAB exercise program",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "App-Based Intervention",
+          "description": "Use ExerciseRx app",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "App-Based Intervention",
+          "description": "Use Google Health app",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)",
+            "Arm B (standard of care)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Interview",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Wearable Activity Tracker",
+          "description": "Wear FitBit",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)",
+            "Arm B (standard of care)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Physical Performance Testing",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)",
+            "Arm B (standard of care)"
+          ],
+          "otherNames": [
+            "Physical Fitness Testing",
+            "Physical Function Testing"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A ([P]REHAB intervention)",
+            "Arm B (standard of care)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Trial recruitment",
+          "description": "Trial recruitment (proportion enrolled versus eligible, reason for not enrolling) will be described via qualitative report.",
+          "timeFrame": "At enrollment"
+        },
+        {
+          "measure": "Trial retention",
+          "description": "Trial retention (proportion retained versus all enrolled, reason for not completing) will be described via qualitative report. Successful retention is defined as continued participation within the trial until 4-7 months post enrollment (90 days post surgery) (T3).",
+          "timeFrame": "Through study completion, on average 4-7 months"
+        },
+        {
+          "measure": "Change in physical function",
+          "description": "Physical function will be measured by the Short Performance Physical Battery (SPPB). Change in physical function will be measured and compared between the (P)REHAB and standard of care arms. SPPB scores range from zero to 12 possible points. SPPB score of 3-9 points in persons with possible sarcopenia but no mobility disability indicates frailty; SPPB score of 10 or greater for persons with no sarcopenia and no mobility disability indicates robustness. Persons with a score of 2 or lower who have sarcopenia, potential cachexia, and mobility disability are determined to be disabled.",
+          "timeFrame": "From enrollment (T1) to 1-4 months post enrollment (before surgery) (T2)"
+        },
+        {
+          "measure": "Change in physical function",
+          "description": "Physical function will be measured by the Short Performance Physical Battery (SPPB). Change in physical function will be measured and compared between the (P)REHAB and standard of care arms. SPPB scores range from zero to 12 possible points. SPPB score of 3-9 points in persons with possible sarcopenia but no mobility disability indicates frailty; SPPB score of 10 or greater for persons with no sarcopenia and no mobility disability indicates robustness. Persons with a score of 2 or lower who have sarcopenia, potential cachexia, and mobility disability are determined to be disabled.",
+          "timeFrame": "From 1-4 months post enrollment (before surgery) (T2) to 4-7 months post enrollment (90 days post surgery) (T3)"
+        },
+        {
+          "measure": "Change in physical function",
+          "description": "Physical function will be measured by the Short Performance Physical Battery (SPPB). Change in physical function will be measured and compared between the (P)REHAB and standard of care arms. SPPB scores range from zero to 12 possible points. SPPB score of 3-9 points in persons with possible sarcopenia but no mobility disability indicates frailty; SPPB score of 10 or greater for persons with no sarcopenia and no mobility disability indicates robustness. Persons with a score of 2 or lower who have sarcopenia, potential cachexia, and mobility disability are determined to be disabled.",
+          "timeFrame": "From enrollment (T1) to 4-7 months post enrollment (90 days post surgery) (T3)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age or older\n* English-speaking\n* Planned treatment with radical cystectomy or radical nephroureterectomy/ureterectomy with or without preceding systemic therapy as indicated by the patient's surgeon with enough time to complete a minimum of 4 weeks of exercises before surgery if enrolled in the (P)REHAB arm\n* Willing and able to participate in trial activities\n\nExclusion Criteria:\n\n* Cognitive/mental impairment that will preclude ability to participate in routine exercise activities. Significant cognitive or memory impairment or baseline dementia that would preclude a patient's ability to follow instructions or reproduce exercises\n* Immobility, inability/unwillingness to perform personalized exercise program. Inability to perform exercises safely from seated or standing position at home or recent falls or high fall risk. Neurologic or orthopedic condition(s) that restricts participation in unsupervised home exercises, such as prior stroke with neurologic impairment, weight-bearing precautions, or unwillingness to participate in exercises\n* Participants who have nonmuscle-invasive urothelial cancer of the bladder/upper tract anticipating undergoing organ-preserving treatments, or radiographic evidence of metastatic disease involving other organs including brain metastases.\n* Patients with predominant histology other than urothelial carcinoma of the bladder or upper tracts (e.g. metastasis from another cancer) who would not otherwise be considered candidates for standard definitive or consolidative surgeries (radical cystectomy, ureterectomy, radical nephroureterectomy) with/without treatment with preoperative/neoadjuvant systemic therapy.\n* Uncontrolled or concurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant women are excluded from this study\n* Inability to understand or read English\n* Lack of access or lack of sufficient facility to use an Android or iOS smart device with the minimum criteria for using ExerciseRx\n* Not receiving surgery at UWMC\n* Participation in a clinical trial that does not permit enrollment in the Get Moving trial",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        },
+        {
+          "id": "D002295",
+          "term": "Carcinoma, Transitional Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

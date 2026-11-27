@@ -1,0 +1,313 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06521554",
+      "briefTitle": "A Study of NVL-330 in Patients With Advanced or Metastatic HER2-altered NSCLC (HEROEX-1)",
+      "officialTitle": "A Phase 1a/1b Study of the Selective Tyrosine Kinase Inhibitor NVL-330 in Patients With Advanced or Metastatic HER2-altered NSCLC (HEROEX-1)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-07-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-22",
+      "studyFirstSubmitQcDate": "2024-07-25",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Nuvalent Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase 1a/1b dose escalation and expansion study designed to evaluate the safety and tolerability of NVL-330, determine the recommended Phase 2 dose (RP2D), and evaluate the antitumor activity in participants with advanced or metastatic human epidermal growth factor receptor 2 (HER2) -altered non-small lung cancer (NSCLC).\n\nPhase 1a dose escalation is designed to assess the safety and tolerability of NVL-330 and to select the candidate RP2D(s) and, if applicable, the MTD.\n\nPhase 1b expansion is designed to further evaluate the overall safety and tolerability of the candidate RP2D(s) of NVL-330 and to determine the RP2D of NVL-330 in participants with advanced or metastatic HER2 mutant NSCLC.",
+      "detailedDescription": "The planned Phase 1a/1b first-in-human study is designed as a two-part clinical trial to investigate NVL-330 in pre-treated participants with advanced or metastatic HER2-altered NSCLC. The dose escalation phase of the trial is designed to enroll a set number of participants per cohort at protocol defined dose levels.\n\nAfter the initial participants are treated at a given dose level and monitored for at least 28 days, available data will be reviewed, and initiation of the next dosing group will proceed with consideration given to the overall safety profile.\n\nThe expansion phase of the trial is designed to further evaluate safety and activity and to confirm the RP2D(s)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Locally Advanced Solid Tumor",
+        "Metastatic Solid Tumor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1a dose escalation",
+          "type": "EXPERIMENTAL",
+          "description": "NVL-330 oral daily dosing",
+          "interventionNames": [
+            "Drug: NVL-330"
+          ]
+        },
+        {
+          "label": "Phase 1b dose expansion",
+          "type": "EXPERIMENTAL",
+          "description": "NVL-330 oral daily dosing",
+          "interventionNames": [
+            "Drug: NVL-330"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "NVL-330",
+          "description": "Oral Tablet of NVL-330",
+          "armGroupLabels": [
+            "Phase 1a dose escalation",
+            "Phase 1b dose expansion"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Recommended Phase 2 Dose (RP2D)",
+          "description": "To determine up to 2 RP2D Candidates",
+          "timeFrame": "As determined by incidence of DLTs during the first 28 days of treatment (ie, Cycle 1)"
+        },
+        {
+          "measure": "Maximum Tolerated Dose (MTD)",
+          "description": "If applicable, to determine the MTD",
+          "timeFrame": "As determined by incidence of DLTs during the first 28 days of treatment (ie, Cycle 1)"
+        },
+        {
+          "measure": "Incidence and severity of Treatment Emergent Adverse Events (TEAEs)",
+          "description": "Number of participants with TEAEs as assessed by CTCAE, v5.0",
+          "timeFrame": "First dose of study drug through 30 days after the last dose of study drug"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 years\n2. Histologically or cytologically confirmed locally advanced or metastatic NSCLC\n3. Documented HER2 status as follows:\n\n   1. Phase 1a: Documented oncogenic HER2 mutation such as HER2 exon20 insertion mutations or single nucleotide variants or HER2 amplification.\n   2. Phase 1b: Documented oncogenic HER2 mutation.\n4. Identification of lesions as follows:\n\n   1. Phase 1a: Must have evaluable disease (target or nontarget) according to RECIST 1.1.\n   2. Phase 1b: Must have measurable disease, defined as ≥ 1 radiologically measurable target lesion according to RECIST 1.1.\n5. Adequate organ function and bone marrow reserve\n\nExclusion Criteria:\n\n1. Participant's cancer has known oncogenic driver alteration other than HER2\n2. Known allergy/hypersensitivity to excipients of NVL-330\n3. Major surgery within 4 weeks of the first dose of study drug\n4. Ongoing or recent anticancer therapy\n5. Actively receiving systemic treatment or direct medical intervention on another therapeutic clinical study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope - Lennar",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute at HealthONE",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Sibley Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins Bayview Medical Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University",
+          "status": "COMPLETED",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "OSU Brain and Spine Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Virginia",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Chris O'Brien Lifehouse",
+          "status": "RECRUITING",
+          "city": "Camperdown",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "North Shore Health Hub",
+          "status": "RECRUITING",
+          "city": "Saint Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cross Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Center - University Health Network",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

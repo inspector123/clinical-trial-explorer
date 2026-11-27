@@ -1,0 +1,226 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05918263",
+      "briefTitle": "Exercise for Tumor Suppressive Impact in Men With Prostate Cancer at High-Risk of Progression on Active Surveillance: The REMOVE Trial",
+      "officialTitle": "Exercise for Tumor Suppressive Impact in Men With Prostate Cancer at High-Risk of Progression on Active Surveillance: The REMOVE Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-01-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-06-14",
+      "studyFirstSubmitQcDate": "2023-06-23",
+      "studyFirstPostDateStruct": {
+        "date": "2023-06-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Prostate Cancer Foundation",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether a 12-week, home-based, virtually supervised exercise program will slow cancer progression of prostate cancer among men with prostate cancer at high-risk of progression undergoing active surveillance.\n\nThe name of the study intervention involved in this study is:\n\nAerobic high-intensity interval training (HIIT) (training exercise intervention)",
+      "detailedDescription": "This research study is a randomized controlled study for a home-based, virtually supervised, aerobic exercise intervention for men with prostate cancer at high-risk of progression undergoing active surveillance. There is evidence that exercise may suppress cancer progression, but the evidence is preliminary.\n\nParticipants will be randomized into one of two treatment groups: Group A: Aerobic high-intensity interval training (HIIT) versus Group B: Waitlist Control. Randomization means a participant is placed into a study group by chance.\n\nThe research study procedures include screening for eligibility, study treatment visits, survey questionnaires, blood tests, and follow-up visits.\n\nParticipation in this research study is expected to last about 14 weeks.\n\nIt is expected that about 68 people will take part in this research study.\n\nThe Prostate Cancer Foundation is providing funding for this research study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prostate Cancer",
+        "Prostatic Neoplasms"
+      ],
+      "keywords": [
+        "Prostate Cancer",
+        "Prostatic Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Principal investigator blinded to block size",
+          "whoMasked": [
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 68,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group A: HIIT Exercise Program",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be allocated in a 1:1 ratio, using a permuted blocked design with varying block size. Study procedures will be conducted as follows:\n\n* Testing visits at Week 1 and 14 for physical exams, physical fitness and function assessments, survey questionnaires, and cardiopulmonary fitness assessment.\n* Virtual, aerobic training sessions three times weekly with trained oncology exercise specialist.",
+          "interventionNames": [
+            "Behavioral: High-Intensity Interval Training Exercise Program"
+          ]
+        },
+        {
+          "label": "Group B: Waitlist Control",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be allocated in a 1:1 ratio, using a permuted blocked design with varying block size. Study procedures will be conducted as follows:\n\n* Testing visits at Week 1 and 14 for physical exams, physical fitness and function assessments, and survey questionnaires.\n* Upon completion of post-intervention assessments, participants will have the option to take part in the 12-week HIIT exercise program.",
+          "interventionNames": [
+            "Behavioral: High-Intensity Interval Training Exercise Program"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "High-Intensity Interval Training Exercise Program",
+          "description": "Home-based, virtually supervised, aerobic exercise program of 36 sessions accessible via internet-enabled tablet (provided to participant if needed). Participants will be supplied with stationary bike, heart rate monitor, and blood pressure monitor.",
+          "armGroupLabels": [
+            "Group A: HIIT Exercise Program"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "High-Intensity Interval Training Exercise Program",
+          "description": "(Optionally) Home-based, virtually supervised, aerobic exercise program of 36 sessions accessible via internet-enabled tablet (provided to participant if needed). Participants will be supplied with stationary bike, heart rate monitor, and blood pressure monitor.",
+          "armGroupLabels": [
+            "Group B: Waitlist Control"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Prostate-Specific Antigen (PSA) Level",
+          "description": "The primary outcome is the between-group difference in prostate-specific antigen (PSA) levels post-intervention. Analysis of covariance will be used to detect the difference adjusting for baseline values of the outcome and other covariates.",
+          "timeFrame": "Baseline (Week 1) and post-intervention (Week 14)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18 years.\n* Histologically diagnosed with localized prostate cancer.\n* Initiating or undergoing active surveillance.\n* Having a higher risk of progression, defined as meeting one or more of the following: (1) favorable- intermediate risk prostate tumor at diagnosis, (2) obesity (body mass index ≥ 30), and/or (3) self- identified as Black or African American.\n* No plans for invasive treatment for their prostate cancer in the 12 weeks following the time of enrollment.\n* Ability to understand and willingness to provide informed consent.\n\nExclusion Criteria:\n\n* Received any invasive curative-intent treatment for prostate cancer, including surgery, chemotherapy, radiation therapy, and hormonal therapy.\n* Patients with metastasis and/or other active malignancies (except basal cell carcinoma) and/or receiving treatment for those malignancies.\n* Participating in any (\\>0 min/week) high-intensity exercise at the time of recruitment.\n* Having chronic medical conditions that are clinically unstable or uncontrolled with medications, deemed high-risk for exercise. These include but are not limited to unstable cardiac diseases, uncontrolled diabetes, and bone metastases with imminent risk of fracture.\n* Having a high risk for noncompliance with study procedures. This will be determined by the study team based on the history of missed oncology appointments (i.e., ≥3 no-shows in 6 months) and poor responsiveness during recruitment (i.e., ≥3 unreturned contacts).\n* Patients who are non-English speaking and unable to complete the participant surveys.",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "genderBased": true,
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "COMPLETED",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Brigham and Women's Hospital",
+          "status": "COMPLETED",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "COMPLETED",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

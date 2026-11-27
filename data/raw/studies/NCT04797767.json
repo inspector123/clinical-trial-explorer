@@ -1,0 +1,330 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04797767",
+      "briefTitle": "Venetoclax and CLAG-M for the Treatment of Acute Myeloid Leukemia and High-Grade Myeloid Neoplasms",
+      "officialTitle": "A Phase 1/2 Single-Center Trial Combining Venetoclax With G-CSF, Cladribine, Cytarabine, and Mitoxantrone (CLAG-M) for Patients With AML and High-Grade Myeloid Neoplasms"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-02-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-03-10",
+      "studyFirstSubmitQcDate": "2021-03-10",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-03",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "AbbVie",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I/II trial finds the best dose, side effects and how well giving venetoclax in combination with cladribine, cytarabine, granulocyte colony-stimulating factor, and mitoxantrone (CLAG-M) in treating patients with acute myeloid leukemia and high-grade myeloid neoplasms. Venetoclax may stop the growth of cancer cells by blocking Bcl-2, a protein needed for cancer cell survival. Chemotherapy drugs, such as cladribine, cytarabine, and mitoxantrone, work in different ways to stop the growth of cancer cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Giving venetoclax with CLAG-M may kill more cancer cells.",
+      "detailedDescription": "OUTLINE:\n\nThis is a dose-escalation study of venetoclax.\n\nPatients will receive induction with granulocyte colony-stimulating factor subcutaneously (SC) on days 0-5 (if peripheral white blood cell count is less than 20,000/uL), cladribine intravenously (IV) on days 1-5, cytarabine IV on days 1-5, and mitoxantrone IV on days 1-3. Patients also receive venetoclax orally (PO) on days 1-14. Treatment repeats every 28-35 days for up to 2 induction cycles including mitoxantrone, and up to 4 consolidation cycles without mitoxantrone in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow biopsy and/or aspiration, and blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up every 3 months for 12 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Biphenotypic Leukemia",
+        "Acute Myeloid Leukemia",
+        "Mixed Phenotype Acute Leukemia",
+        "Myeloid Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 62,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (CLAG-M, venetoclax)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients will receive induction with granulocyte colony-stimulating factor on days 0-5 (if peripheral white blood cell count is less than 20,000/uL), cladribine on days 1-5, cytarabine on 1-5, and mitoxantrone on days 1-3. Patients also receive venetoclax orally (PO) on days 1-14. Treatment repeats every 28-35 days for up to 2 induction cycles including mitoxantrone, and up to 4 consolidation cycles without mitoxantrone in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow biopsy and/or aspiration, and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Drug: Cladribine",
+            "Drug: Cytarabine",
+            "Drug: Mitoxantrone",
+            "Biological: Recombinant Granulocyte Colony-Stimulating Factor",
+            "Drug: Venetoclax",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cladribine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ],
+          "otherNames": [
+            "2-CdA",
+            "2CDA",
+            "CdA",
+            "Cladribina",
+            "Leustat",
+            "Leustatin",
+            "Leustatine",
+            "RWJ-26251",
+            "Mavenclad"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cytarabine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ],
+          "otherNames": [
+            ".beta.-Cytosine arabinoside",
+            "1-.beta.-D-Arabinofuranosyl-4-amino-2(1H)pyrimidinone",
+            "1-.beta.-D-Arabinofuranosylcytosine",
+            "1-Beta-D-arabinofuranosyl-4-amino-2(1H)pyrimidinone",
+            "1-Beta-D-arabinofuranosylcytosine",
+            "1.beta.-D-Arabinofuranosylcytosine",
+            "2(1H)-Pyrimidinone, 4-Amino-1-beta-D-arabinofuranosyl-",
+            "2(1H)-Pyrimidinone, 4-amino-1.beta.-D-arabinofuranosyl-",
+            "Alexan",
+            "Ara-C",
+            "ARA-cell",
+            "Arabine",
+            "Arabinofuranosylcytosine",
+            "Arabinosylcytosine",
+            "Aracytidine",
+            "Aracytin",
+            "Aracytine",
+            "Beta-Cytosine Arabinoside",
+            "CHX-3311",
+            "Cytarabinum",
+            "Cytarbel",
+            "Cytosar",
+            "Cytosine Arabinoside",
+            "Cytosine-.beta.-arabinoside",
+            "Cytosine-beta-arabinoside",
+            "Erpalfa",
+            "Starasid",
+            "Tarabine PFS",
+            "U 19920",
+            "U-19920",
+            "Udicil",
+            "WR-28453"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Mitoxantrone",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ],
+          "otherNames": [
+            "Dihydroxyanthracenedione",
+            "Mitozantrone"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Recombinant Granulocyte Colony-Stimulating Factor",
+          "description": "Given subcutaneously",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ],
+          "otherNames": [
+            "Recombinant Colony-Stimulating Factor 3",
+            "rhG-CSF"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Venetoclax",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ],
+          "otherNames": [
+            "ABT-0199",
+            "ABT-199",
+            "ABT199",
+            "GDC-0199",
+            "RG7601",
+            "Venclexta",
+            "Venclyxto"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Biopsy",
+          "description": "Undergo bone marrow biopsy",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (CLAG-M, venetoclax)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of adverse events (Phase I)",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "measure": "Maximum tolerated dose of venetoclax in combination with CLAG-M (Phase I)",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "measure": "Event free survival (Phase II)",
+          "timeFrame": "At 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of acute myeloid leukemia (per the World Health Organization \\[WHO\\] 2016 classification) or high-grade myeloid neoplasm (\\>= 10% myeloid blasts in peripheral blood or marrow as assessed by morphology or multiparameter flow cytometry at initial presentation). Patients with biphenotypic or mixed phenotype acute leukemia are eligible.\n* PHASE I:\n\n  * Newly diagnosed patients presenting for trial entry must have adverse risk disease as per the European LeukemiaNet 2017 guidelines\n  * Relapsed/refractory patients presenting for trial entry must require first or subsequent salvage therapy and have detectable blasts in peripheral blood or \\>= 5% blasts in bone marrow, as assessed by morphology or multiparameter flow cytometry; or extramedullary myeloid sarcoma, per European LeukemiaNet 2017 guidelines.\n  * These patients are only allowed in the phase 1 portion of the trial\n* PHASE II:\n\n  * Newly diagnosed patients presenting for trial entry must have adverse risk disease as per the European LeukemiaNet 2022 guidelines\n  * Prior treatment for low-grade myeloid neoplasms (\\< 10% myeloid blasts in peripheral blood or marrow) is allowed (e.g. Azacitidine/decitabine, lenalidomide, growth factors). Prior treatment treated for antecedent high-grade myeloid neoplasms (≥ 10% myeloid blasts in peripheral blood or marrow) is not allowed\n* Age \\>= 18 years\n* Aspartate transaminase (AST) and alanine transaminase (ALT) =\\< 3.0 X upper limit of normal (ULN)\n* Bilirubin =\\< 1.5 x ULN (unless bilirubin rise is due to Gilbert's syndrome or of non-hepatic origin)\n* Subject must have adequate renal function as demonstrated by a creatinine clearance \\>= 30 mL/min; calculated by the Cockcroft Gault formula or measured by 24 hours urine collection\n* Left ventricular ejection fraction (LVEF) \\>= 45%, assessed by multigated acquisition (MUGA) or echocardiogram (ECHO) within 3 months prior to study day 0 or after most recent anthracycline administration if appropriate and no clinical evidence of congestive heart failure\n* Eastern Cooperative Oncology Group (ECOG) =\\< 2\n* Treatment-related mortality (TRM) score \\< 13.1\n* Female subjects of childbearing potential must have negative results for pregnancy test. Female subjects of childbearing potential and male subjects with female partners of childbearing potential must agree to use an effective method of birth control from the time of signing the consent form until at least 3 months after the last dose of study drug\n* Ability to understand and the willingness to sign a written informed consent document\n* White blood cell count in peripheral blood must be \\< 25,000/ul prior to initiation of study therapy (CLAG-M plus venetoclax). Cytoreduction with hydroxyurea and/or cytarabine (e.g., 500 mg/m\\^2 per dose) is allowed to decrease the risk of tumor lysis syndrome\n\nExclusion Criteria:\n\n* Acute promyelocytic leukemia or chronic myeloid leukemia in blast crisis\n* Known active central nervous system (CNS) involvement with acute myeloid leukemia (AML)\n* Concomitant illness associated with a likely survival of \\< 1 year\n* Active systemic infection, unless disease is under treatment with antimicrobials and considered controlled or stable; patients with fever thought to be likely secondary to leukemia are eligible. Patients with chronic hepatitis B virus (HBV) or hepatitis C (HCV) requiring treatment would be excluded. Note: subjects with serologic evidence of prior vaccination to HBV (i.e. hepatitis B surface \\[HBs\\] antigen negative-, anti-HBs antibody positive and anti-hepatitis B core \\[HBc\\] antibody negative) or positive anti-HBc antibody from intravenous immunoglobulins (IVIG) may participate\n* Known hypersensitivity to any study drug\n* Pregnancy or lactation because of the unknown risks of this combination\n* Concurrent treatment with any other investigational agent\n* Subject is known to be positive for human immunodeficiency virus (HIV)\n* Subjects who cannot discontinue concomitant CYP3A inhibitors, except for voriconazole, prior to cycle 1 day 1 (C1D1)\n* Treatment with any of the following within 7 days prior to the first dose of venetoclax\n\n  * Steroid therapy for anti-neoplastic intent\n* Administration or consumption of any of the following within 3 days prior to the first dose of venetoclax:\n\n  * Grapefruit or grapefruit products\n  * Seville oranges (including marmalade containing Seville oranges)\n  * Star fruit",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015456",
+          "term": "Leukemia, Biphenotypic, Acute"
+        },
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

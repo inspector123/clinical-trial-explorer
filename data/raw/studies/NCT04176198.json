@@ -1,0 +1,790 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04176198",
+      "briefTitle": "A Study of Oral Nuvisertib (TP-3654) in Patients With Myelofibrosis",
+      "officialTitle": "A Phase 1/2, Open-Label, Dose-Escalation, Safety, Pharmacokinetic, and Pharmacodynamic Study of Oral Nuvisertib (TP-3654) in Patients With Intermediate or High-Risk Primary or Secondary Myelofibrosis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-12-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-04-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-04-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-11-08",
+      "studyFirstSubmitQcDate": "2019-11-22",
+      "studyFirstPostDateStruct": {
+        "date": "2019-11-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Sumitomo Pharma America, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a Phase 1/2, multicenter, dose-escalation, open-label trial to assess safety, tolerability, pharmacokinetics and pharmacodynamics of nuvisertib (TP-3654) in patients with intermediate or high-risk primary or secondary MF.",
+      "detailedDescription": "Arm 1 will enroll patients who have been previously treated and failed on a JAK inhibitor or ineligible to receive treatment with a JAK inhibitor.\n\nArm 2 will enroll patients who are on a stable dose of ruxolitinib, but who have either lost response or had a suboptimal or plateau in response.\n\nArm 3 will enroll patients who have been previously treated with a JAK inhibitor (except momelotinib)"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Myelofibrosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 240,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm 1: nuvisertib (TP-3654)",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Nusivertib"
+          ]
+        },
+        {
+          "label": "Arm 2: nuvisertib (TP-3654) added on to ruxolitinib",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Nusivertib",
+            "Drug: Ruxolitinib"
+          ]
+        },
+        {
+          "label": "Arm 3: nuvisertib (TP-3654) in combination with momelotinib",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Nusivertib",
+            "Drug: Momelotinib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nusivertib",
+          "description": "Oral PIM Inhibitor",
+          "armGroupLabels": [
+            "Arm 1: nuvisertib (TP-3654)",
+            "Arm 2: nuvisertib (TP-3654) added on to ruxolitinib",
+            "Arm 3: nuvisertib (TP-3654) in combination with momelotinib"
+          ],
+          "otherNames": [
+            "TP-3654"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib",
+          "description": "Oral JAK inhibitor",
+          "armGroupLabels": [
+            "Arm 2: nuvisertib (TP-3654) added on to ruxolitinib"
+          ],
+          "otherNames": [
+            "Jakafi"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Momelotinib",
+          "description": "Oral JAK inhibitor",
+          "armGroupLabels": [
+            "Arm 3: nuvisertib (TP-3654) in combination with momelotinib"
+          ],
+          "otherNames": [
+            "Ojjaara"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determine the incidence of dose-limiting toxicities (DLTs)",
+          "description": "Number of participants with DLTs",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Determine the incidence of treatment emergent adverse events",
+          "description": "Number of participants with Treatment Emergent Adverse Events and Serious Adverse Events",
+          "timeFrame": "From start of treatment to end of study"
+        },
+        {
+          "measure": "Assess patients for any evidence of preliminary activity by determining the number of patients with ≥ 35% spleen volume reduction (SVR35)",
+          "description": "Number of participants with ≥ 35% spleen volume reduction (SVR35)",
+          "timeFrame": "From start of treatment to end of study"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Patients must meet all of the following inclusion criteria to be eligible:\n\nNuvisertib (TP-3654) Monotherapy Arm:\n\n* Confirmed pathological diagnosis of primary myelofibrosis (PMF) or post-PV-MF/post-ET- MF and intermediate or high-risk primary or secondary MF\n* Previously treated with JAK inhibitor(s) and is intolerant, resistant, refractory or has lost response to the JAK inhibitor(s) or is ineligible to be treated with JAK inhibitor\n* Fulfill the following clinical laboratory parameters:\n* Platelet count ≥ 25 x 10\\^9 /L, without assistance of growth factors or platelet transfusions\n* ANC ≥ 1 x 10\\^9/L without assistance of granulocyte growth factors\n* Peripheral blood blast count \\< 5%\n* ECOG performance status ≤ 1\n* Life expectancy ≥ 6 months\n* Adequate renal function\n* Adequate hepatic function\n* Adequate coagulation function\n* Splenomegaly (spleen volume of ≥ 450 cm3 by MRI or CT scan) within 2 weeks prior to Cycle 1 Day 1.\n* Dose escalation: At least 2 symptoms measurable (score ≥ 1) using the MF-SAF\n* Dose expansion: At least 2 symptoms measurable with each score of ≥ 3 or a total average score of ≥ 10 per MFSAF\n\nNuvisertib (TP-3654) + Ruxolitinib Arm:\n\n* Confirmed pathological diagnosis of PMF or post-PV-MF/post ET- MF and intermediate or high-risk primary or secondary MF\n* On ruxolitinib treatment for ≥ 6 months, and on a stable dose of ruxolitinib (5 to 25 mg BID) for ≥ 8 weeks prior to the first dose of nuvisertib, but has either lost response or had a suboptimal or plateau in response\n* Fulfills the following clinical laboratory parameters:\n* Platelet count ≥ 50 × 10\\^9/L (without assistance of growth factors or platelet transfusions)\n* ANC ≥ 1 × 109/L without assistance of granulocyte growth factors\n* Peripheral blood blast count \\< 5% at screening\n* Adequate renal function\n* Adequate hepatic function\n* Adequate coagulation function\n* Splenomegaly (spleen volume of ≥ 450 cm3 by MRI/CT scan) within 2 weeks prior to Cycle 1 Day 1\n* At least 2 symptoms measurable with each score ≥ 3 or a total average score of ≥ 10 per MFSAF v4.0\n* ECOG performance status ≤ 1\n* Life expectancy ≥ 6 months\n\nNuvisertib (TP-3654) + Momelotinib Arm\n\n* Confirmed pathological diagnosis of PMF or post-PV-MF/post ET-MF and intermediate or high-risk primary or secondary MF\n* Previously treated with an approved JAK inhibitor (except momelotinib) for PMF or Post-PV/ET MF for ≥ 12 weeks, or ≥ 4 weeks if JAK inhibitor therapy was complicated by a transfusion requirement of ≥ 4 units of red blood cells in 8 weeks, or Grade 3/4 AEs of thrombocytopenia, anemia, or hematoma\n* Fulfills the following clinical laboratory parameters:\n* Anemic, defined as Hb \\<10 g/dL or requiring RBC transfusion at baseline\n* Platelet count ≥ 50 × 109/L (without assistance of growth factors or platelet transfusions)\n* ANC ≥ 1 × 109/L without assistance of granulocyte growth factors\n* Peripheral blood blast count \\< 5% at screening\n* Adequate renal function\n* Adequate hepatic function\n* Adequate coagulation function\n* Splenomegaly (spleen volume of ≥ 450 cm3 by MRI/CT scan) within 2 weeks prior to Cycle 1 Day 1\n* At least 2 symptoms measurable with each score of ≥ 3 or a total average score of ≥ 10 per MFSAF v4.0\n* ECOG performance status ≤ 1\n* Life expectancy ≥ 6 months\n\nPatients meeting any one of these exclusion criteria will be prohibited from participating in this study:\n\nNuvisertib (TP-3654) Monotherapy Arm:\n\n* Received previous systemic antineoplastic therapy or any experimental therapy within 2 weeks or 5 half-lives, whichever is longer, prior to Cycle 1 Day 1. Hydroxyurea or anagrelide are allowed up to 24 hours prior to Cycle 1 Day 1).\n* Major surgery within 4 weeks prior to Cycle 1 Day 1 and/or not recovered adequately from from surgery prior to first dose.\n* Splenic irradiation within 6 months prior to Screening or prior splenectomy.\n* Prior allogeneic stem cell transplant within the last 6 months.\n* Eligible for allogeneic bone marrow or stem cell transplantation.\n* Unresolved Grade ≥ 2 non-hematological toxicity related to prior treatment\n* History of symptomatic congestive heart failure, or myocardial infarction, or uncontrolled arrhythmia within 6 months prior to Cycle 1 Day 1; left ventricular ejection fraction (LVEF) \\< 45% by echocardiogram within 4 weeks prior to Cycle 1 Day 1.\n* Corrected QT interval \\> 480msec.\n* Prior or concurrent malignancy that could interfere with the investigational regime.\n* Known history of chronic liver disease, e.g. portal hypertension or any of its complications, cirrhosis, Child-Pugh C, auto-immune hepatitis, alpha-1 anti-trypsin deficiency, Wilson's disease, etc.\n* Active, uncontrolled bacterial, viral, or fungal infections, requiring systemic antimicrobial within 1 week prior to Cycle 1 Day 1.\n* Chronic active or acute viral hepatitis A, B, or C infection (testing for hepatitis B and C are required)\n* Exhibited allergic reactions or sensitivity to nuvisertib, or similar compound.\n* Medical condition or GI tract surgery that could impair absorption or result in short bowel syndrome with diarrhea.\n* Systemic steroid therapy (\\>10 mg daily prednisone or equivalent) within 1 week prior to the first dose of study treatment (note: topical, inhaled, nasal, and ophthalmic steroids are not prohibited).\n* Known clinically significant anemia due to iron, vitamin B12, or folate deficiencies, or autoimmune or hereditary hemolytic anemia, or thalassemia, or severe GI bleeding.\n* Pregnant or breastfeeding\n* Currently receiving any other investigational agent.\n\nNuvisertib (TP-3654) + Ruxolitinib Arm:\n\n* Received previous systemic antineoplastic therapy (other than ruxolitinib) or any other experimental therapy within 2 weeks or 5 half-lives, whichever is longer, prior to Cycle 1 Day 1 (Note: Prior treatment with nuvisertib is not allowed. Hydroxyurea or anagrelide are allowed up to 24 hours prior to Cycle 1 Day 1).\n* Received systemic steroid therapy (\\>10 mg daily prednisone or equivalent) within 1 week prior to Cycle 1 Day 1 (Note: Topical, inhaled, nasal, and ophthalmic steroids are not prohibited)\n* Known allergic reactions or sensitivity to nuvisertib, or similar compound.\n* Splenic irradiation within 6 months prior to Screening or prior splenectomy\n* Prior allogeneic stem cell transplant within the last 6 months (Note: Patients who have relapsed after 6 months post-transplant and do not have active GVHD are eligible).\n* Eligible for allogeneic bone marrow or stem cell transplantation (Note: Patients who are not willing to undergo transplantation or for whom a suitable donor is not available are considered as transplant ineligible.)\n* Major surgery within 4 weeks prior to Cycle 1 Day 1 and/or have not recovered adequately prior to first dose.\n* Active, uncontrolled bacterial, viral, or fungal infections, requiring parenteral antimicrobial within 1 week prior to Cycle 1 Day 1\n* Chronic active or acute viral hepatitis A, B, or C infection (testing for hepatitis B and C are required)\n* Known history of chronic liver disease (eg, portal hypertension or any of its complications, cirrhosis, Child-Pugh C, auto-immune hepatitis, alpha-1 anti-trypsin deficiency, Wilson's disease, etc) (Note: Abnormal liver morphology at baseline imaging may require additional testing, as needed).\n* Unresolved Grade ≥ 2 non-hematological adverse events related to prior treatment (stable Grade 2 conditions may be permitted in consultation with the Sponsor)\n* History of myocardial infarction or symptomatic congestive heart failure or uncontrolled arrhythmia within 6 months prior to Cycle 1 Day 1; LVEF \\<45% by echocardiogram within 4 weeks prior to Cycle 1 Day 1\n* Corrected QTcF of \\> 480 msec\n* Prior or concurrent malignancy that could interfere with the safety or efficacy assessment of the study intervention\n* History of a medical condition or GI tract surgery that could impair absorption or could result in short bowel syndrome with diarrhea\n* Known clinically significant anemia due to iron, vitamin B12, or folate deficiencies, or autoimmune or hereditary hemolytic anemia, or thalassemia, or severe GI bleeding\n* Pregnant or breastfeeding\n\nNuvisertib (TP-3654) + Momelotinib Arm:\n\n* Received previous systemic antineoplastic therapy or any experimental therapy within 2 weeks or 5 half-lives, whichever is longer, prior to Cycle 1 Day 1 (Notes: Prior treatment with momelotinib or nuvisertib is not allowed; in patients with ongoing JAK inhibitor therapy, ie, ruxolitinib, at screening, JAK inhibitor therapy must be tapered over a period of at least 1 week. Patients on a low dose of ruxolitinib (eg, 5 mg QD) may have a reduced taper period or no taper; hydroxyurea or anagrelide are allowed up to 24 hours prior to Cycle 1 Day 1).\n* Received systemic steroid therapy (\\>10 mg daily prednisone or equivalent) within 1 week prior to Cycle 1 Day 1 (Note: Topical, inhaled, nasal, and ophthalmic steroids are not prohibited).\n* Known allergic reactions or sensitivity to nuvisertib, momelotinib, or any structurally similar drug, or to any component of the formulations of either study intervention\n* Splenic irradiation within 6 months prior to screening or prior splenectomy\n* Prior allogenic stem cell transplant within the last 6 months (Note: Patients who have relapsed after 6 months post-transplant and do not have active GVHD are eligible).\n* Eligible for allogeneic bone marrow or stem cell transplantation (Note: Patients who are not willing to undergo transplantation or for whom a suitable donor is not available are considered as transplant ineligible).\n* Major surgery within 4 weeks prior to Cycle 1 Day 1 and/or have not recovered adequately from surgery prior to first dose.\n* Active, uncontrolled bacterial, viral, or fungal infections, requiring parenteral antimicrobial within 1 week prior to Cycle 1 Day 1\n* Chronic active or acute viral hepatitis A, B, or C infection (testing for hepatitis B and C are required)\n* Known history of chronic liver disease (eg, portal hypertension or any of its complications, cirrhosis, Child-Pugh C, auto-immune hepatitis, alpha-1 anti-trypsin deficiency, Wilson's disease, etc) (Note: Abnormal liver morphology at baseline imaging may require additional testing, as needed)\n* Unresolved Grade ≥ 2 non-hematological adverse events related to prior treatment (stable Grade 2 conditions may be permitted in consultation with the Sponsor)\n* Presence of Grade ≥ 2 peripheral neuropathy\n* History of myocardial infarction or symptomatic congestive heart failure or uncontrolled arrhythmia within 6 months prior to Cycle 1 Day 1; LVEF \\< 45% by echocardiogram within 4 weeks prior to Cycle 1 Day 1\n* Corrected QTcF of \\> 480 msec\n* Prior or concurrent malignancy that could interfere with the safety or efficacy assessment of the study intervention\n* History of a medical condition or GI tract surgery that could impair absorption or could result in short bowel syndrome with diarrhea\n* Known clinically significant anemia due to iron, vitamin B12, or folate deficiencies, or autoimmune or hereditary hemolytic anemia, or thalassemia, or severe GI bleeding\n* Pregnant or breastfeeding",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Arizona Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Southern California",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Hoag Family Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Blood Cancer Center",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale School of Medicine",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Florida Health Shands Cancer Hospital",
+          "status": "COMPLETED",
+          "city": "Gainesville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Health - Miami Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "COMPLETED",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Cornell Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Cancer Center",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Tri-Star Centennial Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia Cancer Center",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington - Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Royal Adelaide Hospital",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Eastern Health Box Hill Hospital",
+          "status": "RECRUITING",
+          "city": "Box Hill",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash University",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "St Vincent's Hospital Melbourne",
+          "status": "RECRUITING",
+          "city": "Fitzroy",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter McCallum Center",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Epworth Healthcare",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre (Ashford Cancer Centre Research)",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "country": "Australia"
+        },
+        {
+          "facility": "University Hospitals Leuven",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "state": "Vlaams-Brabant",
+          "country": "Belgium"
+        },
+        {
+          "facility": "ZNA Cadix",
+          "status": "RECRUITING",
+          "city": "Antwerp",
+          "country": "Belgium"
+        },
+        {
+          "facility": "ZNA Middelheim",
+          "status": "RECRUITING",
+          "city": "Antwerp",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Gent",
+          "status": "RECRUITING",
+          "city": "Ghent",
+          "country": "Belgium"
+        },
+        {
+          "facility": "CHU de Liege",
+          "status": "RECRUITING",
+          "city": "Liège",
+          "country": "Belgium"
+        },
+        {
+          "facility": "University of Calgary",
+          "status": "RECRUITING",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "St. Paul's Hospital Hematology/Oncology Research",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "University of British Columbia",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Juravinski Cancer Center",
+          "status": "RECRUITING",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Center",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Jewish General Hospital",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire D'Amiens",
+          "status": "RECRUITING",
+          "city": "Amiens",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Angers",
+          "status": "RECRUITING",
+          "city": "Angers",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Lyon Sud",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Hospitalier Universitaire (CHU) de Nice - Hopital de l'Archet",
+          "status": "RECRUITING",
+          "city": "Nice",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de cancerologie du Gard",
+          "status": "RECRUITING",
+          "city": "Nîmes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de cancerologie du Gard",
+          "status": "RECRUITING",
+          "city": "Nîmes",
+          "country": "France"
+        },
+        {
+          "facility": "Hospital Saint Louis",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "University Hospital of Poitiers",
+          "status": "RECRUITING",
+          "city": "Poitiers",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Universitätsmedizin Halle",
+          "status": "RECRUITING",
+          "city": "Halle",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Schleswig-Holstein",
+          "status": "RECRUITING",
+          "city": "Lübeck",
+          "country": "Germany"
+        },
+        {
+          "facility": "Azienda Ospedaliera Nazionale SS. Antonio e Biagio e Cesare Arrigo",
+          "status": "RECRUITING",
+          "city": "Alessandria",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale Tumori, IRCCS Centro di Riferimento Oncologico di Aviano",
+          "status": "RECRUITING",
+          "city": "Aviano",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Azienda Ospedaliero -Universitaria Di Bologna - Dipartimento Malattie Oncologiche ed Ematologiche - UO Ematologia",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST - Spedali Civili di Brescia",
+          "status": "RECRUITING",
+          "city": "Brescia",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS istituto Romagnolo per lo studio dei tumori \"Dino Amadori\"",
+          "status": "RECRUITING",
+          "city": "Meldola",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Citta' Della Salute E della Scienza di Torino",
+          "status": "RECRUITING",
+          "city": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Aichi Medical University Hospital",
+          "status": "RECRUITING",
+          "city": "Aichi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Aomori Prefectural Central Hospital",
+          "status": "RECRUITING",
+          "city": "Aomori",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyushu University Hospital",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hokkaido University Hospital",
+          "status": "RECRUITING",
+          "city": "Hokkaido",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shonan Kamakura General Hospital",
+          "status": "RECRUITING",
+          "city": "Kamakura",
+          "country": "Japan"
+        },
+        {
+          "facility": "University of Miyazaki Hospital",
+          "status": "RECRUITING",
+          "city": "Miyazaki",
+          "country": "Japan"
+        },
+        {
+          "facility": "Okayama University Hospital",
+          "status": "RECRUITING",
+          "city": "Okayama",
+          "country": "Japan"
+        },
+        {
+          "facility": "The University of Osaka Hospital",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Saitama Medical Center",
+          "status": "COMPLETED",
+          "city": "Saitama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tohoku University Hospital",
+          "status": "RECRUITING",
+          "city": "Sendai",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shizuoka Cancer Center",
+          "status": "COMPLETED",
+          "city": "Shizuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tokyo Medical University Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Nerima Hikarigaoka Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Juntendo University Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Mie University Hospital",
+          "status": "RECRUITING",
+          "city": "Tsu",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hospital Universitario y Politecnico La Fe",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Institut Catala d'Oncologia",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario de Salamanca",
+          "status": "RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "Lincoln County Hospital",
+          "status": "RECRUITING",
+          "city": "Lincoln",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "United Lincolnshire Hospitals NHS Trust - Pilgrim Hospital",
+          "status": "RECRUITING",
+          "city": "Lincoln",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College London Hospital's NHS foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Oxford University Hospitals NHS Foundation",
+          "status": "RECRUITING",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D055728",
+          "term": "Primary Myelofibrosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

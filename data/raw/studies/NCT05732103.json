@@ -1,0 +1,251 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05732103",
+      "briefTitle": "A Study of CTX-712 in Relapsed/Refractory Acute Myeloid Leukemia and Higher Risk Myelodysplastic Syndromes",
+      "officialTitle": "Phase 1/2 Multicenter, Open-Label Study of CTX-712 in Patients With Relapsed/Refractory Acute Myeloid Leukemia and Higher Risk Myelodysplastic Syndromes"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-04",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-04-25",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-01-24",
+      "studyFirstSubmitQcDate": "2023-02-15",
+      "studyFirstPostDateStruct": {
+        "date": "2023-02-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-04-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Chordia Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Theradex",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this phase 1/2 multicenter, open-label, single-arm dose escalation and expansion study is to assess the safety, tolerability, pharmacokinetic and pharmacodynamic profile of CTX-712 in patients with relapsed/refractory (R/R) acute myeloid leukemia (AML) and higher risk myelodysplastic syndromes (HR-MDS), or MDS/MPN (including CMML).\n\nThe phase 1 part of the study consists of sequential standard 3 + 3 dose escalation, where patients will receive ascending doses of CTX-712 to determine the recommended phase 2 dose (RP2D) for further clinical development. This is followed by initial expansion cohorts in AML and/or HR-MDS where patients will be treated with CTX-712 at the RP2D to gain further confidence in the selected dose level. Additional expansion cohorts may be initiated if considered necessary. After RP2D is determined, Drug-Drug-Interaction cohorts will be started.\n\nThe phase 2 part of the study will commence after the RP2D has been identified and confirmed and will evaluate therapeutic activity in R/R AML or R/R HR-MDS, in addition to confirmation of the safety profile."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "Myelodysplastic Syndromes"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 225,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation Cohort",
+          "type": "EXPERIMENTAL",
+          "description": "Drug: CTX-712 administered at 20 mg, 40 mg, 80 mg, 100 mg, 140 mg weekly, or 60 mg, 80 mg, 100 mg twice a week",
+          "interventionNames": [
+            "Drug: CTX-712"
+          ]
+        },
+        {
+          "label": "Initial Expansion Cohort",
+          "type": "EXPERIMENTAL",
+          "description": "Drug: CTX-712 administered at a dose to be determined from the data of dose escalation cohort",
+          "interventionNames": [
+            "Drug: CTX-712"
+          ]
+        },
+        {
+          "label": "Phase 2",
+          "type": "EXPERIMENTAL",
+          "description": "CTX-712 administered at the recommended dose by the expansion cohort",
+          "interventionNames": [
+            "Drug: CTX-712"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CTX-712",
+          "description": "CTX-712 will be provided as a 20 mg tablet for oral administration. Patients will take CTX-712 once or twice weekly, depending on their dose level assignment, during each 28-day cycle.",
+          "armGroupLabels": [
+            "Dose Escalation Cohort",
+            "Initial Expansion Cohort",
+            "Phase 2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 1: Frequency of treatment-emergent adverse events (TEAEs) and serious adverse events (SAEs) related to CTX-712.",
+          "timeFrame": "Adverse events are collected from time of informed consent through 28 days after last dose of CTX-712."
+        },
+        {
+          "measure": "Phase 1: The maximum tolerated dose MTD.",
+          "description": "MTD is the dose producing \\<33% of dose-limiting toxicities.",
+          "timeFrame": "Dose-limiting toxicities are collected during the first treatment cycle (28 days)."
+        },
+        {
+          "measure": "Phase 2: Complete remission rate, defined as the proportion of patients who achieve complete remission.",
+          "timeFrame": "Measured from date of first dose to 28 days after last dose of CTX-712."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n1. Age ≥18 years.\n2. Diagnosis of AML, HR-MDS, or high marrow blast MDS/MPN (including CMML). Note: Only patients with AML and HR-MDS are eligible in the expansion cohorts.\n3. Prior treatment history must include 1-4 prior lines of therapy. Note: 1-3 prior lines are allowed for patients in the expansion cohorts.\n4. Adequate organ function evidenced by the following laboratory values:\n\n   Creatinine clearance (CL) ≥60 mL/min\n   * Total serum bilirubin \\< 1.5 × upper limit of normal (ULN)\n   * Alanine aminotransferase (ALT)\n   * Aspartate aminotransferase(AST) \\< 2.5 × ULN\n   * White blood cell count at the time of the first dose \\<10 k/μL\n5. Eastern Cooperative Oncology Group performance status ≤2.\n6. Female patients of childbearing potential must have a negative pregnancy test within 7 days before study treatment initiation and if sexually active, agree to use a highly effective form of contraception throughout their participation during study treatment and up to 4 months after the last dose of study drug.\n7. Male patients with female partners of childbearing potential must, even if surgically sterilized, agree to practice effective barrier contraception during the entire study treatment period and through four months after the last dose of study drug, or practice true abstinence, when this is in line with the preferred and usual lifestyle of the participant.\n\nExclusion criteria:\n\n1. Diagnosis of acute promyelocytic leukemia.\n2. Isolated extramedullary relapse (phase 2 only).\n3. Active central nervous system (CNS) leukemia.\n4. History of other malignancy.\n5. Any of the following cardiopulmonary abnormalities:\n\n   1. Myocardial infarction within six months prior to registration.\n   2. New York Heart Association Class III or IV heart failure or known left ventricular ejection fraction \\< 50%.\n   3. A history of familial long QT syndrome.\n   4. Symptomatic atrial or ventricular arrhythmias not controlled by medications.\n   5. QTcF ≥ 470 msec calculated according to institutional guidelines, unless due to underlying bundle branch block and/or pacemaker and with approval of the medical monitor.\n   6. Known moderate to severe and clinically significant chronic obstructive pulmonary disease, interstitial lung disease and/or pulmonary fibrosis (e.g., requiring home oxygen therapy).\n6. Pregnancy and/or lactation.\n7. Major surgery (excluding placement of vascular access) within 4 weeks prior to first dose of CTX-712.\n8. History of allogeneic organ transplantation (excluding cornea).\n9. History of allogenic hematopoietic stem cell transplantation within 6 months of planned study treatment initiation and/or graft-versus host disease grade ≥ 1 following allogenic hematopoietic stem cell transplantation.\n10. History of or chimeric antigen receptor T-cell therapy or other modified T cell therapy.\n11. Active, uncontrolled bacterial, fungal, or viral infection, including hepatitis B virus, hepatitis C virus, known human immunodeficiency virus, or acquired immunodeficiency syndrome related illness. Infections controlled with oral anti-infective agents, including prophylactic treatments, are allowed. Patient must be viral load negative.\n12. Psychological, familial, sociological, or geographical conditions that do not permit compliance with the protocol and/or follow-up procedures outlined in the protocol.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D009190",
+          "term": "Myelodysplastic Syndromes"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

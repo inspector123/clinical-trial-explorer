@@ -1,0 +1,3380 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05946213",
+      "briefTitle": "Testing Shorter Duration Radiation Therapy Versus the Usual Radiation Therapy in Patients With High Risk Prostate Cancer",
+      "officialTitle": "The Phase III 'High Five Trial' Five Fraction Radiation For High-Risk Prostate Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-12-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2036-03-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2041-03-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-06-28",
+      "studyFirstSubmitQcDate": "2023-07-06",
+      "studyFirstPostDateStruct": {
+        "date": "2023-07-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "NRG Oncology",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase III trial compares stereotactic body radiation therapy (SBRT), (five treatments over two weeks using a higher dose per treatment) to usual radiation therapy (20 to 45 treatments over 4 to 9 weeks) for the treatment of high-risk prostate cancer. SBRT uses special equipment to position a patient and deliver radiation to tumors with high precision. This method may kill tumor cells with fewer doses over a shorter period of time. This trial is evaluating if shorter duration radiation prevents cancer from coming back as well as the usual radiation treatment.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To compare metastasis-free survival, determined using conventional imaging, between men with high-risk prostate cancer randomized to ultrahypofractionation (stereotactic body radiation therapy \\[SBRT\\]) to those randomized to moderate hypofractionation and conventional fractionation.\n\nSECONDARY OBJECTIVES:\n\nI. To compare physician-reported toxicity as measured by Common Terminology Criteria for Adverse Events (CTCAE) version (v)5 between treatment arms.\n\nII. To determine if ultrahypofractionation is non-inferior to moderate hypofractionation and conventional fractionation with respect to patient-reported urinary function (assessed by Expanded Prostate Cancer Index Composite \\[EPIC\\]-26 urinary domains).\n\nIII. To determine if ultrahypofractionation is non-inferior to moderate hypofractionation and conventional fractionation with respect to patient-reported bowel function (assessed by EPIC-26 bowel domain).\n\nIV. To compare patient-reported fatigue (assessed by Patient Reported Outcomes Measurement Information System \\[PROMIS\\]-Fatigue) between treatment arms.\n\nV. To compare failure-free survival between treatment arms. VI. To compare metastasis-free survival based on molecular imaging between treatment arms.\n\nVII. To compare overall survival between treatment arms.\n\nEXPLORATORY OBJECTIVES:\n\nI. To compare patient-reported sexual function (assessed by EPIC-26 sexual domain) between treatment arms.\n\nII. To compare patient-reported quality of life (assessed by European Quality of Life Five Dimension Five Level Scale Questionnaire \\[EQ-5D-5L\\]) between treatment arms.\n\nIII. To compare patient-reported treatment burden (assessed by COmprehensive Score for financial Toxicity (COST)) between treatment arms\n\nOUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I: Patients undergo SBRT for a total of 5 treatments over 2 weeks in the absence of disease progression or unacceptable toxicity. Patients also undergo bone scan and/or computed tomography (CT), magnetic resonance imaging (MRI), or positron emission tomography (PET)/CT during screening and CT and/or MRI on study. Additionally, patients may optionally undergo blood and urine sample collection on study.\n\nARM II: Patients undergo external beam radiation treatment (EBRT) for 20-45 treatments over 4 to 9 weeks in the absence of disease progression or unacceptable toxicity. Patients also undergo bone scan and/or CT, MRI, or PET/CT during screening and CT and/or MRI on study. Additionally, patients may optionally undergo blood and urine sample collection on study.\n\nPatients are followed up every 6 months for 5 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prostate Adenocarcinoma",
+        "Stage III Prostate Cancer AJCC v8",
+        "Stage IVA Prostate Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1500,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (SBRT)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo SBRT for a total of 5 treatments over 2 weeks in the absence of disease progression or unacceptable toxicity. Patients also undergo bone scan and/or CT, MRI, or PET/CT during screening and CT and/or MRI on study. Additionally, patients may optionally undergo blood and urine sample collection on study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Scan",
+            "Procedure: Computed Tomography",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Positron Emission Tomography",
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration",
+            "Radiation: Stereotactic Body Radiation Therapy"
+          ]
+        },
+        {
+          "label": "Arm II (EBRT)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients undergo EBRT for 20 to 45 treatments over 4 to 9 weeks in the absence of disease progression or unacceptable toxicity. Patients also undergo bone scan and/or CT, MRI, or PET/CT during screening and CT and/or MRI on study. Additionally, patients may optionally undergo blood and urine sample collection on study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Radiation: External Beam Radiation Therapy",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Positron Emission Tomography",
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood and urine sample collection",
+          "armGroupLabels": [
+            "Arm I (SBRT)",
+            "Arm II (EBRT)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Scan",
+          "description": "Undergo bone scan",
+          "armGroupLabels": [
+            "Arm I (SBRT)"
+          ],
+          "otherNames": [
+            "Bone Scintigraphy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT or PET/CT",
+          "armGroupLabels": [
+            "Arm I (SBRT)",
+            "Arm II (EBRT)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "External Beam Radiation Therapy",
+          "description": "Undergo EBRT",
+          "armGroupLabels": [
+            "Arm II (EBRT)"
+          ],
+          "otherNames": [
+            "Definitive Radiation Therapy",
+            "EBRT",
+            "External Beam Radiation",
+            "External Beam Radiotherapy",
+            "External Beam Radiotherapy (conventional)",
+            "External Beam RT",
+            "external radiation",
+            "External Radiation Therapy",
+            "external-beam radiation",
+            "Radiation, External Beam",
+            "Teleradiotherapy",
+            "Teletherapy",
+            "Teletherapy Radiation"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Arm I (SBRT)",
+            "Arm II (EBRT)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Arm I (SBRT)",
+            "Arm II (EBRT)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Quality-of-Life Assessment",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (SBRT)",
+            "Arm II (EBRT)"
+          ],
+          "otherNames": [
+            "Quality of Life Assessment"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (SBRT)",
+            "Arm II (EBRT)"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Stereotactic Body Radiation Therapy",
+          "description": "Undergo SBRT",
+          "armGroupLabels": [
+            "Arm I (SBRT)"
+          ],
+          "otherNames": [
+            "SABR",
+            "SBRT",
+            "Stereotactic Ablative Body Radiation Therapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Metastasis-free survival (MFS)",
+          "description": "Based on conventional imaging. Median MFS time comparing the curves.",
+          "timeFrame": "From randomization to the date of distant metastasis, or death from any cause, assessed up to 15 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Pathologically (histologically or cytologically) proven diagnosis of adenocarcinoma of prostate cancer\n* High-risk disease defined as having at least one or more of the following:\n\n  * cT3a-T3b by digital exam or imaging (American Joint Committee on Cancer \\[AJCC\\] 8th edition \\[Ed.\\]) Note: cT4 by imaging or on digital rectal exam is not allowed\n  * The patient's prostate specific antigen (PSA) value \\> 20 ng/mL prior to starting androgen deprivation therapy (ADT) Note: Patients taking a 5-alpha reductase inhibitor (ex finasteride or dutasteride) are eligible The baseline PSA value should be doubled for PSAs taken while on 5-alpha reductase inhibitors\n  * Gleason Score of 8-10\n  * Pelvic node positive by conventional imaging with a short axis of at least 1.0 cm\n* Prostate gland volume less than 100 cc prior to initiation of ADT as reported at time of biopsy or by separate measure with ultrasound or other imaging modalities including MRI or CT scan\n* No definitive clinical or radiologic evidence of metastatic disease outside of the pelvic nodes (M1a, M1b or M1c) on conventional imaging (i.e. bone scan, CT scan, MRI); Negative prostate-specific membrane antigen (PSMA) positron emission tomography (PET) is an acceptable substitute\n* Age \\>= 18\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-2\n* No prior radiotherapy to the region of the study cancer that would result in overlap of radiation therapy fields\n* No prior radical prostatectomy\n* No prior ablative or focal therapy to the prostate (including, but not limited to, transrectal or transurethral high-intensity focused ultrasound \\[HIFU\\], laser ablation, cryotherapy, irreversible electroporation \\[IRE\\], and vascular-targeted photodynamic therapy)\n* Prior pharmacologic androgen ablation for prostate cancer is allowed only if the onset of androgen ablation (both luteinizing hormone releasing hormone \\[LHRH\\] agonist and oral anti-androgen) is =\\< 185 days prior to registration; Please note: PSA prior to the start of any ADT will be used to define disease\n* No contraindication to prostate MRI (required for planning of radiotherapy in both arms)\n* Patients enrolled in NRG-GU009 must be enrolled in NRG-GU013 prior to radiation therapy treatment planning and start of radiation therapy",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham Cancer Center",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "The Kirklin Clinic at Acton Road",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Lewis and Faye Manderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tuscaloosa",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arkansas for Medical Sciences",
+          "status": "RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Deer Valley Medical Center",
+          "status": "RECRUITING",
+          "city": "Antioch",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Tower Cancer Research Foundation",
+          "status": "RECRUITING",
+          "city": "Beverly Hills",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Dublin",
+          "status": "RECRUITING",
+          "city": "Dublin",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Fremont",
+          "status": "RECRUITING",
+          "city": "Fremont",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington Health",
+          "status": "RECRUITING",
+          "city": "Fremont",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Fresno Cancer Center",
+          "status": "RECRUITING",
+          "city": "Fresno",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Fresno Orchard Plaza",
+          "status": "RECRUITING",
+          "city": "Fresno",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Fresno",
+          "status": "RECRUITING",
+          "city": "Fresno",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCI Health - Chao Family Comprehensive Cancer Center and Ambulatory Care",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Angeles Clinic and Research Institute - West Los Angeles Office",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente- Modesto MOB II",
+          "status": "RECRUITING",
+          "city": "Modesto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Modesto",
+          "status": "RECRUITING",
+          "city": "Modesto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Oakland-Broadway",
+          "status": "RECRUITING",
+          "city": "Oakland",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Oakland",
+          "status": "RECRUITING",
+          "city": "Oakland",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health/Chao Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Rancho Cordova Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rancho Cordova",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente- Marshall Medical Offices",
+          "status": "RECRUITING",
+          "city": "Redwood City",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Richmond",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rohnert Park Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rohnert Park",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Roseville",
+          "status": "RECRUITING",
+          "city": "Roseville",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Permanente Medical Group-Roseville Radiation Oncology",
+          "status": "RECRUITING",
+          "city": "Roseville",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Downtown Commons",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-South Sacramento",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "South Sacramento Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Santa Teresa-San Jose",
+          "status": "RECRUITING",
+          "city": "San Jose",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente San Leandro",
+          "status": "RECRUITING",
+          "city": "San Leandro",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser San Rafael-Gallinas",
+          "status": "RECRUITING",
+          "city": "San Rafael",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Medical Center - Santa Clara",
+          "status": "RECRUITING",
+          "city": "Santa Clara",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Santa Rosa",
+          "status": "RECRUITING",
+          "city": "Santa Rosa",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Cancer Treatment Center",
+          "status": "RECRUITING",
+          "city": "South San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-South San Francisco",
+          "status": "RECRUITING",
+          "city": "South San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Stockton",
+          "status": "RECRUITING",
+          "city": "Stockton",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Torrance Memorial Physician Network - Cancer Care",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Medical Center-Vacaville",
+          "status": "RECRUITING",
+          "city": "Vacaville",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Vallejo",
+          "status": "RECRUITING",
+          "city": "Vallejo",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Walnut Creek",
+          "status": "RECRUITING",
+          "city": "Walnut Creek",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth University of Colorado Hospital",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers-Penrose",
+          "status": "RECRUITING",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Memorial Hospital Central",
+          "status": "RECRUITING",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital North",
+          "status": "RECRUITING",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Highlands Ranch Hospital",
+          "status": "RECRUITING",
+          "city": "Highlands Ranch",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Helen F Graham Cancer Center",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants PA",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care Health System-Wilmington Hospital",
+          "status": "RECRUITING",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "George Washington University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Comprehensive Cancer Center at Aventura",
+          "status": "RECRUITING",
+          "city": "Aventura",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Bay Pines VA Healthcare System",
+          "status": "RECRUITING",
+          "city": "Bay Pines",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth Daytona Beach",
+          "status": "RECRUITING",
+          "city": "Daytona Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Jupiter Medical Center",
+          "status": "RECRUITING",
+          "city": "Jupiter",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center at Speros",
+          "status": "RECRUITING",
+          "city": "Land O' Lakes",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Miami Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center at SouthShore",
+          "status": "RECRUITING",
+          "city": "Ruskin",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center-International Plaza",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center - McKinley Campus",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center at Wesley Chapel",
+          "status": "RECRUITING",
+          "city": "Wesley Chapel",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Grady Health System",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Proton Therapy Center",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital Midtown",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital/Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Saint Joseph's Hospital",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Decatur Hospital",
+          "status": "RECRUITING",
+          "city": "Decatur",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Hawaii Cancer Care Inc - Waterfront Plaza",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Queen's Cancer Cenrer - POB I",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Queen's Medical Center",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Straub Clinic and Hospital",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Hawaii Cancer Center",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Queen's Cancer Center - Kuakini",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cancer Center of Hawaii-Liliha",
+          "status": "SUSPENDED",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Kapiolani Medical Center for Women and Children",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Castle Medical Center",
+          "status": "SUSPENDED",
+          "city": "Kailua",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Wilcox Memorial Hospital and Kauai Medical Clinic",
+          "status": "RECRUITING",
+          "city": "Lihue",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Hawaii Cancer Care - Westridge",
+          "status": "RECRUITING",
+          "city": "‘Aiea",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Pali Momi Medical Center",
+          "status": "RECRUITING",
+          "city": "‘Aiea",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "The Queen's Medical Center - West Oahu",
+          "status": "RECRUITING",
+          "city": "‘Ewa Beach",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "Alton Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Alton",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Outpatient Center - Aurora",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Good Shepherd Hospital",
+          "status": "RECRUITING",
+          "city": "Barrington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Bloomington",
+          "status": "RECRUITING",
+          "city": "Bloomington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Carthage",
+          "status": "RECRUITING",
+          "city": "Carthage",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Illinois Masonic Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "AMG Crystal Lake - Oncology",
+          "status": "RECRUITING",
+          "city": "Crystal Lake",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle at The Riverfront",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Decatur Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Decatur",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Kishwaukee",
+          "status": "RECRUITING",
+          "city": "DeKalb",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Good Samaritan Hospital",
+          "status": "RECRUITING",
+          "city": "Downers Grove",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Effingham",
+          "status": "RECRUITING",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Crossroads Cancer Center",
+          "status": "RECRUITING",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Sherman Hospital",
+          "status": "RECRUITING",
+          "city": "Elgin",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Elmhurst Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Elmhurst",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Galesburg",
+          "status": "RECRUITING",
+          "city": "Galesburg",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Delnor",
+          "status": "RECRUITING",
+          "city": "Geneva",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate South Suburban Hospital",
+          "status": "RECRUITING",
+          "city": "Hazel Crest",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Kewanee Clinic",
+          "status": "RECRUITING",
+          "city": "Kewanee",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "AMG Libertyville - Oncology",
+          "status": "RECRUITING",
+          "city": "Libertyville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Condell Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Libertyville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Macomb",
+          "status": "RECRUITING",
+          "city": "Macomb",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Mattoon/Charleston",
+          "status": "RECRUITING",
+          "city": "Mattoon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Edward Hospital/Cancer Center",
+          "status": "RECRUITING",
+          "city": "Naperville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Center of O'Fallon",
+          "status": "RECRUITING",
+          "city": "O'Fallon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "HSHS Saint Elizabeth's Hospital",
+          "status": "RECRUITING",
+          "city": "O'Fallon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Oak Brook",
+          "status": "RECRUITING",
+          "city": "Oak Brook",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Christ Medical Center",
+          "status": "RECRUITING",
+          "city": "Oak Lawn",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Orland Park",
+          "status": "RECRUITING",
+          "city": "Orland Park",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Ottawa Clinic",
+          "status": "RECRUITING",
+          "city": "Ottawa",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate High Tech Medical Park",
+          "status": "RECRUITING",
+          "city": "Palos Heights",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Lutheran General Hospital",
+          "status": "RECRUITING",
+          "city": "Park Ridge",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Pekin",
+          "status": "RECRUITING",
+          "city": "Pekin",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "OSF Saint Francis Medical Center",
+          "status": "RECRUITING",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Peru",
+          "status": "RECRUITING",
+          "city": "Peru",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Princeton",
+          "status": "RECRUITING",
+          "city": "Princeton",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital East",
+          "status": "RECRUITING",
+          "city": "Shiloh",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern Illinois University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Springfield Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "RECRUITING",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Warrenville",
+          "status": "RECRUITING",
+          "city": "Warrenville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Goshen Center for Cancer Care",
+          "status": "RECRUITING",
+          "city": "Goshen",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "McFarland Clinic - Ames",
+          "status": "RECRUITING",
+          "city": "Ames",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Lawrence Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Lawrence",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Kansas Cancer Center - Olathe",
+          "status": "RECRUITING",
+          "city": "Olathe",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center-Overland Park",
+          "status": "RECRUITING",
+          "city": "Overland Park",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Health System Saint Francis Campus",
+          "status": "RECRUITING",
+          "city": "Topeka",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Hospital-Westwood Cancer Center",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Ascension Via Christi Hospitals Wichita",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Wichita",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Health Hardin",
+          "status": "RECRUITING",
+          "city": "Elizabethtown",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "CommonSpirit Saint Joseph Hospital - Lexington",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Joseph Radiation Oncology Resource Center",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "CommonSpirit Saint Joseph Medical Center - East Lexington",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky/Markey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "The James Graham Brown Cancer Center at University of Louisville",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "UofL Health Medical Center Northeast",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Bird Perkins Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Bird Perkins Cancer Center - Gonzales",
+          "status": "RECRUITING",
+          "city": "Gonzales",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Coastal Cancer Treatment Center",
+          "status": "RECRUITING",
+          "city": "Bath",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Maine Medical Center - Portland",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Cancer Care Center of York County",
+          "status": "RECRUITING",
+          "city": "Sanford",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Maine Medical Center- Scarborough",
+          "status": "RECRUITING",
+          "city": "Scarborough",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Proton Treatment Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland/Greenebaum Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Veterans Administration Medical Center-Baltimore",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins University/Sidney Kimmel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "UM Upper Chesapeake Medical Center",
+          "status": "RECRUITING",
+          "city": "Bel Air",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Maryland Radiation Oncology in Howard County",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland Shore Medical Center at Easton",
+          "status": "RECRUITING",
+          "city": "Easton",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "UM Baltimore Washington Medical Center/Tate Cancer Center",
+          "status": "RECRUITING",
+          "city": "Glen Burnie",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "UM Capital Region Medical Center",
+          "status": "RECRUITING",
+          "city": "Largo",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "UM Saint Joseph Medical Center",
+          "status": "RECRUITING",
+          "city": "Towson",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Brigham and Women's Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber/Brigham and Women's Cancer Center at Milford Regional",
+          "status": "RECRUITING",
+          "city": "Milford",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber/Brigham and Women's Cancer Center at South Shore",
+          "status": "RECRUITING",
+          "city": "South Weymouth",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Saint Joseph Mercy Hospital Ann Arbor",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Rogel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Medical Center - Brighton",
+          "status": "RECRUITING",
+          "city": "Brighton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan - Brighton Center for Specialty Care",
+          "status": "RECRUITING",
+          "city": "Brighton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer Institute-Downriver",
+          "status": "RECRUITING",
+          "city": "Brownstown",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Medical Center - Canton",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Chelsea Hospital",
+          "status": "RECRUITING",
+          "city": "Chelsea",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Macomb Hospital-Clinton Township",
+          "status": "RECRUITING",
+          "city": "Clinton Township",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Dearborn Hospital",
+          "status": "RECRUITING",
+          "city": "Dearborn",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Medical Center-Fairlane",
+          "status": "RECRUITING",
+          "city": "Dearborn",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Hospital",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesys Hurley Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Flint",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Hurley Medical Center",
+          "status": "RECRUITING",
+          "city": "Flint",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Grand Rapids Hospitals - Butterworth Hospital",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Allegiance Health",
+          "status": "RECRUITING",
+          "city": "Jackson",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health - Sparrow Lansing",
+          "status": "RECRUITING",
+          "city": "Lansing",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Saint Mary Mercy Livonia Hospital",
+          "status": "RECRUITING",
+          "city": "Livonia",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "UP Health System Marquette",
+          "status": "RECRUITING",
+          "city": "Marquette",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Niles Hospital",
+          "status": "RECRUITING",
+          "city": "Niles",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Medical Center-Columbus",
+          "status": "RECRUITING",
+          "city": "Novi",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health William Beaumont University Hospital",
+          "status": "RECRUITING",
+          "city": "Royal Oak",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "MyMichigan Medical Center Saginaw",
+          "status": "RECRUITING",
+          "city": "Saginaw",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Marie Yeager Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Saint Joseph Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Munson Medical Center",
+          "status": "RECRUITING",
+          "city": "Traverse City",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Beaumont Troy Hospital",
+          "status": "RECRUITING",
+          "city": "Troy",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford West Bloomfield Hospital",
+          "status": "RECRUITING",
+          "city": "West Bloomfield",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Wyandotte Hospital",
+          "status": "RECRUITING",
+          "city": "Wyandotte",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health - West",
+          "status": "RECRUITING",
+          "city": "Wyoming",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Joe Lueken Cancer Center",
+          "status": "RECRUITING",
+          "city": "Bemidji",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Saint Joseph's Medical Center",
+          "status": "RECRUITING",
+          "city": "Brainerd",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology Hematology PA-Chaska",
+          "status": "RECRUITING",
+          "city": "Chaska",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital",
+          "status": "RECRUITING",
+          "city": "Coon Rapids",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health - Deer River Clinic",
+          "status": "RECRUITING",
+          "city": "Deer River",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Saint Mary's Medical Center",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Miller-Dwan Hospital",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Hospital of Duluth",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Southdale Hospital",
+          "status": "RECRUITING",
+          "city": "Edina",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Hibbing Clinic",
+          "status": "RECRUITING",
+          "city": "Hibbing",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Abbott-Northwestern Hospital",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Park Nicollet Clinic - Saint Louis Park",
+          "status": "RECRUITING",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Regions Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "United Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Sandstone",
+          "status": "RECRUITING",
+          "city": "Sandstone",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Lakeview Hospital",
+          "status": "RECRUITING",
+          "city": "Stillwater",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Virginia Clinic",
+          "status": "RECRUITING",
+          "city": "Virginia",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Ridgeview Medical Center",
+          "status": "RECRUITING",
+          "city": "Waconia",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Francis Medical Center",
+          "status": "RECRUITING",
+          "city": "Cape Girardeau",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Saint Peters Hospital",
+          "status": "RECRUITING",
+          "city": "City of Saint Peters",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at West County Hospital",
+          "status": "RECRUITING",
+          "city": "Creve Coeur",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center - North",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center - Lee's Summit",
+          "status": "RECRUITING",
+          "city": "Lee's Summit",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic-Rolla-Cancer and Hematology",
+          "status": "RECRUITING",
+          "city": "Rolla",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Phelps Health Delbert Day Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Rolla",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Springfield",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center-South County",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Missouri Baptist Medical Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Christian Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Saint Louis",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Billings Clinic Cancer Center",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Benefis Sletten Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Great Falls",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Hi-Line Sletten Cancer Center",
+          "status": "RECRUITING",
+          "city": "Havre",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Bellevue",
+          "status": "RECRUITING",
+          "city": "Bellevue",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Village Pointe",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Dartmouth Hitchcock Medical Center/Dartmouth Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "country": "United States"
+        },
+        {
+          "facility": "Clara Maass Medical Center",
+          "status": "RECRUITING",
+          "city": "Belleville",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinitas Hospital and Comprehensive Cancer Center - Williamson Street Campus",
+          "status": "RECRUITING",
+          "city": "Elizabeth",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Jersey City Medical Center",
+          "status": "RECRUITING",
+          "city": "Jersey City",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Cooperman Barnabas Medical Center",
+          "status": "RECRUITING",
+          "city": "Livingston",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Monmouth Medical Center",
+          "status": "RECRUITING",
+          "city": "Long Branch",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers New Jersey Medical School",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Newark Beth Israel Medical Center",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "The Valley Hospital - Luckow Pavilion",
+          "status": "RECRUITING",
+          "city": "Paramus",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Capital Health Medical Center-Hopewell",
+          "status": "RECRUITING",
+          "city": "Pennington",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Medical Center",
+          "status": "RECRUITING",
+          "city": "Toms River",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "University of New Mexico Cancer Center",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health Imbert Cancer Center",
+          "status": "RECRUITING",
+          "city": "Bay Shore",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "New York-Presbyterian/Brooklyn Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Brooklyn",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Sands Cancer Center",
+          "status": "RECRUITING",
+          "city": "Canandaigua",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Noyes Memorial Hospital/Myers Cancer Center",
+          "status": "RECRUITING",
+          "city": "Dansville",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The New York Hospital Medical Center of Queens",
+          "status": "RECRUITING",
+          "city": "Flushing",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health Physicians Partners Radiation Medicine at Queens",
+          "status": "RECRUITING",
+          "city": "Forest Hills",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health Cancer Institute at Huntington",
+          "status": "RECRUITING",
+          "city": "Greenlawn",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health/Center for Advanced Medicine",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northern Westchester Hospital",
+          "status": "RECRUITING",
+          "city": "Mount Kisco",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Union Square",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai West",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Manhattan Eye Ear and Throat Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Lenox Hill Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai South Nassau",
+          "status": "RECRUITING",
+          "city": "Oceanside",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Upstate Cancer Center at Oswego",
+          "status": "RECRUITING",
+          "city": "Oswego",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Upstate Cancer Center Radiation Oncology at Oswego",
+          "status": "RECRUITING",
+          "city": "Oswego",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Highland Hospital",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Phelps Memorial Hospital Center",
+          "status": "RECRUITING",
+          "city": "Sleepy Hollow",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Staten Island University Hospital",
+          "status": "RECRUITING",
+          "city": "Staten Island",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Stony Brook University Medical Center",
+          "status": "RECRUITING",
+          "city": "Stony Brook",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "State University of New York Upstate Medical University",
+          "status": "RECRUITING",
+          "city": "Syracuse",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Upstate Cancer Center at Hill Radiation Oncology",
+          "status": "RECRUITING",
+          "city": "Syracuse",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Westchester Medical Center",
+          "status": "RECRUITING",
+          "city": "Valhalla",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Doctors - Valley Stream",
+          "status": "RECRUITING",
+          "city": "Valley Stream",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Upstate Cancer Center at Verona",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Wilmot Cancer Institute at Webster",
+          "status": "RECRUITING",
+          "city": "Webster",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Durham VA Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "CarolinaEast Medical Center",
+          "status": "RECRUITING",
+          "city": "New Bern",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Roger Maris Cancer Center",
+          "status": "RECRUITING",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Altru Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Grand Forks",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Akron General",
+          "status": "RECRUITING",
+          "city": "Akron",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "UH Seidman Cancer Center at UH Avon Health Center",
+          "status": "RECRUITING",
+          "city": "Avon",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "UHHS-Chagrin Highlands Medical Center",
+          "status": "RECRUITING",
+          "city": "Beachwood",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Mercy Hospital",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Aultman Health Foundation",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Case Western Reserve University",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Louis Stokes Cleveland VA Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "MetroHealth Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Cancer Center/Fairview Hospital",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Foundation",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Riverside Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Grant Medical Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Doctors Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Delaware Health Center-Grady Cancer Center",
+          "status": "RECRUITING",
+          "city": "Delaware",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Grady Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Delaware",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Dublin Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Dublin",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Cancer Center Independence",
+          "status": "RECRUITING",
+          "city": "Independence",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OhioHealth Mansfield Hospital",
+          "status": "RECRUITING",
+          "city": "Mansfield",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Cancer Center Mansfield",
+          "status": "RECRUITING",
+          "city": "Mansfield",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OhioHealth Marion General Hospital",
+          "status": "RECRUITING",
+          "city": "Marion",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Hillcrest Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Mayfield Heights",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "UH Seidman Cancer Center at Lake Health Mentor Campus",
+          "status": "RECRUITING",
+          "city": "Mentor",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Parma Medical Center",
+          "status": "RECRUITING",
+          "city": "Parma",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Portage Medical Center",
+          "status": "RECRUITING",
+          "city": "Ravenna",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "North Coast Cancer Care",
+          "status": "RECRUITING",
+          "city": "Sandusky",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Cancer Center Strongsville",
+          "status": "RECRUITING",
+          "city": "Strongsville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "ProMedica Flower Hospital",
+          "status": "RECRUITING",
+          "city": "Sylvania",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "ProMedica Toledo Hospital/Russell J Ebeid Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Toledo",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OhioHealth Westerville Medical Campus/Westerville Cancer Center",
+          "status": "RECRUITING",
+          "city": "Westerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Wooster Family Health and Surgery Center",
+          "status": "RECRUITING",
+          "city": "Wooster",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Charles Health System",
+          "status": "RECRUITING",
+          "city": "Bend",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Clackamas Radiation Oncology Center",
+          "status": "RECRUITING",
+          "city": "Clackamas",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Portland Medical Center",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Saint Vincent Medical Center",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente Northwest",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Heritage Valley Health System Beaver",
+          "status": "RECRUITING",
+          "city": "Beaver",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Carlisle Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Carlisle",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care Health System-Concord Health Center",
+          "status": "RECRUITING",
+          "city": "Chadds Ford",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Chambersburg Hospital",
+          "status": "RECRUITING",
+          "city": "Chambersburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Geisinger Medical Center",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Ephrata Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ephrata",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center Erie",
+          "status": "RECRUITING",
+          "city": "Erie",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center at UPMC Horizon",
+          "status": "RECRUITING",
+          "city": "Farrell",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Adams Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gettysburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Centers - Arnold Palmer Pavilion",
+          "status": "RECRUITING",
+          "city": "Greensburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Pinnacle Cancer Center/Community Osteopathic Campus",
+          "status": "RECRUITING",
+          "city": "Harrisburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn State Milton S Hershey Medical Center",
+          "status": "RECRUITING",
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sechler Family Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lebanon",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Geisinger Medical Oncology-Lewisburg",
+          "status": "RECRUITING",
+          "city": "Lewisburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center at Rocco And Nancy Ortenzio Cancer Pavilion",
+          "status": "RECRUITING",
+          "city": "Mechanicsburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center - Monroeville",
+          "status": "RECRUITING",
+          "city": "Monroeville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Magee Womens Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Saint Margaret",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Shadyside Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Passavant Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Saint Clair Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Geisinger Cancer Services-Pottsville",
+          "status": "RECRUITING",
+          "city": "Pottsville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Reading Hospital",
+          "status": "RECRUITING",
+          "city": "West Reading",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Geisinger Wyoming Valley/Henry Cancer Center",
+          "status": "RECRUITING",
+          "city": "Wilkes-Barre",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "WellSpan Health-York Cancer Center",
+          "status": "RECRUITING",
+          "city": "York",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "WellSpan Health-York Hospital",
+          "status": "RECRUITING",
+          "city": "York",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "McLeod Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Gibbs Cancer Center-Gaffney",
+          "status": "RECRUITING",
+          "city": "Gaffney",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Self Regional Healthcare",
+          "status": "RECRUITING",
+          "city": "Greenwood",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Gibbs Cancer Center-Pelham",
+          "status": "RECRUITING",
+          "city": "Greer",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Spartanburg Medical Center",
+          "status": "RECRUITING",
+          "city": "Spartanburg",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "SMC Center for Hematology Oncology Union",
+          "status": "RECRUITING",
+          "city": "Union",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford USD Medical Center - Sioux Falls",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson - The Woodlands",
+          "status": "RECRUITING",
+          "city": "Conroe",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Brooke Army Medical Center",
+          "status": "RECRUITING",
+          "city": "Fort Sam Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson - West Houston",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson - League City",
+          "status": "RECRUITING",
+          "city": "League City",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson - Sugar Land",
+          "status": "RECRUITING",
+          "city": "Sugar Land",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "American Fork Hospital / Huntsman Intermountain Cancer Center",
+          "status": "RECRUITING",
+          "city": "American Fork",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Sandra L Maxwell Cancer Center",
+          "status": "RECRUITING",
+          "city": "Cedar City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Farmington Health Center",
+          "status": "RECRUITING",
+          "city": "Farmington",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Logan Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Logan",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Medical Center",
+          "status": "RECRUITING",
+          "city": "Murray",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "McKay-Dee Hospital Center",
+          "status": "RECRUITING",
+          "city": "Ogden",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Utah Valley Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Provo",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Riverton Hospital",
+          "status": "RECRUITING",
+          "city": "Riverton",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Utah Sugarhouse Health Center",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute/University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "LDS Hospital",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint George Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "St. George",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Vermont Medical Center/National Life Cancer Treatment",
+          "status": "RECRUITING",
+          "city": "Berlin Corners",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Vermont Medical Center",
+          "status": "RECRUITING",
+          "city": "Burlington",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Vermont and State Agricultural College",
+          "status": "RECRUITING",
+          "city": "Burlington",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "Dartmouth Cancer Center - North",
+          "status": "RECRUITING",
+          "city": "Saint Johnsbury",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "Augusta Health Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Fishersville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Bon Secours Memorial Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Mechanicsville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Cancer Center at Hanover Medical Park",
+          "status": "RECRUITING",
+          "city": "Mechanicsville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Bon Secours Saint Francis Medical Center",
+          "status": "RECRUITING",
+          "city": "Midlothian",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Bon Secours Saint Mary's Hospital",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Bon Secours Cancer Institute at Reynolds Crossing",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Cancer Center at Stony Point",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "PeaceHealth Saint Joseph Medical Center",
+          "status": "RECRUITING",
+          "city": "Bellingham",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Mason Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "FHCC at Northwest Hospital",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center - Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Edwards Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Huntington",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "West Virginia University Healthcare",
+          "status": "RECRUITING",
+          "city": "Morgantown",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Camden Clark Medical Center",
+          "status": "RECRUITING",
+          "city": "Parkersburg",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "South Charleston",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Wheeling Hospital/Schiffler Cancer Center",
+          "status": "RECRUITING",
+          "city": "Wheeling",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Aspirus Cancer Care-Antigo-Volm Cancer Center",
+          "status": "RECRUITING",
+          "city": "Antigo",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Duluth Clinic Ashland",
+          "status": "RECRUITING",
+          "city": "Ashland",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Wisconsin Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ashland",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Southern Lakes VLCC",
+          "status": "RECRUITING",
+          "city": "Burlington",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Health Care Germantown Health Center",
+          "status": "RECRUITING",
+          "city": "Germantown",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Grafton",
+          "status": "RECRUITING",
+          "city": "Grafton",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center Green Bay",
+          "status": "RECRUITING",
+          "city": "Green Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora BayCare Medical Center",
+          "status": "RECRUITING",
+          "city": "Green Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health-Hayward Clinic",
+          "status": "RECRUITING",
+          "city": "Hayward",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - Johnson Creek",
+          "status": "RECRUITING",
+          "city": "Johnson Creek",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Kenosha South",
+          "status": "RECRUITING",
+          "city": "Kenosha",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - Eastpark Medical Center",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - University Hospital",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Bay Area Medical Group-Marinette",
+          "status": "RECRUITING",
+          "city": "Marinette",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Menomonee Falls Hospital",
+          "status": "RECRUITING",
+          "city": "Menomonee Falls",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Milwaukee",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Saint Luke's Medical Center",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Zablocki Veterans Administration Medical Center",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Center of Western Wisconsin",
+          "status": "RECRUITING",
+          "city": "New Richmond",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Drexel Town Square Health Center",
+          "status": "RECRUITING",
+          "city": "Oak Creek",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Vince Lombardi Cancer Clinic - Oshkosh",
+          "status": "RECRUITING",
+          "city": "Oshkosh",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Racine",
+          "status": "RECRUITING",
+          "city": "Racine",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aspirus Cancer Care-Rhinelander-James Beck Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rhinelander",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center at Sheboygan",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Sheboygan Physicians Group",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Vince Lombardi Cancer Clinic-Sheboygan",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health-Spooner Clinic",
+          "status": "RECRUITING",
+          "city": "Spooner",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aspirus Cancer Care - Stevens Point",
+          "status": "RECRUITING",
+          "city": "Stevens Point",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center at Sturgeon Bay",
+          "status": "RECRUITING",
+          "city": "Sturgeon Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Medical Center in Summit",
+          "status": "RECRUITING",
+          "city": "Summit",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Saint Mary's Hospital - Superior",
+          "status": "RECRUITING",
+          "city": "Superior",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Vince Lombardi Cancer Clinic-Two Rivers",
+          "status": "RECRUITING",
+          "city": "Two Rivers",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aspirus Cancer Care-Wausau",
+          "status": "RECRUITING",
+          "city": "Wausau",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Milwaukee West",
+          "status": "RECRUITING",
+          "city": "Wauwatosa",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora West Allis Medical Center",
+          "status": "RECRUITING",
+          "city": "West Allis",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert West Bend Hospital/Kraemer Cancer Center",
+          "status": "RECRUITING",
+          "city": "West Bend",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aspirus Cancer Care - Wisconsin Rapids",
+          "status": "RECRUITING",
+          "city": "Wisconsin Rapids",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health Sciences Corporation-Saint John Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Saint John",
+          "state": "New Brunswick",
+          "country": "Canada"
+        },
+        {
+          "facility": "Ottawa Hospital and Cancer Center-General Campus",
+          "status": "RECRUITING",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Odette Cancer Centre- Sunnybrook Health Sciences Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "University Health Network-Princess Margaret Hospital",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "CIUSSSEMTL-Hopital Maisonneuve-Rosemont",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHUM - Centre Hospitalier de l'Universite de Montreal",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Research Institute of the McGill University Health Centre (MUHC)",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHU de Quebec-L'Hotel-Dieu de Quebec (HDQ)",
+          "status": "RECRUITING",
+          "city": "Québec",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Sherbrooke-Fleurimont",
+          "status": "RECRUITING",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Pamela Youde Nethersole Eastern Hospital",
+          "status": "SUSPENDED",
+          "city": "Chai Wan",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "National Cancer Centre Singapore",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Kantonsspital Aarau",
+          "status": "RECRUITING",
+          "city": "Aarau",
+          "country": "Switzerland"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

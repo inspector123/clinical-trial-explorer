@@ -1,0 +1,768 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05549297",
+      "briefTitle": "Tebentafusp Regimen Versus Investigator's Choice in Previously Treated Advanced Melanoma (TEBE-AM)",
+      "officialTitle": "Phase 2/3 Randomized Study of Tebentafusp as Monotherapy and in Combination With Pembrolizumab Versus Investigator's Choice in HLA-A*02:01-positive Participants With Previously Treated Advanced Melanoma (TEBE-AM)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-02",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-12-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-08-26",
+      "studyFirstSubmitQcDate": "2022-09-19",
+      "studyFirstPostDateStruct": {
+        "date": "2022-09-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Immunocore Ltd",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the efficacy and safety of tebentafusp-based regimens, including tebentafusp monotherapy and in combination with anti-PD1 vs investigator choice (including clinical trials of investigational agents, salvage therapy per local standard of care \\[SoC\\], best supportive care \\[BSC\\] on protocol survivor follow up) in patients with advanced non-ocular melanoma.",
+      "detailedDescription": "This is a phase 3 (as upon conversion to phase 3 there were no changes to the arms listed herein), multicenter, open-label study to evaluate the efficacy and safety of tebentafusp as monotherapy (Arm A) and in combination with pembrolizumab (Arm B) compared with standard of care or best supportive care (Arm C) in participants with non-ocular advanced melanoma who have progressed on a prior anti-PD(L)1 regimen, received an approved anti-CTLA4 regimen and, if the participant has a BRAF mutation, a prior BRAF tyrosine kinase inhibitor (TKI) regimen."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Melanoma"
+      ],
+      "keywords": [
+        "Melanoma",
+        "IMCgp100",
+        "Tebentafusp",
+        "Cutaneous Melanoma",
+        "Immunotherapy",
+        "gp100",
+        "TCR",
+        "Pembrolizumab",
+        "Bispecific T cell receptor fusion protein",
+        "ImmTAC (Immune-mobilizing monoclonal T-cell receptor Against Cancer)",
+        "Immune mobilizing monoclonal T cell receptor against cancer",
+        "KIMMTRAK",
+        "Acral Melanoma",
+        "Mucosal Melanoma",
+        "Blue Nevus",
+        "anti-PDL1",
+        "checkpoint therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 540,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A: Tebentafusp Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive tebentafusp as single agent.",
+          "interventionNames": [
+            "Drug: Tebentafusp"
+          ]
+        },
+        {
+          "label": "Arm B: Tebentafusp + Pembrolizumab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive tebentafusp in combination with pembrolizumab.",
+          "interventionNames": [
+            "Drug: Tebentafusp with Pembrolizumab"
+          ]
+        },
+        {
+          "label": "Arm C: Investigator's Choice",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive investigator's choice of therapy.",
+          "interventionNames": [
+            "Drug: Investigators Choice"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tebentafusp",
+          "description": "Soluble gp100-specific T cell receptor with anti-CD3 scFV",
+          "armGroupLabels": [
+            "Arm A: Tebentafusp Monotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tebentafusp with Pembrolizumab",
+          "description": "Soluble gp100-specific T cell receptor with anti-CD3 scFV in combination with pembrolizumab",
+          "armGroupLabels": [
+            "Arm B: Tebentafusp + Pembrolizumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Investigators Choice",
+          "description": "Investigators choice of therapy",
+          "armGroupLabels": [
+            "Arm C: Investigator's Choice"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "description": "OS is the time from randomization to death due to any cause.",
+          "timeFrame": "Up to ~4 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* HLA-A\\*02:01-positive\n* unresectable Stage III or Stage IV non-ocular melanoma\n* archival tumor tissue sample or a newly obtained biopsy of a tumor lesion not previously irradiated has been provided.\n* measurable or non-measurable disease per RECIST 1.1\n* Eastern Cooperative Oncology Group (ECOG) performance status score of 0 or 1\n* If applicable, must agree to use highly effective contraception\n* Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the Informed Consent (ICF) and protocol\n* Must agree to provide protocol specified samples for biomarker analyses.\n\nExclusion Criteria:\n\n* Pregnant or lactating women\n* diagnosis of ocular or metastatic uveal melanoma\n* history of a malignant disease other than those being treated in this study\n* ineligible to be retreated with pembrolizumab due to a treatment-related AE\n* known untreated or symptomatic central nervous system (CNS) metastases and/or carcinomatous meningitis\n* previous severe hypersensitivity reaction to treatment with another monoclonal antibody (mAb)\n* active autoimmune disease requiring immunosuppressive treatment\n* known psychiatric or substance abuse disorders\n* received prior treatment with a licensed or investigative Immune-mobilizing monoclonal T-cell receptor Against Cancer (ImmTAC) medication or who have not completed adequate washout from prior medications.\n* received chemotherapy or biological cancer therapy (excluding anti-PD(L)1 mAb, ipilimumab, and BRAF TKI regimen) within 14 days of first dose\n* received cellular therapies within 90 days of study intervention\n* ongoing Common Terminology Criteria for Adverse Events(CTCAE) Grade ≥ 2 clinically significant who in the opinion of the investigator could affect the outcome of the study\n* received systemic treatment with steroids or any other immunosuppressive drug within 2 weeks of first dose\n* have not progressed on treatment with an anti-PD(L)1 mAb\n* have not received prior treatment with an approved anti-CTLA-4 mAb\n* have a BRAF V600 mutation, who have not received a prior BRAF/MEK TKI regimen\n* currently participating or have participated in a study of an investigational agent or using an investigational device within 30 days of the first dose\n* known history of chronic viral infections such as hepatitis B virus (HBV) or hepatitis C virus (HCV)\n* known clinically significant pulmonary or cardiac disease or impaired lung or cardiac function\n* Out of range Laboratory values\n* history of allogenic tissue/solid organ transplant",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Orlando Health Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute of Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center - Westwood",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "St Elizabeth Healthcare (St Elizabeth Medical Center)",
+          "status": "RECRUITING",
+          "city": "Edgewood",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "St Elizabeth Healthcare (St Elizabeth Medical",
+          "status": "RECRUITING",
+          "city": "Edgewood",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center (BIDMC)",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota Medical Center",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Minnesota",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health Cancer Institute - Zuckerberg Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OU Health Stephenson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University Medical Oncology Clinic",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Gibbs Cancer Center and Research Institute",
+          "status": "RECRUITING",
+          "city": "Spartanburg",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Tennessee Medical Center",
+          "status": "RECRUITING",
+          "city": "Knoxville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Houston Methodist Hospital/Houston Methodist Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Utah Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Melanoma Institute Australia",
+          "status": "RECRUITING",
+          "city": "Wollstonecraft",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Gallipoli Medical Research Foundation (GMRF)",
+          "status": "RECRUITING",
+          "city": "Greenslopes",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Princess Alexandra Hospital",
+          "status": "RECRUITING",
+          "city": "Woolloongabba",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Alfred Health",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "LKH - Universitaetsklinikum Graz",
+          "status": "RECRUITING",
+          "city": "Graz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Kepler Universitätsklinikum",
+          "status": "RECRUITING",
+          "city": "Linz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Universitatsklinik fur Innere Medizin 3",
+          "status": "RECRUITING",
+          "city": "Salzburg",
+          "country": "Austria"
+        },
+        {
+          "facility": "AKH - Medizinische Universität Wien",
+          "status": "RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Cliniques Universitaires Sain-Luc",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Brussel",
+          "status": "RECRUITING",
+          "city": "Jette",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Leuven",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "BC Cancer",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Hospital",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Lady Davis Institute for Medical Research (LDI) Jewish General Hospital (JGH)",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Leon Berard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "state": "Cedex",
+          "country": "France"
+        },
+        {
+          "facility": "Institute Claudius Regaud",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "state": "Cedex",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "state": "Cedex",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Bordeaux - Hopital Saint Andre",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital de la Timone [Recruiting]",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Saint Lous - APHP",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Universitaetsklinikum Schleswig-Holstein",
+          "status": "RECRUITING",
+          "city": "Schleswig",
+          "state": "Kiel",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charité - Campus Charité Mitte",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitatsklinikum Carl Gustav Carus Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Erlangen",
+          "status": "RECRUITING",
+          "city": "Erlangen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Essen",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Hamburg-Eppendorf",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Heidelberg",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Schleswig-Holstein",
+          "status": "RECRUITING",
+          "city": "Kiel",
+          "country": "Germany"
+        },
+        {
+          "facility": "Johannes Wesling Klinikum Minden",
+          "status": "RECRUITING",
+          "city": "Minden",
+          "country": "Germany"
+        },
+        {
+          "facility": "LMU-Campus Innenstadt",
+          "status": "RECRUITING",
+          "city": "München",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Tübingen",
+          "status": "RECRUITING",
+          "city": "Tübingen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Instituto Nazionale Tumori Fondazione G. Pascale",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera di Perugia Ospedale S. Maria della Misericordia",
+          "status": "RECRUITING",
+          "city": "Perugia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "A.O.U Senese Policlinico Santa Maria alle Scotte",
+          "status": "RECRUITING",
+          "city": "Siena",
+          "country": "Italy"
+        },
+        {
+          "facility": "Centrum Onkologii im. prof. F. Lukaszczyka w Bydgoszczy",
+          "status": "RECRUITING",
+          "city": "Bydgoszcz",
+          "country": "Poland"
+        },
+        {
+          "facility": "Uniwersyteckie Centrum Kliniczne (UCK) - Klinika Onkologii i Radioterapii",
+          "status": "RECRUITING",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Szpital Kliniczny im.Heliodora Swiecickiego Uniwersytetu Medycznego im.K. Marcinkowskiego w Poznaniu",
+          "status": "RECRUITING",
+          "city": "Poznan",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii-im. Marii Sklodowskiej-Curie Panstwowy Instytut Badawczy",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico de Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañon",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Regional Universitario de Malaga",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Kantonsspital St. Gallen",
+          "status": "RECRUITING",
+          "city": "Sankt Gallen",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Universitaetsspital Zurich",
+          "status": "RECRUITING",
+          "city": "Zurich",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Addenbrooke's Hospital",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "state": "Cambridgeshire",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "state": "England",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Queen Elizabeth Hospital",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "West Midlands",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leeds General Infirmary",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Guys & St Thomas' NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute UK",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Marsden Hospital - Chelsea",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Mount Vernon Cancer Center",
+          "status": "RECRUITING",
+          "city": "Middlesex",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Marsden Hospital - Sutton",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D018329",
+          "term": "Nevus, Blue"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D009508",
+          "term": "Nevus, Pigmented"
+        },
+        {
+          "id": "D009506",
+          "term": "Nevus"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

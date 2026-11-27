@@ -1,0 +1,839 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07492680",
+      "briefTitle": "A Study of Navlimetostat (BMS-986504) Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors With Homozygous MTAP Deletion (MountainTAP-5)",
+      "officialTitle": "A Phase 2 Open-Label, Multi-Center Study of Navlimetostat (BMS-986504) as Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors With Homozygous MTAP Deletion (MountainTap-5)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-07-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-08-15",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-05-20",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-03-20",
+      "studyFirstSubmitQcDate": "2026-03-20",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Bristol-Myers Squibb",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label, multicenter Phase 2 study evaluating Navlimetostat (BMS-986504) in participants with advanced and/or metastatic solid tumors that have MTAP deletion. The study includes a monotherapy component and a combination component in which Navlimetostat (BMS-986504) is given with other anti-cancer agents. The trial will assess the safety, tolerability, pharmacokinetics, pharmacodynamics, and preliminary anti-tumor activity of Navlimetostat (BMS-986504) alone and in combination regimens.",
+      "detailedDescription": "Part 1 will include parallel enrolment of tumor-specific dose-expansion cohorts evaluating Navlimetostat (BMS-986504) as monotherapy. Part 2 will include dose-escalation cohorts in which Navlimetostat (BMS-986504) is given in combination with other anticancer agents. Additional cohorts may be added based on emerging data."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumors"
+      ],
+      "keywords": [
+        "MTAP",
+        "CDKN2A",
+        "PRMT5",
+        "MountainTAP",
+        "Targeted therapy",
+        "Brain cancer",
+        "GBM",
+        "Melanoma",
+        "NSCLC",
+        "Lung cancer",
+        "Pancreatic cancer, Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Navlimetostat",
+        "Navli"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 254,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1a",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504)",
+          "interventionNames": [
+            "Drug: Navlimetostat"
+          ]
+        },
+        {
+          "label": "Part 1b",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504)",
+          "interventionNames": [
+            "Drug: Navlimetostat"
+          ]
+        },
+        {
+          "label": "Part 2: Cohort 1",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504) + Pumitamig + Chemotherapy",
+          "interventionNames": [
+            "Drug: Navlimetostat",
+            "Drug: Pumitamig",
+            "Drug: Pemetrexed",
+            "Drug: Carboplatin",
+            "Drug: Nab-paclitaxel",
+            "Drug: Paclitaxel",
+            "Drug: Cisplatin"
+          ]
+        },
+        {
+          "label": "Part 2: Cohort 2a",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504) + Daraxonrasib",
+          "interventionNames": [
+            "Drug: Navlimetostat",
+            "Drug: Daraxonrasib"
+          ]
+        },
+        {
+          "label": "Part 2: Cohort 2b",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504) + Daraxonrasib",
+          "interventionNames": [
+            "Drug: Navlimetostat",
+            "Drug: Daraxonrasib"
+          ]
+        },
+        {
+          "label": "Part 2: Cohort 2c",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504) + Daraxonrasib + Chemotherapy",
+          "interventionNames": [
+            "Drug: Navlimetostat",
+            "Drug: Daraxonrasib",
+            "Drug: Nab-paclitaxel",
+            "Drug: Gemcitabine"
+          ]
+        },
+        {
+          "label": "Part 2: Cohort 4",
+          "type": "EXPERIMENTAL",
+          "description": "Navlimetostat (BMS-986504) + Temozolomide + Radiotherapy",
+          "interventionNames": [
+            "Drug: Navlimetostat",
+            "Drug: Temozolomide"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Navlimetostat",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 1a",
+            "Part 1b",
+            "Part 2: Cohort 1",
+            "Part 2: Cohort 2a",
+            "Part 2: Cohort 2b",
+            "Part 2: Cohort 2c",
+            "Part 2: Cohort 4"
+          ],
+          "otherNames": [
+            "MRTX1719",
+            "BMS-986504"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Daraxonrasib",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 2a",
+            "Part 2: Cohort 2b",
+            "Part 2: Cohort 2c"
+          ],
+          "otherNames": [
+            "RMC-6236"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Temozolomide",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 4"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pumitamig",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 1"
+          ],
+          "otherNames": [
+            "BNT327",
+            "BMS-986545"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pemetrexed",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Nab-paclitaxel",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 1",
+            "Part 2: Cohort 2c"
+          ],
+          "otherNames": [
+            "Abraxane"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 2c"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Paclitaxel",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cisplatin",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 2: Cohort 1"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: Number of participants who achieve Objective Response (OR)",
+          "description": "OR is defined as confirmed complete response (CR) or partial response (PR) by Response Evaluation Criteria in Solid Tumors (RECIST) v1.1, Response Assessment in Neuro-Oncology (RANO) v2 or Modified RECIST v1.1",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with adverse events meeting protocol defined dose limiting toxicities (DLTs) criteria",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with adverse events (AE)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with Serious AEs (SAEs)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with treatment related AEs",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with treatment related SAEs",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with AEs leading to study treatment discontinuation",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with AEs leading to death",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Part 2: Number of participants with laboratory abnormalities",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant must have histologically confirmed diagnosis of advanced and/or metastatic solid tumor malignancy with homozygous deletion of the MTAP gene or MTAP loss detected in tumor tissue.\n* Depending on the cohort enrolled, participants must have received standard therapies appropriate for their tumor type and stage with disease progression on or after the most recent treatment (there must be no available treatment with curative intent or participant is ineligible or declines treatment) or be treatment-naïve with no prior systemic anticancer therapy for their unresectable or metastatic disease.\n* Participant must have presence of at least one measurable tumor lesion per RECIST v1.1 or mRECIST at baseline and Radiologic assessment in neuro-oncology (RANO)2.0 as applicable at baseline.\n* Coagulation function: International normalized ratio (INR) and activated partial thromboplastin time (APTT) must be ≤ 1.5 × ULN; or ≤ 2 x ULN in subjects with liver metastasis or liver cancer.\n* Participant must have Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n\nExclusion Criteria:\n\n* Participants must not have prior treatment with a PRMT5 or Methionine adenosyl transferase 2A (MAT2A) inhibitor.\n* Participants must not have active brain metastases or carcinomatous meningitis. Participants are eligible if brain metastases are adequately treated, and participants are neurologically stable for at least 2 weeks prior to enrollment without the use of corticosteroids or are on a stable or decreasing dose of ≤ 10 mg daily prednisone (or equivalent).\n* Participants must not have history of gastrointestinal disease or other gastrointestinal conditions within 6 months prior to enrollment (including uncontrolled nausea, vomiting, malabsorption syndrome or non-gastrointestinal fistula, gastrointestinal perforation, or intra-abdominal abscess) likely to alter absorption of study treatment or result in inability to swallow oral medications.\n* Participants must not have inadequate organ function, as determined by laboratory testing within the screening period.\n* Participants must not have active viral HBV or HCV hepatitis.\n* Other protocol defined inclusion/exclusion criteria applies.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Local Institution - 0096",
+          "status": "NOT_YET_RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0182",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0186",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University - Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Hospital",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0124",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0119",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0129",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0174",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0181",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0142",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0134",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "UZ Brussel",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "state": "Bruxelles-Capitale, Région de",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Cliniques universitaires Saint-Luc",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "state": "Bruxelles-Capitale, Région de",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Gent",
+          "status": "RECRUITING",
+          "city": "Ghent",
+          "state": "Oost-Vlaanderen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Local Institution - 0051",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Local Institution - 0021",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Local Institution - 0007",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Local Institution - 0155",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Chongqing University Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Chongqing",
+          "state": "Chongqing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Sun Yat-sen University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Henan Medical University",
+          "status": "RECRUITING",
+          "city": "Xinxiang",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Shanghai GoBroad Cancer Hospital China Pharmaceutical University",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Center",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Centre Georges François Leclerc",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "state": "Côte-d'Or",
+          "country": "France"
+        },
+        {
+          "facility": "Local Institution - 0075",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pierre-Bénite",
+          "state": "Rhône",
+          "country": "France"
+        },
+        {
+          "facility": "Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "state": "Val-de-Marne",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint-Louis",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Universitaetsklinikum Hamburg",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Heidelberg",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Leipzig",
+          "status": "RECRUITING",
+          "city": "Leipzig",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsmedizin der Johannes Gutenberg-Universitaet Mainz",
+          "status": "RECRUITING",
+          "city": "Mainz",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Rechts der Isar der Technischen Universitaet Muenchen",
+          "status": "RECRUITING",
+          "city": "München",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Wuerzburg",
+          "status": "RECRUITING",
+          "city": "Würzburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Local Institution - 0150",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Hksar",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Local Institution - 0063",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Shatin",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Cork University Hospital",
+          "status": "RECRUITING",
+          "city": "Cork",
+          "country": "Ireland"
+        },
+        {
+          "facility": "Mater Misericordiae University Hospital (MMUH)",
+          "status": "RECRUITING",
+          "city": "Dublin",
+          "country": "Ireland"
+        },
+        {
+          "facility": "St. James's Hospital",
+          "status": "RECRUITING",
+          "city": "Dublin",
+          "country": "Ireland"
+        },
+        {
+          "facility": "Azienda Ospedaliero Universitaria Senese",
+          "status": "RECRUITING",
+          "city": "Siena",
+          "state": "Tuscany",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Socio Sanitaria Territoriale Papa Giovanni XXIII",
+          "status": "RECRUITING",
+          "city": "Bergamo",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale Tumori IRCCS Fondazione Pascale",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Hospital Santa Maria della Misericordia in Perugia",
+          "status": "RECRUITING",
+          "city": "Perugia",
+          "country": "Italy"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Chuo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Haukeland Universitetssjukehus",
+          "status": "RECRUITING",
+          "city": "Bergen",
+          "state": "Hordaland",
+          "country": "Norway"
+        },
+        {
+          "facility": "Oslo Universitetssykehus HF, Ullevål",
+          "status": "RECRUITING",
+          "city": "Oslo",
+          "country": "Norway"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul-teukbyeolsi [Seoul]",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul-teukbyeolsi [Seoul]",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul-teukbyeolsi [Seoul]",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona [Barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Institut Català d'Oncologia - L'Hospitalet",
+          "status": "RECRUITING",
+          "city": "Hospitalet",
+          "state": "Barcelona [Barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañon",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid, Comunidad de",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen Del Rocio",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        },
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,128 @@
+{
+  "id": "NCT07083960",
+  "title": "OM336 in Autoimmune Cytopenias",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "AIHA - Warm Autoimmune Hemolytic Anemia",
+    "AIHA - Cold Autoimmune Hemolytic Anemia",
+    "ITP - Immune Thrombocytopenia"
+  ],
+  "conditionGroups": [
+    "other-condition"
+  ],
+  "meshTerms": [
+    "Anemia, Hemolytic, Autoimmune",
+    "Purpura, Thrombocytopenic, Idiopathic"
+  ],
+  "keywords": [],
+  "interventionNames": [
+    "OM336"
+  ],
+  "summaryExcerpt": "An early-phase clinical trial evaluating the safety, tolerability, and pharmacokinetics of subcutaneously dosed OM336 in adult participants with autoimmune cytopenias.",
+  "leadSponsor": {
+    "id": "lakefront-biotherapeutics-west-llc",
+    "name": "Lakefront Biotherapeutics West LLC",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 32,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": {
+    "value": 75,
+    "unit": "YEARS"
+  },
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 7,
+  "countryCount": 2,
+  "lastUpdatePosted": "2026-09-03",
+  "statusVerified": "2026-09",
+  "notes": [],
+  "officialTitle": "An Open-Label, Phase 1b, Multiple Ascending Dose Study of OM336 in Participants With Active Autoimmune Cytopenias",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT07083960",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "An early-phase clinical trial evaluating the safety, tolerability, and pharmacokinetics of subcutaneously dosed OM336 in adult participants with autoimmune cytopenias.",
+  "detailedDescription": "An open-label, multicenter, ascending dose study, evaluating safety, tolerability, and PK/ADA of OM336 in autoimmune cytopenias.",
+  "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Active autoimmune cytopenia\n* Relapsed/refractory after ≥1 prior treatment\n* Body weight ≥ 55 kg\n* Willing to comply with and study requirements and procedures\n\nKey Exclusion Criteria:\n\n* Previous treatment with a BCMA-targeted therapy\n* Clinically significant infection within 3 months of screening\n* Major surgery or splenectomy within 3 months of screening or planned during the study\n* Pregnant or breastfeeding",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NA",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "OM336 Dose Escalation",
+      "type": "EXPERIMENTAL",
+      "description": "Participants will receive OM336 via subcutaneous injection in ascending dose cohorts"
+    }
+  ],
+  "interventions": [
+    {
+      "name": "OM336",
+      "type": "DRUG",
+      "description": "OM336 is an engineered bispecific antibody directed against BCMA and CD3",
+      "otherNames": [],
+      "armLabels": [
+        "OM336 Dose Escalation"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Safety and Tolerability",
+      "timeFrame": "12 weeks"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 4
+    },
+    {
+      "country": "Australia",
+      "siteCount": 3
+    }
+  ],
+  "startDate": {
+    "value": "2025-08-01",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2026-12",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2027-09",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-07-24",
+  "hasResults": false
+}

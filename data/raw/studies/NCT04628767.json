@@ -1,0 +1,2307 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04628767",
+      "briefTitle": "Testing the Addition of MEDI4736 (Durvalumab) to Chemotherapy Before Surgery for Patients With High-Grade Upper Urinary Tract Cancer",
+      "officialTitle": "A Phase II/III Trial of Durvalumab and Chemotherapy for Patients With High Grade Upper Tract Urothelial Cancer Prior to Nephroureterectomy"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-11-12",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-09-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-09-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-11-13",
+      "studyFirstSubmitQcDate": "2020-11-13",
+      "studyFirstPostDateStruct": {
+        "date": "2020-11-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "National Cancer Institute (NCI)",
+        "class": "NIH"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II/III trial compares the effect of adding durvalumab to chemotherapy versus chemotherapy alone before surgery in treating patients with upper urinary tract cancer. Immunotherapy with monoclonal antibodies, such as durvalumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Chemotherapy drugs, such as methotrexate, vinblastine, doxorubicin, cisplatin, and gemcitabine work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Durvalumab in combination with chemotherapy before surgery may enhance the shrinking of the tumor compared to chemotherapy alone.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To compare event-free survival (EFS) between patients with upper tract urothelial cancer (UTUC) randomized to neoadjuvant accelerated methotrexate, vinblastine, Adriamycin, cisplatin (aMVAC) alone or in combination with durvalumab. (Cisplatin eligible patients \\[Arms A and B\\]) II. Evaluation of pathologic complete response at radical nephroureterectomy (RNU) (pathologic complete response \\[pCR\\], ypT0N0/Nx). (Cisplatin ineligible patients \\[Arm C\\]).\n\nSECONDARY OBJECTIVES:\n\nI. To assess pathologic complete response (pCR) at surgery. (Cisplatin eligible cohort) II. Event-free survival (EFS) will be evaluated for the cisplatin ineligible cohort as a secondary endpoint. (Cisplatin ineligible cohort) III. Overall survival in all, and by post chemotherapy response (ypT0N0, yp =\\< T1N0, yp \\>= T2Nany). (All patients) IV. To evaluate disease-free survival (DFS) in each arm of the trial separately. (All patients) V. To evaluate cancer-specific survival of patients in each arm of the trial separately. (All patients) VI. To evaluate renal function outcomes following systemic treatment and following surgery (\\[RNU) in each arm of the trial separately. (All patients) VII. To evaluate safety and tolerability of neoadjuvant aMVAC alone or in combination with durvalumab prior to RNU. (All patients)\n\nOUTLINE: Patients eligible for cisplatin are randomized to Arms A or B. Patients ineligible for cisplatin are assigned to Arm C.\n\nARM A: Patients receive durvalumab intravenously (IV) over 60 minutes on day 1 of chemotherapy cycles 1 and 3. Patients also receive methotrexate IV over 2-3 minutes, vinblastine sulfate IV, doxorubicin IV, cisplatin IV over at least 2 hours on day 1. Treatments repeat every 14 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity. Within 21- 60 days after completion of systemic treatment, patients with continued lack of radiographic presence of metastatic or unresectable disease undergo surgery.\n\nARM B: Patients also receive methotrexate IV over 2-3 minutes, vinblastine sulfate IV, doxorubicin IV, cisplatin IV over at least 2 hours on day 1. Treatments repeat every 14 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity. Within 21- 60 days after completion of systemic treatment, patients with continued lack of radiographic presence of metastatic or unresectable disease undergo surgery.\n\nARM C: Patients receive durvalumab IV over 60 minutes on day 1 and gemcitabine hydrochloride IV over 30 minutes on days 1 and 8. Treatment repeats every 21 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity. Within 21- 60 days after completion of systemic treatment patients with continued lack of radiographic presence of metastatic or unresectable disease undergo surgery.\n\nPatients also undergo tissue biopsy and blood sample collection on study, and computed tomography (CT) or magnetic resonance imaging (MRI) throughout the trial.\n\nAfter completion of study treatment, patients are followed up within 30 days and then every 3-6 months for up to 5 years from study entry."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Renal Pelvis and Ureter Urothelial Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 131,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (durvalumab, chemotherapy)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive durvalumab IV over 60 minutes on day 1 of chemotherapy cycles 1 and 3. Patients also receive methotrexate IV over 2-3 minutes, vinblastine sulfate IV, doxorubicin IV, cisplatin IV over at least 2 hours on day 1. Treatments repeat every 14 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity. Within 21- 60 days after completion of systemic treatment, patients with continued lack of radiographic presence of metastatic or unresectable disease undergo surgery. Patients also undergo tissue biopsy and blood sample collection on study, and CT or MRI throughout the trial.",
+          "interventionNames": [
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Drug: Cisplatin",
+            "Procedure: Computed Tomography",
+            "Drug: Doxorubicin Hydrochloride",
+            "Biological: Durvalumab",
+            "Procedure: Magnetic Resonance Imaging",
+            "Drug: Methotrexate",
+            "Biological: Pegfilgrastim",
+            "Procedure: Therapeutic Conventional Surgery",
+            "Drug: Vinblastine Sulfate"
+          ]
+        },
+        {
+          "label": "Arm B (chemotherapy)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients also receive methotrexate IV over 2-3 minutes, vinblastine sulfate IV, doxorubicin IV, cisplatin IV over at least 2 hours on day 1. Treatments repeat every 14 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity. Within 21- 60 days after completion of systemic treatment, patients with continued lack of radiographic presence of metastatic or unresectable disease undergo surgery. Patients also undergo tissue biopsy and blood sample collection on study, and CT or MRI throughout the trial.",
+          "interventionNames": [
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Drug: Cisplatin",
+            "Procedure: Computed Tomography",
+            "Drug: Doxorubicin Hydrochloride",
+            "Procedure: Magnetic Resonance Imaging",
+            "Drug: Methotrexate",
+            "Biological: Pegfilgrastim",
+            "Procedure: Therapeutic Conventional Surgery",
+            "Drug: Vinblastine Sulfate"
+          ]
+        },
+        {
+          "label": "Arm C (durvalumab, gemcitabine hydrochloride)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive durvalumab IV over 60 minutes on day 1 and gemcitabine hydrochloride IV over 30 minutes on days 1 and 8. Treatment repeats every 21 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity. Within 21- 60 days after completion of systemic treatment, patients with continued lack of radiographic presence of metastatic or unresectable disease undergo surgery. Patients also undergo tissue biopsy and blood sample collection on study, and CT or MRI throughout the trial.",
+          "interventionNames": [
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Biological: Durvalumab",
+            "Drug: Gemcitabine Hydrochloride",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Therapeutic Conventional Surgery"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy Procedure",
+          "description": "Undergo tissue biopsy",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)",
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ],
+          "otherNames": [
+            "Biopsy",
+            "BIOPSY_TYPE",
+            "Bx"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)",
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cisplatin",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)"
+          ],
+          "otherNames": [
+            "Abiplatin",
+            "Blastolem",
+            "Briplatin",
+            "CDDP",
+            "Cis-diammine-dichloroplatinum",
+            "Cis-diamminedichloridoplatinum",
+            "Cis-diamminedichloro Platinum (II)",
+            "Cis-diamminedichloroplatinum",
+            "Cis-dichloroammine Platinum (II)",
+            "Cis-platinous Diamine Dichloride",
+            "Cis-platinum",
+            "Cis-platinum II",
+            "Cis-platinum II Diamine Dichloride",
+            "Cismaplat",
+            "Cisplatina",
+            "Cisplatinum",
+            "Cisplatyl",
+            "Citoplatino",
+            "Citosin",
+            "Cysplatyna",
+            "DDP",
+            "Lederplatin",
+            "Metaplatin",
+            "Neoplatin",
+            "Peyrone's Chloride",
+            "Peyrone's Salt",
+            "Placis",
+            "Plastistil",
+            "Platamine",
+            "Platiblastin",
+            "Platiblastin-S",
+            "Platinex",
+            "Platinol",
+            "Platinol- AQ",
+            "Platinol-AQ",
+            "Platinol-AQ VHA Plus",
+            "Platinoxan",
+            "Platinum",
+            "Platinum Diamminodichloride",
+            "Platiran",
+            "Platistin",
+            "Platosin"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)",
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Doxorubicin Hydrochloride",
+          "description": "Given Iv",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)"
+          ],
+          "otherNames": [
+            "5,12-Naphthacenedione, 10-[(3-amino-2,3,6-trideoxy-alpha-L-lyxo-hexopyranosyl)oxy]-7,8, 9,10-tetrahydro-6,8,11-trihydroxy-8-(hydroxyacetyl)-1-methoxy-, hydrochloride, (8S-cis)- (9CI)",
+            "ADM",
+            "Adriacin",
+            "Adriamycin",
+            "Adriamycin Hydrochloride",
+            "Adriamycin PFS",
+            "Adriamycin RDF",
+            "ADRIAMYCIN, HYDROCHLORIDE",
+            "Adriamycine",
+            "Adriblastina",
+            "Adriblastine",
+            "Adrimedac",
+            "Chloridrato de Doxorrubicina",
+            "DOX",
+            "DOXO-CELL",
+            "Doxolem",
+            "Doxorubicin HCl",
+            "Doxorubicin.HCl",
+            "Doxorubin",
+            "Farmiblastina",
+            "FI 106",
+            "FI-106",
+            "FI106",
+            "hydroxydaunorubicin",
+            "Rubex"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Durvalumab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ],
+          "otherNames": [
+            "Imfinzi",
+            "Immunoglobulin G1, Anti-(Human Protein B7-H1) (Human Monoclonal MEDI4736 Heavy Chain), Disulfide with Human Monoclonal MEDI4736 Kappa-chain, Dimer",
+            "MEDI 4736",
+            "MEDI-4736",
+            "MEDI4736"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine Hydrochloride",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ],
+          "otherNames": [
+            "dFdCyd",
+            "Difluorodeoxycytidine Hydrochloride",
+            "Gemcitabine HCI",
+            "Gemzar",
+            "LY 188011",
+            "LY-188011",
+            "LY188011"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)",
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Methotrexate",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)"
+          ],
+          "otherNames": [
+            "Abitrexate",
+            "Alpha-Methopterin",
+            "Amethopterin",
+            "Brimexate",
+            "CL 14377",
+            "CL-14377",
+            "Emtexate",
+            "Emthexat",
+            "Emthexate",
+            "Farmitrexat",
+            "Fauldexato",
+            "Folex",
+            "Folex PFS",
+            "Jylamvo",
+            "Lantarel",
+            "Ledertrexate",
+            "Lumexon",
+            "Maxtrex",
+            "Medsatrexate",
+            "Metex",
+            "Methoblastin",
+            "Methotrexate LPF",
+            "Methotrexate Methylaminopterin",
+            "Methotrexatum",
+            "Metotrexato",
+            "Metrotex",
+            "Mexate",
+            "Mexate-AQ",
+            "MTX",
+            "Novatrex",
+            "Rheumatrex",
+            "Texate",
+            "Tremetex",
+            "Trexeron",
+            "Trixilem",
+            "WR-19039"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pegfilgrastim",
+          "description": "Given via injection",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)"
+          ],
+          "otherNames": [
+            "Cegfila",
+            "Dulastin",
+            "Dyrupeg",
+            "Filgrastim SD-01",
+            "filgrastim-SD/01",
+            "Fulphila",
+            "Fylnetra",
+            "G-Lasta",
+            "Grasustek",
+            "HSP-130",
+            "Jinyouli",
+            "Neulasta",
+            "Neulastim",
+            "Neupopeg",
+            "Nyvepria",
+            "PEG-filgrastim",
+            "Pegcyte",
+            "Pegfilgrastim Biosimilar HSP-130",
+            "Pegfilgrastim Biosimilar Nyvepria",
+            "Pegfilgrastim Biosimilar Pegcyte",
+            "Pegfilgrastim Biosimilar PF-06881894",
+            "Pegfilgrastim Biosimilar Udenyca",
+            "Pegfilgrastim Biosimilar Ziextenzo",
+            "Pegfilgrastim-apgf",
+            "Pegfilgrastim-bmez",
+            "Pegfilgrastim-cbqv",
+            "Pegfilgrastim-cegf",
+            "Pegfilgrastim-dyru",
+            "Pegfilgrastim-fpgk",
+            "Pegfilgrastim-gras",
+            "Pegfilgrastim-jmdb",
+            "Pegfilgrastim-pbbk",
+            "Pegfilgrastim-pelg",
+            "Pegfilgrastim-pelm",
+            "Pegylated G-CSF",
+            "Pegylated GCSF",
+            "Pegylated Granulocyte Colony Stimulating Factor",
+            "Pelgraz",
+            "Pelmeg",
+            "PF-06881894",
+            "SD-01",
+            "SD-01 sustained duration G-CSF",
+            "Stimufend",
+            "Tripegfilgrastim",
+            "Udenyca",
+            "Ziextenzo"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Therapeutic Conventional Surgery",
+          "description": "Undergo surgery",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)",
+            "Arm C (durvalumab, gemcitabine hydrochloride)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Vinblastine Sulfate",
+          "description": "Given Iv",
+          "armGroupLabels": [
+            "Arm A (durvalumab, chemotherapy)",
+            "Arm B (chemotherapy)"
+          ],
+          "otherNames": [
+            "29060 LE",
+            "29060-LE",
+            "Exal",
+            "Velban",
+            "Velbe",
+            "Velsar",
+            "VINCALEUKOBLASTINE"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Event-free survival (EFS) (Cisplatin eligible cohort: Arms A and B)",
+          "description": "Disease progression prior to surgery or omission of surgery due to unresectable tumors, muscle-invasive cancer or disease recurring outside of the bladder, urethra, or contralateral upper tract are considered as events for EFS.",
+          "timeFrame": "From registration/randomization to the earliest of systemic recurrence outside urinary tract, cancer progression, or death from any cause, assessed up to 5 years"
+        },
+        {
+          "measure": "Pathologic complete response (pCR) (Cisplatin ineligible cohort: Arm C)",
+          "description": "Will assess pathologic complete response at surgery (pCR, pT0N0/Nx) by local pathology review. Patients who drop out prior to surgery or who have unknown response status will be considered as non-responders.",
+          "timeFrame": "At surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* STEP 1 REGISTRATION AND RANDOMIZATION\n* Patients must be \\>= 18 years of age\n* Patient must have the ability to understand and the willingness to sign a written informed consent document. Patients with impaired decision-making capacity (IDMC) who have a legally authorized representative (LAR) or caregiver and/or family member available will also be considered eligible\n* Patient must have a diagnosis of high grade upper tract urothelial carcinoma expected within 14 weeks (98 days) prior to registration/randomization with one of the following:\n\n  * Biopsy (gold standard, preferred) and either upper urinary tract mass on cross-sectional imaging or tumor directly visualized during upper urinary tract endoscopy\n  * High grade cytology and clinically estimated invasive upper urinary tract mass on cross-sectional imaging (e.g., including presence of tumor-related hydronephrosis) or tumor directly visualized during upper urinary tract endoscopy\n\n    * NOTE: Universal histologic testing of UTUC with additional studies, such as immunohistochemistry and/or microsatellite instability, is strongly recommended to identify patients with high probability of Lynch-related or other germline mutation related cancers whom clinicians should refer for genetic counseling and germline testing (this is not required for eligibility)\n\n      * Due to the anatomy of upper urinary tract and lack of muscularis propria, pathologic evidence of cT2 on biopsy is usually not possible\n* Patients must not have any component of small cell/neuroendocrine carcinoma. Other histologic subtypes (variants) are permitted provided the half or predominant (\\>= 50%) subtype is conventional urothelial carcinoma\n* Leukocytes \\>= 3,000/mcL (obtained =\\< 14 days prior to registration/randomization)\n* Platelets \\>= 100,000/mcL (obtained =\\< 14 days prior to registration/randomization)\n* Total bilirubin =\\< 1.2 mg/dL (or ≤ 2 mg/dL for patients with Gilbert's disease)\n* Aspartate aminotransferase (AST) (serum glutamic-oxaloacetic transaminase \\[SGOT\\]) and alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 2 x institutional ULN (obtained =\\< 14 days prior to registration/randomization)\n* Hemoglobin (Hgb) \\>= 9 g/dL (obtained =\\< 14 days prior to registration/randomization)\n\n  * NOTE: Packed red blood transfusion is allowed to achieve this parameter as per treating investigator\n* Patients must not be pregnant or breast-feeding due to the potential harm to an unborn fetus and possible risk for adverse events in nursing infants with the treatment regimens being used. All patients of childbearing potential must have a blood test or urine study within 14 days prior to registration to rule out pregnancy. A patient of childbearing potential is defined as any patient, regardless of whether they have undergone tubal ligation, who meets the following criteria: 1) has achieved menarche at some point, 2) has not undergone a hysterectomy or bilateral oophorectomy; or 3) has not been naturally postmenopausal (amenorrhea following cancer therapy does not rule out childbearing potential) for at least 24 consecutive months (i.e., has had menses at any time in the preceding 24 consecutive months)\n* Patients of childbearing potential and sexually active patients must not expect to conceive or father children, either by using accepted and effective method(s) of contraception or by abstaining from sexual intercourse from the time of registration, while on study treatment and for at least 6 months after the last dose of protocol treatment\n* Patients must have no evidence of metastatic disease or clinically enlarged regional lymph nodes (\\>= 1.5 cm short axis) on imaging required within 28 days prior to registration (Non-regional findings \\>=1.5 cm short axis that in the opinion of the investigator are not concerning for involvement based on radiographic characteristics, chronicity, avidity on positron emission tomography (PET) scan or other imaging or other criteria can be eligible based on investigator discretion).\n\n  * NOTE: Patients with elevated alkaline phosphatase, calcium or suspicious bone pain/tenderness can also undergo baseline bone scan to evaluate for bone metastasis at the discretion of local provider.\n* Patient must meet below criteria for prior/current malignancy history:\n\n  * Non-urothelial cancer malignancy history:\n\n    * Patient must not have another active (or within two years) second malignancy other than resected non-melanoma skin cancers, resected in situ breast, cervical or other in situ carcinoma, and either clinically insignificant per the investigator (e.g. =\\< Gleason 3+4) on active surveillance (or watchful waiting) or previously treated prostate cancer with no rising prostate specific antigen (PSA) and no plan to treat\n\n      * NOTE: Patients with prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.\n    * Urothelial cancer malignancy history:\n\n      * Patient may have a history of resectable urothelial cancer as long as patients meet one of the following:\n      * T0, Ta or Tis at any time\n      * T1-4a N0 and no evidence of disease (NED) for more than 2 years from the latest therapy \\[e.g., radical surgery, transurethral resection of bladder tumor (TURBT), radiation, chemotherapy (neoadjuvant or adjuvant, or with radiation)\\]. Prior systemic immune checkpoint inhibitor is not allowed.\n      * Patient with history of \\>= pT4b, N+, and/or M1 UC is not eligible.\n      * NOTE: Patients in whom concomitant or prior bladder/urethra predominant (\\>= 50%) urothelial carcinoma have been surgically resected and demonstrated to be only Ta or carcinoma in situ (CIS) (\\< cT1 N0) are eligible regardless of time elapsed\n* Patient must not have any uncontrolled illness including, but not limited to, ongoing or active infection including tuberculosis (clinical evaluation that includes clinical history, physical examination and radiographic findings, and tuberculosis testing in line with local practice), symptomatic congestive heart failure (CHF), myocardial infarction (MI) or unstable angina pectoris, significant uncontrolled cardiac arrhythmia, clinically relevant liver cirrhosis, interstitial lung disease, or psychiatric illness/social situations in the three months prior to registration that would limit compliance with study requirements\n* Patient must not have received prior radiation therapy to \\>= 25% of the bone marrow for other diseases\n* Patient must not have received prior systemic anthracycline therapy\n\n  * NOTE: Patients who have received prior intravesical therapy at any time for non-muscle invasive urothelial carcinoma of the bladder are eligible\n* Patient must not have either history of or active autoimmune disease requiring immunosuppressive therapy within 2 years prior to registration/randomization or any history of inflammatory bowel disease (inflammatory bowel disease \\[IBD\\], e.g. ulcerative colitis, or Crohn's disease), neuromuscular autoimmune condition, immune-related pneumonitis or interstitial lung disease. Patients with well-controlled hyper/hypothyroidism, celiac controlled by diet alone, diabetes mellitus type I, vitiligo, alopecia, psoriasis, eczema, lichen planus, or similar skin/mucosa condition are eligible\n* Patient must not be on or have used immunosuppressive medication within 14 days prior to the first dose of durvalumab. The following are exceptions to this criterion and are allowed:\n\n  * Intranasal, inhaled, intra-auricular, topical steroids, or local steroid injections (e.g. intra-articular injection\n  * Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent at the time of enrollment\n  * Steroids as pre-medications for hypersensitivity reactions (e.g. computed tomography \\[CT\\] pre-medication)\n* Human immunodeficiency virus (HIV)-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months prior to registration/randomization are eligible for this trial\n\n  * NOTE: These patients must be stable on their anti-retroviral regimen with evidence of at least two undetectable viral loads within the past 6 months on the same regimen; the most recent undetectable viral load must be within the past 12 weeks. They must have a CD4 count of greater than 250 cells/mcL over the past 6 months on this same anti-retroviral regimen and must not have had a CD4 count \\< 200 cells/mcL over the past 2 years, unless it was deemed related to the cancer and/or chemotherapy induced bone marrow suppression. They must not be currently receiving prophylactic therapy for an opportunistic infection and must not have had an opportunistic infection within the past 6 months\n  * NOTE: For patients who have received chemotherapy in the past 6 months, a CD4 count \\< 250 cells/mcL during chemotherapy is permitted as long as viral loads were undetectable during this same chemotherapy. They must have an undetectable viral load and a CD4 count \\>= 250 cells/mcL within 7 days of registration/randomization\n* For patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated\n\n  * NOTE: Testing for HIV, hepatitis B or hepatitis C is not required unless clinically indicated\n* Patients with a history of hepatitis C virus (HCV) infection must have been treated and have undetectable viral load. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load\n* Patients with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Functional Classification. To be eligible for this trial, patients should be class 2B or better\n* Patient must not have received live attenuated vaccine within 30 days prior to the first dose of durvalumab, while on protocol treatment and within 30 days after the last dose of durvalumab\n* Patient must not have had a major surgical procedure within 28 days prior to registration/randomization\n\n  * NOTE: Cystoscopy/ureteroscopy/TURBT, stent placement or nephrostomy tube is not considered major surgery\n* Patient must not have history of allogenic organ transplantation\n* Patient must have a body weight of \\> 30 kg\n* Patient must have life expectancy of \\>= 12 weeks\n* Patient must have creatinine clearance \\> 15 ml/min as estimated by Cockcroft-Gault formula or glomerular filtration rate (GFR) \\> 15 ml/min/1.73m\\^2 within 28 days prior to registration/randomization\n\n  * NOTE: Patients will be assigned to cisplatin-ineligible and cisplatin-eligible cohorts based on their creatinine clearance, Eastern Cooperative Oncology Group (ECOG) performance status, and grade (if any) of peripheral neuropathy and/or hearing loss in keeping with recommended cisplatin contraindications. Patients who are cisplatin-eligible will be randomized to either Arm A or Arm B and patients who are cisplatin-ineligible will be registered to Arm C\n\n    * Patients that meet any of the following four criteria will be registered to the cisplatin-ineligible Arm C if they meet other eligibility criteria:\n\n      * Creatinine clearance \\> 15 ml/min and =\\< 50 ml/min (estimated by Cockcroft-Gault formula) or GFR \\> 15ml/min/1.73m\\^2 and ≤ 50 ml/min/1.73 m\\^2\n      * Hearing loss \\>= 3\n      * Neuropathy \\>= 2\n      * ECOG performance status 2\n    * In addition, the patient must have an absolute neutrophil count (ANC) \\>= 1,000/mcL obtained =\\< 14 days prior to registration\n    * Patients that meet all of the following four criteria will be randomized to the cisplatin-eligible Arm A or Arm B:\n\n      * Creatinine clearance \\> 50ml/min (estimated by Cockcroft-Gault formula) or GFR \\> 50ml/min/1.73m\\^2\n      * ECOG performance status 0-1\n      * Hearing loss grade 0-2\n      * Neuropathy 0-1\n    * In addition, the patient must have an absolute neutrophil count (ANC) \\>= 1,500/mcL obtained =\\< 14 days prior to randomization\n    * Also, the patient must have left ventricular ejection fraction (LVEF) \\>= 50% by (either multigated acquisition scan \\[MUGA\\] or 2-D echocardiogram) obtained within obtained within 28 days prior to randomization",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Kingman Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Kingman",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Fort Smith",
+          "status": "SUSPENDED",
+          "city": "Fort Smith",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arkansas for Medical Sciences",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Sutter Auburn Faith Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Auburn",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Alta Bates Summit Medical Center-Herrick Campus",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Berkeley",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Palo Alto Medical Foundation-Fremont",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Fremont",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Modesto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Palo Alto Medical Foundation-Camino Division",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Mountain View",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Palo Alto Medical Foundation Health Care",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Institute Palo Alto",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sutter Roseville Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Roseville",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sutter Medical Center Sacramento",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Medical Center - Hillcrest",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "California Pacific Medical Center-Pacific Campus",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Palo Alto Medical Foundation-Santa Cruz",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Santa Cruz",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sutter Pacific Medical Foundation",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Santa Rosa",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Palo Alto Medical Foundation-Sunnyvale",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sunnyvale",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sutter Solano Medical Center/Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Vallejo",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth University of Colorado Hospital",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth - Cherry Creek",
+          "status": "SUSPENDED",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Poudre Valley Hospital",
+          "status": "RECRUITING",
+          "city": "Fort Collins",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care and Hematology-Fort Collins",
+          "status": "RECRUITING",
+          "city": "Fort Collins",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Greeley Hospital",
+          "status": "RECRUITING",
+          "city": "Greeley",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Highlands Ranch Hospital",
+          "status": "RECRUITING",
+          "city": "Highlands Ranch",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Lone Tree Health Center",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Center of the Rockies",
+          "status": "RECRUITING",
+          "city": "Loveland",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "MedStar Washington Hospital Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Sibley Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Florida",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital Midtown",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital/Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Saint Joseph's Hospital",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Decatur Hospital",
+          "status": "RECRUITING",
+          "city": "Decatur",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Alphonsus Cancer Care Center-Nampa",
+          "status": "RECRUITING",
+          "city": "Nampa",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "OSF Saint Anthony's Health Center",
+          "status": "SUSPENDED",
+          "city": "Alton",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Good Shepherd Hospital",
+          "status": "RECRUITING",
+          "city": "Barrington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Bloomington",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Bloomington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Loyola Center for Health at Burr Ridge",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Burr Ridge",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Canton",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Canton",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital of Carbondale",
+          "status": "SUSPENDED",
+          "city": "Carbondale",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "SIH Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Carterville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Carthage",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Carthage",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Centralia Oncology Clinic",
+          "status": "SUSPENDED",
+          "city": "Centralia",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Illinois Masonic Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "AMG Crystal Lake - Oncology",
+          "status": "RECRUITING",
+          "city": "Crystal Lake",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle at The Riverfront",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Specialists of Illinois - Decatur",
+          "status": "RECRUITING",
+          "city": "Decatur",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Decatur Memorial Hospital",
+          "status": "SUSPENDED",
+          "city": "Decatur",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Dixon",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Dixon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Good Samaritan Hospital",
+          "status": "RECRUITING",
+          "city": "Downers Grove",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Effingham",
+          "status": "RECRUITING",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Crossroads Cancer Center",
+          "status": "RECRUITING",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Sherman Hospital",
+          "status": "RECRUITING",
+          "city": "Elgin",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Eureka",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Eureka",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Galesburg",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Galesburg",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Western Illinois Cancer Treatment Center",
+          "status": "SUSPENDED",
+          "city": "Galesburg",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate South Suburban Hospital",
+          "status": "RECRUITING",
+          "city": "Hazel Crest",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Loyola Medicine Homer Glen",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Homer Glen",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Kewanee Clinic",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Kewanee",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "AMG Libertyville - Oncology",
+          "status": "RECRUITING",
+          "city": "Libertyville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Macomb",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Macomb",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Mattoon/Charleston",
+          "status": "RECRUITING",
+          "city": "Mattoon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Loyola University Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Maywood",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Marjorie Weinberg Cancer Center at Loyola-Gottlieb",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Melrose Park",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "SSM Health Good Samaritan",
+          "status": "RECRUITING",
+          "city": "Mount Vernon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Center of O'Fallon",
+          "status": "RECRUITING",
+          "city": "O'Fallon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Christ Medical Center",
+          "status": "RECRUITING",
+          "city": "Oak Lawn",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Ottawa Clinic",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ottawa",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Lutheran General Hospital",
+          "status": "RECRUITING",
+          "city": "Park Ridge",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Pekin",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Pekin",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Peoria",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Methodist Medical Center of Illinois",
+          "status": "SUSPENDED",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Peru",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Peru",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Valley Radiation Oncology",
+          "status": "SUSPENDED",
+          "city": "Peru",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare-Princeton",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Princeton",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern Illinois University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Springfield Clinic",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Springfield Memorial Hospital",
+          "status": "SUSPENDED",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "RECRUITING",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois CancerCare - Washington",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Washington",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Reid Health",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Richmond",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Greeley Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ames",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "McFarland Clinic - Ames",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ames",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa Healthcare Cancer Services Quad Cities",
+          "status": "RECRUITING",
+          "city": "Bettendorf",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "McFarland Clinic - Boone",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Boone",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "McFarland Clinic - Trinity Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Fort Dodge",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa/Holden Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "McFarland Clinic - Jefferson",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Jefferson",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "McFarland Clinic - Marshalltown",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Marshalltown",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Care Cancer Center - Garden City",
+          "status": "SUSPENDED",
+          "city": "Garden City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Care Cancer Center - Great Bend",
+          "status": "SUSPENDED",
+          "city": "Great Bend",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky/Markey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Bird Perkins Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Bird Perkins Cancer Center - Metairie",
+          "status": "RECRUITING",
+          "city": "Metairie",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "East Jefferson General Hospital",
+          "status": "RECRUITING",
+          "city": "Metairie",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "LSU Healthcare Network / Metairie Multi-Specialty Clinic",
+          "status": "RECRUITING",
+          "city": "Metairie",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University Medical Center New Orleans",
+          "status": "RECRUITING",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Harold Alfond Center for Cancer Care",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Maine Medical Center - Biddeford",
+          "status": "SUSPENDED",
+          "city": "Biddeford",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Cancer Care and IV Therapy - Sanford",
+          "status": "RECRUITING",
+          "city": "Sanford",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Cancer Care Center of York County",
+          "status": "RECRUITING",
+          "city": "Sanford",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Maine Medical Center- Scarborough",
+          "status": "RECRUITING",
+          "city": "Scarborough",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Cancer Care and IV Therapy - South Portland",
+          "status": "RECRUITING",
+          "city": "South Portland",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins University/Sidney Kimmel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "UMass Memorial Medical Center - University Campus",
+          "status": "RECRUITING",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Saint Joseph Mercy Hospital Ann Arbor",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Brighton",
+          "status": "RECRUITING",
+          "city": "Brighton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Medical Center - Brighton",
+          "status": "RECRUITING",
+          "city": "Brighton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Canton",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Medical Center - Canton",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Chelsea Hospital",
+          "status": "RECRUITING",
+          "city": "Chelsea",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Chelsea Hospital",
+          "status": "RECRUITING",
+          "city": "Chelsea",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Hematology Oncology Consultants-Clarkston",
+          "status": "RECRUITING",
+          "city": "Clarkston",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Newland Medical Associates-Clarkston",
+          "status": "SUSPENDED",
+          "city": "Clarkston",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Hematology Centers - Flint",
+          "status": "RECRUITING",
+          "city": "Flint",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesee Hematology Oncology PC",
+          "status": "SUSPENDED",
+          "city": "Flint",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Genesys Hurley Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Flint",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Hurley Medical Center",
+          "status": "RECRUITING",
+          "city": "Flint",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Hope Cancer Clinic",
+          "status": "SUSPENDED",
+          "city": "Livonia",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Saint Mary Mercy Livonia Hospital",
+          "status": "RECRUITING",
+          "city": "Livonia",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Saint John Hospital - Macomb Medical",
+          "status": "RECRUITING",
+          "city": "Macomb",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Michigan Healthcare Professionals Pontiac",
+          "status": "RECRUITING",
+          "city": "Pontiac",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health IHA Medical Group-Alice Gustafson Center",
+          "status": "RECRUITING",
+          "city": "Pontiac",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Saint Joseph Mercy Oakland Hospital",
+          "status": "RECRUITING",
+          "city": "Pontiac",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "MyMichigan Medical Center Saginaw",
+          "status": "RECRUITING",
+          "city": "Saginaw",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology Associates of Saginaw Valley PC",
+          "status": "SUSPENDED",
+          "city": "Saginaw",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "MyMichigan Medical Center Tawas",
+          "status": "RECRUITING",
+          "city": "Tawas City",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Mary's Oncology/Hematology Associates of West Branch",
+          "status": "SUSPENDED",
+          "city": "West Branch",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Huron Gastroenterology PC",
+          "status": "RECRUITING",
+          "city": "Ypsilanti",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology Ann Arbor Campus",
+          "status": "RECRUITING",
+          "city": "Ypsilanti",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Ridges Hospital",
+          "status": "SUSPENDED",
+          "city": "Burnsville",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology - Burnsville",
+          "status": "SUSPENDED",
+          "city": "Burnsville",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Cambridge Medical Center",
+          "status": "SUSPENDED",
+          "city": "Cambridge",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital",
+          "status": "RECRUITING",
+          "city": "Coon Rapids",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Southdale Hospital",
+          "status": "SUSPENDED",
+          "city": "Edina",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology - Edina",
+          "status": "RECRUITING",
+          "city": "Edina",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Unity Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Fridley",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Clinics and Surgery Center Maple Grove",
+          "status": "SUSPENDED",
+          "city": "Maple Grove",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology Hematology PA-Maplewood",
+          "status": "RECRUITING",
+          "city": "Maplewood",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint John's Hospital - Healtheast",
+          "status": "SUSPENDED",
+          "city": "Maplewood",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Abbott-Northwestern Hospital",
+          "status": "SUSPENDED",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Hennepin County Medical Center",
+          "status": "SUSPENDED",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Health Partners Inc",
+          "status": "SUSPENDED",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Monticello Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Monticello",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "New Ulm Medical Center",
+          "status": "SUSPENDED",
+          "city": "New Ulm",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Northland Medical Center",
+          "status": "SUSPENDED",
+          "city": "Princeton",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "North Memorial Medical Health Center",
+          "status": "SUSPENDED",
+          "city": "Robbinsdale",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Park Nicollet Clinic - Saint Louis Park",
+          "status": "RECRUITING",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Regions Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "United Hospital",
+          "status": "SUSPENDED",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Francis Regional Medical Center",
+          "status": "SUSPENDED",
+          "city": "Shakopee",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Lakeview Hospital",
+          "status": "RECRUITING",
+          "city": "Stillwater",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Ridgeview Medical Center",
+          "status": "SUSPENDED",
+          "city": "Waconia",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Rice Memorial Hospital",
+          "status": "SUSPENDED",
+          "city": "Willmar",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology Hematology PA-Woodbury",
+          "status": "RECRUITING",
+          "city": "Woodbury",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Lakes Medical Center",
+          "status": "SUSPENDED",
+          "city": "Wyoming",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Oncology and Hematology - Clayton-Clarkson",
+          "status": "SUSPENDED",
+          "city": "Ballwin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Care Cancer Center - Bolivar",
+          "status": "SUSPENDED",
+          "city": "Bolivar",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Cancer Center - Cape Girardeau",
+          "status": "SUSPENDED",
+          "city": "Cape Girardeau",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Francis Medical Center",
+          "status": "RECRUITING",
+          "city": "Cape Girardeau",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Parkland Health Center - Farmington",
+          "status": "RECRUITING",
+          "city": "Farmington",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "MU Health Care Goldschmidt Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Jefferson City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Freeman Health System",
+          "status": "SUSPENDED",
+          "city": "Joplin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Joplin",
+          "status": "SUSPENDED",
+          "city": "Joplin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic-Rolla-Cancer and Hematology",
+          "status": "SUSPENDED",
+          "city": "Rolla",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Phelps Health Delbert Day Cancer Institute",
+          "status": "SUSPENDED",
+          "city": "Rolla",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Heartland Regional Medical Center",
+          "status": "SUSPENDED",
+          "city": "Saint Joseph",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Sainte Genevieve County Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Sainte Genevieve",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Springfield",
+          "status": "SUSPENDED",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "CoxHealth South Hospital",
+          "status": "SUSPENDED",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Infusion Center - Chippewa",
+          "status": "SUSPENDED",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital South",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Missouri Baptist Medical Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Saint Louis",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Missouri Baptist Sullivan Hospital",
+          "status": "RECRUITING",
+          "city": "Sullivan",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Washington",
+          "status": "SUSPENDED",
+          "city": "Washington",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "OptumCare Cancer Care at Charleston",
+          "status": "SUSPENDED",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "OptumCare Cancer Care at Fort Apache",
+          "status": "SUSPENDED",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "status": "COMPLETED",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Cooperman Barnabas Medical Center",
+          "status": "RECRUITING",
+          "city": "Livingston",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Medical Center",
+          "status": "RECRUITING",
+          "city": "Toms River",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "University of New Mexico Cancer Center",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Southeastern Medical Oncology Center-Clinton",
+          "status": "RECRUITING",
+          "city": "Clinton",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Southeastern Medical Oncology Center-Goldsboro",
+          "status": "RECRUITING",
+          "city": "Goldsboro",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Southeastern Medical Oncology Center-Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Wake Forest University Health Sciences",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Dayton Physicians LLC-Miami Valley South",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Centerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital South",
+          "status": "RECRUITING",
+          "city": "Centerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Premier Blood and Cancer Center",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Dayton Physician LLC - Englewood",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital North",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Armes Family Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Findlay",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Medical Center-Middletown Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Franklin",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Dayton Physicians LLC-Atrium",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Franklin",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Cancer Care and Infusion",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Greater Dayton Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Kettering",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Kettering Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Kettering",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Springfield Regional Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Springfield",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "ProMedica Flower Hospital",
+          "status": "RECRUITING",
+          "city": "Sylvania",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Upper Valley Medical Center",
+          "status": "RECRUITING",
+          "city": "Troy",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Centers of Southwest Oklahoma Research",
+          "status": "RECRUITING",
+          "city": "Lawton",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Oklahoma City",
+          "status": "SUSPENDED",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center Erie",
+          "status": "RECRUITING",
+          "city": "Erie",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Centers - Arnold Palmer Pavilion",
+          "status": "RECRUITING",
+          "city": "Greensburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn State Milton S Hershey Medical Center",
+          "status": "RECRUITING",
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center - Monroeville",
+          "status": "RECRUITING",
+          "city": "Monroeville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania/Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University Hospital",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Passavant Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Saint Clair Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center-Washington",
+          "status": "RECRUITING",
+          "city": "Washington",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Reading Hospital",
+          "status": "RECRUITING",
+          "city": "West Reading",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Parkland Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Simmons Cancer Center - RedBird",
+          "status": "SUSPENDED",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Fort Worth",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Clinical Center at Richardson/Plano",
+          "status": "RECRUITING",
+          "city": "Richardson",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center - Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Vandalia Health/CAMC Institute for Academic Medicine",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "ThedaCare Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Appleton",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Southern Lakes VLCC",
+          "status": "RECRUITING",
+          "city": "Burlington",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-EC Cancer Center",
+          "status": "RECRUITING",
+          "city": "Eau Claire",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Health Care Germantown Health Center",
+          "status": "RECRUITING",
+          "city": "Germantown",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Grafton",
+          "status": "RECRUITING",
+          "city": "Grafton",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora BayCare Medical Center",
+          "status": "RECRUITING",
+          "city": "Green Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Kenosha South",
+          "status": "RECRUITING",
+          "city": "Kenosha",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Bay Area Medical Group-Marinette",
+          "status": "RECRUITING",
+          "city": "Marinette",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-Marshfield",
+          "status": "RECRUITING",
+          "city": "Marshfield",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Milwaukee",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Saint Luke's Medical Center",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center - Minocqua",
+          "status": "RECRUITING",
+          "city": "Minocqua",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "ProHealth D N Greenwald Center",
+          "status": "RECRUITING",
+          "city": "Mukwonago",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Center of Western Wisconsin",
+          "status": "SUSPENDED",
+          "city": "New Richmond",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "ProHealth Oconomowoc Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Oconomowoc",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Vince Lombardi Cancer Clinic - Oshkosh",
+          "status": "RECRUITING",
+          "city": "Oshkosh",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Racine",
+          "status": "RECRUITING",
+          "city": "Racine",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-Rice Lake",
+          "status": "RECRUITING",
+          "city": "Rice Lake",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Vince Lombardi Cancer Clinic-Sheboygan",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-River Region at Stevens Point",
+          "status": "RECRUITING",
+          "city": "Stevens Point",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Medical Center in Summit",
+          "status": "RECRUITING",
+          "city": "Summit",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Vince Lombardi Cancer Clinic-Two Rivers",
+          "status": "RECRUITING",
+          "city": "Two Rivers",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "ProHealth Waukesha Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Waukesha",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "UW Cancer Center at ProHealth Care",
+          "status": "RECRUITING",
+          "city": "Waukesha",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "ThedaCare Cancer Care - Waupaca",
+          "status": "RECRUITING",
+          "city": "Waupaca",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Cancer Care-Milwaukee West",
+          "status": "RECRUITING",
+          "city": "Wauwatosa",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora West Allis Medical Center",
+          "status": "RECRUITING",
+          "city": "West Allis",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center - Weston",
+          "status": "RECRUITING",
+          "city": "Weston",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

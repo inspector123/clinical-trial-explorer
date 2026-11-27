@@ -1,0 +1,287 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05952804",
+      "briefTitle": "IVIG for Infection Prevention After CAR-T-Cell Therapy",
+      "officialTitle": "Immunoglobulin Replacement Therapy and Infectious Complications After CD19-Targeted CAR-T-Cell Therapy"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-07-06",
+      "studyFirstSubmitQcDate": "2023-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2023-07-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Takeda",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial compares the effects of immunoglobulin replacement therapy with a placebo for preventing infectious complications in patients receiving CD19 chimeric antigen receptor (CAR)-T cell therapy. Hypogammaglobulinemia is a common complication in patients who receive CD19 CAR-T cell therapy. This is a condition in which the level of immunoglobulins (antibodies) in the blood is low and the risk of infection is high. Immunoglobulin replacement therapy works by replacing the body's immunoglobulin G (IgG) antibodies with donor blood product derived IgG antibodies that may help prevent infection. IgG antibodies are often depleted as a result of CAR-T therapy. Giving immunoglobulin replacement therapy may prevent infectious complications in patients receiving CD19 CAR-T cell therapy.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I: Patients receive immunoglobulin replacement therapy (IGRT) with intravenous immune globulin (IVIG) within 14 days prior to CD19 CAR-T-cell infusion. Patients then undergo CD19 CAR-T therapy. Patients receive IVIG monthly, starting 28 days after CD19 CAR-T therapy for up to 4 months in the absence of unacceptable toxicity, relapse of the underlying disease, or subsequent hematopoietic cell transplant. Doses 3, 4, and 5 are highly encouraged but not required. Patients also undergo blood sample collection throughout the study.\n\nARM II: Patients receive placebo with normal saline IV within 14 days prior to CD19 CAR-T treatment. Patients then undergo CD19 CAR-T-cell infusion. Patients receive normal saline monthly, starting 28 days after CD19 CAR-T therapy for up to 4 months in the absence of unacceptable toxicity, relapse of the underlying disease, or subsequent hematopoietic cell transplant. Doses 3, 4, and 5 are highly encouraged but not required. Patients also undergo blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up monthly through up to 6 months after CD19 CAR-T-cell infusion."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematologic Malignancies"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "maskingDescription": "Participants and study staff (except for site pharmacists) will be blinded to treatment arm assignments.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 150,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (therapeutic immune globulin)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive IGRT with IVIG within 14 days prior to CD19 CAR-T treatment. Patients then undergo CD19 CAR-T therapy. Patients receive IVIG monthly, starting 28 days after CD19 CAR-T therapy for 4 months in the absence of unacceptable toxicity. Doses 3, 4, and 5 are highly encouraged but not required. Patients also undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Biological: Immune Globulin Infusion (Human), 10% Solution",
+            "Biological: Anti-CD19 CAR T Cells Preparation",
+            "Procedure: Biospecimen Collection",
+            "Other: Survey Administration",
+            "Other: Electronic Health Record Review"
+          ]
+        },
+        {
+          "label": "Arm II (normal saline)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Patients receive placebo with normal saline IV within 14 days prior to CD19 CAR-T treatment. Patients then undergo CD19 CAR-T therapy. Patients receive normal saline monthly, starting 28 days after CD19 CAR-T therapy for 4 months in the absence of unacceptable toxicity. Doses 3, 4, and 5 are highly encouraged but not required. Patients also undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Biological: Anti-CD19 CAR T Cells Preparation",
+            "Other: Saline",
+            "Procedure: Biospecimen Collection",
+            "Other: Survey Administration",
+            "Other: Electronic Health Record Review"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Immune Globulin Infusion (Human), 10% Solution",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I (therapeutic immune globulin)"
+          ],
+          "otherNames": [
+            "GAMMAGARD LIQUID"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Anti-CD19 CAR T Cells Preparation",
+          "description": "Given CAR-T treatment",
+          "armGroupLabels": [
+            "Arm I (therapeutic immune globulin)",
+            "Arm II (normal saline)"
+          ],
+          "otherNames": [
+            "CD19-targeting CAR-T Cells"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Saline",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm II (normal saline)"
+          ],
+          "otherNames": [
+            "7647-14-5",
+            "ISOTONIC SODIUM CHLORIDE SOLUTION",
+            "Sodium Chloride 0.9%"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm I (therapeutic immune globulin)",
+            "Arm II (normal saline)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (therapeutic immune globulin)",
+            "Arm II (normal saline)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (therapeutic immune globulin)",
+            "Arm II (normal saline)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence rate of serious bacterial infections in the modified intention-to-treat (mITT) population",
+          "description": "Grade 2 or 3 bacterial infections. Only microbiologically confirmed infections will be included. Microbiological documentation of an infection consists of isolation of the pathogen by culture from a sterile (definite) or nonsterile (probable) site (if from a nonsterile site, the organism had to be clinically judged to be pathogenic). Will describe the number and type of infections in each study arm and calculate incidence rate estimates and 95% confidence intervals (CIs) for infections. Will compare serious bacterial infection incidence rates between study arms using negative binomial regression with an offset to account for days-at-risk. Will construct multivariable Cox proportional hazards models of time-to-first serious bacterial infection.",
+          "timeFrame": "From randomization through day 168 post chimeric antigen receptor (CAR) T-cell treatment (CARTx)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Capable of understanding the investigational nature, potential risks and benefits of the study, and able to provide valid informed consent\n* For patients with medical incapacity or impaired consciousness such that they are not able to give fully informed voluntary consent, the subjects' legal representative must sign an institutional review board (IRB) approved informed consent document prior to the initiation of any screening or study-specific procedures\n* Participants must be 18 years of age or older\n* Participants will receive an Food and Drug Administration (FDA)-approved CD19-CAR T-cell product for the treatment of hematologic malignancies. Patients receiving an FDA-approved product are eligible even if the product is being administered as part of a clinical trial or expanded access program (e.g., product is 'out of specification'; concomitant anti-tumor treatment such as acalabrutinib)\n* Serum total IgG \\< 600mg/dL within the prior three months\n\n  * Note, if there are additional results ≥ 600 mg/dL within the prior three months, but the patient is receiving IVIG, they remain eligible\n* SUBSEQUENT INFUSIONS: Received an FDA-approved CD19-CAR T-cell product for the treatment of hematologic malignancies\n\nExclusion Criteria:\n\n* Primary congenital selective IgA deficiency\n* Prior serious adverse event/s related to intravenous immune globulin (IVIG) administration\n* Known serious allergy to any component of IVIG\n* Has a history or current evidence of any condition, therapy, lab abnormality, or other circumstance that might confound the results of the study or interfere with the patient's ability to participate for the full duration of the study or would put the patient at undue risk as judged by the investigator, such that it is not in the best interest of the patient to participate in this study\n* SUBSEQUENT INFUSIONS: Ongoing symptoms of cytokine release syndrome (CRS) and/or immune effector cell-associated neurotoxicity syndrome (ICANS) meeting criteria for grade 3 or higher\n* SUBSEQUENT INFUSIONS: Primary congenital selective IgA deficiency\n* SUBSEQUENT INFUSIONS: Has a history or current evidence of any condition, therapy, lab abnormality, or other circumstance that might confound the results of the study or interfere with the patient's ability to participate for the full duration of the study or would put the patient at undue risk as judged by the Investigator, such that it is not in the best interest of the patient to participate in this study\n* SUBSEQUENT INFUSIONS: Receipt of additional therapy for persistence or relapse of the patient's primary malignancy for which they underwent CARTx\n* SUBSEQUENT INFUSIONS: Receipt of bone marrow transplant (allogeneic or autologous) after CARTx\n* SUBSEQUENT INFUSIONS: Any serious adverse event (SAE), clinically significant adverse event (AE), severe laboratory abnormality, intercurrent illness, or other medical condition that indicates to the Investigator that continued participation is not in the best interest of the participant",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami Miller School of Medicine-Sylvester Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University (OHSU) Knight Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

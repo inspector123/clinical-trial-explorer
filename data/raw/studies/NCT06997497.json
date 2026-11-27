@@ -1,0 +1,1956 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06997497",
+      "briefTitle": "A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012)",
+      "officialTitle": "A Phase 3, Randomized, Open-label, Multicenter Clinical Study to Evaluate the Safety and Efficacy of MK-1084, Cetuximab, and mFOLFOX6 Versus mFOLFOX6 With or Without Bevacizumab as First-line Treatment of Participants With KRAS G12C-mutant, Locally Advanced Unresectable or Metastatic Colorectal Cancer (KANDLELIT-012)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-03-28",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-10-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-05-21",
+      "studyFirstSubmitQcDate": "2025-05-21",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Merck Sharp & Dohme LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Researchers are looking for other ways to treat locally advanced or metastatic colorectal cancer (mCRC) that is unresectable and has a gene mutation called KRAS G12C.\n\nStandard (or usual) treatments for this type of colorectal cancer may include mFOLFOX6 with or without bevacizumab. Researchers want to learn if adding calderasib (the study medicine) and cetuximab to mFOLFOX6 can treat locally advanced or mCRC with the KRAS G12C mutation. Calderasib and cetuximab are targeted therapies.\n\nThe goals of this study are to learn:\n\n* About the safety of calderasib with cetuximab and mFOLFOX6 and if people tolerate the treatments\n* If people who receive calderasib with cetuximab and mFOLFOX6 live longer without mCRC growing or spreading compared to people who receive mFOLFOX6 with or without bevacizumab.",
+      "detailedDescription": "This study will have 2 parts."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colon Adenocarcinoma",
+        "Rectal Adenocarcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 477,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Calderasib + Cetuximab + mFOLFOX6",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive calderasib orally, cetuximab per label every 2 weeks (Q2W), and mFOLFOX6 chemotherapy: oxaliplatin per label every 2 weeks (Q2W), leucovorin or levofolinate calcium per label Q2W, and 5-fluorouracil (5-FU) per label Q2W. Treatment will continue until criteria for discontinuation is met.",
+          "interventionNames": [
+            "Drug: Calderasib",
+            "Drug: Oxaliplatin",
+            "Drug: Leucovorin/levofolinate calcium",
+            "Drug: 5-Fluorouracil",
+            "Biological: Cetuximab"
+          ]
+        },
+        {
+          "label": "mFOLFOX6",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will receive mFOLFOX6 chemotherapy: oxaliplatin per label Q2W, leucovorin or levofolinate calcium per label Q2W, and 5-fluorouracil (5-FU) per label Q2W. Participants may also receive bevacizumab or bevacizumab biosimilar Q2W at the investigator's discretion. Treatment will continue until criteria for discontinuation is met.",
+          "interventionNames": [
+            "Drug: Oxaliplatin",
+            "Drug: Leucovorin/levofolinate calcium",
+            "Drug: 5-Fluorouracil",
+            "Drug: Bevacizumab",
+            "Drug: Bevacizumab biosimilar"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Calderasib",
+          "description": "Oral tablet",
+          "armGroupLabels": [
+            "Calderasib + Cetuximab + mFOLFOX6"
+          ],
+          "otherNames": [
+            "MK-1084"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin",
+          "description": "Per label",
+          "armGroupLabels": [
+            "Calderasib + Cetuximab + mFOLFOX6",
+            "mFOLFOX6"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Leucovorin/levofolinate calcium",
+          "description": "Per label",
+          "armGroupLabels": [
+            "Calderasib + Cetuximab + mFOLFOX6",
+            "mFOLFOX6"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "5-Fluorouracil",
+          "description": "Per label",
+          "armGroupLabels": [
+            "Calderasib + Cetuximab + mFOLFOX6",
+            "mFOLFOX6"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Cetuximab",
+          "description": "Per label",
+          "armGroupLabels": [
+            "Calderasib + Cetuximab + mFOLFOX6"
+          ],
+          "otherNames": [
+            "Erbitux"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab",
+          "description": "Per label",
+          "armGroupLabels": [
+            "mFOLFOX6"
+          ],
+          "otherNames": [
+            "Avastin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Bevacizumab biosimilar",
+          "description": "Per label",
+          "armGroupLabels": [
+            "mFOLFOX6"
+          ],
+          "otherNames": [
+            "MVASI"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants Experiencing Dose-Limiting Toxicity (DLT)",
+          "description": "A DLT is defined as the occurrence of protocol-specified toxicities if assessed by the investigator to be possibly, probably, or definitely related to study intervention administration.",
+          "timeFrame": "Up to approximately 28 days"
+        },
+        {
+          "measure": "Part 1: Number of Participants Who Experience an Adverse Event (AE)",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of study intervention, whether or not considered related to the study intervention. An AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of a study intervention.",
+          "timeFrame": "Up to approximately 44 months"
+        },
+        {
+          "measure": "Part 1: Number of Participants Who Discontinue Study Treatment Due to an AE",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of study intervention, whether or not considered related to the study intervention. An AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of a study intervention.",
+          "timeFrame": "Up to approximately 44 months"
+        },
+        {
+          "measure": "Progression Free Survival (PFS)",
+          "description": "PFS is defined as the time from randomization to the first documented disease progression or death due to any cause, whichever occurs first.",
+          "timeFrame": "Up to approximately 44 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nThe main inclusion criteria include but are not limited to the following:\n\n* Has a histologically confirmed diagnosis of locally advanced unresectable or metastatic (unresectable Stage III or Stage IV as defined by American Joint Committee on Cancer \\[AJCC\\] eighth edition) colorectal adenocarcinoma\n* Part 2 only: Has not received systemic anticancer therapy for locally advanced unresectable or metastatic colorectal cancer; an exception is permitted for 1-2 cycles of FOLFOX or 1 cycle of CAPOX as optional chemotherapy before or during the screening period\n* Demonstrates presence of a Kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C) mutation\n* Human immunodeficiency virus (HIV)-infected participants must have well controlled HIV on antiretroviral therapy (ART)\n* Participants who are Hepatitis B surface antigen (HBsAg) positive are eligible if they have received hepatitis B virus (HBV) antiviral therapy and have undetectable HBV viral load\n* Participants with history of hepatitis C virus (HCV) infection are eligible if HCV viral load is undetectable\n\nExclusion Criteria:\n\nThe main exclusion criteria include but are not limited to the following:\n\n* Has active inflammatory bowel disease requiring immunosuppressive medication or previous clear history of inflammatory bowel disease (eg, Crohn's disease, ulcerative colitis, chronic diarrhea)\n* Has uncontrolled, significant cardiovascular disease or cerebrovascular disease\n* Has known partial or complete dihydropyrimidine dehydrogenase (DPD) deficiency\n* HIV-infected participants with a history of Kaposi's sarcoma and/or Multicentric Castleman's Disease\n* Has received prior systemic anticancer therapy including investigational agents within 4 weeks before randomization, with the exception of the optional chemotherapy\n* Has 1 or more conditions that, in the opinion of the investigator, make the participant ineligible for treatment with bevacizumab\n* Has known additional malignancy that is progressing or has required active treatment within the past 3 years\n* Has known active central nervous system (CNS) metastases and/or carcinomatous meningitis or leptomeningeal disease\n* Has active infection requiring systemic therapy\n* Has not adequately recovered from major surgery or have ongoing surgical complications\n* Has a history of (noninfectious) pneumonitis/interstitial lung disease that required steroids or has current pneumonitis/interstitial lung disease",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic - Arizona ( Site 0090)",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Orange Coast Memorial Medical Center ( Site 2007)",
+          "status": "RECRUITING",
+          "city": "Fountain Valley",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Los Angeles Hematology Oncology Medical Group ( Site 0084)",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Davis (UC Davis) Comprehensive Cancer Center ( Site 2021)",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology - Santa Monica ( Site 0088)",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Health - Harmony-Cancer Care and Hematology - Ft. Collins ( Site 0087)",
+          "status": "RECRUITING",
+          "city": "Fort Collins",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers (RMCC) ( Site 8000)",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - South ( Site 7002)",
+          "status": "RECRUITING",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Florida ( Site 0092)",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Orlando Health Cancer Institute ( Site 0065)",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - North ( Site 7001)",
+          "status": "RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - East ( Site 7000)",
+          "status": "RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Piedmont Atlanta Hospital ( Site 2002)",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Alphonsus Regional Medical Center ( Site 0085)",
+          "status": "RECRUITING",
+          "city": "Boise",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Endeavor Health ( Site 2027)",
+          "status": "RECRUITING",
+          "city": "Evanston",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Accellacare of Duly ( Site 2015)",
+          "status": "RECRUITING",
+          "city": "Lisle",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Franciscan Health ( Site 2025)",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa ( Site 0074)",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky ( Site 0055)",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Norton Cancer Institute, Audubon Hospital Campus ( Site 0054)",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland ( Site 2016)",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Greater Baltimore Medical Center ( Site 0068)",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Rochester, Minnesota ( Site 0091)",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Hattiesburg Clinic ( Site 0064)",
+          "status": "RECRUITING",
+          "city": "Hattiesburg",
+          "state": "Mississippi",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Cancer Institute ( Site 0082)",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Health St. Vincent Regional Hospital - Cancer Centers of Montana ( Site 2000)",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "University Of Nebraska Medical Center ( Site 0078)",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Comprehensive Cancer Centers of Nevada ( Site 2026)",
+          "status": "RECRUITING",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Regional Medical Center ( Site 0056)",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center ( Site 0060)",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health System ( Site 0093)",
+          "status": "RECRUITING",
+          "city": "Summit",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "San Juan Oncology Associates, P.C ( Site 2011)",
+          "status": "RECRUITING",
+          "city": "Farmington",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center ( Site 0095)",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Ellis Hospital ( Site 0098)",
+          "status": "RECRUITING",
+          "city": "Schenectady",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "WakeMed Raleigh Campus ( Site 0094)",
+          "status": "RECRUITING",
+          "city": "Raleigh",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital South ( Site 0075)",
+          "status": "RECRUITING",
+          "city": "Centerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center ( Site 2005)",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Toledo Medical Center ( Site 2001)",
+          "status": "RECRUITING",
+          "city": "Toledo",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Luke's University Health Network ( Site 2014)",
+          "status": "RECRUITING",
+          "city": "Easton",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center ( Site 2024)",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - DFW ( Site 8002)",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Medical Center ( Site 0059)",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Northeast Texas ( Site 8001)",
+          "status": "RECRUITING",
+          "city": "Denison",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - San Antonio ( Site 8004)",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Cancer Trials of Utah ( Site 0086)",
+          "status": "RECRUITING",
+          "city": "Ogden",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia ( Site 0080)",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC ( Site 0069)",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center ( Site 0076)",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "West Virginia University ( Site 2017)",
+          "status": "RECRUITING",
+          "city": "Morgantown",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin ( Site 2003)",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Centro de Oncologia e Investigacion Buenos Aires COIBA ( Site 0110)",
+          "status": "RECRUITING",
+          "city": "Berazategui",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Italiano de Buenos Aires ( Site 0102)",
+          "status": "RECRUITING",
+          "city": "Ciudad Autonoma de Buenos Aires",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto Alexander Fleming ( Site 0101)",
+          "status": "RECRUITING",
+          "city": "Mar del Plata",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Fundacion Estudios Clinicos ( Site 0105)",
+          "status": "RECRUITING",
+          "city": "Rosario",
+          "state": "Santa Fe Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Sanatorio Parque ( Site 0103)",
+          "status": "RECRUITING",
+          "city": "Rosario",
+          "state": "Santa Fe Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Privado Universitario de Córdoba ( Site 0108)",
+          "status": "RECRUITING",
+          "city": "Córdoba",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Wollongong Hospital ( Site 0453)",
+          "status": "RECRUITING",
+          "city": "Wollongong",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Sunshine Coast University Hospital ( Site 0451)",
+          "status": "RECRUITING",
+          "city": "Birtinya",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Health ( Site 0454)",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Western Health-Sunshine & Footscray Hospitals ( Site 0450)",
+          "status": "RECRUITING",
+          "city": "St Albans",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Hospital de Câncer de Recife ( Site 0158)",
+          "status": "RECRUITING",
+          "city": "Recife",
+          "state": "Pernambuco",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital de Caridade de Ijuí ( Site 0150)",
+          "status": "RECRUITING",
+          "city": "Ijuí",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Associação Hospitalar Beneficente São Vicente de Paulo ( Site 0153)",
+          "status": "RECRUITING",
+          "city": "Passo Fundo",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital Nossa Senhora da Conceição ( Site 0156)",
+          "status": "RECRUITING",
+          "city": "Porto Alegre",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "CEPEN - Centro de Pesquisa e Ensino em Oncologia de Santa Catarina ( Site 0157)",
+          "status": "RECRUITING",
+          "city": "Florianópolis",
+          "state": "Santa Catarina",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Fundação Pio XII - Hospital de Câncer de Barretos ( Site 0155)",
+          "status": "RECRUITING",
+          "city": "Barretos",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Fundação Faculdade Regional de Medicina de São José do Rio Preto ( Site 0159)",
+          "status": "RECRUITING",
+          "city": "São José do Rio Preto",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "COE Ensino e Pesquisa ( Site 0151)",
+          "status": "RECRUITING",
+          "city": "São José dos Campos",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Instituto do Cancer Arnaldo Vieira de Carvalho ( Site 0160)",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "IBCC - Núcleo de Pesquisa e Ensino ( Site 0154)",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Cancercare Manitoba ( Site 0009)",
+          "status": "RECRUITING",
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "country": "Canada"
+        },
+        {
+          "facility": "Moncton Hospital - Horizon Health Network ( Site 0011)",
+          "status": "RECRUITING",
+          "city": "Moncton",
+          "state": "New Brunswick",
+          "country": "Canada"
+        },
+        {
+          "facility": "London Health Sciences Centre ( Site 0012)",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Centre ( Site 0001)",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "CIUSSS- saguenay-Lac-Saint-Jean ( Site 0007)",
+          "status": "RECRUITING",
+          "city": "Chicoutimi",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Jewish General Hospital ( Site 0006)",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CIDO SpA ( Site 0212)",
+          "status": "RECRUITING",
+          "city": "Temuco",
+          "state": "Araucania",
+          "country": "Chile"
+        },
+        {
+          "facility": "Clínica Puerto Montt ( Site 0206)",
+          "status": "RECRUITING",
+          "city": "Port Montt",
+          "state": "Los Lagos Region",
+          "country": "Chile"
+        },
+        {
+          "facility": "Oncocentro Valdivia ( Site 0204)",
+          "status": "RECRUITING",
+          "city": "Valdivia",
+          "state": "Los Ríos Region",
+          "country": "Chile"
+        },
+        {
+          "facility": "Fundacion Arturo Lopez Perez ( Site 0201)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Centro de Oncología de Precisión ( Site 0207)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Clínica UC San Carlos de Apoquindo ( Site 0211)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "CECIM ( Site 0210)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Bradfordhill ( Site 0200)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Clínica RedSalud Vitacura ( Site 0202)",
+          "status": "RECRUITING",
+          "city": "Vitacura",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "ONCOCENTRO APYS ( Site 0203)",
+          "status": "RECRUITING",
+          "city": "Viña del Mar",
+          "state": "Valparaiso",
+          "country": "Chile"
+        },
+        {
+          "facility": "Anhui Provincial Cancer Hospital ( Site 0803)",
+          "status": "RECRUITING",
+          "city": "Hefei",
+          "state": "Anhui",
+          "country": "China"
+        },
+        {
+          "facility": "The Second Affiliated Hospital of Anhui Medical University ( Site 0813)",
+          "status": "RECRUITING",
+          "city": "Hefei",
+          "state": "Anhui",
+          "country": "China"
+        },
+        {
+          "facility": "Peking Union Medical College Hospital ( Site 0824)",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Peking University First Hospital(Daxing Area) ( Site 0838)",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Chongqing University Cancer Hospital ( Site 0808)",
+          "status": "RECRUITING",
+          "city": "Chongqing",
+          "state": "Chongqing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Chongqing University Three Gorges Hospital ( Site 0837)",
+          "status": "RECRUITING",
+          "city": "Wanzhou",
+          "state": "Chongqing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Fujian Cancer Hospital ( Site 0807)",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xiamen University ( Site 0806)",
+          "status": "RECRUITING",
+          "city": "Xiamen",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "Zhongshan Hospital Affiliated to Xiamen University ( Site 1902)",
+          "status": "RECRUITING",
+          "city": "Xiamen",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "Sun Yat-Sen University Cancer Center ( Site 0800)",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Southern Medical University Nanfang Hospital ( Site 0812)",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "The Sixth Affiliated Hospital of Sun Yat-sen University ( Site 0828)",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "The University of Hong Kong - Shenzhen Hospital ( Site 1903)",
+          "status": "RECRUITING",
+          "city": "Shenzhen",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Guangxi Medical University Affiliated Tumor Hospital ( Site 0804)",
+          "status": "RECRUITING",
+          "city": "Nanning",
+          "state": "Guangxi",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital ( Site 0847)",
+          "status": "RECRUITING",
+          "city": "Harbin",
+          "state": "Heilongjiang",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital ( Site 0822)",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Tongji Hospital Tongji Medical,Science & Technology ( Site 0839)",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Hubei Cancer Hospital ( Site 0814)",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Hunan Cancer Hospital ( Site 0815)",
+          "status": "RECRUITING",
+          "city": "Changsha",
+          "state": "Hunan",
+          "country": "China"
+        },
+        {
+          "facility": "The Third Xiangya Hospital of Central South University ( Site 0834)",
+          "status": "RECRUITING",
+          "city": "Changsha",
+          "state": "Hunan",
+          "country": "China"
+        },
+        {
+          "facility": "Nanjing Drum Tower Hospital The Affiliated Hospital of Nanjing University Medical School ( Site 0825)",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Nanchang University ( Site 0826)",
+          "status": "RECRUITING",
+          "city": "Nanchang",
+          "state": "Jiangxi",
+          "country": "China"
+        },
+        {
+          "facility": "Jilin Cancer Hospital ( Site 0830)",
+          "status": "RECRUITING",
+          "city": "Changchun",
+          "state": "Jilin",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xi an Jiaotong University ( Site 0802)",
+          "status": "RECRUITING",
+          "city": "Xi'an",
+          "state": "Shaanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Jinan Central Hospital ( Site 0817)",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Shandong Cancer Hospital ( Site 1901)",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Zhongshan Hospital of Fudan University ( Site 0832)",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Center ( Site 0816)",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Shanghai Renji Hospital Affiliated to Jiao Tong University ( Site 1906)",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "First Affiliated Hospital of Shanxi Medical University ( Site 0843)",
+          "status": "RECRUITING",
+          "city": "Taiyuan",
+          "state": "Shanxi",
+          "country": "China"
+        },
+        {
+          "facility": "West China Hospital, Sichuan University ( Site 0805)",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "Sichuan Cancer hospital. ( Site 0831)",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "First Affiliated Hospital of Kunming Medical University ( Site 0845)",
+          "status": "RECRUITING",
+          "city": "Kunming",
+          "state": "Yunnan",
+          "country": "China"
+        },
+        {
+          "facility": "The Second Affiliated Hospital Zhejiang University School of Medicine ( Site 0801)",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Zhejiang Cancer Hospital ( Site 0821)",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Wenzhou Medical University ( Site 0840)",
+          "status": "RECRUITING",
+          "city": "Wenzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Hospital Universitario San Ignacio ( Site 0254)",
+          "status": "RECRUITING",
+          "city": "Bogota",
+          "state": "Cundinamarca",
+          "country": "Colombia"
+        },
+        {
+          "facility": "IMAT S.A.S ( Site 0252)",
+          "status": "RECRUITING",
+          "city": "Montería",
+          "state": "Departamento de Córdoba",
+          "country": "Colombia"
+        },
+        {
+          "facility": "Oncologos Del Occidente ( Site 0255)",
+          "status": "RECRUITING",
+          "city": "Pereira",
+          "state": "Risaralda Department",
+          "country": "Colombia"
+        },
+        {
+          "facility": "Tampere University Hospital ( Site 1001)",
+          "status": "RECRUITING",
+          "city": "Tampere",
+          "state": "Pirkanmaa",
+          "country": "Finland"
+        },
+        {
+          "facility": "Helsinki University Hospital - Comprehensive Cancer Center (HYKS - Syöpäkeskus) ( Site 1000)",
+          "status": "RECRUITING",
+          "city": "Helsinki",
+          "state": "Uusimaa",
+          "country": "Finland"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Nice - Hôpital l'Archet ( Site 1058)",
+          "status": "RECRUITING",
+          "city": "Nice",
+          "state": "Alpes-Maritimes",
+          "country": "France"
+        },
+        {
+          "facility": "Centre François Baclesse ( Site 1061)",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "state": "Calvados",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Rangueil ( Site 1063)",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "state": "Haute-Garonne",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Limoges - Hôpital Dupuytren ( Site 1064)",
+          "status": "RECRUITING",
+          "city": "Limoges",
+          "state": "Limousin",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Régional Universitaire de Nancy - Hôpitaux de Brabois ( Site 1053)",
+          "status": "RECRUITING",
+          "city": "Vandœuvre-lès-Nancy",
+          "state": "Lorraine",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Jean Godinot ( Site 1054)",
+          "status": "RECRUITING",
+          "city": "Reims",
+          "state": "Marne",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de Cancérologie de l'Ouest ( Site 1062)",
+          "status": "RECRUITING",
+          "city": "Angers",
+          "state": "Pays de la Loire Region",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Charles Nicolle ( Site 1066)",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "state": "Seine-Maritime",
+          "country": "France"
+        },
+        {
+          "facility": "Sainte Catherine Institut du Cancer Avignon Provence ( Site 1065)",
+          "status": "RECRUITING",
+          "city": "Avignon",
+          "state": "Vaucluse",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint Antoine ( Site 1051)",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Européen Georges Pompidou ( Site 1050)",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "state": "Île-de-France Region",
+          "country": "France"
+        },
+        {
+          "facility": "Kliniken Essen-Mitte, Evangelische Huyssens-Stiftung ( Site 1104)",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 1101)",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Katholisches Marienkrankenhaus gGmbH ( Site 1103)",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Asklepios Klinik Altona ( Site 1100)",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Prince of Wales Hospital. ( Site 0500)",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Queen Mary Hospital ( Site 0501)",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Pécsi Tudományegyetem Klinikai Központ-Onkoterápiás Intézet ( Site 1204)",
+          "status": "RECRUITING",
+          "city": "Pécs",
+          "state": "Baranya",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Semmelweis Egyetem-Belgyógyászati és Hematológiai Klinika ( Site 1200)",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Rambam Health Care Campus ( Site 1253)",
+          "status": "RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Hadassah Medical Center ( Site 1252)",
+          "status": "RECRUITING",
+          "city": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "Rabin Medical Center ( Site 1251)",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sheba Medical Center ( Site 1254)",
+          "status": "RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sourasky Medical Center ( Site 1255)",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "AOU Cagliari ( Site 1306)",
+          "status": "RECRUITING",
+          "city": "Monserrato",
+          "state": "Cagliari",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST Grande Ospedale Metropolitano Niguarda ( Site 1300)",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "state": "Lombardy",
+          "country": "Italy"
+        },
+        {
+          "facility": "INOC - Istituto Nazionale Oncologico Candiolo ( Site 1308)",
+          "status": "RECRUITING",
+          "city": "Candiolo",
+          "state": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale San Raffaele. ( Site 1305)",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria dell'Università \"Luigi Van-UOC Oncoematologia ( Site 1302)",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Oncologico Veneto IRCCS ( Site 1307)",
+          "status": "RECRUITING",
+          "city": "Padova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda USL della Romagna ( Site 1303)",
+          "status": "RECRUITING",
+          "city": "Ravenna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Integrata Verona - Ospedale Borgo Roma ( Site 1304)",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Aichi Cancer Center ( Site 0855)",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East ( Site 0851)",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Teine Keijinkai Hospital ( Site 0864)",
+          "status": "RECRUITING",
+          "city": "Sapporo",
+          "state": "Hokkaido",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kagawa University Hospital ( Site 0861)",
+          "status": "RECRUITING",
+          "city": "Kita-gun",
+          "state": "Kagawa-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanagawa Cancer Center ( Site 0865)",
+          "status": "RECRUITING",
+          "city": "Yokohama",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tohoku University Hospital ( Site 0853)",
+          "status": "RECRUITING",
+          "city": "Sendai",
+          "state": "Miyagi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital ( Site 0854)",
+          "status": "RECRUITING",
+          "city": "Sakai",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Saitama Medical University International Medical Center ( Site 0860)",
+          "status": "RECRUITING",
+          "city": "Hidaka",
+          "state": "Saitama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Saitama Prefectural Cancer Center ( Site 0857)",
+          "status": "RECRUITING",
+          "city": "Kitaadachi-gun",
+          "state": "Saitama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shizuoka Cancer Center ( Site 0856)",
+          "status": "RECRUITING",
+          "city": "Sunto-gun",
+          "state": "Shizuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Nippon Medical School Hospital ( Site 0859)",
+          "status": "RECRUITING",
+          "city": "Bunkyo",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital ( Site 0850)",
+          "status": "RECRUITING",
+          "city": "Chūō",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Cancer Institute Hospital of JFCR ( Site 0863)",
+          "status": "RECRUITING",
+          "city": "Koto",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Chiba Cancer Center ( Site 0858)",
+          "status": "RECRUITING",
+          "city": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyushu University Hospital ( Site 0862)",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka Prefectural Hospital Organization Osaka International Cancer Institute ( Site 0852)",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hospital Pulau Pinang ( Site 0550)",
+          "status": "RECRUITING",
+          "city": "George Town",
+          "state": "Pulau Pinang",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "National Cancer Institute ( Site 0552)",
+          "status": "RECRUITING",
+          "city": "Putrajaya",
+          "state": "Putrajaya",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Sarawak General Hospital ( Site 0551)",
+          "status": "RECRUITING",
+          "city": "Kuching",
+          "state": "Sarawak",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Centro de Inmuno Oncología de Occidente SA de CV ( Site 0403)",
+          "status": "RECRUITING",
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Higiea Oncologia ( Site 0404)",
+          "status": "RECRUITING",
+          "city": "Mexico City",
+          "state": "Mexico City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Laboratorio de Patología Clínica del Hospital Universitario \"Dr. José Eleuterio González\" ( Site 0401)",
+          "status": "RECRUITING",
+          "city": "Monterrey",
+          "state": "Nuevo León",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Oncare Oncology (Servicios de Oncologia Médica Integral S.A. de C.V. - unidad San Pedro) ( Site 0407)",
+          "status": "RECRUITING",
+          "city": "San Pedro Garza García",
+          "state": "Nuevo León",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Centro de Investigación Oncológica Galerías SC ( Site 0408)",
+          "status": "RECRUITING",
+          "city": "Aguascalientes",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Centro de Investigacion Clinica de Oaxaca ( Site 0402)",
+          "status": "RECRUITING",
+          "city": "Oaxaca City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Radboudumc ( Site 1354)",
+          "status": "RECRUITING",
+          "city": "Nijmegen",
+          "state": "Gelderland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Amphia Ziekenhuis, locatie Breda Molengracht ( Site 1352)",
+          "status": "RECRUITING",
+          "city": "Breda",
+          "state": "North Brabant",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Amsterdam UMC, locatie VUmc ( Site 1351)",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "state": "North Holland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus Medisch Centrum ( Site 1353)",
+          "status": "RECRUITING",
+          "city": "Rotterdam",
+          "state": "South Holland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Mary Mediatrix Medical Center ( Site 0600)",
+          "status": "RECRUITING",
+          "city": "Lipa",
+          "state": "Batangas",
+          "country": "Philippines"
+        },
+        {
+          "facility": "Davao Doctors Hospital ( Site 0603)",
+          "status": "RECRUITING",
+          "city": "Davao City",
+          "state": "Davao Del Sur",
+          "country": "Philippines"
+        },
+        {
+          "facility": "Cebu Doctors University Hospital ( Site 0602)",
+          "status": "RECRUITING",
+          "city": "Cebu",
+          "country": "Philippines"
+        },
+        {
+          "facility": "Wielkopolskie Centrum Onkologii im. Marii Skłodowskiej-Curie ( Site 1457)",
+          "status": "RECRUITING",
+          "city": "Poznan",
+          "state": "Greater Poland Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie - P-Klinika Onkologii i Radioterapii ( Site 1451)",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "state": "Masovian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Mrukmed ( Site 1450)",
+          "status": "RECRUITING",
+          "city": "Rzeszów",
+          "state": "Podkarpackie Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii - Oddzial w Gliwicach ( Site 1452)",
+          "status": "RECRUITING",
+          "city": "Gliwice",
+          "state": "Silesian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Szpital Wojewódzki im. Mikoaja Kopernika w Koszalinie ( Site 1456)",
+          "status": "RECRUITING",
+          "city": "Koszalin",
+          "state": "West Pomeranian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Institutul Oncologic Cluj ( Site 1502)",
+          "status": "RECRUITING",
+          "city": "Cluj-Napoca",
+          "state": "Cluj",
+          "country": "Romania"
+        },
+        {
+          "facility": "SC Radiotherapy Center Cluj SRL-Oncologie Medicala ( Site 1501)",
+          "status": "RECRUITING",
+          "city": "Cluj-Napoca",
+          "state": "Cluj",
+          "country": "Romania"
+        },
+        {
+          "facility": "Centrul de Oncologie Sfantul Nectarie-Medical ( Site 1500)",
+          "status": "RECRUITING",
+          "city": "Craiova",
+          "state": "Dolj",
+          "country": "Romania"
+        },
+        {
+          "facility": "Fundeni Clinical Institute-Medical Oncology ( Site 1504)",
+          "status": "RECRUITING",
+          "city": "Bucharest",
+          "country": "Romania"
+        },
+        {
+          "facility": "Institutul Regional de Oncologie ( Site 1505)",
+          "status": "RECRUITING",
+          "city": "Iași",
+          "country": "Romania"
+        },
+        {
+          "facility": "National Cancer Centre Singapore ( Site 0650)",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "state": "Central Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "National Cancer Center ( Site 0702)",
+          "status": "RECRUITING",
+          "city": "Goyang-si",
+          "state": "Kyonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital ( Site 0705)",
+          "status": "RECRUITING",
+          "city": "Seongnam-si",
+          "state": "Kyonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University of Korea St. Vincent s Hospital ( Site 0703)",
+          "status": "RECRUITING",
+          "city": "Suwon",
+          "state": "Kyonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center ( Site 0708)",
+          "status": "RECRUITING",
+          "city": "Gangnam",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center ( Site 0707)",
+          "status": "RECRUITING",
+          "city": "Songpa-gu",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Kyungpook National University Chilgok Hospital ( Site 0701)",
+          "status": "RECRUITING",
+          "city": "Buk-Gu",
+          "state": "Taegu-Kwangyokshi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital ( Site 0706)",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Korea University Guro Hospital ( Site 0704)",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Institut Català d'Oncologia (ICO) - Badalona ( Site 1552)",
+          "status": "RECRUITING",
+          "city": "Badalona",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Marqués de Valdecilla ( Site 1551)",
+          "status": "RECRUITING",
+          "city": "Santander",
+          "state": "Cantabria",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Insular de Gran Canaria ( Site 1558)",
+          "status": "RECRUITING",
+          "city": "Las Palmas de Gran Canaria",
+          "state": "Las Palmas",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Central de Asturias ( Site 1550)",
+          "status": "RECRUITING",
+          "city": "Oviedo",
+          "state": "Principality of Asturias",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron ( Site 1553)",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "HOSPITAL GENERAL UNIVERSITARIO GREGORIO MARAÑON ( Site 1554)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico San Carlos ( Site 1555)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "HOSPITAL UNIVERSITARIO VIRGEN DEL ROCIO ( Site 1556)",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Instituto Valenciano de Oncologia - IVO ( Site 1557)",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital ( Site 0754)",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital ( Site 0751)",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital ( Site 0752)",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Chang Gung Memorial Hospital - Linkou Branch ( Site 0753)",
+          "status": "RECRUITING",
+          "city": "Taoyuan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Hacettepe Universite Hastaneleri ( Site 1650)",
+          "status": "RECRUITING",
+          "city": "Sıhhiye",
+          "state": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Baskent University Dr. Turgut Noyan Research and Training Center ( Site 1652)",
+          "status": "RECRUITING",
+          "city": "Adana",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Gazi Universitesi ( Site 1651)",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Dicle Üniversitesi ( Site 1654)",
+          "status": "RECRUITING",
+          "city": "Diyarbakır",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Istanbul Universitesi Cerrahpasa ( Site 1656)",
+          "status": "RECRUITING",
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Ege Universitesi Hastanesi ( Site 1653)",
+          "status": "RECRUITING",
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "MNE \"Clinical Center of Oncology, Hematology, Transplantology and Palliative Care of CRC\" ( Site 1706)",
+          "status": "RECRUITING",
+          "city": "Cherkasy",
+          "state": "Cherkasy Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "RMNE \"Bukovyna Clinical Oncology Center\" ( Site 1709)",
+          "status": "RECRUITING",
+          "city": "Chernivtsi",
+          "state": "Chernivetska Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "MNPE \"Prykarpattia Clinical Oncology Center of Ivano-Frankivsk Regional Council\" ( Site 1701)",
+          "status": "RECRUITING",
+          "city": "Ivano-Frankivsk",
+          "state": "Ivano-Frankivsk Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "CNE \"Regional Clinical Oncology Center of the Kirovohrad Regional Council\" ( Site 1702)",
+          "status": "RECRUITING",
+          "city": "Kropyvnytskyi",
+          "state": "Kirovohrad Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "MNPE LTMU Multidisc. Clin. Hosp. of Emerg. and Intens. Care ( Site 1708)",
+          "status": "RECRUITING",
+          "city": "Lviv",
+          "state": "Lviv Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "ME \"Rivne Regional Antitumor Center\" Rivne Regional Council ( Site 1714)",
+          "status": "RECRUITING",
+          "city": "Rivne",
+          "state": "Rivne Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "MNE \"Central City Hospital\" ( Site 1711)",
+          "status": "COMPLETED",
+          "city": "Rivne",
+          "state": "Rivne Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "ME \"Volyn Regional Clinical Hospital\" of the VRC ( Site 1712)",
+          "status": "RECRUITING",
+          "city": "Lutsk",
+          "state": "Volyn Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "Uzhgorod Central City Clinical Hospital ( Site 1700)",
+          "status": "RECRUITING",
+          "city": "Uzhhorod",
+          "state": "Zakarpattia Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "Medical Center \"Universal Clinic \"Oberig\" of Limited Liability Company \"Kapytal\" ( Site 1704)",
+          "status": "RECRUITING",
+          "city": "Kyiv",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "SI \"National Institute of Surgery and Transplantology named after O. O. Shalimov\" ( Site 1713)",
+          "status": "RECRUITING",
+          "city": "Kyiv",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "LLC \"MEDICAL CENTER DOBROBUT-CLINIC\" ( Site 1703)",
+          "status": "RECRUITING",
+          "city": "Kyiv",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "Heartlands Hospital ( Site 1759)",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "England",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College London Hospitals ( Site 1750)",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "London, City of",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Churchill Hospital ( Site 1756)",
+          "status": "RECRUITING",
+          "city": "Oxford",
+          "state": "Oxfordshire",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital Coventry & Warwickshire ( Site 1761)",
+          "status": "RECRUITING",
+          "city": "Coventry",
+          "state": "Warwickshire",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Velindre Cancer Centre Hospital ( Site 1753)",
+          "status": "RECRUITING",
+          "city": "Cardiff",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust ( Site 1755)",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003110",
+          "term": "Colonic Neoplasms"
+        },
+        {
+          "id": "D012004",
+          "term": "Rectal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

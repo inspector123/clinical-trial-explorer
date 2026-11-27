@@ -1,0 +1,1394 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04031677",
+      "briefTitle": "Surgery With or Without Neoadjuvant Chemotherapy in High Risk RetroPeritoneal Sarcoma",
+      "officialTitle": "A Randomized Phase III Study of Neoadjuvant Chemotherapy Followed by Surgery Versus Surgery Alone for Patients With High Risk RetroPeritoneal Sarcoma (RPS)",
+      "acronym": "STRASS2"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-01-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-04-21",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-04-21",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-07-22",
+      "studyFirstSubmitQcDate": "2019-07-22",
+      "studyFirstPostDateStruct": {
+        "date": "2019-07-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "European Organisation for Research and Treatment of Cancer - EORTC",
+        "class": "NETWORK"
+      },
+      "collaborators": [
+        {
+          "name": "Canadian Cancer Trials Group",
+          "class": "NETWORK"
+        },
+        {
+          "name": "ECOG-ACRIN Cancer Research Group",
+          "class": "NETWORK"
+        },
+        {
+          "name": "Anticancer Fund, Belgium",
+          "class": "OTHER"
+        },
+        {
+          "name": "Australia and New Zealand Sarcoma Association",
+          "class": "OTHER"
+        },
+        {
+          "name": "Japan Clinical Oncology Group",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multicenter, randomized, open label phase lll trial to assess whether preoperative chemotherapy, as an adjunct to curative-intent surgery, improves the prognosis of high risk DDLPS (dedifferentiated Liposarcoma) and LMS (Leiomyosarcoma) patients as measured by disease free survival.\n\nAfter confirmation of eligibility criteria, patients will be randomized to either the standard arm or experimental arm.",
+      "detailedDescription": "Standard arm:\n\n* Large en-bloc curative-intent surgery within 4 weeks following randomization- Experimental arm\n\nExperimental arm:\n\n* 3 cycles of neoadjuvant chemotherapy starting within 2 weeks following randomization:\n\n  * High grade LPS: ADM (doxorubicin) 75 mg/m2 (or the equivalent EpiADM 120 mg/m2) + ifosfamide 9 g/m3 Q3 weeks.\n  * LMS: ADM 75 mg/m2 + DTIC (dacarbazine) 1 g/m2 Q3 weeks\n* re-assessment of operability\n* curative-intent surgery within 3-6 weeks of last cycle of chemotherapy"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Retroperitoneal Sarcoma",
+        "Liposarcoma",
+        "Leiomyosarcoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 250,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Standard arm",
+          "type": "OTHER",
+          "description": "Surgery alone",
+          "interventionNames": [
+            "Procedure: Surgery"
+          ]
+        },
+        {
+          "label": "Experimental arm",
+          "type": "EXPERIMENTAL",
+          "description": "Preoperative chemotherapy and surgery",
+          "interventionNames": [
+            "Drug: Preoperative chemotherapy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Surgery",
+          "description": "Large en-bloc curative-intent surgery",
+          "armGroupLabels": [
+            "Standard arm"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Preoperative chemotherapy",
+          "description": "* High grade LPS: ADM 75 mg/m2 (or the equivalent EpiADM 120 mg/m2) + ifosfamide 9 g/m2 Q3 weeks\n* LMS: ADM 75 mg/m2 + DTIC 1g/m2 Q3 weeks\n\nNote: the recommended dose of Doxorubicin (or Epirubicin) can be modified according to national/institutional guidelines, given that the minimal threshold must be Doxorubicin 60 mg/m2 per cycle (or the equivalent Epirubicin 95 mg/m2 per cycle); the recommended dose of Ifosfamide can be modified according to national/institutional guidelines, given that the minimal threshold must be 7.5 g/m2 per cycle; the recommended dose of Dacarbazine can be modified according to national/institutional guidelines, given that the minimal threshold must be 900 mg/m2 per cycle. The schedule of administration of above chemotherapies can be modified according to national/institutional guidelines provided that the minimal threshold of doses, and the treatment periods with chemotherapies remain the same.",
+          "armGroupLabels": [
+            "Experimental arm"
+          ],
+          "otherNames": [
+            "neoadjuvant chemotherapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Disease free survival",
+          "description": "Disease free survival will be measured from the date of randomization (as reference) to the date of recurrence or death, whichever occurs first.",
+          "timeFrame": "7 years from first patient in"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "1. STRASS 2\n\n   Inclusion Criteria:\n   * Histologically proven primary high risk leiomyosarcoma (LMS) or Liposarcoma (LPS) of retroperitoneal space or infra-peritoneal spaces of pelvis.\n   * LMS:\n\n     * Any grade LMS can be included\n     * Minimum size of LMS tumor should be 5 cm\n   * LPS:\n\n     * Diagnosis should be confirmed based on MDM2 (Mouse double minute 2 homolog) and CDK4 (Cyclin-dependent kinase 4) expression on IHC (immunohistochemistry), while proof of MDM2 amplification is highly recommended.\n     * All grade 3 DDLPS can be included.\n     * DDLPS with confirmed grade 2 on biopsy can be included when:\n\n       * The grade 2 DDLPS has an FNCLCC score=5 (Fédération Nationale des Centres de Lutte Contre Le Cancer), and clear necrosis on imaging (whether or not present on the biopsy).\n       * The tumors carry a high risk gene profile as determined by the Complexity INdex in SARComas (CINSARC-high)\n     * Unifocal tumour\n     * Resectable tumour: resectability is based on pre-operative imaging (CT-abdomen, potentially also with MRI) and has to be defined by the local treating sarcoma team. A patient is not considered resectable when the expectation is that only an R2 resection is feasible.\n     * Criteria for non-resectability are:\n     * Involvement of the superior mesenteric artery, aorta, coeliac trunk and/or portal vein\n     * Involvement of bone\n     * Growth into the spinal canal\n     * Progression of retro-hepatic inferior vena cava leiomyosarcoma towards the right atrium\n     * Infiltration of multiple major organs like liver, pancreas and or major vessels\n     * Patient must have radiologically measurable disease (RECIST 1.1), as confirmed by imaging. CT thorax abdomen pelvis with IV contrast is the preferred imaging modality. In case of any contra-indications (medical or regulatory), it is allowed to perform a non-contrast CT thorax + MRI abdomen \\& pelvis\n     * Collection of tumour tissue for central pathology review is mandatory.\n     * For patients with LMS: if there is not enough tissue for assessing the grading, this is acceptable.\n     * If tumour tissue is not available for the central pathology review, patient will not be eligible.\n     * If the biopsy was not done or the FFPE of the biopsy not available but at least 10 unstained slides or one pathological block are available for the central review, that will be considered as acceptable.\n     * For the biopsy if fine needle aspiration (FNA) is performed instead of core needle biopsy (CNB) recommended by the standard guidelines, please contact the EORTC medical monitors for further evaluation.\n     * Collection of tumour tissue and blood samples for translational research is mandatory.\n     * In case there is not enough tissue for TR, a new biopsy is not required and if the patient fulfils all other eligibility criteria, he/she will be eligible.\n     * If the blood samples are not collected, patient will not be eligible.\n     * If the patient refuses the collection of biomaterial for TR, patient will not be eligible even if he/she fulfils all other eligibility criteria\n     * ≥ 18 years old (no upper age limit)\n     * WHO performance status ≤ 2\n     * Adequate haematological and organ function\n     * American Society of Anaesthesiologist (ASA) score \\< 3\n     * Women of childbearing potential (WOCBP) must have a negative serum pregnancy test within 3 days prior to randomization.\n\n   Note: a woman is considered of childbearing potential, i.e., fertile, if she is following menarche. She remains of childbearing potential until she becomes post-menopausal or permanently sterile.Permanent sterilisation methods include hysterectomy, bilateral salpingectomy and bilateral oophorectomy.\n\n   A postmenopausal state is defined as no menses for 12 months without an alternative medical cause. A high follicle stimulating hormone (FSH) level in the postmenopausal range may be used to confirm a post-menopausal state in women not using hormonal contraception or hormonal replacement therapy. However, in the absence of 12 consecutive months without menses, a single FSH measurement is insufficient.\n   * WOCBP in both arms should use highly effective birth control measures, during the study treatment period and for at least 6 months after the last dose of chemotherapy or date of surgery (except for women receiving chemotherapy with ifosfamide who should continue contraception until 1 year after last day of treatment). A highly effective method of birth control is defined as a method which results in a low failure rate (i.e., less than 1% per year) when used consistently and correctly.\n   * For men in the experimental arm: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraceptive measures, and agreement to refrain from donating sperm.\n   * Female subjects who are breast feeding should discontinue nursing prior to the first day of study treatment and until 6months after the last study treatment.\n   * Before patient randomization, written informed consent must be given according to ICH/GCP, and national/local regulations.\n\n   Exclusion criteria:\n   * Sarcoma originating from bone structure, abdominal or gynecological viscera\n   * Extension through the sciatic notch or across the diaphragm\n   * Metastatic disease\n   * Any previous surgery (excluding diagnostic biopsy), radiotherapy or systemic therapy for the present tumour\n   * Hypersensitivity to doxorubicin, ifosfamide, dacarbazine or to any of their metabolites or to any of their excipients\n   * Congestive heart failure\n   * Angina pectoris\n   * Myocardial infarction within 1 year before randomization\n   * Uncontrolled arterial hypertension defined as blood pressure ≥ 150/100 mm Hg despite optimal medical therapy.\n\n   Note: in case of high blood pressure: 1) initiation or adjustment of antihypertensive medication(s) is permitted prior to study entry; 2) blood pressure must be re-assessed on two occasions that are separated by a minimum of 1 hour. The mean SBP / DBP values from each blood pressure assessment must be ≤ 150/90mmHg in order for a patient to be eligible for the study.\n   * Uncontrolled cardiac arrhythmia\n   * Previous treatment with maximum cumulative doses (450mg/m² Doxorubicin or equivalent 900mg/m² Epirubicin) of doxorubicin, daunorubicin, epirubicin, idarubicin, and/or other anthracyclines and anthracenediones\n   * Active and uncontrolled infections\n   * Vaccination with live vaccines within 30 days prior to study entry\n   * Inflammation of the urinary bladder (interstitial cystitis) and/or obstructions of the urine flow.\n   * Other invasive malignancy within 5 years, with the exception of adequately treated non-melanoma skin cancer, localized cervical cancer, localized and Gleason ≤ 6prostate cancer.\n   * Uncontrolled severe illness, infection, medical condition (including uncontrolled diabetes), other than the primary LPS or LMS of the retroperitoneum.\n   * Female patients who are pregnant or breastfeeding or female and male patients of reproductive potential who are not willing to employ effective birth control method.\n   * Any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol and follow-up schedule; those conditions should be discussed with the patient before randomization in the trial\n   * Known contraindication to imaging tracer and to MRI\n2. Selection criteria for STREXIT 2\n\n   * Patients with histologically proven primary resectable localized high-risk DDLPS or LMS of retroperitoneal space or infra-peritoneal spaces of pelvis (as described in the inclusion criteria of STRASS 2) and amenable to receive chemotherapy but for whom the list of eligibility criteria for the study is too restrictive (tumour grading not available, inadequate organ function, concomitant diseases)\n   * Patients who meet all eligibility criteria of STRASS 2 but do not consent to randomization or are not enrolled for any other reason.\n   * Patients enrolled in a Registry collecting data on primary RPS patients in the centres participating in STRASS 2 (e.g., RESAR) and who satisfy the above criteria.\n3. Selection criteria for preferences for neoadjuvant chemotherapy in STRASS 2 substudy\n\nAll patients recruited to STRASS 2 in participating centres (Australia +/- international sites) that are able to read, comprehend and write in English at a sufficient level to complete study materials.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham Cancer Center",
+          "status": "WITHDRAWN",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Hospital in Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCI Health-Chao Family Comp CC and Ambulatory Care",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health/Chao Family Comprehensive Ca Ctr",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth University of Colorado Hospital",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital-Derby Care Center",
+          "status": "RECRUITING",
+          "city": "Derby",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center-Fairfield",
+          "status": "RECRUITING",
+          "city": "Fairfield",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center at Glastonbury",
+          "status": "RECRUITING",
+          "city": "Glastonbury",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center at Greenwich",
+          "status": "RECRUITING",
+          "city": "Greenwich",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Guiford",
+          "status": "RECRUITING",
+          "city": "Guilford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Ctr at Saint Francis",
+          "status": "RECRUITING",
+          "city": "Hartford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale-New Haven Hospital North Haven Medical Center",
+          "status": "RECRUITING",
+          "city": "North Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center at Long Ridge",
+          "status": "RECRUITING",
+          "city": "Stamford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center-Trumbull",
+          "status": "RECRUITING",
+          "city": "Trumbull",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital-Waterbury Care Center",
+          "status": "RECRUITING",
+          "city": "Waterbury",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Waterford",
+          "status": "RECRUITING",
+          "city": "Waterford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Univ of Florida Health Science Ctr - Gainesville",
+          "status": "RECRUITING",
+          "city": "Gainesville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center-International Plaza",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center - McKinley Campus",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital Midtown",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "WITHDRAWN",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Rush University Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois at Chicago MBCCOP",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Midwestern Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Zion",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana Univ/Melvin and Bren Simon Cancer Center",
+          "status": "WITHDRAWN",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center-Overland Park",
+          "status": "RECRUITING",
+          "city": "Overland Park",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Hospital-Westwood Cancer Ctr",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "James Graham Brown Ca Ctr at Univ of Louisville",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "UofL Health Medical Center Northeast",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "LSU Health Baton Rouge-North Clinic",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Our Lady of The Lake Hospital",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Our Lady of the Lake Physician Group",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Univ/Sidney Kimmel Cancer Center",
+          "status": "WITHDRAWN",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber/Harvard Cancer Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Joe Lueken Cancer Center",
+          "status": "RECRUITING",
+          "city": "Bemidji",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center-West County",
+          "status": "RECRUITING",
+          "city": "Creve Coeur",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine - Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center-South Country",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Bellevue",
+          "status": "RECRUITING",
+          "city": "Bellevue",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Bellevue",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Dartmouth Hitchcock Med Ctr/Dartmouth Cancer Ctr",
+          "status": "WITHDRAWN",
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "country": "United States"
+        },
+        {
+          "facility": "Cooper Hospital University Medical Center",
+          "status": "RECRUITING",
+          "city": "Camden",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "HMH-Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Jersey Shore University Medical Center",
+          "status": "RECRUITING",
+          "city": "Neptune City",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at From Road",
+          "status": "RECRUITING",
+          "city": "Paramus",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health/Center for Advanced Medicine",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "North Shore University Hospital",
+          "status": "RECRUITING",
+          "city": "Manhasset",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Hospital - Long Island",
+          "status": "RECRUITING",
+          "city": "Mineola",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Long Island Jewish Medical Center",
+          "status": "RECRUITING",
+          "city": "New Hyde Park",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura and Issac Perlmutter Ca Ctr at NYU Langone",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Stony Brook University Medical Center",
+          "status": "WITHDRAWN",
+          "city": "Stony Brook",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center-Einstein Campus",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center - Moses Campus",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Carolinas Medical Center/Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Bismarck Medical Center",
+          "status": "WITHDRAWN",
+          "city": "Bismarck",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Broadway Medical Center",
+          "status": "WITHDRAWN",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Roger Maris Cancer Center",
+          "status": "WITHDRAWN",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital",
+          "status": "RECRUITING",
+          "city": "Erie",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Jefferson Hospital",
+          "status": "RECRUITING",
+          "city": "Jefferson Hills",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Forbes Hospital",
+          "status": "RECRUITING",
+          "city": "Monroeville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Allegheny Valley Hospital",
+          "status": "RECRUITING",
+          "city": "Natrona Heights",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania/Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Pennsylvania Hospital",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University Hospital",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Allegheny General Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "West Penn Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Wexford Health and Wellness Pavilion",
+          "status": "RECRUITING",
+          "city": "Wexford",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Rhode Island Hospital",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Westerly",
+          "status": "RECRUITING",
+          "city": "Westerly",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Cancer Center Oncology Clinic",
+          "status": "WITHDRAWN",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford USD Medical Center - Sioux Falls",
+          "status": "WITHDRAWN",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Tennessee - Knoxville",
+          "status": "RECRUITING",
+          "city": "Knoxville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University/Ingram Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "M D Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute/University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Vermont Medical Center",
+          "status": "RECRUITING",
+          "city": "Burlington",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "Vermont Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Burlington",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Cancer Center at Hanover Medical Park",
+          "status": "RECRUITING",
+          "city": "Mechanicsville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Cancer Center at Stony Point",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth Univ/Massey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Carilion Roanoke Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Roanoke",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Community Memorial Health Center",
+          "status": "WITHDRAWN",
+          "city": "South Hill",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "FHCC South Lake Union",
+          "status": "WITHDRAWN",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center - Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-EC Cancer Center",
+          "status": "RECRUITING",
+          "city": "Eau Claire",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center",
+          "status": "RECRUITING",
+          "city": "Marshfield",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Menomonee Falls Hospital",
+          "status": "RECRUITING",
+          "city": "Menomonee Falls",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center",
+          "status": "RECRUITING",
+          "city": "Minocqua",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert and MCW Moorland Reserve Health Center",
+          "status": "RECRUITING",
+          "city": "New Berlin",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Drexel Town Square Health Center",
+          "status": "RECRUITING",
+          "city": "Oak Creek",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center",
+          "status": "RECRUITING",
+          "city": "Rice Lake",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Med Ctr-River Region at Stevens Point",
+          "status": "RECRUITING",
+          "city": "Stevens Point",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert West Bend Hospital/Kraemer Cancer Center",
+          "status": "RECRUITING",
+          "city": "West Bend",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center",
+          "status": "RECRUITING",
+          "city": "Weston",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Princess Alexandra Hospital - University Of Queensland",
+          "status": "RECRUITING",
+          "city": "Woolloongabba",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter Maccallum Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Chris O'Brian Life House - Chris O'Brien Lifehouse",
+          "status": "RECRUITING",
+          "city": "Camperdown",
+          "country": "Australia"
+        },
+        {
+          "facility": "BCCA - Vancouver Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "London Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Ottawa Hospital - General Campus",
+          "status": "RECRUITING",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Hopital Maisonneuve Rosemont",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Research Institute of the McGill University Health Centre",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Mount Sinai Hospital",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "country": "Canada"
+        },
+        {
+          "facility": "Bank Of Cyprus Oncology Centre",
+          "status": "WITHDRAWN",
+          "city": "Stróvolos",
+          "country": "Cyprus"
+        },
+        {
+          "facility": "Masaryk Memorial Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Brno",
+          "country": "Czechia"
+        },
+        {
+          "facility": "University Hospital Motol",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Herlev Hospital - University Copenhagen",
+          "status": "RECRUITING",
+          "city": "Herlev",
+          "state": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Aarhus University Hospitals - Aarhus University Hospital-Skejby",
+          "status": "RECRUITING",
+          "city": "Aarhus",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Centre Leon Berard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Institut du Cancer de Montpellier",
+          "status": "WITHDRAWN",
+          "city": "Montpellier",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Curie- Hopital de Paris",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hopitaux Universitaires de Strasbourg - Hautepierre",
+          "status": "WITHDRAWN",
+          "city": "Strasbourg",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Universitaetsmedizin Goettingen - Georg-August Universitaet",
+          "status": "RECRUITING",
+          "city": "Goettigen",
+          "state": "Lower Saxony",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Carl Gustav Carus",
+          "status": "WITHDRAWN",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "UniversitaetsMedizin Mannheim",
+          "status": "RECRUITING",
+          "city": "Mannheim",
+          "country": "Germany"
+        },
+        {
+          "facility": "Centro Di Riferimento Oncologico",
+          "status": "WITHDRAWN",
+          "city": "Aviano",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS - Fondazione Piemonte Inst di Candiolo",
+          "status": "RECRUITING",
+          "city": "Candiolo",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Istituto Romagnolo per lo Studio dei Tumori (IRST) \"Dino Amadori\"",
+          "status": "RECRUITING",
+          "city": "Meldola",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS - Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Clinico Humanitas",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS - Istituto Oncologico Veneto",
+          "status": "RECRUITING",
+          "city": "Padova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Policlinico Universitario Campus Bio-Medico- Oncology Center",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Kyushu University Hospital",
+          "status": "RECRUITING",
+          "city": "Higashiku",
+          "state": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Yokohama City University Hospital",
+          "status": "RECRUITING",
+          "city": "Yokohama",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanagawa Cancer Center",
+          "status": "RECRUITING",
+          "city": "Yokohama",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tohoku University Hospital",
+          "status": "RECRUITING",
+          "city": "Sendai",
+          "state": "Miyagi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Aichi Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chikusa-ku",
+          "state": "Nagoya",
+          "country": "Japan"
+        },
+        {
+          "facility": "Nagoya University Hospital",
+          "status": "RECRUITING",
+          "city": "Shōwaku",
+          "state": "Nagoya",
+          "country": "Japan"
+        },
+        {
+          "facility": "Niigata University Medical and Dental Hospital",
+          "status": "RECRUITING",
+          "city": "Niigata",
+          "state": "Niigata",
+          "country": "Japan"
+        },
+        {
+          "facility": "Okayama University Hospital",
+          "status": "RECRUITING",
+          "city": "Kita-ku",
+          "state": "Okayama-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka International Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Chuo-ku",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Chuo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Cancer Institute Hospital of JFCR",
+          "status": "RECRUITING",
+          "city": "Koto-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Saitama Medical Center, Jichi Medical University",
+          "status": "RECRUITING",
+          "city": "Saitama",
+          "country": "Japan"
+        },
+        {
+          "facility": "The Netherlands Cancer Institute-Antoni Van Leeuwenhoekziekenhuis",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Leiden University Medical Centre",
+          "status": "RECRUITING",
+          "city": "Leiden",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Radboudumc - Radboud University Medical Center Nijmegen",
+          "status": "RECRUITING",
+          "city": "Nijmegen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Maria Sklodowska-Curie Memorial Cancer Centre - Maria Sklodowska-Curie National Research Institute of Oncology",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "National Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Bratislava",
+          "country": "Slovakia"
+        },
+        {
+          "facility": "Hospital De La Santa Creu I Sant Pau",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Institut Catala d'Oncologia - ICO Badalona - Hospital Germans Trias i Pujol",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Maranon",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario San Carlos",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Hospitals Birmingham - Queen Elisabeth Medical Centre",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "NHS Greater Glasgow and Clyde - Beatson West of Scotland Cancer Centre - Gartnavel General Hospital",
+          "status": "WITHDRAWN",
+          "city": "Glasgow",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leeds Teaching Hospitals NHS Trust - St. James's University Hospital",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "the Royal Marsden Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Clatterbridge cancer center",
+          "status": "RECRUITING",
+          "city": "Metropolitan Borough of Wirral",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Newcastle Hospitals - Freeman Hospital, Northern Centre For Cancer Care",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Newcastle",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Nottingham University Hospitals NHS Trust - City Hospital",
+          "status": "RECRUITING",
+          "city": "Nottingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Oxford University Hospitals NHS Trust - Churchill Hospital",
+          "status": "WITHDRAWN",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008080",
+          "term": "Liposarcoma"
+        },
+        {
+          "id": "D007890",
+          "term": "Leiomyosarcoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018205",
+          "term": "Neoplasms, Adipose Tissue"
+        },
+        {
+          "id": "D018204",
+          "term": "Neoplasms, Connective and Soft Tissue"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D012509",
+          "term": "Sarcoma"
+        },
+        {
+          "id": "D009379",
+          "term": "Neoplasms, Muscle Tissue"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

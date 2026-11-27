@@ -1,0 +1,950 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04803201",
+      "briefTitle": "Testing the Addition of Duvelisib or CC-486 to the Usual Treatment for Peripheral T-Cell Lymphoma",
+      "officialTitle": "A Randomized Phase II Study of CHO(E)P vs CC-486-CHO(E)P vs Duvelisib-CHO(E)P in Previously Untreated CD30 Negative Peripheral T-Cell Lymphomas"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-10-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-05-19",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-05-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-03-15",
+      "studyFirstSubmitQcDate": "2021-03-15",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Alliance for Clinical Trials in Oncology",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies the effect of duvelisib or CC-486 and usual chemotherapy consisting of cyclophosphamide, doxorubicin, vincristine, etoposide, and prednisone in treating patients with peripheral T-cell lymphoma. Duvelisib may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth. Chemotherapy drugs, such as CC-486, cyclophosphamide, doxorubicin, vincristine, etoposide and prednisone, work in different ways to stop the growth of cancer cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. This trial may help find out if this approach is better or worse than the usual approach for treating peripheral T-cell lymphoma.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To compare the complete remission (CR) rates by positron emission tomography (PET)/computed tomography (CT) following completion of treatment with duvelisib-cyclophosphamide (C) doxorubicin (H) vincristine (O) (etoposide \\[E\\]) prednisone (P) versus (vs) CHO(E)P and with oral azacitidine (CC-486)-CHO(E)P vs CHO(E)P in previously untreated peripheral T-cell lymphomas that have \\< 10% expression of CD30.\n\nSECONDARY OBJECTIVES:\n\nI. To determine the toxicity and tolerability of the treatment regimens. II. To determine the overall response rate (ORR), duration of response, progression free survival (PFS), event free survival (EFS), and overall survival (OS) of each treatment regimen.\n\nIII. To determine whether designation of follicular helper T-cell phenotype is correlated with response to therapy, PFS, EFS, and OS.\n\nIV. To assess the toxicity profile of the experimental regimens in untreated CD30 negative peripheral T-cell lymphomas using Common Terminology Criteria for Adverse Events (CTCAE) and patient reported outcomes (PRO)-CTCAE.\n\nOUTLINE: Patients are randomized to 1 of 3 arms.\n\nARM A: Patients receive cyclophosphamide intravenously (IV) on day 1, doxorubicin IV on day 1, vincristine IV on day 1, etoposide IV on days 1-3 or etoposide IV on day 1 and orally (PO) once daily (QD) on days 2-3 for patients \\<=60 years old, and prednisone PO QD on days 1-5. Patients also receive duvelisib PO twice daily (BID) on days 1-21. Treatment repeats every 21 days for up to 6 cycles in the absence of disease progression or unacceptable toxicity.\n\nARM B: Patients receive cyclophosphamide IV on day 1, doxorubicin IV on day 1, vincristine IV on day 1, etoposide IV on days 1-3 or etoposide IV on day 1 and orally (PO) once daily (QD) on days 2-3 for patients \\<=60 years old, and prednisone PO QD on days 1-5. Patients also receive CC-486 PO QD on days -6 to 0 of cycle -1 and days 8-21 of cycles 1-5. Treatment repeats every 21 days for up to 6 cycles in the absence of disease progression or unacceptable toxicity.\n\nARM C: Patients receive cyclophosphamide IV on day 1, doxorubicin IV on day 1, vincristine IV on day 1, etoposide IV on days 1-3 or etoposide IV on day 1 and orally (PO) once daily (QD) on days 2-3 for patients \\<=60 years old, and prednisone PO QD on days 1-5. Treatment repeats every 21 days for up to 6 cycles in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed at 6 weeks after cycle 6 day 1, then every 12 weeks for 2 years, then every 24 weeks until 5 years from end of treatment or until documented progression of lymphoma. After documented progression of lymphoma, patients are followed up every 6 months until 5 years from end of treatment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Angioimmunoblastic T-cell Lymphoma",
+        "Enteropathy-Associated T-Cell Lymphoma",
+        "Follicular T-Cell Lymphoma",
+        "Mature T-Cell and NK-Cell Non-Hodgkin Lymphoma",
+        "Monomorphic Epitheliotropic Intestinal T-Cell Lymphoma",
+        "Nodal Peripheral T-Cell Lymphoma With TFH Phenotype",
+        "Peripheral T-Cell Lymphoma, Not Otherwise Specified"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 170,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (duvelisib, CHO[E]P)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive cyclophosphamide IV on day 1, doxorubicin IV on day 1, vincristine IV on day 1, etoposide IV on day 1 or days 1-3 or PO QD on days 2-3 for patients =\\< 60 years old, and prednisone PO QD on days 1-5. Patients also receive duvelisib PO BID on days 1-21. Treatment repeats every 21 days for up to 6 cycles in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Cyclophosphamide",
+            "Drug: Doxorubicin",
+            "Drug: Vincristine",
+            "Drug: Prednisone",
+            "Drug: Etoposide",
+            "Drug: Duvelisib"
+          ]
+        },
+        {
+          "label": "Arm B (CC-486, CHO[E]P)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive cyclophosphamide IV on day 1, doxorubicin IV on day 1, vincristine IV on day 1, etoposide IV on day 1 or days 1-3 or PO QD on days 2-3 for patients =\\< 60 years old, and prednisone PO QD on days 1-5. Patients also receive CC-486 PO QD on days -6 to 0 of cycle -1 and days 8-21 of cycles 1-5. Treatment repeats every 21 days for up to 6 cycles in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Cyclophosphamide",
+            "Drug: Doxorubicin",
+            "Drug: Vincristine",
+            "Drug: Prednisone",
+            "Drug: Etoposide",
+            "Drug: Oral azacitidine"
+          ]
+        },
+        {
+          "label": "Arm C (CHO[E]P)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive cyclophosphamide IV on day 1, doxorubicin IV on day 1, vincristine IV on day 1, etoposide IV on day 1 or days 1-3 or PO QD on days 2-3 for patients =\\< 60 years old, and prednisone PO QD on days 1-5. Treatment repeats every 21 days for up to 6 cycles in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Cyclophosphamide",
+            "Drug: Doxorubicin",
+            "Drug: Vincristine",
+            "Drug: Prednisone",
+            "Drug: Etoposide"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm A (duvelisib, CHO[E]P)",
+            "Arm B (CC-486, CHO[E]P)",
+            "Arm C (CHO[E]P)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Doxorubicin",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm A (duvelisib, CHO[E]P)",
+            "Arm B (CC-486, CHO[E]P)",
+            "Arm C (CHO[E]P)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Vincristine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm A (duvelisib, CHO[E]P)",
+            "Arm B (CC-486, CHO[E]P)",
+            "Arm C (CHO[E]P)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Prednisone",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm A (duvelisib, CHO[E]P)",
+            "Arm B (CC-486, CHO[E]P)",
+            "Arm C (CHO[E]P)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Etoposide",
+          "description": "Given IV or PO",
+          "armGroupLabels": [
+            "Arm A (duvelisib, CHO[E]P)",
+            "Arm B (CC-486, CHO[E]P)",
+            "Arm C (CHO[E]P)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Duvelisib",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm A (duvelisib, CHO[E]P)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Oral azacitidine",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm B (CC-486, CHO[E]P)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Complete remission (CR) rate",
+          "description": "Defined as the number of patients with complete remission (CR) divided by the total number of patients randomized. Will be measured by fludeoxyglucose F-18 (FDG) positron emission tomography (PET)/computed tomography (CT) at the completion of treatment (at end of treatment) and will be compared between each experimental arm and control arm. Final analyses will use z-scores obtained from a stratified Cochran-Mantel-Haenszel test to compare the CR rates between each experimental arm and control arm. For each treatment arm, CR rates will be estimated with their 95% confidence intervals.",
+          "timeFrame": "Up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed diagnosis of peripheral T-cell lymphoma (PTCL) with \\< 10% CD30 expression by immunohistochemistry in the following subtypes (by local review): nodal T-cell lymphoma with T-follicular helper (TFH) phenotype (TFH-PTCL), follicular T-cell lymphoma, PTCL-not otherwise specified (NOS), angioimmunoblastic T-cell lymphoma (AITL), enteropathy associated T-cell lymphoma, monomorphic epitheliotropic intestinal T-cell lymphoma\n\n  * Patients with expression of CD30 in \\>= 10% of the tumor (based on local immunohistochemistry review) regardless of histology will not be permitted\n  * Patients with a diagnosis of other PTCL subtype histologies other than those specified in the inclusion criteria are excluded including large cell transformation of mycosis fungoides\n  * Patients will be stratified by presence or absence of TFH phenotype (i.e. diagnosis of AITL, TFH-PTCL, follicular T-cell lymphoma) based on local review of pathology. Determination of TFH phenotype can be defined by expression of two or more of the following markers CD10, BCL6, CXCL13, ICOS, and PD1 by immunohistochemistry\n* Measurable disease as defined by the Lugano criteria\n* No prior systemic therapy for lymphoma (excluding corticosteroids)\n* Not pregnant and not nursing, because this study involves an investigational agent whose genotoxic, mutagenic and teratogenic effects on the developing fetus and newborn are unknown. Therefore, for women of childbearing potential only, a negative urine or serum pregnancy test done =\\< 7 days prior to registration is required\n* Age \\>= 18 years\n* Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2\n* Platelet count \\>= 75,000/mm\\^3 (\\>= 50,000/mm\\^3 if secondary to bone marrow involvement from lymphoma per investigator assessment; the first 12 patients on each arm of the study must have platelets \\>= 75,000/mm\\^3 regardless of bone marrow involvement)\n* Absolute neutrophil count (ANC) \\>= 1,000/mm\\^3\n* Aspartate aminotransferase (AST)/serum glutamic-oxaloacetic transaminase (SGOT) or alanine aminotransferase (ALT)/serum glutamate pyruvate transaminase (SGPT) =\\< 3.0 x upper limit of normal (ULN)\n\n  \\* Except in subjects with documented liver involvement by lymphoma\n* Calculated creatinine clearance \\>= 30 mL/min by Cockcroft-Gault formula\n* Total bilirubin =\\< 2.0 x ULN\n\n  \\* Except in cases of Gilbert's Syndrome or documented liver or pancreatic involvement by lymphoma\n* Archival tissue must be available for submission\n* Patients known to have HTLV 1/2 are excluded\n* Patients with known central nervous system involvement are excluded\n* No active viral infection with human immunodeficiency virus (HIV), hepatitis B, or hepatitis C. Those who are seropositive (e.g. hepatitis B core antibody \\[Ab\\] positive) are permitted if they are negative by polymerase chain reaction (PCR). Those who are seropositive for hepatitis B and are negative for hepatitis B virus (HBV) deoxyribonucleic acid (DNA) by PCR must receive concomitant hepatitis B directed antiviral therapy. Those who have hepatitis C Ab positivity who have completed curative therapy for hepatitis C with negative hepatitis C PCR are eligible\n* Patients with history of HIV are eligible if they have an undetectable viral load for at least 6 months\n* No active uncontrolled systemic fungal, bacterial or viral infection (defined as ongoing signs/symptoms related to the infection without improvement despite appropriate antibiotics, antiviral therapy and/or other treatment). Patients with Epstein-Barr virus (EBV) viremia related to their lymphoma are permitted\n* No concurrent malignancy requiring active therapy within the last 3 years with the exception of basal cell carcinoma limited to the skin, squamous cell carcinoma limited to the skin, carcinoma in situ of the cervix, breast or localized prostate cancer. Adjuvant hormonal therapy for cancer previously treated for curative intent is permitted\n* Patients must have documented left ventricular ejection fraction of \\>= 45%\n* No significant active cardiac disease within the previous 6 months including:\n\n  * New York Heart Association (NYHA) class III or IV congestive heart failure\n  * Unstable angina or angina requiring surgical or medical intervention; and/or\n  * Myocardial infarction\n* No contraindication to any drug in the chemotherapy regimen, including neuropathy \\>= grade 2\n* Chronic concomitant treatment with strong inhibitors of CYP3A4 is not allowed on this study. Patients on strong CYP3A4 inhibitors must discontinue the drug for 14 days prior to registration on the study. Chronic concomitant treatment with strong CYP3A4 inducers is not allowed. Patients must discontinue the drug 14 days prior to the start of study treatment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Arkansas for Medical Sciences",
+          "status": "RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "MedStar Georgetown University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "UM Sylvester Comprehensive Cancer Center at Deerfield Beach",
+          "status": "RECRUITING",
+          "city": "Deerfield Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami Miller School of Medicine-Sylvester Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Grady Health System",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital Midtown",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Hospital/Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Saint Joseph's Hospital",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Augusta University Medical Center",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Comprehensive Cancer Center",
+          "status": "COMPLETED",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Kishwaukee",
+          "status": "RECRUITING",
+          "city": "DeKalb",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Delnor",
+          "status": "RECRUITING",
+          "city": "Geneva",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Lake Forest Hospital",
+          "status": "RECRUITING",
+          "city": "Lake Forest",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "AMG Libertyville - Oncology",
+          "status": "SUSPENDED",
+          "city": "Libertyville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital East",
+          "status": "RECRUITING",
+          "city": "Shiloh",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "RECRUITING",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Warrenville",
+          "status": "RECRUITING",
+          "city": "Warrenville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Ankeny Clinic",
+          "status": "RECRUITING",
+          "city": "Ankeny",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Iowa Methodist Medical Center",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Des Moines Clinic",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Laurel Clinic",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa/Holden Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Waukee Clinic",
+          "status": "RECRUITING",
+          "city": "Waukee",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center-Overland Park",
+          "status": "RECRUITING",
+          "city": "Overland Park",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Hospital-Westwood Cancer Center",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky/Markey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Our Lady of the Lake Physician Group",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland/Greenebaum Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Brighton",
+          "status": "RECRUITING",
+          "city": "Brighton",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Hospital",
+          "status": "RECRUITING",
+          "city": "Chesterfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at West County Hospital",
+          "status": "RECRUITING",
+          "city": "Creve Coeur",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Springfield",
+          "status": "SUSPENDED",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center-South County",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Christian Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Bellevue",
+          "status": "RECRUITING",
+          "city": "Bellevue",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Village Pointe",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Dartmouth Hitchcock Medical Center/Dartmouth Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Basking Ridge",
+          "status": "RECRUITING",
+          "city": "Basking Ridge",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Cooper Hospital University Medical Center",
+          "status": "RECRUITING",
+          "city": "Camden",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Monmouth",
+          "status": "RECRUITING",
+          "city": "Middletown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Bergen",
+          "status": "RECRUITING",
+          "city": "Montvale",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Commack",
+          "status": "RECRUITING",
+          "city": "Commack",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Westchester",
+          "status": "RECRUITING",
+          "city": "Harrison",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYP/Columbia University Medical Center/Herbert Irving Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYP/Weill Cornell Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Nassau",
+          "status": "RECRUITING",
+          "city": "Uniondale",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Wilmot Cancer Institute at Webster",
+          "status": "RECRUITING",
+          "city": "Webster",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "UNC Lineberger Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Wake Forest University Health Sciences",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital South",
+          "status": "RECRUITING",
+          "city": "Centerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Cancer Center-UC Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Riverside Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Grant Medical Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Premier Blood and Cancer Center",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Dayton Physician LLC - Englewood",
+          "status": "SUSPENDED",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital North",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Delaware Health Center-Grady Cancer Center",
+          "status": "RECRUITING",
+          "city": "Delaware",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Medical Center-Middletown Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Franklin",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Cancer Care and Infusion",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Greater Dayton Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Kettering",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Upper Valley Medical Center",
+          "status": "RECRUITING",
+          "city": "Troy",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Cancer Center-West Chester",
+          "status": "RECRUITING",
+          "city": "West Chester",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania/Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Rhode Island Hospital",
+          "status": "SUSPENDED",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute/University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Dartmouth Cancer Center - North",
+          "status": "RECRUITING",
+          "city": "Saint Johnsbury",
+          "state": "Vermont",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia Cancer Center",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center - Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Saint Mary Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Walla Walla",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-EC Cancer Center",
+          "status": "RECRUITING",
+          "city": "Eau Claire",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Gundersen Lutheran Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "La Crosse",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - Eastpark Medical Center",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - University Hospital",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-Marshfield",
+          "status": "RECRUITING",
+          "city": "Marshfield",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center - Minocqua",
+          "status": "RECRUITING",
+          "city": "Minocqua",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-Rice Lake",
+          "status": "RECRUITING",
+          "city": "Rice Lake",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center-River Region at Stevens Point",
+          "status": "RECRUITING",
+          "city": "Stevens Point",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Marshfield Medical Center - Weston",
+          "status": "RECRUITING",
+          "city": "Weston",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007119",
+          "term": "Immunoblastic Lymphadenopathy"
+        },
+        {
+          "id": "D058527",
+          "term": "Enteropathy-Associated T-Cell Lymphoma"
+        },
+        {
+          "id": "D016399",
+          "term": "Lymphoma, T-Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000072281",
+          "term": "Lymphadenopathy"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

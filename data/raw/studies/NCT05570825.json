@@ -1,0 +1,289 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05570825",
+      "briefTitle": "SX-682 With Pembrolizumab for the Treatment of Metastatic or Recurrent Stage IIIC or IV Non-Small Cell Lung Cancer",
+      "officialTitle": "A Phase 2 Trial of SX-682 and Pembrolizumab in Patients With Treatment Naive Stage IV or Recurrent Non-Small Cell Lung Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2023-04-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-07-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-10-04",
+      "studyFirstSubmitQcDate": "2022-10-04",
+      "studyFirstPostDateStruct": {
+        "date": "2022-10-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-15",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        },
+        {
+          "name": "Syntrix Biosystems, Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests whether CXCR1/2 inhibitor SX-682 (SX-682) with pembrolizumab works to treat patients with stage IIIC or IV non-small cell lung cancer that has spread to other parts of the body (metastatic) or that has come back (recurrent). SX-682 is a drug that binds to receptors on some types of immune and cancer cells, inhibiting signaling pathways, reducing inflammation, and allowing other types of immune cells to kill and eliminate cancer cells. Pembrolizumab is a monoclonal antibody that binds to a receptor called PD-1 that is found on the surface of T-cells (a type of immune cell), activating an immune response against tumor cells. Giving SX-682 in combination with pembrolizumab may be more effective at treating patients with metastatic or recurrent non-small cell lung cancer than giving these treatments alone.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive SX-682 orally (PO) twice daily (BID), starting 7 days prior to the start of pembrolizumab, and pembrolizumab intravenously (IV) over 30 minutes on day 1. Cycles repeat every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity. Patients also undergo biopsy and positron emission tomography (PET)/computed tomography (CT) or CT at screening and on study and undergo magnetic resonance imaging (MRI) and collection of blood samples at screening, throughout the study, and during follow up.\n\nAfter completion of study treatment, patients are followed up for up to 60 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Lung Non-Small Cell Carcinoma",
+        "Recurrent Lung Non-Small Cell Carcinoma",
+        "Stage IIIC Lung Cancer AJCC v8",
+        "Stage IV Lung Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (SX-682, pembrolizumab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive SX-682 PO BID, starting 7 days prior to the start of pembrolizumab, and pembrolizumab IV over 30 minutes on day 1. Cycles repeat every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity. Patients also undergo biopsy and PET/CT or CT at screening and on study and undergo MRI and collection of blood samples at screening, throughout the study, and during follow up.",
+          "interventionNames": [
+            "Procedure: Biopsy",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Drug: CXCR1/2 Inhibitor SX-682",
+            "Procedure: Magnetic Resonance Imaging",
+            "Biological: Pembrolizumab",
+            "Procedure: Positron Emission Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy",
+          "description": "Undergo biopsy",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "BIOPSY_TYPE",
+            "Bx"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood samples",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo PET/CT or CT",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized Tomography",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "CXCR1/2 Inhibitor SX-682",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "SX 682",
+            "SX-682",
+            "SX682"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "Keytruda",
+            "Lambrolizumab",
+            "MK-3475",
+            "SCH 900475",
+            "BCD-201",
+            "Pembrolizumab Biosimilar BCD-201",
+            "GME 751"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Treatment (SX-682, pembrolizumab)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "proton magnetic resonance spectroscopic imaging"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Best objective response rate",
+          "description": "Response is defined as a complete response (CR) or partial response (PR) as best objective response.\n\nFor the primary analyses, binary proportions will be estimated along with 90% confidence intervals (consistent with 1-sided 5% level testing).",
+          "timeFrame": "Up to 6 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects aged 18 years and older\n* Pathologically or cytologically confirmed non-small cell lung cancer with no known oncogenic EGFR mutation, ALK rearrangement, ROS1 rearrangement or RET rearrangement\n* Tumoral PD-L1 expression \\>=1% by any Clinical Laboratory Improvement Act (CLIA)-certified assay\n* Metastatic or recurrent non-small cell lung cancer (NSCLC). Stage IIIC per 8th edition TNM stage classification is allowed if not amenable to curative surgery or radiation per investigator judgment\n* At least one site of measurable disease as determined by the Investigator, using Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0 or 1. Subjects must have ECOG PS 0 or 1 at the time of informed consent and at the time of treatment initiation\n* Must be willing to provide pre-treatment archived specimen or undergo a biopsy procedure if archived specimen is not available\n* Must be willing to provide an on-treatment biopsy, if deemed safe by the treating physician\n* Platelet count \\>= 100,000/uL\n* Absolute neutrophil count \\>= 1,500/uL\n* Hemoglobin \\>= 8g/dL\n* Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) =\\< 2.5 times upper limit of normal\n* Creatinine =\\< 2.0 mg/dL\n* Women of child-bearing potential and sexually active men must agree to use adequate contraception (hormonal or barrier method) prior to treatment initiation, during treatment and for three months after completing treatment\n* Negative beta-human chorionic gonadotropin (hCG) pregnancy test at screening for patients of childbearing potential. Pregnant or breast feeding women are not eligible\n* Signed and dated informed consent document indicating that the patient has been informed of all the pertinent aspects of the trial prior to enrollment\n\nExclusion Criteria:\n\n* Participants must not have received prior chemotherapy or immune checkpoint inhibitor or immune-modulatory therapy (e.g. anti-PD\\[L\\]1, anti-CTLA4, anti-TIM3, anti-GITR, anti-TIGIT, anti-LAG3), for metastatic or recurrent NSCLC, with the following exceptions:\n\n  * Participants may have received prior chemotherapy, immune checkpoint inhibitor, and/or immune modulatory therapy in the curative setting if the last dose of treatment was more than (\\>) 24 weeks prior to consenting\n  * For patients with NSCLC harboring an oncogenic alteration other than listed may have received prior small molecule inhibitor therapy (e.g. MET inhibitor for MET exon 14 mutated NSCLC). A wash-out period of at least 5 half-lives is required prior to start of study treatment\n* Presence of other active cancers within the last 2 years. Patients with any prior early stage cancer who have received definitive local treatment at least 2 years previously and no evidence of recurrence are eligible. All patients with previously treated in situ carcinoma are eligible, as patients with history of non-melanoma skin cancer\n* Symptomatic central nervous system (CNS) metastases; participants with known brain metastasis must be asymptomatic with no steroids or escalating doses of antiepileptics within 7 days prior to start of study treatment\n\n  * Patients with untreated CNS metastases may be enrolled as long as they meet the above criteria. Patients with bulky CNS metastases should consider receiving radiation prior to study entry per investigator judgment\n* Participants with spinal cord compression must have received local treatment and must have been symptomatically stable with no use of steroids for at least 7 days prior to start of study treatment\n* Participants must not have an active autoimmune disease that has required immune modulating treatment within (\\<) 365 days prior to consenting (i.e., disease modifying agents, corticosteroids). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency) is allowed\n* Inability to discontinue systemic corticosteroid therapy; systemic steroids must be tapered off 7 days prior to first dose of SX-682\n* Known history of primary immunodeficiency\n* History of organ transplant that requires use of immunosuppressives\n* Current symptomatic pneumonitis and any past history of immune checkpoint inhibitor related pneumonitis regardless of steroid treatment history\n* History of non-infectious pneumonitis (e.g. radiation pneumonitis) that required steroids within 3 months of start of study treatment\n* Radiotherapy within 7 days of start of study treatment\n* Major surgery within 21 days of start of study treatment. Minor surgery within 2 weeks of start of study treatment. Placement of vascular access device and biopsies are not considered major or minor surgery and are allowed\n* Electrocardiogram (EKG) demonstrating a corrected QT (QTc) interval \\> 480 msec on three consecutive EKGs or patients with congenital long QT syndrome\n* Severe lung disease (e.g. chronic obstructive pulmonary disease \\[COPD\\]) who cannot stop steroids 7 days prior to start of study treatment\n* Serious cerebrovascular and cardiac disease defined as:\n\n  * Active unstable angina pectoris\n  * Congestive heart failure NYHA (New York Heart Association) \\> grade 3\n  * Acute myocardial infarction within 3 months of consenting\n  * Stroke or transient ischemic attack within 3 months of consenting\n* Known active chronic infections: Active hepatitis B, hepatitis C and tuberculosis. Testing is not required for assessment of eligibility. Active infection requiring IV antibiotics within 7 days of study treatment initiation\n\n  * Hepatitis C virus (HCV) infection: Patients with known history of HCV infection are eligible if HCV viral load is below the limit of quantification per local assay\n  * Hepatitis B virus (HBV) infection: Patients with known history of HBV infection are eligible if HBV viral load is below the limit of quantification and negative hepatitis B virus surface antigen (HBsAg) per local assay\n* Known uncontrolled HIV (human immunodeficiency virus) infection\n\n  * Participants with known HIV infection are allowed if they are receiving anti-retroviral therapy, have CD4+ T-cell count \\>= 350 cells/uL within 6 months prior to study treatment initiation and no history of acquired immunodeficiency syndrome (AIDS)-defining opportunistic infection\n* Any serious or uncontrolled concomitant disorder that, in the opinion of the investigator, would compromise the patient's ability to complete the study\n* Patient with any significant history of non-compliance to medical regimens or with inability to grant reliable informed consent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

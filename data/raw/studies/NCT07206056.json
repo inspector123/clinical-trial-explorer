@@ -1,0 +1,564 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07206056",
+      "briefTitle": "An Open-label Dose Escalation and Expansion, Followed by a Phase II Study of Tulmimetostat (DZR123) and JSB462 (Luxdegalutamide) in Patients With Progressive Metastatic Castrate Resistant Prostate Cancer (mCRPC) (TulmiSTAR-01)",
+      "officialTitle": "TulmiSTAR-01: A Two-part, Phase I Dose Escalation and Expansion Followed by a Randomized, Open-label Multicenter, Phase II Study to Assess the Safety and Efficacy of the Combination of Tulmimetostat (DZR123) and JSB462 (Luxdegalutamide) vs Standard of Care in Patients With Progressive Metastatic Castrate Resistant Prostate Cancer",
+      "acronym": "TulmiSTAR-01"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2025-10-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-11-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-09-17",
+      "studyFirstSubmitQcDate": "2025-09-26",
+      "studyFirstPostDateStruct": {
+        "date": "2025-10-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a two-part, Phase I/II, open-label, global, multicenter study assessing the safety and efficacy of the combination of tulmimetostat (DZR123) and JSB462 (luxdegalutamide) versus standard of care in participants with progressive metastatic castrate resistant prostate cancer (mCRPC).",
+      "detailedDescription": "The Phase 1 study, comprised of Parts 1a and 1b, aims to assess the safety and tolerability of the combination of tulmimetostat and JSB462:\n\n1. Part 1a is the parallel dose escalation that aims to determine the recommended dose(s) of tulmimetostat and JSB462, in combination, for further exploration.\n2. Part 1b is the dose expansion/optimization that aims to determine the recommended dose of the combination for Phase II.\n\nThe purpose of the Phase II study (Part 2) is to compare the combination of tulmimetostat with JSB462 in terms of the biochemical response as assessed by PSA50 compared to the standard of care (SoC) in adult men with progressive, taxane-naive mCRPC."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Progressive Metastatic Castrate Resistant Prostate Cancer"
+      ],
+      "keywords": [
+        "metastatic castrate resistant prostate cancer (mCRPC)",
+        "tulmimetostat (DZR123)",
+        "luxdegalutamide (JSB462)",
+        "Androgen Deprivation Therapy (ADT)",
+        "Standard of care (SoC)",
+        "TulmiSTAR-01"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Part 1a (dose escalation): Participants will be assigned to cohorts to receive study treatment (tulmimetostat and JSB462) at different provisional dose levels.\n\nPart 1b (dose expansion and optimization): Participants will be randomized in a ratio and receive study treatment as:\n\n* Arm A: Tulmimetostat Dose 1 QD + JSB462 QD\n* Arm B: Tulmimetostat Dose 2 QD + JSB462 QD\n\nPart 2: Participants will be randomized in a ratio and receive study treatment as:\n\n* Arm 1: Tulmimetostat RP2D QD + JSB462 (either Dose 1 or Dose 2 QD)\n* Arm 2 (Control): SoC (ARPI, chemotherapy, Pluvicto) at the discretion of the investigator",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 188,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1a: Cohort DL1A",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat DL1 QD + JSB462 Dose 1 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat DL1 QD",
+            "Drug: JSB462 Dose 1 QD"
+          ]
+        },
+        {
+          "label": "Part 1a: Cohort DL1B",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat DL1 QD + JSB462 Dose 2 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat DL1 QD",
+            "Drug: JSB462 Dose 2 QD"
+          ]
+        },
+        {
+          "label": "Part 1a: Cohort DL2A",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat DL2 QD + JSB462 Dose 1 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat DL2 QD",
+            "Drug: JSB462 Dose 1 QD"
+          ]
+        },
+        {
+          "label": "Part 1a: Cohort DL2B",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat DL2 QD + JSB462 Dose 2 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat DL2 QD",
+            "Drug: JSB462 Dose 2 QD"
+          ]
+        },
+        {
+          "label": "Part 1a: Cohort DL3A",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat DL3 QD + JSB462 Dose 1 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat DL3 QD",
+            "Drug: JSB462 Dose 1 QD"
+          ]
+        },
+        {
+          "label": "Part 1a: Cohort DL3B",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat DL3 QD + JSB462 Dose 2 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat DL3 QD",
+            "Drug: JSB462 Dose 2 QD"
+          ]
+        },
+        {
+          "label": "Part 1b : Arm A",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat Dose 1 QD + JSB462 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat Doses 1 or 2 QD",
+            "Drug: JSB462 QD"
+          ]
+        },
+        {
+          "label": "Part 1b: Arm B",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat Dose 2 QD + JSB462 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat Doses 1 or 2 QD",
+            "Drug: JSB462 QD"
+          ]
+        },
+        {
+          "label": "Part 2: Arm 1",
+          "type": "EXPERIMENTAL",
+          "description": "Tulmimetostat RP2D QD + JSB462 QD",
+          "interventionNames": [
+            "Drug: Tulmimetostat RP2D QD",
+            "Drug: JSB462 QD"
+          ]
+        },
+        {
+          "label": "Part 2: Arm 2",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Standard of Care at the discretion of the investigator",
+          "interventionNames": [
+            "Drug: Standard of Care (SoC)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tulmimetostat DL1 QD",
+          "description": "Part 1a (dose escalation):\n\nDoses of tulmimetostat beyond DL1 once a day (QD) will be opened depending on outcome of Dose Escalation Meetings (DEM(s))",
+          "armGroupLabels": [
+            "Part 1a: Cohort DL1A",
+            "Part 1a: Cohort DL1B"
+          ],
+          "otherNames": [
+            "DZR123"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tulmimetostat DL2 QD",
+          "description": "Part 1a (dose escalation):\n\nDoses of tulmimetostat beyond DL1 once a day (QD) will be opened depending on outcome of Dose Escalation Meetings (DEM(s))",
+          "armGroupLabels": [
+            "Part 1a: Cohort DL2A",
+            "Part 1a: Cohort DL2B"
+          ],
+          "otherNames": [
+            "DZR123"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tulmimetostat DL3 QD",
+          "description": "Part 1a (dose escalation):\n\nDoses of tulmimetostat beyond DL1 once a day (QD) will be opened depending on outcome of Dose Escalation Meetings (DEM(s))",
+          "armGroupLabels": [
+            "Part 1a: Cohort DL3A",
+            "Part 1a: Cohort DL3B"
+          ],
+          "otherNames": [
+            "DZR123"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tulmimetostat Doses 1 or 2 QD",
+          "description": "Part 1b (dose expansion and optimization):\n\ntulmimetostat doses 1 or 2 QD",
+          "armGroupLabels": [
+            "Part 1b : Arm A",
+            "Part 1b: Arm B"
+          ],
+          "otherNames": [
+            "DZR123"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tulmimetostat RP2D QD",
+          "description": "Part 2:\n\ntulmimetostat Recommended Phase 2 Dose (RP2D) QD",
+          "armGroupLabels": [
+            "Part 2: Arm 1"
+          ],
+          "otherNames": [
+            "DZR123"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "JSB462 Dose 1 QD",
+          "description": "JSB462 Dose 1 QD",
+          "armGroupLabels": [
+            "Part 1a: Cohort DL1A",
+            "Part 1a: Cohort DL2A",
+            "Part 1a: Cohort DL3A"
+          ],
+          "otherNames": [
+            "luxdegalutamide"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "JSB462 Dose 2 QD",
+          "description": "JSB462 Dose 2 QD",
+          "armGroupLabels": [
+            "Part 1a: Cohort DL1B",
+            "Part 1a: Cohort DL2B",
+            "Part 1a: Cohort DL3B"
+          ],
+          "otherNames": [
+            "luxdegalutamide"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "JSB462 QD",
+          "description": "The dose of JSB462 QD will be determined based on the totality of data from Part 1a",
+          "armGroupLabels": [
+            "Part 1b : Arm A",
+            "Part 1b: Arm B",
+            "Part 2: Arm 1"
+          ],
+          "otherNames": [
+            "luxdegalutamide"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of Care (SoC)",
+          "description": "Androgen Receptor Pathway Inhibitors (ARPI), chemotherapy or Pluvicto (AAA617) at the discretion of the investigator",
+          "armGroupLabels": [
+            "Part 2: Arm 2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1a: Dose-limiting toxicities (DLTs)",
+          "description": "A dose-limiting toxicity (DLT) is defined as an adverse event or abnormal laboratory value assessed as unrelated to disease, disease progression, inter-current illness/injury, or concomitant medications that occurs within the first 28 days of treatment with tulmimetostat and JSB462 and meets any of the criteria specified in the protocol. The National Cancer Institute Common Terminology Criteria for Adverse events (NCI CTCAE) version 5.0 will be used for all grading. For the purpose of dose-escalation decisions, DLTs will be considered and included in the Bayesian Logistic Regression Model (BLRM).",
+          "timeFrame": "Up to 28 days"
+        },
+        {
+          "measure": "Part 1a and Part 1b: Incidence rate of Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "description": "The analysis of adverse events will include categorization by type, frequency, and severity, as graded by the NCI CTCAE version 5.0.",
+          "timeFrame": "From date of randomization till 30 days safety fup, assessed up to approximately 14 months"
+        },
+        {
+          "measure": "Part 1a and Part 1b: Number of Participants with dose adjustments",
+          "description": "The number of participants with dose adjustments (reductions, interruption, or permanent discontinuation) will be summarized by treatment arm.",
+          "timeFrame": "From date of randomization till 30 days safety fup, assessed up to approximately 14 months"
+        },
+        {
+          "measure": "Part 1a and Part 1b: Dose Intensity",
+          "description": "Dose intensity (computed as the ratio of actual cumulative dose received and actual duration of exposure) and the relative dose intensity (computed as the ratio of dose intensity and planned dose intensity) will be summarized by means of descriptive statistics",
+          "timeFrame": "From date of randomization till 30 days safety fup, assessed up to approximately 14 months"
+        },
+        {
+          "measure": "Part 1a and Part 1b: Duration of exposure to each study drug",
+          "description": "The duration of exposure (in months) to Tulmimetostat and JSB462 (Part 1a and Part 1b) will be summarized by means of descriptive statistics",
+          "timeFrame": "From date of randomization till 30 days safety fup, assessed up to approximately 14 months"
+        },
+        {
+          "measure": "Part 1b and Part 2: prostate-specific antigen 50 (PSA50) at Month 6",
+          "description": "PSA50 is defined as a PSA reduction of at least 50% from baseline at 6 months confirmed by a second PSA measurement ≥ 3 weeks later.",
+          "timeFrame": "Month 6"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Participant is an adult man ≥ 18 years of age.\n* Participant must have histologically and/or cytologically confirmed adenocarcinoma of the prostate without neuroendocrine or small cell features (current or prior biopsy of the prostate and/or metastatic site).\n* Participant must have ≥ 1 metastatic lesion that is present on screening/baseline CT, MRI, or bone scan imaging obtained ≤ 28 days prior to start of treatment (Part 1a dose escalation) or randomization (Part 1b dose expansion and Part 2).\n* Participant must have progressive mCRPC.\n* Participant must have a castrate level of serum/plasma testosterone (\\< 50 ng/dL or \\< 1.7 nmol/L).\n* Prior ARPI therapy:\n\n  * Part 1a and 1b only: must have progressed on at least one prior second generation ARPI (abiraterone, enzalutamide, darolutamide, or apalutamide).\n  * Part 2 only: must have progressed on one prior second generation ARPI (abiraterone, enzalutamide, darolutamide, or apalutamide).\n* Prior chemotherapy:\n\n  * Part 1a dose escalation only: may have received ≤ 2 prior lines of chemotherapy in CRPC setting. Note: Prior chemotherapy is permitted in the HSPC setting.\n  * Part 1b dose expansion/optimization only: may have received up to one prior line of chemotherapy in CRPC setting. Note: Prior chemotherapy is permitted in the HSPC setting.\n  * Part 2 only: Participants must be taxane-naïve in mCRPC setting; prior chemotherapy permitted in HSPC setting only\n\nKey Exclusion Criteria:\n\n* Previous treatment with any PRC2 inhibitor, including but not limited to EZH2 inhibitors, EZH2/1 inhibitors, or embryonic ectoderm development (EED) inhibitors.\n* Previous treatment with a protein degrader compound that targets the AR.\n* Known hypersensitivity or contraindication to any of the study treatment components or its excipients or to drugs of similar chemical classes.\n* Treatment with any investigational agent within 28 days (or 5 half-lives, whichever is longer) prior to study entry.\n* Previous treatment with radioligand therapy in the mCRPC setting, except in Part 1a where participants may have received RLT in mCRPC setting.\n* Participants with evidence of mCRPC or biochemical recurrence / PSA only disease or asymptomatic prostate cancer without known metastatic disease and with no requirement for therapy and with normal PSA for ≥ 1 year prior to study entry.\n* Participants with a history of CNS metastases must have received therapy (surgery, radiotherapy, gamma knife) and be neurologically stable, asymptomatic, and not receiving corticosteroids for the purpose of maintaining neurologic integrity. Those with leptomeningeal disease are eligible if those areas have been treated, are stable, and no neurological impairment is present. For those with parenchymal CNS metastasis (or a history of CNS metastasis), baseline and subsequent radiological imaging must include evaluation of the brain with MRI (preferred) or CT with contrast.\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "genderBased": true,
+      "genderDescription": "Adult men with metastatic castrate resistant prostate cancer (mCRPC)",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Wichita Urology Group PA",
+          "status": "RECRUITING",
+          "city": "Wichita",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Mass General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Foundation",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "St Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Liverpool",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Herlev",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Odense C",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Vejle",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Düsseldorf",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Jena",
+          "state": "Thuringia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "state": "MI",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Padova",
+          "state": "PD",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Orbassano",
+          "state": "TO",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kuching",
+          "state": "Sarawak",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tlalpan",
+          "state": "Mexico City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Poznan",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Santiago Compostela",
+          "state": "A Coruna",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "L'Hospitalet de Llobregat",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "state": "Surrey",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

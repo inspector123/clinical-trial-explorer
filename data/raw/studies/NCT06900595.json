@@ -1,0 +1,844 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06900595",
+      "briefTitle": "Testing the Addition of an Anti-Cancer Drug, Cabozantinib to the Immunotherapy Drug Cemiplimab (REGN2810), in Adolescents and Adults With Advanced Adrenocortical Cancer",
+      "officialTitle": "A Phase II Study of Cabozantinib in Combination With Cemiplimab (Cabo-Cemiplimab) Versus Cabozantinib Alone in Adolescents and Adults With Advanced Adrenocortical Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-02-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-06-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-06-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-03-26",
+      "studyFirstSubmitQcDate": "2025-03-26",
+      "studyFirstPostDateStruct": {
+        "date": "2025-03-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "National Cancer Institute (NCI)",
+        "class": "NIH"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial compares the effect of giving cabozantinib with or without cemiplimab in patients with adrenocortical cancer that has spread to nearby tissue or lymph nodes (locally advanced), and that cannot be removed by surgery (unresectable) or that has come back after a period of improvement (recurrent) or that has spread from where it first started (primary site) to other places in the body (metastatic). Cabozantinib is in a class of medications called tyrosine kinase inhibitors. It works by blocking the action of an abnormal protein that signals cancer cells to multiply, which may help keep cancer cells from growing. Immunotherapy with monoclonal antibodies, such as cemiplimab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving cabozantinib with cemiplimab may kill more tumor cells in patients with locally advanced unresectable or recurrent/metastatic adrenocortical cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To determine whether the combination of cabozantinib plus cemiplimab (REGN2810) (Cabo-Cemiplimab \\[REGN2810\\]) improves progression-free survival (PFS) per Response Evaluation Criteria in Solid Tumors (RECIST) version (v.) 1.1 relative to cabozantinib alone in patients with locally advanced unresectable or recurrent/metastatic advanced adrenocortical cancer.\n\nSECONDARY OBJECTIVES:\n\nI. To assess tolerability and adverse events of Cabo-Cemiplimab (REGN2810) in advanced adrenocortical cancer (ACC) patients.\n\nII. To assess objective response rate as per RECIST v 1.1. III. To assess duration of objective response, time to progression (TTP), and overall survival (OS) in ACC patients receiving Cabo-Cemiplimab (REGN2810).\n\nEXPLORATORY OBJECTIVE:\n\nI. To assess PFS from re-registration (per RECIST 1.1) and OS for patients who crossover to receive Cabo-Cemiplimab after progressing on cabozantinib alone.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM A: Patients receive cabozantinib orally (PO) once daily (QD) on days 1-21 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients undergo computed tomography (CT) scan or magnetic resonance imaging (MRI) and blood sample collection throughout the study. Upon disease progression, patients may elect to crossover to receive combination therapy on Arm B.\n\nARM B: Patients receive cemiplimab intravenously (IV) over 30 minutes on day 1 and cabozantinib PO QD on days 1-21 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients undergo CT scan or MRI and blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up every 12 weeks until disease progression and then every 6 months for 4 years post-registration."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Locally Advanced Adrenal Cortical Carcinoma",
+        "Metastatic Adrenal Cortical Carcinoma",
+        "Recurrent Adrenal Cortical Carcinoma",
+        "Stage III Adrenal Cortical Carcinoma AJCC v8",
+        "Stage IV Adrenal Cortical Carcinoma AJCC v8",
+        "Unresectable Adrenal Cortical Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (cabozantinib)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive cabozantinib PO QD on days 1-21 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients undergo CT scan or MRI and blood sample collection throughout the study. Upon disease progression, patients may elect to crossover to receive combination therapy on Arm B.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Drug: Cabozantinib",
+            "Procedure: Computed Tomography",
+            "Procedure: Magnetic Resonance Imaging"
+          ]
+        },
+        {
+          "label": "Arm B (cabozantinib and cemiplimab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive cemiplimab IV over 30 minutes on day 1 and cabozantinib PO QD on days 1-21 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients undergo CT scan or MRI and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Drug: Cabozantinib",
+            "Biological: Cemiplimab",
+            "Procedure: Computed Tomography",
+            "Procedure: Magnetic Resonance Imaging"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm A (cabozantinib)",
+            "Arm B (cabozantinib and cemiplimab)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cabozantinib",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm A (cabozantinib)",
+            "Arm B (cabozantinib and cemiplimab)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Cemiplimab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm B (cabozantinib and cemiplimab)"
+          ],
+          "otherNames": [
+            "Cemiplimab RWLC",
+            "Cemiplimab-rwlc",
+            "Libtayo",
+            "REGN 2810",
+            "REGN-2810",
+            "REGN2810"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT scan",
+          "armGroupLabels": [
+            "Arm A (cabozantinib)",
+            "Arm B (cabozantinib and cemiplimab)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Arm A (cabozantinib)",
+            "Arm B (cabozantinib and cemiplimab)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression free survival (PFS)",
+          "description": "Per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v 1.1). Will be analyzed using an intention-to-treat approach. Kaplan-Meier methodology will be used to estimate the distributions for the treatment arms. The hazard ratio, median PFS, and estimated PFS rates at 5, 10 and 15 months will be estimated along with corresponding 95% confidence intervals. A one-sided log rank-test will be used to compare the PFS distributions between the two treatment arms.",
+          "timeFrame": "From registration to either progression or death, assessed up to 4 years post-registration"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* STEP 1: Patients must have documented histologically or cytologically confirmed adrenocortical carcinoma\n* STEP 1: Locally advanced unresectable or recurrent/metastatic disease\n* STEP 1: Evaluable disease as defined by RECIST v 1.1\n* STEP 1: Up to 3 prior lines of systemic therapy will be allowed in the unresectable/recurrent/metastatic setting. Treatment naïve patients will be allowed.\n\n  * Note: Combination etoposide, doxorubicin, cisplatin, and mitotane (EDP-M) is considered 1 line of therapy. For patients who received mitotane ≤ 6 months prior to registration, mitotane should be discontinued 28 days prior to study registration AND a mitotane level must be documented to be \\< 2 mg/L prior to registration. Patients who have received mitotane within 6 months of enrollment and who have mitotane levels ≥ 2 mg/L will not be eligible to enroll\n* STEP 1: No prior treatment with cabozantinib or other cMET inhibitors, or anti-CTLA-4, or anti-PD-1/PD-L1 therapy\n* STEP 1: Prior external beam radiation therapy (any area radiated within a month prior to study registration cannot be used as an index lesion and only growth outside of the radiation field can be considered for disease progression), systemic cytotoxic chemotherapy, targeted therapies will be allowed, as long as not administered within 14 days before study registration, and provided any acute treatment-related associated toxicities have recovered to ≤ grade 1 except for alopecia, peripheral neuropathy or other residual toxicities that are not deemed clinically significant\n* STEP 1: Potential trial participants should have recovered from clinically significant adverse events, and wound healing is clinically adequate of their most recent therapy/intervention prior to enrollment\n* STEP 1: Age 12 years and above; and BSA ≥ 1.2m\\^2\n* STEP 1:\n\n  * Eastern Cooperative Oncology Group (ECOG) performance 0 - 2 (age 18 and above); or\n  * Patients 12 to \\<16 years of age will be assessed by the Lansky scale and should have a score ≥ 50; or\n  * Patients ≥ 16 to \\<18 years of age will be assessed by the Karnofsky scale, and should have a score ≥ 50\n* STEP 1: Absolute neutrophil count (ANC) ≥ 1,000/mcL without colony stimulating factor support within 2 weeks prior\n\n  * Transfusion support is allowed if ≥ 7 days from obtaining required initial laboratory\n* STEP 1: Platelet count ≥ 100,000/mcL\n\n  * Transfusion support is allowed if ≥ 7 days from obtaining required initial laboratory\n* STEP 1: Hemoglobin ≥ 8 g/dL\n\n  * Transfusion support is allowed if ≥ 7 days from obtaining required initial laboratory\n* STEP 1: Total bilirubin ≤ 1.5 x upper limit of normal (ULN)\n\n  * For patients with known Gilbert's disease, bilirubin ≤ 3 mg/dL\n* STEP 1: Aspartate aminotransferase (AST)(serum glutamic oxaloacetic transaminase \\[SGOT\\])/ alanine aminotransferase (ALT) (serum glutamic pyruvic transaminase \\[SGPT\\]) ≤ 3 x upper limit of normal (ULN)\n* STEP 1: Random Urine Creatinine Ratio (UPCR) ≤ 1 mg/mg\n* STEP 1: Calculated (Calc.) creatinine clearance ≥ 30 mL/min\n* STEP 1: Mitotane level \\< 2 mg/L\\*\n\n  * Only applicable for patients who have received mitotane ≤ 6 months prior to registration\n* STEP 1: Must have assessment of adrenal steroid production within 3 months prior to registration as patients will be stratified based on corticosteroid production\n\n  * Patients will be classified as corticosteroid producing if random plasma adrenocorticotropic hormone (ACTH) is \\< 20 pg/mL plus random serum cortisol is \\> 20 mcg/dL in the absence of anti-cortisol therapy. Patients already on anti-cortisol therapy will be classified as having corticosteroid producing tumors regardless of their plasma ACTH and serum cortisol levels, as these levels can be affected by anti-cortisol therapy\n* STEP 1: Not pregnant and not nursing, because this study involves an agent that has known genotoxic, mutagenic and teratogenic effects based on animal reproduction studies. Therefore, for women of childbearing potential only, a negative urine or serum pregnancy test, per institution standard, done ≤ 14 days prior to registration is required\n* STEP 1: Patients with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Functional within 28 days of registration. To be eligible for this trial, patients should be class II or better\n* STEP 1: No known history of congenital long QT syndrome\n* STEP 1: No known history of myocarditis\n* STEP 1: No myocardial infarction (MI) or unstable angina within 6 months of registration\n* STEP 1: No clinically significant gastrointestinal abnormalities that may increase the risk for gastrointestinal bleeding within 6 months of registration including, but not limited to: active peptic ulcer, known endoluminal metastatic lesion(s) with history of bleeding, inflammatory bowel disease, or other gastrointestinal conditions with increased risk of perforation\n* STEP 1: No history of gastrointestinal (GI) perforation within 6 months of registration\n* STEP 1: No known tumor with invasion into the GI tract from the outside causing increased risk of perforation or bleeding within 28 days of registration\n* STEP 1: No current radiologic or clinical evidence of pancreatitis\n* STEP 1: No history of clinically significant non-healing wounds or ulcers within 28 days of registration\n* STEP 1: No uncontrolled hypertension within 14 days of registration (defined as sustained systolic blood pressure (SBP) ≥ 150 mmHg and/or diastolic blood pressure (DBP) ≥ 90 mmHg despite optimal medical management)\n* STEP 1: No known endobronchial lesions involving the main or lobar bronchi and/or lesions infiltrating major pulmonary vessels that increase the risk of pulmonary hemorrhage. (CT with contrast is recommended to evaluate such lesions.). No hemoptysis greater than ½ teaspoon (2.5 mL) or any other signs of pulmonary hemorrhage within the 3 months prior to registration\n* STEP 1: No history of pneumonitis\n* STEP 1: No known tumor invading or encasing any major blood vessels\n* STEP 1: No history of fracture within 28 days of registration\n* STEP 1: No known brain metastases or cranial epidural disease unless adequately treated with radiotherapy and/or surgery (including radiosurgery) and stable for at least 4 weeks after major surgery (e.g., removal or biopsy of brain metastasis) before registration. Eligible patients must be neurologically asymptomatic and without corticosteroid treatment at the time of the start of study treatment\n* STEP 1: Major surgery (e.g., laparoscopic nephrectomy, GI surgery, within 2 weeks before registration. Minor surgeries within 10 days before registration. Patients with clinically relevant ongoing complications from prior surgery are not eligible\n* STEP 1: Verbalizes the ability to swallow oral tablet formulation\n* STEP 1: No history of allergic reaction attributed to compounds of similar chemical or biological composition to cabozantinib\n* STEP 1: Patients with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen will be eligible\n* STEP 1: HIV-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months prior to registration are eligible for this trial\n* STEP 1: For patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated\n* STEP 1: Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load\n* STEP 1: No active autoimmune disease: or history of autoimmune disease that might recur, and which may affect vital organ function or require immune suppressive treatment including systemic corticosteroids. These include but are not limited to patients with a history of:\n\n  * immune related neurologic disease,\n  * multiple sclerosis,\n  * autoimmune (demyelinating) neuropathy,\n  * Guillain-Barre syndrome (GBS), myasthenia gravis,\n  * systemic autoimmune disease such as systemic lupus erythematosus (SLE),\n  * connective tissue diseases,\n  * scleroderma, inflammatory bowel disease (IBD),\n  * Crohn's, ulcerative colitis,\n  * patients with a history of toxic epidermal necrolysis (TEN),\n  * Stevens-Johnson syndrome, or phospholipid syndrome should be excluded because of the risk of recurrence or exacerbation of disease,\n  * Patients with vitiligo, endocrine deficiencies including thyroiditis managed with replacement hormones including physiologic corticosteroids are eligible,\n  * Patients with rheumatoid arthritis and other arthropathies, Sjögren's syndrome, and psoriasis controlled with topical medication and patients with only positive serology, such as antinuclear antibodies (ANA) or anti-thyroid antibodies, should be evaluated for the presence of target organ involvement and potential need for systemic treatment but should otherwise be eligible\n* STEP 1: No steroid use \\> 10 mg prednisone equivalents daily. A brief course of corticosteroids for prophylaxis or for treatment of non-autoimmune conditions (e.g., delayed-type hypersensitivity reaction caused by contact allergen) is permitted, as is steroid pre-medication for contrast allergy\n* STEP 1: Chronic concomitant treatment with strong inhibitors of CYP3A4 is not allowed on this study. Patients on strong CYP3A4 inhibitors must discontinue the drug for 14 days prior to registration on the study\n* STEP 1: Chronic concomitant treatment with strong CYP3A4 inducers is not allowed. Patients must discontinue the drug 14 days prior to the start of study treatment\n* STEP 1: Herbal supplements and traditional Chinese medicines are not allowed\n* STEP 1: Active treatment with coumarin agents (e.g., warfarin), direct thrombin inhibitors (e.g., dabigatran), direct Xa inhibitor betrixaban or platelet inhibitors (e.g., clopidogrel) within 5 days of registration. Allowed use of anticoagulants include: prophylactic use of low-dose aspirin for cardio-protection (per local applicable guidelines) and low-dose low molecular weight heparins (LMWH), therapeutic doses of LMWH or anticoagulation with direct factor Xa inhibitors rivaroxaban, edoxaban, apixaban. Also use of anticoagulants is allowed in patients with known brain metastases who are on a stable dose of the anticoagulant for at least 1 week prior to registration without clinically significant hemorrhagic complications from the anticoagulation regimen or the tumor\n* STEP 2 (CROSSOVER): Patients must have demonstrated radiographic progression of disease on cabozantinib monotherapy (Arm A) per RECIST version 1.1 criteria\n\n  * Patients must cross-over to Arm C within 4 weeks (+/- 1 week) after radiographic documented progression and do not need to have a repeat radiographic assessment prior to starting cabozantinib and cemiplimab (REGN2810). The progression CT may serve as eligibility for crossover and as the baseline tumor measurement\n* STEP 2 (CROSSOVER): Patients that were discontinued on cabozantinib, or currently meet criteria for discontinuation of cabozantinib due to toxicity are not eligible to cross-over.\n\n  * Note: Patients who underwent dose reduction of cabozantinib during treatment on Arm A will not re-escalate dose at or after cross-over to Cabo-Cemiplimab (REGN2810) (Arm B)\n* STEP 2 (CROSSOVER): Not pregnant and not nursing, because this study involves an agent that has known genotoxic, mutagenic and teratogenic effects. Therefore, for women of childbearing potential only, a negative serum or urine pregnancy test done ≤ 14 days prior to re-registration is required",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Hospital in Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Valley Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Madera",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth University of Colorado Hospital",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Lurie Children's Hospital-Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle at The Riverfront",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Kishwaukee",
+          "status": "RECRUITING",
+          "city": "DeKalb",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Effingham",
+          "status": "RECRUITING",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Delnor",
+          "status": "RECRUITING",
+          "city": "Geneva",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Glenview Outpatient Center",
+          "status": "RECRUITING",
+          "city": "Glenview",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Grayslake Outpatient Center",
+          "status": "RECRUITING",
+          "city": "Grayslake",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Lake Forest Hospital",
+          "status": "RECRUITING",
+          "city": "Lake Forest",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Mattoon/Charleston",
+          "status": "RECRUITING",
+          "city": "Mattoon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle BroMenn Medical Center",
+          "status": "RECRUITING",
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Institute Normal",
+          "status": "RECRUITING",
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Oak Brook",
+          "status": "RECRUITING",
+          "city": "Oak Brook",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Orland Park",
+          "status": "RECRUITING",
+          "city": "Orland Park",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital East",
+          "status": "RECRUITING",
+          "city": "Shiloh",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "RECRUITING",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Warrenville",
+          "status": "RECRUITING",
+          "city": "Warrenville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Ankeny Clinic",
+          "status": "RECRUITING",
+          "city": "Ankeny",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Anthony Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Carroll",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - West Des Moines Clinic",
+          "status": "RECRUITING",
+          "city": "Clive",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Iowa Methodist Medical Center",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Des Moines Clinic",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Broadlawns Medical Center",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Medical Center - Des Moines",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Laurel Clinic",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Healthcare Mission Cancer and Blood - Fort Dodge",
+          "status": "RECRUITING",
+          "city": "Fort Dodge",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Waukee Clinic",
+          "status": "RECRUITING",
+          "city": "Waukee",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Rogel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Saint Peters Hospital",
+          "status": "RECRUITING",
+          "city": "City of Saint Peters",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at West County Hospital",
+          "status": "RECRUITING",
+          "city": "Creve Coeur",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Mercy Hospitals and Clinics",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "CoxHealth South Hospital",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center-South County",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Christian Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Bellevue",
+          "status": "RECRUITING",
+          "city": "Bellevue",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Medicine-Village Pointe",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Basking Ridge",
+          "status": "RECRUITING",
+          "city": "Basking Ridge",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Monmouth",
+          "status": "RECRUITING",
+          "city": "Middletown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Bergen",
+          "status": "RECRUITING",
+          "city": "Montvale",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Commack",
+          "status": "RECRUITING",
+          "city": "Commack",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Westchester",
+          "status": "RECRUITING",
+          "city": "Harrison",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Nassau",
+          "status": "RECRUITING",
+          "city": "Uniondale",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center Cary",
+          "status": "SUSPENDED",
+          "city": "Cary",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center Raleigh",
+          "status": "RECRUITING",
+          "city": "Raleigh",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Pittsburgh of UPMC",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Spartanburg",
+          "status": "RECRUITING",
+          "city": "Boiling Springs",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Richland Hospital",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Easley",
+          "status": "RECRUITING",
+          "city": "Easley",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "BI-LO Charities Children's Cancer Center",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Butternut",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Faris",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Eastside",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Greer",
+          "status": "RECRUITING",
+          "city": "Greer",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Cancer Institute - Seneca",
+          "status": "RECRUITING",
+          "city": "Seneca",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Jude Children's Research Hospital",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Dell Children's Medical Center of Central Texas",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Parkland Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Simmons Cancer Center - RedBird",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Cook Children's Medical Center",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Fort Worth",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Clinical Center at Richardson/Plano",
+          "status": "RECRUITING",
+          "city": "Richardson",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Health Science Center at San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Cancer Center at Stony Point",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center - Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018268",
+          "term": "Adrenocortical Carcinoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D000306",
+          "term": "Adrenal Cortex Neoplasms"
+        },
+        {
+          "id": "D000310",
+          "term": "Adrenal Gland Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D000303",
+          "term": "Adrenal Cortex Diseases"
+        },
+        {
+          "id": "D000307",
+          "term": "Adrenal Gland Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,230 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07225127",
+      "briefTitle": "Comparison of Intravesical Therapy and Surgery as Treatment Options for Bladder Cancer 2",
+      "officialTitle": "Comparison of Intravesical Therapy and Surgery as Treatment Options for Bladder Cancer 2",
+      "acronym": "CISTO2"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-11-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-11-03",
+      "studyFirstSubmitQcDate": "2025-11-03",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Bladder cancer is the most common urinary tract cancer and the 6th most common cancer in the US. Yet bladder cancer research is underfunded relative to other common cancers. As a result, bladder cancer care is prone to evidence gaps that produce decision uncertainty for both patients and clinicians. The Comparison of Intravesical Therapy and Surgery as Treatment Options for Bladder Cancer Study 2 (CISTO2) has the potential to fill these critical evidence gaps, change care pathways for the management of NMIBC (non-muscle-invasive bladder cancer), and provide for personalized, patient-centered care. The purpose of CISTO2 is to conduct a large prospective study that directly compares the impact of bladder sparing therapies versus bladder removal in recurrent high-grade NMIBC patients on financial toxicity, clinical outcomes and patient and caregiver experience using standardized patient-reported outcomes (PROs)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bladder Cancer",
+        "Recurrent Bladder Cancer",
+        "Non-muscle Invasive Bladder Cancer (NMIBC)"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 408,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Patients who have selected radical cystectomy",
+          "description": "Patients with a diagnosis of recurrent high-grade NMIBC who have selected radical cystectomy"
+        },
+        {
+          "label": "Patients who have selected bladder-sparing therapy",
+          "description": "Patients with a diagnosis of recurrent high-grade NMIBC who have selected bladder-sparing therapy (BST)"
+        },
+        {
+          "label": "Caregivers of patients who have selected radical cystectomy",
+          "description": "Caregivers of patients with a diagnosis of recurrent high-grade NMIBC who have selected radical cystectomy"
+        },
+        {
+          "label": "Caregivers of patients who have selected bladder-sparing therapy",
+          "description": "Caregivers of patients with a diagnosis of recurrent high-grade NMIBC who have selected bladder-sparing therapy (BST)"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Patient-reported financial toxicity as measured by the COmprehensive Score for financial Toxicity (COST)",
+          "description": "The primary outcome of patient-reported financial toxicity is measured by the COST measure. The questionnaire consists of 11 items, each scored on a 5-point Likert scale from zero to four. After reversing some items as indicated in the scoring manual (by reversing the sign on the original zero to four score and adding four), all item response scores are summed into a single financial toxicity score ranging from 0 to 44, with higher scores indicating less financial toxicity. Item nonresponse is accounted for by summing the items answered, multiplying by the total number of items in the scale, and then dividing by the number of items that were actually answered.",
+          "timeFrame": "12 months after enrollment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Adult 18 years of age or older; and\n2. Presenting with high-grade NMIBC established by anatomic pathology as tumor stage classification Tis, Ta, or T1, and with:\n\n   1. Pathology documentation from any hospital/clinic/medical center\n   2. More than 50% urothelial carcinoma component in the specimen; and\n3. History of high-grade NMIBC established by anatomic pathology as tumor stage classification Tis, Ta, or T1; and\n4. In the previous 12 months, received at least one instillation of any intravesical agent (induction or maintenance) or one administration of systemic therapy for NMIBC treatment.\n\nExclusion Criteria:\n\n1. Any plasmacytoid or small cell (neuroendocrine) component in the pathology (past or current presentation);\n2. Previous history of cystectomy or radiation therapy for bladder cancer;\n3. Previous history of muscle-invasive bladder cancer or metastatic bladder cancer;\n4. Untreated or current urinary tract urothelial carcinoma outside of the bladder (e.g. ureters, renal pelvis, penile urethra for males, urethra for females). Urinary tract cancer outside of the bladder treated more than 2 years ago is not an exclusion;\n5. Incarcerated in a detention facility or in police custody at baseline/screening (patients wearing a monitoring device can be enrolled);\n6. Contraindication to radical cystectomy (e.g., ASA of 4, patient not considered a radical cystectomy candidate due to comorbidity);\n7. Contraindication to BST (i.e., intolerant of all intravesical and intravenous medical therapies);\n8. Unable to provide written informed consent in English;\n9. Unable to be contacted for research surveys;\n10. Planning to participate in a blinded interventional clinical trial for NMIBC such that details about treatment or therapy received will be unavailable for data collection.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with a diagnosis of recurrent high-grade NMIBC who are considering their next treatment will be approached for participation in this observational study in addition to their caregivers.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "H. Lee Moffitt Cancer Center & Research Institute",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        },
+        {
+          "id": "D000093284",
+          "term": "Non-Muscle Invasive Bladder Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

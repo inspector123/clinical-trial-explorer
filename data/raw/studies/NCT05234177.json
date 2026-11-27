@@ -1,0 +1,319 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05234177",
+      "briefTitle": "Tempus CRC Surveillance Study: A ctDNA Biomarker Profiling Study of Patients With CRC Using NGS Assays",
+      "officialTitle": "Tempus CRC Surveillance Study: A Longitudinal Circulating Tumor DNA (ctDNA) Biomarker Profiling Study of Patients With Colorectal Cancer (CRC) Using Comprehensive Next-Generation Sequencing (NGS)Assays"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-06-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-01-31",
+      "studyFirstSubmitQcDate": "2022-01-31",
+      "studyFirstPostDateStruct": {
+        "date": "2022-02-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-05-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Tempus AI",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The study is an observational multicenter evaluation of participants with colorectal cancer (CRC) who will receive longitudinal plasma ctDNA biomarker profiling in addition to their standard-of-care therapy and disease surveillance."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colorectal Cancer"
+      ],
+      "keywords": [
+        "Cancer",
+        "Oncology",
+        "Observational",
+        "Genomic Profiling",
+        "Precision medicine",
+        "CRC",
+        "Colorectal Cancer",
+        "NGS",
+        "Biomarkers"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Blood and tissue samples will be collected"
+      },
+      "enrollmentInfo": {
+        "count": 300,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Participants with stage I-IV colorectal cancer (CRC)",
+          "description": "This protocol will include participants with stage I-IV CRC who are scheduled to undergo or have undergone a surgical resection with curative intent.",
+          "interventionNames": [
+            "Other: Observation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Observation",
+          "description": "No intervention",
+          "armGroupLabels": [
+            "Participants with stage I-IV colorectal cancer (CRC)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Recurrence-Free Survival",
+          "description": "Recurrence-Free Survival as assessed by standard radiographic imaging, measured from the day of completion of definitive treatment to first radiographic recurrence or death",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Known or suspected colorectal adenocarcinoma (Stage I to IVA disease)\n* Planning to undergo or has undergone a surgical resection for suspected adenocarcinoma of the colon or rectum with curative intent.\n* 18 years old or older\n* Willing and able to provide informed consent\n* Willing to have additional blood samples collected during routine surveillance visits\n\nExclusion Criteria:\n\n* Not willing to have additional blood samples collected\n* Pathology that is not consistent with colorectal adenocarcinoma",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "This protocol targets patients with colorectal cancer (CRC), stage I-IVA disease",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mercy Clinic Oncology - Fort Smith",
+          "status": "RECRUITING",
+          "city": "Fort Smith",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "MemorialCare",
+          "status": "RECRUITING",
+          "city": "Fountain Valley",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic Oncology and Hematology - Joplin",
+          "status": "RECRUITING",
+          "city": "Joplin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic Cancer and Hematology - Chub O'Reilly Cancer Center",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic Oncology and Hematology - Sindelar Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic Oncology and Hematology - David C. Pratt Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Southeastern Medical Oncology Center",
+          "status": "RECRUITING",
+          "city": "Goldsboro",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Aultman Hospital",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "TriHealth Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "OhioHealth Research Institute",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Toledo Clinic Cancer Center",
+          "status": "RECRUITING",
+          "city": "Toledo",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic Oncology and Hematology - Coletta",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Care Associates of York",
+          "status": "RECRUITING",
+          "city": "York",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Utah Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington / Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "ThedaCare Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Appleton",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,491 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06581406",
+      "briefTitle": "A Randomized, Phase 2/3 Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab in Immune Checkpoint Inhibitor-Naïve Adult Patients With Metastatic Uveal Melanoma",
+      "officialTitle": "A Randomized, Phase 2/3, Open-Label Study to Investigate the Efficacy and Safety of RP2 in Combination With Nivolumab Versus Ipilimumab in Combination With Nivolumab in Immune Checkpoint Inhibitor-Naïve Adult Patients With Metastatic Uveal Melanoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-03",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-12-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-08-29",
+      "studyFirstSubmitQcDate": "2024-08-29",
+      "studyFirstPostDateStruct": {
+        "date": "2024-09-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-31",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Replimune, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to measure the clinical benefits of the combination of RP2 and nivolumab as compared with the combination of nivolumab and ipilimumab in patients with metastatic uveal melanoma who have not been treated with immune checkpoint inhibitor therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Uveal Melanoma"
+      ],
+      "keywords": [
+        "Metastatic",
+        "Uveal",
+        "Melanoma",
+        "Nivolumab",
+        "Ipilimumab",
+        "Randomized",
+        "Immune checkpoint inhibitor-naïve",
+        "RP2",
+        "Oncolytic viruses",
+        "HSV-1"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "The study will consist of 3 periods: Screening, Treatment, and Follow-up.\n\n* 28-day Screening Period\n* Treatment Period: Tumor measurements will be assessed every 12 weeks (Q12W)\n* Safety Follow-Up - up to 100 days after the last dose of study drug.\n* Efficacy Follow-Up,Tumor measurements by serial radiographic imaging Q12W\n* Survival Follow-Up, survival information will be collected every 3 months for a minimum of 3 years",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 280,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Test Arm: RP2 + nivolumab",
+          "type": "EXPERIMENTAL",
+          "description": "RP2 (Oncolytic virus) and Nivolumab (programmed death receptor-1 (PD-1) inhibitor)",
+          "interventionNames": [
+            "Biological: RP2",
+            "Biological: Nivolumab"
+          ]
+        },
+        {
+          "label": "Control Arm (Active Comparator): ipilimumab + nivolumab",
+          "type": "EXPERIMENTAL",
+          "description": "Immune Checkpoint inhibitor combination",
+          "interventionNames": [
+            "Biological: Ipilimumab",
+            "Biological: Nivolumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "RP2",
+          "description": "Genetically modified herpes simplex type 1 virus for tumor lysis and immune stimulation.",
+          "armGroupLabels": [
+            "Test Arm: RP2 + nivolumab"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ipilimumab",
+          "description": "Ipilimumab: human cytotoxic T-lymphocyte antigen 4 (CTLA-4)-blocking antibody",
+          "armGroupLabels": [
+            "Control Arm (Active Comparator): ipilimumab + nivolumab"
+          ],
+          "otherNames": [
+            "Yervoy"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab",
+          "description": "Nivolumab: Anti-PD-1 Monoclonal antibody",
+          "armGroupLabels": [
+            "Control Arm (Active Comparator): ipilimumab + nivolumab",
+            "Test Arm: RP2 + nivolumab"
+          ],
+          "otherNames": [
+            "Opdivo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "description": "OS is the time from the date of randomization to death from any cause.",
+          "timeFrame": "From Day 1 up to 3 years after last dose."
+        },
+        {
+          "measure": "Progression Free Survival (PFS)",
+          "description": "PFS is the time from randomization to first evidence of confirmed disease progression as assessed by BICR per RECIST 1.1 or death from any cause.",
+          "timeFrame": "From Day 1 up to 3 years after last dose."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Patients who are 18 years of age or older at the time of signed informed consent.\n* Patients with confirmed diagnosis of metastatic Uveal melanoma not amenable to surgical resection.\n* Has at least 1 measurable and injectable tumor of ≥ 1 cm in longest diameter (≥ 1.5 cm in the shortest axis for a lymph node \\[LN\\]) that is amenable to serial RP2 injections.\n* Must be willing to provide tumor biopsy samples.\n* LDH ≤ 2 × upper limit of normal (ULN).\n* Has adequate hematologic, hepatic and renal function\n* Prothrombin time (PT) ≤ 1.5 × ULN (or international normalization ratio \\[INR\\] ≤ 1.3) and partial thromboplastin time (PTT) or activated partial thromboplastin time (aPTT) ≤ 1.5 × ULN.\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0 or 1.\n* Life expectancy of \\> 6 months as estimated by the Investigator.\n\nKey Exclusion Criteria:\n\n* Any exposure to immune checkpoint inhibitor (ICIs) since the time of first being diagnosed with uveal melanoma.\n* Known acute or chronic Hepatitis B or C infection or human immunodeficiency virus (HIV) infection or any other uncontrolled infection.\n* Current active significant herpetic infections or prior complications of HSV-1 infection.\n* Any central nervous system (CNS) involvement of melanoma, including carcinomatous meningitis.\n* Major surgery ≤ 2 weeks prior to the first dose of study intervention.\n* Any bleeding, thrombotic and/or other event that places the patient at an unacceptable risk of complications of intratumoral therapy.\n* Active, known, or suspected autoimmune disease requiring systemic treatment.\n* Prior treatment with an oncolytic virus.\n* Requires intermittent or chronic use of systemic (oral or IV) antivirals with known antiherpetic activity (eg, acyclovir).\n* Systemic anticancer therapy or prior radiotherapy within 2 weeks of the first dose.\n* Has received Investigation agent within 4 weeks or 5 half-lives (whichever longer) prior to the first dose.\n* Conditions requiring treatment with immunosuppressive doses (\\> 10 mg per day of prednisone or equivalent) of systemic corticosteroids other than for corticosteroid replacement therapy within 14 days after enrollment.\n\nAdditional inclusion/ exclusion criteria are outlined in the study protocol",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "HonorHealth Research Insisute",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Angeles Clinic and Research Institute",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Hospital - Anschutz Cancer Pavilion(ACP)",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "The Melanoma & Skin Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Englewood",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Jacksonville FL",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "The West Clinic, PLLC dba West Cancer Center",
+          "status": "RECRUITING",
+          "city": "Germantown",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Tennessee Medical Center",
+          "status": "RECRUITING",
+          "city": "Knoxville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt Ingram Cancer Center (Henry-Joyce Cancer Clinic)",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University Of Texas Md Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University Of Wisconsin Carbone Cancer Center - University Hospital",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Melanoma Institute Australia",
+          "status": "RECRUITING",
+          "city": "Wollstonecraft",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Clatterbridge Cancer Centre NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Liverpool",
+          "state": "Merseyside",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000098943",
+          "term": "Uveal Melanoma"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D014604",
+          "term": "Uveal Neoplasms"
+        },
+        {
+          "id": "D005134",
+          "term": "Eye Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        },
+        {
+          "id": "D014603",
+          "term": "Uveal Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

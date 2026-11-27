@@ -1,0 +1,614 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06445062",
+      "briefTitle": "Study of RAS(ON) Inhibitors in Patients With Gastrointestinal Solid Tumors",
+      "officialTitle": "A Platform Study of RAS(ON) Inhibitors in Patients With Gastrointestinal Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-05-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-03-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-05-20",
+      "studyFirstSubmitQcDate": "2024-05-30",
+      "studyFirstPostDateStruct": {
+        "date": "2024-06-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Revolution Medicines, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this platform study is to evaluate the safety, tolerability, pharmacokinetics (PK), and preliminary antitumor activity of novel RAS(ON) inhibitors combined with Standard(s) of Care (SOC) or with novel agents.\n\nThe current subprotocols include the following:\n\nSubprotocol A: RMC-6236 + 5-fluorouracil-based regimens\n\nSubprotocol B: RMC-6236 + cetuximab with or without mFOLFOX6\n\nSubprotocol C: RMC-6236 + gemcitabine + nab-paclitaxel\n\nSubprotocol D: RMC-9805 with or without RMC-6236 + 5-fluorouracil-based regimens\n\nSubprotocol E: RMC-9805 with or without RMC-6236 + cetuximab with or without mFOLFOX6\n\nSubprotocol F: RMC-9805 with or without RMC-6236 + gemcitabine + nab-paclitaxel\n\nSubprotocol G: RMC-9805 + cetuximab + FOLFIRI",
+      "detailedDescription": "The platform study design allows combinations of RAS(ON) inhibitors with other anticancer agents to be evaluated in patients with RAS-mutated solid tumors with a focus on GI cancers.\n\nThis is an open-label platform study to evaluate the safety, tolerability, pharmacokinetics (PK), and preliminary antitumor activity of novel RAS(ON) inhibitors combined with Standard of Care (SOC) or with novel agents, and to define the Recommended Phase 2 Dose and Schedule (RP2DS). Enrollment of patients with RAS mutations will be specified in each subprotocol.\n\nSubprotocol A is an open-label, multicenter study of RMC-6236 in combination with 5-fluorouracil-based regimens in patients with treatment-naïve unresectable or metastatic colorectal cancer or treatment-naïve metastatic pancreatic ductal adenocarcinoma. Subprotocol B is an open-label, multicenter study of RMC-6236 in combination with cetuximab with or without mFOLFOX6 in patients with unresectable or metastatic colorectal cancer or patients with previously treated or treatment-naïve metastatic pancreatic ductal adenocarcinoma. Subprotocol C is an open-label, multicenter study of RMC-6236 in combination with gemcitabine and nab-paclitaxel in patients with treatment-naïve metastatic pancreatic ductal adenocarcinoma. Subprotocol D is an open-label, multicenter study of RMC-9805 with or without RMC-6236 in combination with 5-fluorouracil-based regimens in patients with RAS G12D-mutant unresectable or metastatic colorectal cancer or metastatic pancreatic ductal adenocarcinoma. Subprotocol E is an open-label, multicenter study of RMC-9805 with or without RMC-6236 in combination with cetuximab-based therapies with or without mFOLFOX6 in patients with RAS G12D-mutant unresectable or metastatic colorectal cancer or metastatic pancreatic ductal adenocarcinoma. Subprotocol F is an open-label, multicenter study of RMC-9805 with or without RMC-6236 in combination with gemcitabine and nab-paclitaxel in patients with RAS G12D-mutant metastatic pancreatic ductal adenocarcinoma. Subprotocol G is an open-label, multicenter study of RMC-9805 with cetuximab and FOLFIRI in patients with previously treated, RAS G12D-mutated metastatic colorectal cancer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colorectal Cancer",
+        "CRC",
+        "Pancreatic Ductal Adenocarcinoma",
+        "PDAC",
+        "Gastrointestinal Cancer",
+        "Metastatic Pancreatic Ductal Adenocarcinoma"
+      ],
+      "keywords": [
+        "CRC",
+        "PDAC",
+        "RAS Mutation",
+        "KRAS G12X",
+        "Colorectal Cancer",
+        "Pancreatic Cancer",
+        "Pancreatic Ductal Carcinoma",
+        "KRAS Q61 Mutation",
+        "KRAS G12 Mutation",
+        "RAS Wild-type",
+        "RAS G12D Mutation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1130,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Subprotocol A: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-6236 (QD) and bevacizumab with 5-fluorouracil-based regimens",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: mFOLFOX6 regimen",
+            "Drug: bevacizumab",
+            "Drug: mFOLFIRINOX regimen"
+          ]
+        },
+        {
+          "label": "Subprotocol B: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-6236 (QD) and cetuximab with or without mFOLFOX6",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: mFOLFOX6 regimen",
+            "Drug: cetuximab"
+          ]
+        },
+        {
+          "label": "Subprotocol C: metastatic PDAC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-6236 (QD) and gemcitabine with nab-paclitaxel",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: gemcitabine",
+            "Drug: nab-paclitaxel"
+          ]
+        },
+        {
+          "label": "Subprotocol D: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-9805 (QD or BID) with or without RMC-6236 (QD), and bevacizumab with 5-fluorouracil- based regimens",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: mFOLFOX6 regimen",
+            "Drug: bevacizumab",
+            "Drug: mFOLFIRINOX regimen",
+            "Drug: RMC-9805"
+          ]
+        },
+        {
+          "label": "Subprotocol E: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-9805 (QD or BID) with or without RMC-6236 (QD), and cetuximab with or without mFOLFOX6",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: mFOLFOX6 regimen",
+            "Drug: cetuximab",
+            "Drug: RMC-9805"
+          ]
+        },
+        {
+          "label": "Subprotocol F: RAS G12D-mutated metastatic PDAC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-9805 (QD or BID) with or without RMC-6236 (QD), and gemcitabine with nab-paclitaxel",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: gemcitabine",
+            "Drug: nab-paclitaxel",
+            "Drug: RMC-9805"
+          ]
+        },
+        {
+          "label": "Subprotocol G: RAS G12D-mutated metastatic CRC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-9805 (QD) and cetuximab with FOLFIRI",
+          "interventionNames": [
+            "Drug: cetuximab",
+            "Drug: RMC-9805",
+            "Drug: FOLFIRI regimen"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "RMC-6236",
+          "description": "Oral tablet",
+          "armGroupLabels": [
+            "Subprotocol A: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol B: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol C: metastatic PDAC",
+            "Subprotocol D: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol E: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol F: RAS G12D-mutated metastatic PDAC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "mFOLFOX6 regimen",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol A: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol B: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol D: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol E: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "bevacizumab",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol A: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol D: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "mFOLFIRINOX regimen",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol A: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol D: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "cetuximab",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol B: RAS-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol E: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol G: RAS G12D-mutated metastatic CRC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol C: metastatic PDAC",
+            "Subprotocol F: RAS G12D-mutated metastatic PDAC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "nab-paclitaxel",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol C: metastatic PDAC",
+            "Subprotocol F: RAS G12D-mutated metastatic PDAC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-9805",
+          "description": "Oral Tablet",
+          "armGroupLabels": [
+            "Subprotocol D: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol E: RAS G12D-mutated unresectable or metastatic CRC or metastatic PDAC",
+            "Subprotocol F: RAS G12D-mutated metastatic PDAC",
+            "Subprotocol G: RAS G12D-mutated metastatic CRC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "FOLFIRI regimen",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol G: RAS G12D-mutated metastatic CRC"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Adverse events (Subprotocols A-F)",
+          "description": "Evaluate the safety and tolerability in the study population characterized by incidence, abnormal laboratory assessments, severity, and seriousness of adverse events in relation to the study treatment.",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Dose limiting toxicities (Subprotocols A-F)",
+          "description": "Number of participants with dose limiting toxicities",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Objective Response Rate (ORR) Per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1) as assessed by Blinded Independent Central Review (BICR)(Subprotocol G)",
+          "timeFrame": "Up to 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nAll Patients (unless otherwise noted):\n\n* ≥ 18 years of age\n* ECOG PS is 0 to 1\n* Adequate organ function as outlined by the study\n* Pathologically or cytologically documented pancreatic carcinoma or poorly differentiated pancreatic carcinoma with metastatic disease or RAS-mutated, histologically or cytologically confirmed colorectal adenocarcinoma with documented unresectable or metastatic disease (Subprotocol A, B, C and G)\n* Presence of RAS G12D mutation (Subprotocol D, E, F, G)\n\nExclusion Criteria:\n\nAll Patients:\n\n* Primary central nervous system (CNS) tumors\n* Impaired gastrointestinal (GI) function that may significantly alter the absorption of RMC drugs\n* Major surgery within 28 days of first dose\n\nOther inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Ironwood Cancer and Research Centers",
+          "status": "RECRUITING",
+          "city": "Chandler",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Hospital",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "HonorHealth Research Institute",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai Cancer at Cedars-Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology- Santa Monica",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Hospital-Anschutz Cancer Pavilion",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale-New Haven Hospital-Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Kansas Clinical Research Center",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "The Sidney Kimmel Comprehensive Cancer Center at John Hopkins",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health System",
+          "status": "RECRUITING",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health / RJ Zuckerberg Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center Main Campus",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Stephenson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Hospital of the University of Pennsylvania",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor College of Medicine",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology Dallas",
+          "status": "RECRUITING",
+          "city": "Irving",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute, University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        },
+        {
+          "id": "D021441",
+          "term": "Carcinoma, Pancreatic Ductal"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D044584",
+          "term": "Carcinoma, Ductal"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D018299",
+          "term": "Neoplasms, Ductal, Lobular, and Medullary"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

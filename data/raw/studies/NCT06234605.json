@@ -1,0 +1,386 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06234605",
+      "briefTitle": "A Study of HC-7366 in Combination With Belzutifan (WELIREG™) in Patients With Renal Cell Carcinoma",
+      "officialTitle": "A Phase 1b, Open-Label, Safety, Tolerability, and Efficacy Study of HC- 7366 in Combination With Belzutifan (WELIREG™) in Patients With Locally Advanced or Metastatic Renal Cell Carcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2024-04-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-11",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-01-09",
+      "studyFirstSubmitQcDate": "2024-01-29",
+      "studyFirstPostDateStruct": {
+        "date": "2024-01-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "HiberCell, Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Merck Sharp & Dohme LLC",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase 1b, open-label, multicenter, safety, tolerability and efficacy study of HC-7366 in combination with belzutifan (WELIREG™). This is a multipart study that consists of a HC-7366 monotherapy cohort, a combination dose escalation, and a combination dose expansion. Approximately 80 patients will be enrolled in this study (up to 20 patients will be enrolled into the HC-7366 monotherapy cohort, up to 30 patients into the combination dose escalation, and up to 30 patients into the combination dose expansion). The primary purpose of this study is to determine the maximum tolerated dose of HC-7366 in combination with belzutifan in patients with locally advanced (inoperable) or metastatic RCC with predominantly clear cell histology, irrespective of VHL gene mutation status."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Renal Cell Carcinoma"
+      ],
+      "keywords": [
+        "ccRCC",
+        "belzutifan",
+        "kidney cancer",
+        "metastatic",
+        "locally advanced",
+        "HC-7366",
+        "WELIREG™"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive HC-7366 monotherapy \\[dose to be determined\\] daily",
+          "interventionNames": [
+            "Drug: HC-7366"
+          ]
+        },
+        {
+          "label": "Combination",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive HC-7366 monotherapy \\[dose to be determined\\] in combination with belzutifan \\[120 mg\\] daily",
+          "interventionNames": [
+            "Drug: HC-7366",
+            "Drug: Belzutifan"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "HC-7366",
+          "description": "HC-7366 is a novel, orally administered, highly selective and potent general control nonderepressible 2 (GCN2) kinase activator.",
+          "armGroupLabels": [
+            "Combination",
+            "Monotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Belzutifan",
+          "description": "Belzutifan is a potent and selective HIF-2α inhibitor",
+          "armGroupLabels": [
+            "Combination"
+          ],
+          "otherNames": [
+            "WELIREG™",
+            "MK-6482"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determination of MTD and RP2D (combination cohorts only)",
+          "description": "To identify the maximum tolerated dose (MTD) and/ or recommended Phase 2 dose (RP2D), and evaluate the safety, tolerability and dose-limiting toxicities (DLTs) of HC-7366 in combination with belzutifan in patients with locally advanced (inoperable) or metastatic RCC with predominantly clear cell histology irrespective of VHL gene mutation status",
+          "timeFrame": "30 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Has diagnosis of locally advanced (inoperable) or metastatic RCC with a predominant clear cell component\n* Be age 18 years or older (male or female) at the time of consent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Arizona Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Anschutz Medical Campus",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers, LLP",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale - New Haven Hospital",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "WITHDRAWN",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "HealthPartners Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute (SCRI)",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University Medical Center & Texas Tech Health Science Center",
+          "status": "RECRUITING",
+          "city": "Lubbock",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin - Carbone Cancer Center",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002292",
+          "term": "Carcinoma, Renal Cell"
+        },
+        {
+          "id": "D007680",
+          "term": "Kidney Neoplasms"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

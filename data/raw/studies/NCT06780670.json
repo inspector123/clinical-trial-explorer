@@ -1,0 +1,872 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06780670",
+      "briefTitle": "Open-label Study Comparing AAA817 Versus Standard of Care in the Treatment of Previously Treated PSMA-positive mCRPC Adults Who Have Disease Progressed on or After [177Lu]Lu-PSMA Targeted Therapy",
+      "officialTitle": "PSMAcTION: A Phase II/III, Open-label, International, Multicenter, Randomized Study of AAA817 Versus Standard of Care in the Treatment of Adult Participants With PSMA Positive Metastatic Castration-resistant Prostate Cancer Who Progressed on or After [177Lu]Lu-PSMA Targeted Therapy",
+      "acronym": "PSMAcTION"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-06-27",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2033-07-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-12-17",
+      "studyFirstSubmitQcDate": "2025-01-16",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase II/III study. Patient population is adult participants with PSMA-positive mCRPC who had treatments with androgen receptor pathway inhibitor (ARPI) and taxane-based chemotherapy and progressed on or after \\[177Lu\\]Lu-PSMA targeted therapy.\n\nTreatment of interest: the investigational treatment is AAA817 regardless of subsequent anti-neoplastic treatment. The control treatment is investigator's choice of Standard of Care, regardless of subsequent anti-neoplastic treatment",
+      "detailedDescription": "Study CAAA817A12201 consists of 2 parts: a randomized, open-label, international, multicenter, phase II study (Phase II) to collect more information to support the proposed dose of AAA817 and a randomized, open-label, international, multicenter, 2- arm phase III study (Phase III) aimed to evaluate the efficacy and safety of proposed dose of AAA817 vs. investigator's choice of standard of care (SoC) in the treatment of adult participants with PSMA-positive metastatic castration-resistant prostate cancer (mCRPC) who had treatments with ARPI and taxane-based chemotherapy, and progressed on or after \\[177Lu\\]Lu-PSMA targeted therapy. The purpose of the phase II part (Phase II) of this study is to collect additional information to support proposed phase III dose of AAA817."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "keywords": [
+        "post [177Lu]Lu-PSMA targeted therapy",
+        "PSMA-positive",
+        "mCRPC adults",
+        "Metastatic castration-resistant prostate cancer",
+        "AAA817",
+        "[225Ac]Ac-PSMA-617",
+        "PSMA-based targeted therapy",
+        "Standard of Care",
+        "SOC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 443,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase II: AAA817 Dose B",
+          "type": "EXPERIMENTAL",
+          "description": "AAA817 will be given for a number of cycles; a cycle = 8 weeks",
+          "interventionNames": [
+            "Drug: AAA817"
+          ]
+        },
+        {
+          "label": "Phase III: Investigator's choice of SoC",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will be given Standard of Care (SOC) treatment per Investigator's choice.",
+          "interventionNames": [
+            "Drug: Investigators choice of SoC"
+          ]
+        },
+        {
+          "label": "Phase II: AAA817 Dose A",
+          "type": "EXPERIMENTAL",
+          "description": "AAA817 Dose A will be given for a number of cycles: a cycle = 8 weeks",
+          "interventionNames": [
+            "Drug: AAA817"
+          ]
+        },
+        {
+          "label": "Phase III: Recommended Phase 3 Dose of AAA817",
+          "type": "EXPERIMENTAL",
+          "description": "Rp3D of AAA817 will be given for a number of cycles; a cycle = 8 weeks",
+          "interventionNames": [
+            "Drug: AAA817"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Investigators choice of SoC",
+          "description": "The control treatment in Phase III is investigator's choice of SoC",
+          "armGroupLabels": [
+            "Phase III: Investigator's choice of SoC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "AAA817",
+          "description": "The investigational treatment is AAA817",
+          "armGroupLabels": [
+            "Phase II: AAA817 Dose A"
+          ],
+          "otherNames": [
+            "[225Ac]Ac-PSMA-617)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "AAA817",
+          "description": "The investigational treatment is AAA817",
+          "armGroupLabels": [
+            "Phase III: Recommended Phase 3 Dose of AAA817"
+          ],
+          "otherNames": [
+            "[225Ac]Ac-PSMA-617)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "AAA817",
+          "description": "Investigational treatment is the Dose B of AAA817",
+          "armGroupLabels": [
+            "Phase II: AAA817 Dose B"
+          ],
+          "otherNames": [
+            "[225Ac]Ac-PSMA-617"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Biochemical response rate (Phase II)",
+          "description": "Biochemical response rate as defined as the percentage of participants who achieved a ≥ 50% decrease from baseline that is confirmed by a second measurement",
+          "timeFrame": "from date of randomization up to approximately 24 months"
+        },
+        {
+          "measure": "Adverse Events (AEs) and Serious Adverse Events (SAEs), and deaths - Phase II",
+          "description": "Safety defined as the type, incidence and severity of AEs and SAEs, and deaths",
+          "timeFrame": "from day of randomization to 30 days after End of Treatment or (last AAA817 dose date + 55 days, last dose date of SoC + 30 days), whichever is later"
+        },
+        {
+          "measure": "Tolerability of the proposed dose of AAA817- Phase II",
+          "description": "Percentage of participants who experienced Dose interruptions, reductions, discontinuation, dose intensity and duration of exposure",
+          "timeFrame": "From on-treatment period which start from the first dose of study treatment until 30 days post-last dose date for SoC and 55 days post last-dose for AAA817"
+        },
+        {
+          "measure": "Radiographic progression-free survival (rPFS)- Phase III",
+          "description": "Percentage of participants who are alive without radiographic progression or who are lost to follow-up at the time of analysis",
+          "timeFrame": "from date of randomization up to approximately 24 months"
+        },
+        {
+          "measure": "Overall survival (OS)- Phase III",
+          "description": "Percentage of participants who are alive or who are lost to follow-up at the time of analysis",
+          "timeFrame": "from date of randomization up to approximately 24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria: ∙\n\n* adults ≥ 18 years of age.\n* ECOG performance status of 0 to 2.\n* histopathological and/or cytological confirmation of adenocarcinoma of the prostate.\n* PSMA-positive disease as assessed by PSMA PET/CT scan using an approved PSMA imaging agent as protocol instructed,\n* castrate level of serum/plasma testosterone (\\< 50 ng/dL or \\< 1.7 nmol/L).\n* Prior treatments with an androgen receptor pathway inhibitor (ARPI) and taxane-based chemotherapy, and progressed on or after \\[177Lu\\]Lu-PSMA targeted therapy.\n* ≥ 1 metastatic lesion that is present on screening/baseline CT, MRI, or bone scan imaging obtained ≤ 28 days prior to randomization\n* eGFR as requested by the sponsor\n\nExclusion Criteria:\n\n* Any investigational agents within 28 days prior to the day of randomization.\n* Any 225Ac-based investigational compound used prior to the day of randomization.\n* Participants with a history of CNS metastases who are neurologically unstable, symptomatic, or receiving corticosteroids for the purpose of maintaining neurologic integrity.\n* Concurrent acute kidney injury (renal failure developed between 48 hours to 7 days) or chronic kidney disease (at least 3 months of ongoing renal injury)\n* Baseline xerostomia ≥ Grade 2 by CTCAE v.5\n* History of uncontrolled hypertension, myocardial infarction (MI), angina pectoris, or coronary artery bypass graft (CABG) within 6 months prior to ICF signature and/or clinically active significant cardiac disease\n* History of lymphoproliferative disease or any known malignancy or history of malignancy of any organ system within the past 2 years (except for basal cell carcinoma or actinic keratosis that have been treated with no evidence of recurrence in the past 3 months, non-invasive malignant colon polyps that have been removed).\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "100 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Honor Health Research Institute",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "VA Greater LA Healthcare System",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "VA Palo Alto Health Care System",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford University Medical Center",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sansum Clinic",
+          "status": "RECRUITING",
+          "city": "Santa Barbara",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Johns Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Hartford Hospital",
+          "status": "RECRUITING",
+          "city": "Hartford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Health South",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University Cancer and Blood Center LLC",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Hospital",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "East Jefferson Hospital",
+          "status": "RECRUITING",
+          "city": "Metairie",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "WA Uni School Of Med",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "New Jersey Urology LLC",
+          "status": "RECRUITING",
+          "city": "Voorhees Township",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Hosp Med School",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Associated Med Professionals of NY",
+          "status": "RECRUITING",
+          "city": "Syracuse",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Ohio Urology Group",
+          "status": "RECRUITING",
+          "city": "Gahanna",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Urology Institute",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Carolina Urologic Research Center",
+          "status": "RECRUITING",
+          "city": "Myrtle Beach",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Urology San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Utah Intermountain Medical Center",
+          "status": "RECRUITING",
+          "city": "Murray",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Onco Hemato Asso of SW Virginia",
+          "status": "RECRUITING",
+          "city": "Roanoke",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College Of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Darlinghurst",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Herston",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Shenyang",
+          "state": "Liaoning",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Xian",
+          "state": "Shanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Xian",
+          "state": "Shanxi",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Beersheba",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Sapporo",
+          "state": "Hokkaido",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kobe",
+          "state": "Hyōgo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Yokohama",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fukushima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Ishikawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kyoto",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Putrajaya",
+          "state": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Petaling Jaya",
+          "state": "Selangor",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Petaling Jaya",
+          "state": "Selangor",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Mexico City",
+          "state": "Mexico City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Huxquilucan",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Basel",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bellinzona",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bern",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Taoyuan",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

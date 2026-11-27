@@ -1,0 +1,267 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07094750",
+      "briefTitle": "Randomization for the Identification of Best Treatment Intensity for Less Fit Adults With Acute Myeloid Leukemia and Myeloid Neoplasms",
+      "officialTitle": "Impact of Treatment Intensity on Survival, Quality of Life, and Resource Utilization in Medically Less Fit Adults With Acute Myeloid Leukemia or High-Grade Myeloid Neoplasms: A Randomized Pilot Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-06-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-06-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-23",
+      "studyFirstSubmitQcDate": "2025-07-23",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-15",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies whether less fit adults with acute myeloid leukemia (AML) or myeloid neoplasms are willing to let a computer program decide (randomization) whether they receive lower- or higher-intensity chemotherapy. Historically, treatment decision-making for patients with AML or myeloid neoplasms has divided patients into two categories, with patients considered fit receiving intensive \"curative\" chemotherapy, and patients considered unfit, such as older patients with a higher risk of early death from therapy, receiving non-intensive \"palliative\" therapy or no therapy. With the introduction of new treatment agents, it has become difficult to determine the difference between intensive and non-intensive therapy, especially for patients considered unfit for whom treatment-related side effects remain a concern. Treatment intensity is best identified through randomized trials but often patients are unwilling to undergo randomization due to preset beliefs. However, with improved supportive care and the awareness that new treatment agents may have similar risks as intensive therapy, it may be possible that more patients are willing to be randomized. This may help identify the best treatment intensity for less fit adults with AML or myeloid neoplasms, which may improve outcomes.",
+      "detailedDescription": "OUTLINE:\n\nThis pilot umbrella trial will explore the feasibility of randomizing patients to higher or lower intensity treatment regimens.\n\nThe exact treatment regimens given will be at the discretion of the treating physician and will be provided either as standard of care or following enrollment on a subsequent treatment trial.\n\nPatients and physicians indicate willingness to randomize, those willing are randomized to 1 of 2 arms, those unwilling choose arm III or IV.\n\nARM I: Patients receive standard of care (SOC) or investigational higher-intensity therapy on a subsequent treatment trial that is at least as intense as seven days of cytarabine in combination with three days of anthracycline (7+3 regimen) at the discretion of the treating physician on study. Treatment continues in the absence of disease progression or unacceptable toxicity.\n\nARM II: Patients receive SOC or investigational lower-intensity therapy on a subsequent treatment trial that is less intense than five days of cytarabine in combination with two days of anthracycline (5+2 regimen) at the discretion of the treating physician on study. Treatment continues in the absence of disease progression or unacceptable toxicity.\n\nARM III: Patients receive SOC or investigational higher-intensity therapy on a subsequent treatment trial that is at least as intense as 7+3 regimen according to physician/patient preference on study. Treatment continues in the absence of disease progression or unacceptable toxicity.\n\nARM IV: Patients receive SOC or investigational lower-intensity therapy on a subsequent treatment trial that is less intense than 5+2 regimen according to physician/patient preference on study. Treatment continues in the absence of disease progression or unacceptable toxicity.\n\nAdditionally, all patients undergo bone marrow assessments or blood sample collection on study, with additional assessments or collections as clinically indicated.\n\nAfter completion of study treatment, patients are followed up periodically for up to 24 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Leukemia of Ambiguous Lineage",
+        "Acute Myeloid Leukemia",
+        "Myeloid Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (randomized higher-intensity therapy)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive SOC or investigational higher-intensity therapy on a subsequent treatment trial that is at least as intense as 7+3 regimen at the discretion of the treating physician on study. Treatment continues in the absence of disease progression or unacceptable toxicity. Additionally, patients undergo bone marrow assessments or blood sample collection on study, with additional assessments or collections as clinically indicated.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Questionnaire Administration"
+          ]
+        },
+        {
+          "label": "Arm II (randomized lower-intensity therapy)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive SOC or investigational lower-intensity therapy on a subsequent treatment trial that is less intense than 5+2 regimen at the discretion of the treating physician on study. Treatment continues in the absence of disease progression or unacceptable toxicity. Additionally, patients undergo bone marrow assessments or blood sample collection on study, with additional assessments or collections as clinically indicated.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Questionnaire Administration"
+          ]
+        },
+        {
+          "label": "Arm III (patient choice higher-intensity therapy)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive SOC or investigational higher-intensity therapy on a subsequent treatment trial that is at least as intense as 7+3 regimen according to physician/patient preference on study. Treatment continues in the absence of disease progression or unacceptable toxicity. Additionally, patients undergo bone marrow assessments or blood sample collection on study, with additional assessments or collections as clinically indicated.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Questionnaire Administration"
+          ]
+        },
+        {
+          "label": "Arm IV (patient choice lower-intensity therapy)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive SOC or investigational lower-intensity therapy on a subsequent treatment trial that is less intense than 5+2 regimen according to physician/patient preference on study. Treatment continues in the absence of disease progression or unacceptable toxicity. Additionally, patients undergo bone marrow assessments or blood sample collection on study, with additional assessments or collections as clinically indicated.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm I (randomized higher-intensity therapy)",
+            "Arm II (randomized lower-intensity therapy)",
+            "Arm III (patient choice higher-intensity therapy)",
+            "Arm IV (patient choice lower-intensity therapy)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Collection",
+          "description": "Undergo bone marrow assessment",
+          "armGroupLabels": [
+            "Arm I (randomized higher-intensity therapy)",
+            "Arm II (randomized lower-intensity therapy)",
+            "Arm III (patient choice higher-intensity therapy)",
+            "Arm IV (patient choice lower-intensity therapy)"
+          ],
+          "otherNames": [
+            "Collection, Bone Marrow"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (randomized higher-intensity therapy)",
+            "Arm II (randomized lower-intensity therapy)",
+            "Arm III (patient choice higher-intensity therapy)",
+            "Arm IV (patient choice lower-intensity therapy)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (randomized higher-intensity therapy)",
+            "Arm II (randomized lower-intensity therapy)",
+            "Arm III (patient choice higher-intensity therapy)",
+            "Arm IV (patient choice lower-intensity therapy)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Willingness to randomize (Feasibility)",
+          "description": "Patient willingness to randomize will be indicated on the survey instrument Patient Preference for Treatment Assignment Survey. Patients who select the box indicating \"I am willing to let a coin flip (i.e. computer program) decide whether I receive lower- or higher-intensity chemotherapy\" will be considered willing to randomize. Will consider randomization feasible (i.e. a subsequent, larger study would be designed as a randomized trial) if the true proportion of patients willing to be randomized is 60% or higher.",
+          "timeFrame": "At baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Diagnosis of high grade myeloid neoplasm (\\> 10% blasts in blood or marrow), other than acute promyelocytic leukemia (APL) according to the 2022 International Consensus Classification (ICC) classification. Patients with acute leukemias of ambiguous lineage are eligible\n* The use of cytoreductive therapy before treatment is permitted. Patients with symptoms/signs of leukostasis, white blood cell (WBC) \\> 100,000/μL, or acute symptoms that in the opinion of the treating physician are likely related to their high-grade myeloid neoplasm may receive up to 2 doses of cytarabine (up to 500 mg/m\\^2 each) prior to study day 1\n* Patients may have received treatment for antecedent low-grade myeloid neoplasm (\\< 10% myeloid blasts on blood or bone marrow)\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 - 3 (for patients aged \\< 75 years) or ECOG performance status of 0 - 2 (for patients aged ≥ 75 years)\n* The presence of one or more of the following criteria for 'unfitness'. (Patients without respiratory symptoms at rest are eligible and should only complete spirometry/diffusion capacity of the lung for carbon monoxide \\[DLCO\\] measurements as clinically indicated):\n\n  * ECOG Performance Status of 2 or 3\n  * Cardiac history of congestive heart failure (CHF) requiring treatment or ejection fraction ≤ 50% or chronic stable angina\n  * Documented DLCO ≤ 65% or forced expiratory volume in 1 second (FEV1) ≤ 65%; or dyspnea at rest, or requiring supplemental oxygen\n  * Creatinine clearance ≥ 30 mL/min to \\< 45 ml/min\n  * Moderate hepatic impairment with total bilirubin \\> 1.5 to ≤ 3.0 × upper limit of normal (ULN)\n  * Any other comorbidity that the physician judges to be incompatible with intensive chemotherapy\n* Adequate cardiac function:\n\n  * Patients aged ≤ 60 years without a history of cardiac disease or evidence of heart failure are eligible if they also exhibit the following:\n\n    * Chest x-ray (CXR) without evidence of moderate or severe pulmonary edema or pleural effusion, and a normal cardio-mediastinal silhouette\n    * Electrocardiogram (ECG) without evidence of atrial or ventricular chamber enlargement\n    * Note that patients with either abnormal CXR or ECG should have a structural heart assessment (echocardiogram, multigated acquisition scan \\[MUGA\\] or similar) and are eligible if left ventricular ejection fraction (LVEF) \\> 40% and the abnormalities in the CXR/ECG do not preclude safe administration of intensive chemotherapy\n  * Patients with a documented left ventricular ejection fraction (LVEF) ≥ 40%, assessed within 3 months prior to registration, e.g. by MUGA scan or echocardiography, or another appropriate diagnostic modality are eligible\n* Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 3x ULN, unless judged due to leukemic organ involvement\n* Total bilirubin ≤ 3 x ULN unless judged due to leukemic organ involvement, Gilbert's syndrome, or hemolysis\n* Women of childbearing potential and men must agree to use adequate contraception for an appropriate period of time during and after the completion of study treatment\n* HIV-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months are eligible for this trial\n* Ability to understand and the willingness to provide informed consent\n\nExclusion Criteria:\n\n* Known hypersensitivity to cytarabine, anthracycline, hypomethylating agents, or venetoclax\n* Cardiovascular disability status of New York Heart Association class ≥ 2. Class 2 is defined as cardiac disease in which patients are comfortable at rest but ordinary physical activity results in fatigue, palpitations, dyspnea, or anginal pain\n* Subject has chronic respiratory disease that requires continuous oxygen, or significant history of renal, neurologic, psychiatric, endocrinologic, metabolic, immunologic, hepatic, cardiovascular disease, or any other medical condition that in the opinion of the investigator would adversely affect his/her participating in this study\n* Subject exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (viral, bacterial or fungal)\n* Concomitant illness associated with a likely survival of \\< 1 year\n* Active pregnancy or breast feeding",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015456",
+          "term": "Leukemia, Biphenotypic, Acute"
+        },
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

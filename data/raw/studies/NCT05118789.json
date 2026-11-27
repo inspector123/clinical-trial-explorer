@@ -1,0 +1,606 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05118789",
+      "briefTitle": "A Study of Zidesamtinib (NVL-520) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ROS1 Rearrangement (ARROS-1)",
+      "officialTitle": "A Phase 1/2 Study of the Highly Selective ROS1 Inhibitor Zidesamtinib (NVL-520) in Patients With Advanced NSCLC and Other Solid Tumors (ARROS-1)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-01-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-10-19",
+      "studyFirstSubmitQcDate": "2021-11-03",
+      "studyFirstPostDateStruct": {
+        "date": "2021-11-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Nuvalent Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase 1/2, dose escalation and expansion study designed to evaluate the safety and tolerability of zidesamtinib (NVL-520), determine the recommended phase 2 dose (RP2D), and evaluate the antitumor activity in patients with advanced ROS1-positive (ROS1+) NSCLC and other advanced ROS1-positive solid tumors.\n\nPhase 1 will determine the RP2D and, if applicable, the maximum tolerated dose (MTD) of zidesamtinib in patients with advanced ROS1-positive solid tumors.\n\nPhase 2 will determine the objective response rate (ORR) as assessed by Blinded Independent Central Review (BICR) of zidesamtinib at the RP2D. Secondary objectives will include the duration of response (DOR), time to response (TTR), progression-free survival (PFS), overall survival (OS), and clinical benefit rate (CBR) of zidesamtinib in patients with advanced ROS1-positive NSCLC and other solid tumors.",
+      "detailedDescription": "In Phase 2, study patients will be enrolled into 5 distinct expansion cohorts:\n\n* Cohort 2a: ROS1-positive NSCLC naïve to Tyrosine Kinase Inhibitor (TKI) therapy and up to 1 prior chemotherapy and/or immunotherapy.\n* Cohort 2b: ROS1-positive NSCLC treated with 1 prior ROS1 TKI and no prior chemotherapy or immunotherapy.\n* Cohort 2c: ROS1-positive NSCLC treated with 1 prior ROS1 TKI and 1 prior platinum-based chemotherapy with or without immunotherapy.\n* Cohort 2d: ROS1-positive NSCLC treated with ≥2 prior ROS1 TKIs and up to 1 prior chemotherapy and/or immunotherapy.\n* Cohort 2e: ROS1-positive solid tumor and progressed on any prior therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Locally Advanced Solid Tumor",
+        "Metastatic Solid Tumor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 359,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1 dose escalation",
+          "type": "EXPERIMENTAL",
+          "description": "Zidesamtinib (NVL-520) oral daily dosing",
+          "interventionNames": [
+            "Drug: Zidesamtinib (NVL-520)"
+          ]
+        },
+        {
+          "label": "Cohort 2a",
+          "type": "EXPERIMENTAL",
+          "description": "ROS1+ NSCLC naïve to TKI therapy and up to 1 prior chemotherapy and/or immunotherapy",
+          "interventionNames": [
+            "Drug: Zidesamtinib (NVL-520)"
+          ]
+        },
+        {
+          "label": "Cohort 2b",
+          "type": "EXPERIMENTAL",
+          "description": "ROS1+ NSCLC treated with 1 prior ROS1 TKI and no prior chemotherapy or immunotherapy",
+          "interventionNames": [
+            "Drug: Zidesamtinib (NVL-520)"
+          ]
+        },
+        {
+          "label": "Cohort 2c",
+          "type": "EXPERIMENTAL",
+          "description": "ROS1+ NSCLC treated with 1 prior ROS1 TKI and 1 prior platinum-based chemotherapy with or without immunotherapy",
+          "interventionNames": [
+            "Drug: Zidesamtinib (NVL-520)"
+          ]
+        },
+        {
+          "label": "Cohort 2d",
+          "type": "EXPERIMENTAL",
+          "description": "ROS1+ NSCLC treated with ≥2 prior ROS1 TKIs and up to 1 prior chemotherapy and/or immunotherapy",
+          "interventionNames": [
+            "Drug: Zidesamtinib (NVL-520)"
+          ]
+        },
+        {
+          "label": "Cohort 2e",
+          "type": "EXPERIMENTAL",
+          "description": "ROS1+ solid tumor and progressed on any prior therapy",
+          "interventionNames": [
+            "Drug: Zidesamtinib (NVL-520)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zidesamtinib (NVL-520)",
+          "description": "Oral tablet of zidesamtinib (NVL-520)",
+          "armGroupLabels": [
+            "Cohort 2a",
+            "Cohort 2b",
+            "Cohort 2c",
+            "Cohort 2d",
+            "Cohort 2e",
+            "Phase 1 dose escalation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Maximum Tolerated Dose (MTD) (Phase 1)",
+          "description": "Highest dose with dose-limiting toxicity (DLT) rate ≤ 25%",
+          "timeFrame": "Within 28 days of last patient dosed during dose escalation"
+        },
+        {
+          "measure": "Recommended Phase 2 Dose (RP2D)",
+          "description": "To determine the RP2D",
+          "timeFrame": "Within 28 days of last patient dosed during dose escalation."
+        },
+        {
+          "measure": "Objective Response Rate (ORR) (Phase 2)",
+          "description": "To determine ORR as assessed by BICR",
+          "timeFrame": "2-3 years after first patient dosed."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥18 years (Cohort 2e only: Age ≥12 years).\n2. Disease Criteria:\n\n   1. Phase 1: Histologically or cytologically confirmed locally advanced or metastatic solid tumor with documented ROS1 rearrangement.\n   2. Phase 2: Cohorts 2a, 2b, 2c and 2d: Histologically or cytologically confirmed locally advanced or metastatic NSCLC with ROS1 rearrangement.\n   3. Phase 2: Cohort 2e: Histologically or cytologically confirmed locally advanced or metastatic solid tumor (other than NSCLC) with ROS1 rearrangement.\n3. Prior anticancer treatment (except cohort 2a).\n4. Phase 1: Must have evaluable disease (target or nontarget) according to RECIST 1.1. Phase 2: Must have measurable disease according to RECIST 1.1.\n5. Adequate baseline organ function and bone marrow reserve.\n\nExclusion Criteria:\n\n1. Patient's cancer has a known oncogenic driver alteration other than ROS1.\n2. Known allergy/hypersensitivity to excipients of NVL-520.\n3. Major surgery within 4 weeks of first dose of study drug.\n4. Ongoing anticancer therapy.\n5. Actively receiving systemic treatment or direct medical intervention on another therapeutic clinical study.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "UCI Medical Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Medicine",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Cancer Center",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami",
+          "status": "RECRUITING",
+          "city": "Coral Gables",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Mass General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology - Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington / Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Chris O'Brien Lifehouse",
+          "status": "RECRUITING",
+          "city": "Camperdown",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "University Hospital Leuven",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Cross Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Research",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Legon Berard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Nantes",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Claudius Regaud Institute",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Institute Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Cologne University Hospital",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Università Politecnica Marche",
+          "status": "RECRUITING",
+          "city": "Ancona",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Istituto Tumori Giovanni Paolo II",
+          "status": "COMPLETED",
+          "city": "Bari",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Oncologico Veneto",
+          "status": "RECRUITING",
+          "city": "Padova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale Santa Maria delle Croci",
+          "status": "RECRUITING",
+          "city": "Ravenna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale Tumori Regina Elena",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "Kanagawa Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Okayama University Hospital",
+          "status": "RECRUITING",
+          "city": "Okayama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shizuoka Cancer Center",
+          "status": "COMPLETED",
+          "city": "Shizuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "The Cancer Institute Hospital Of JFCR",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Wakayama Medical University Hospital",
+          "status": "RECRUITING",
+          "city": "Wakayama",
+          "country": "Japan"
+        },
+        {
+          "facility": "Netherlands Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "University Medical Centre Groningen",
+          "status": "RECRUITING",
+          "city": "Groningen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "National University Hospital Singapore",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "National Cancer Centre Singapore",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "National Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "University Hospital of A Coruña",
+          "status": "RECRUITING",
+          "city": "A Coruña",
+          "country": "Spain"
+        },
+        {
+          "facility": "UOMI Cancer Center - Clinica Tres Torres",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Vall d'Hebron University Hospital",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Gregorio Marañón Hospital",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario HM Sanchinarro",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Chung Shan Medical University Hospital",
+          "status": "RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Royal Marsden Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Christie NHS Foundation Trust",
+          "status": "COMPLETED",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,249 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06834282",
+      "briefTitle": "CER-1236 in Patients With Acute Myeloid Leukemia (AML), Myelodysplastic Syndrome (MDS), and Myelofibrosis (MF)",
+      "officialTitle": "Phase 1/1b First-in-human Study of Autologous Chimeric Engulfment Receptor T-Cell CER-1236 in Patients With Acute Myeloid Leukemia, Myelodysplastic Syndrome, and Myelofibrosis (CertainT-1)",
+      "acronym": "CertainT-1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-04-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-02-14",
+      "studyFirstSubmitQcDate": "2025-02-14",
+      "studyFirstPostDateStruct": {
+        "date": "2025-02-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "CERo Therapeutics Holdings, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a ﬁrst in human, multi center, open label, phase 1/1b study to evaluate the safety and preliminary efﬁcacy of CER-1236 in patients with relapsed/refractory (R/R), measurable residual disease (MRD) positive acute myeloid leukemia (AML), or TP53mut disease.",
+      "detailedDescription": "CER-1236 is a first in class chimeric engulfment receptor T-cell therapy candidate that targets the Tim4 ligand.\n\nThis is a ﬁrst in human, multi center, open label, phase 1/1b study to evaluate the safety and preliminary efﬁcacy of CER-1236 in patients with relapsed/refractory (R/R), measurable residual disease (MRD) positive acute myeloid leukemia (AML), or TP53mut disease.\n\nThe study is divided into Part 1 (escalation phase) and Part 2 (expansion phase).\n\nPart 1 (Escalation Phase): The primary objectives of Part 1 are to deﬁne the safety of different doses of CER-1236 and to deﬁne the recommended dose for Part 2 (RP2D) of CER-1236.\n\nPart 2 (Expansion Phase): The objective of the Part 2 expansion cohort is to evaluate the safety and efﬁcacy of CER-1236 in patients with acute myeloid leukemia."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "AML",
+        "Acute Myeloid Leukemia",
+        "Refractory Acute Myeloid Leukemia"
+      ],
+      "keywords": [
+        "Relapsed Acute Myeloid Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Multiple ascending dose and dose expansion study of CER-1236 administered as a single agent.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1: Single Agent CER-1236",
+          "type": "EXPERIMENTAL",
+          "description": "AML patient treated with a single dose of CER-1236 monotherapy",
+          "interventionNames": [
+            "Drug: CER-1236",
+            "Drug: Cyclophosphamide",
+            "Drug: Fludarabine",
+            "Drug: Mesna"
+          ]
+        },
+        {
+          "label": "Part 2: Single Agent CER-1236",
+          "type": "EXPERIMENTAL",
+          "description": "AML patient treated with a single dose of CER-1236 monotherapy",
+          "interventionNames": [
+            "Drug: CER-1236",
+            "Drug: Cyclophosphamide",
+            "Drug: Fludarabine",
+            "Drug: Mesna"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CER-1236",
+          "description": "an autologous chimeric engulfment receptor T-cell",
+          "armGroupLabels": [
+            "Part 1: Single Agent CER-1236",
+            "Part 2: Single Agent CER-1236"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Lymphodepleting chemotherapy",
+          "armGroupLabels": [
+            "Part 1: Single Agent CER-1236",
+            "Part 2: Single Agent CER-1236"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Lymphodepleting chemotherapy",
+          "armGroupLabels": [
+            "Part 1: Single Agent CER-1236",
+            "Part 2: Single Agent CER-1236"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Mesna",
+          "description": "Chemoprotectant",
+          "armGroupLabels": [
+            "Part 1: Single Agent CER-1236",
+            "Part 2: Single Agent CER-1236"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of adverse events (AEs) and serious adverse events (SAEs) - (Part 1)",
+          "description": "Escalation Period",
+          "timeFrame": "2 year"
+        },
+        {
+          "measure": "Incidence of dose-limiting toxicities (DLTs) of CER-1236 Monotherapy - (Part 1)",
+          "description": "Escalation Period",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Estimation of the objective response rate (ORR), complete response (CR), composite complete response (cCR), and measurable residual disease (MRD) negativity rates - (Part 2)",
+          "description": "Expansion Period",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients need to have a confirmed diagnosis of de novo or secondary AML, or myelodysplastic syndrome (MDS)/AML with 10% to 19% blasts, per the International Consensus Classification 2022 or the WHO 2022 classification.\n* Absolute lymphocyte count \\>0.3 x 109/L prior to apheresis.\n* Eastern cooperative oncology group (ECOG) performance status 0 to 1.\n\nExclusion Criteria:\n\n* Prior therapy with a permanently integrated, genetically modified cell product.\n* No measurable leukemia on the screening bone marrow evaluation prior to any bridging therapy.\n* Active autoimmune disease or history of autoimmune disease requiring treatment within the prior 2 years. Patients with history of autoimmune thyroiditis or type 1 diabetes well controlled on replacement regimen are eligible.\n* A known hypersensitivity or severe allergy to fludarabine, cyclophosphamide, or study drug components or diluents.\n* Any other medical, psychological, or social condition that may interfere with study participation or compliance, or compromise patient safety in the opinion of the physician.\n* Primary immunodeficiency disorder.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "85 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California, Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Colorado Blood Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Insitute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

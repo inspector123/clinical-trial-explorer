@@ -1,0 +1,231 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06529731",
+      "briefTitle": "Interferon-γ (IFN-γ) With Donor Leukocyte Infusion to Treat Relapsed Acute Myeloid Leukemia and Myelodysplastic Syndromes Post Allogeneic Hematopoietic Stem Cell Transplantation",
+      "officialTitle": "A Phase 2 Trial of Interferon-γ (IFN-γ) in Combination With Donor Leukocyte Infusion (DLI) to Treat Relapsed Acute Myeloid Leukemia (AML) and Myelodysplastic Syndromes (MDS) After Allogeneic Hematopoietic Stem Cell Transplantation (alloSCT)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-09-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-10-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-10-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-26",
+      "studyFirstSubmitQcDate": "2024-07-26",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Sawa Ito, MD",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Evans MDS Discovery Research Grant",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Amgen",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "FDA Office of Orphan Products Development",
+          "class": "FED"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase 2 study aims to confirm the efficacy observed in the prior phase 1 trial in Cohort 1 and to evaluate the safety of IFN-γ in combination with DLI in Cohort 2, the haploidentical donor alloSCT recipient cohort. The study will further contribute to this effort through the collection of leukemia cells pre- and post-in vivo IFN-γ therapy. As in the previously conducted phase 1 trial, this trial will assess whether leukemia blasts are responsive to IFN-γ in vitro and in vivo. Single-cell RNA sequencing (scRNAseq) will be performed to evaluate transcriptomic changes induced by IFN-γ in leukemia cell subsets, including those with stem cell characteristics.",
+      "detailedDescription": "This novel regimen has the potential to address a significant unmet need for this high-risk population of patients who have few, if any, effective therapeutic options. In Cohort 1, if this trial confirms the clinical efficacy of IFN-γ/DLI in patients with relapsed AML/MDS after HLA-matched alloSCT, it may establish a new therapeutic approach for post-transplant AML/MDS relapse. Cohort 2 will further evaluate the safety and potential efficacy of IFN-γ/DLI in patients with relapsed AML/MDS after haploidentical alloSCT, where treatment options are also limited and the risk of GVHD requires careful assessment. Together, these cohorts would provide a rationale to explore additional indications for IFN-γ in the context of alloSCT, including 1) IFN-γ/DLI for relapsed disease after haploidentical alloSCT; 2) pre-emptive post-alloSCT treatment of patients transplanted with measurable residual disease (MRD) or with poor-risk AML/MDS, such as disease with TP53 mutations; and 3) prevention of relapse in patients who can only tolerate reduced-intensity conditioning regimens, which in most studies are associated with higher rates of post-alloSCT AML/MDS relapse than intensive conditioning regimens. Collectively, this work may allow more patients with AML/MDS to be referred for and ultimately benefit from alloSCT."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "Myelodysplastic Syndromes"
+      ],
+      "keywords": [
+        "interferon-γ (IFN-γ)",
+        "donor leukocyte infusion (DLI)",
+        "allogeneic hematopoietic stem cell transplantation (alloSCT)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 57,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1: IFN-γ + DLI (HLA-matched donor alloSCT recipient cohort)",
+          "type": "EXPERIMENTAL",
+          "description": "ACTIMMUNE® (IFN-γ-1b) at a dose of 50 mcg/m\\^2 (All participants will receive a 4-week period of IFN-γ monotherapy with ACTIMMUNE 100 mcg 3 times a week. This dose and schedule will be continued for 4 additional weeks and then tapered to 100 mcg weekly for an additional 4 weeks)\n\nDLI at a dose of 10\\^7 CD3+ cells/kg (DLI doses will be given pending clinical assessment for disease, graft versus host disease (GVHD) and peripheral blood donor chimerism the week prior to DLI. Second DLI dose is only offered to subjects with residual disease not requiring cytotoxic therapy and without GVHD)",
+          "interventionNames": [
+            "Drug: Interferon gamma-1b",
+            "Biological: Donor Leukocyte Infusion (DLI)"
+          ]
+        },
+        {
+          "label": "Cohort 2: IFN-γ + DLI (Haploidentical donor alloSCT recipient cohort)",
+          "type": "EXPERIMENTAL",
+          "description": "ACTIMMUNE® (IFN-γ-1b) at a dose of 50 mcg/m\\^2 (All participants will receive a 4-week period of IFN-γ monotherapy with ACTIMMUNE 100 mcg 3 times a week. This dose and schedule will be continued for 4 additional weeks and then tapered to 100 mcg weekly for an additional 4 weeks) DLI at a 1st dose of 10\\^6 CD3+ cells/kg, 2nd dose at a dose of 10\\^7 CD3+ cells/kg (DLI doses will be given pending clinical assessment for disease, graft versus host disease (GVHD) and peripheral blood donor chimerism the week prior to DLI. Second DLI dose is only offered to subjects with residual disease not requiring cytotoxic therapy and without GVHD)",
+          "interventionNames": [
+            "Drug: Interferon gamma-1b",
+            "Biological: Donor Leukocyte Infusion (DLI)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Interferon gamma-1b",
+          "description": "ACTIMMUNE/Interferon gamma-1b is a single-chain polypeptide containing 140 amino acids that is produced by fermentation of a genetically engineered Escherichia coli bacterium containing the DNA which encodes for the recombinant protein. Interferon gamma-1b is part of a drug regimen used to treat Chronic Granulomatous Disease, or CGD. CGD is a genetic disorder, usually diagnosed in childhood, that affects some cells of the immune system and the body's ability to fight infections effectively.",
+          "armGroupLabels": [
+            "Cohort 1: IFN-γ + DLI (HLA-matched donor alloSCT recipient cohort)",
+            "Cohort 2: IFN-γ + DLI (Haploidentical donor alloSCT recipient cohort)"
+          ],
+          "otherNames": [
+            "ACTIMMUNE®"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Donor Leukocyte Infusion (DLI)",
+          "description": "Donor lymphocyte infusion is a procedure that transfers healthy white blood cells (lymphocytes) from a bone marrow or stem cell donor to a recipient's blood. An infusion of healthy lymphocytes helps the recipient's immune system get rid of remaining cancer cells if they have a relapse after a bone marrow or stem cell transplant for blood cancer.",
+          "armGroupLabels": [
+            "Cohort 1: IFN-γ + DLI (HLA-matched donor alloSCT recipient cohort)",
+            "Cohort 2: IFN-γ + DLI (Haploidentical donor alloSCT recipient cohort)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Event-free survival (EFS)",
+          "description": "Cohort 1: Occurrence of treatment failure, hematologic relapse from a CR (complete remission)/CRh/Cri), or death observed from start of IFN-γ treatment. Patients alive at 1 year after start of treatment will be censored on the date of last contact.",
+          "timeFrame": "At 1 year"
+        },
+        {
+          "measure": "Incidence of steroid- and ruxolitinib- refractory GVHD within 12 weeks after the first dose of IFN-γ",
+          "description": "Cohort 2: Lack of improvement after 7 days of methylprednisolone 2 mg/kg, AND, either of the following\n\n1. Progression of graft-vs-host disease (GVHD) compared with baseline after 10 days of ruxolitinib, based either on an objective increase in stage/grade or new organ involvement Or\n2. Lack of improvement in GVHD (PR or better) compared with baseline after at least 14 days of ruxolitinib.",
+          "timeFrame": "12 Weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 years\n2. Recipients of an alloSCT for AML or MDS from a minimally 8/8 HLA-matched donor (Cohort 1: HLA -matched alloSCT recipients) or recipients of a haploidentical donor SCT for AML or MDS from a minimally 4/8 HLA-matched donor (Cohort 2: Haplo-SCT recipients)\n3. AML/MDS relapsed post-alloSCT with measurable residual disease defined by either of the following criteria:\n\n   1. At least 5% or more myeloblasts based on bone marrow biopsy morphology by pathologist review. Abnormal myeloblasts cannot not exceed 30% overall 36\n   2. At least 0.1% of abnormal myeloblasts with a leukemia-associated immunophenotype (LAIP) by multiparameter flow cytometry. The abnormal cells with LAIP should not exceed 30% of nucleated cells.\n   3. Recurrent or persistent cytogenetic abnormalities detectable by FISH or karyotype analysis.\n   4. For patients with mutant NPM1, at least 1,000 mutant transcript copies per 106 ABL or equivalent housekeeping transcripts in bone marrow by qPCR or dPCR\n4. Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) 0-2\n5. A DLI is available, or the donor is available and agrees to undergo apheresis to collect lymphocytes for infusion\n6. If salvage therapy for post-alloSCT relapse was received, the therapy is limited to 1 line of the following:\n\n   1. For hypomethylating agents, venetoclax, and targeted therapies (e.g., tyrosine kinase inhibitors, IDH1/IDH2 inhibitors, or FLT3 inhibitors), the last dose must be \\> 2 week prior to the initiation of IFN-γ\n   2. For cytotoxic chemotherapy agents, the last dose must be \\>2 weeks prior to start of treatment for the present study\n   3. For investigational agents, the last dose must be ≥ 4 weeks or 5 half-lives (whichever is longer) prior to the start of treatment for the present study\n7. Provision of signed and dated informed consent form\n8. Stated willingness to comply with all study procedures and availability for the duration of the study\n9. For female subject, who is \\< 55 years old without hysterectomy, oophorectomy or documented menopause, willingness to use two forms of contraception including one form of highly effective contraception (i.e., long-acting reversible contraception, oral contraceptive pills) for the duration of the study\n10. For male subject, willingness to use highly effective contraception methods including male condoms by male subject and one form of highly effective contraception by his female partner (i.e., long-acting reversible contraception, oral contraceptive pills) for the duration of the study\n\nExclusion Criteria:\n\n1. Primary engraftment failure after alloSCT\n2. Evidence of mixed phenotype leukemia with lymphoid differentiation (Cohort 1: HLA -matched alloSCT recipients)\n3. Grade 3 or 4 aGVHD per Mount Sinai Acute GVHD International Consortium (MAGIC) at the time of planned enrollment\n4. History of grade 4 aGVHD per the MAGIC criteria\n5. Moderate or severe cGVHD per NIH Consensus Criteria at time of planned enrollment\n6. Any systemic immunosuppressive medications taken within 2 weeks before the enrollment\n7. Grade 3 or higher non-hematologic toxicity related to any prior therapy at the time of enrollment\n8. A contraindication to receive IFN-γ including a known hypersensitivity to IFN-γ, E. coli derived products or any other component of the product\n9. Positive pregnancy test or currently breastfeeding on Day 1 of study treatment 37\n10. Active cardiac arrhythmia not controlled by medical management or current NYHA class II or higher congestive heart failure within 2 months of enrollment unless it was due to a tachyarrhythmia which is under control at the time of enrollment\n11. Active ischemic heart disease not controlled with medications within 2 months of enrollment\n12. Acute or chronic pulmonary disease requiring continuous oxygen treatment\n13. Seizure disorder not controlled by medications within 2 months of enrollment\n14. AST or ALT \\> 5x ULN or total bilirubin \\>3x ULN at time of enrollment\n15. Renal function CrCl \\<30 mL/min at time of enrollment using modified Cockcroft-Gault formula\n16. Detection of HLA loss of heterozygosity (LOH) in relapsed malignant cells. Specifically, there has been a loss of the mismatched set of HLA alleles encoded on chromosome 6 (ie uniparental disomy of chromosome 6), within 30 days prior to enrollment (Cohort 2: Haplo-SCT recipients)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Washington University",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D009190",
+          "term": "Myelodysplastic Syndromes"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

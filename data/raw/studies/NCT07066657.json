@@ -1,0 +1,392 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07066657",
+      "briefTitle": "A Study of MRG007 (ARR-217) in Patients With Advanced Solid Tumors",
+      "officialTitle": "An Open-Label, Multi-Center, Dose Escalation, Confirmation, and Expansion Phase I Clinical Study to Evaluate the Safety, Tolerability, Efficacy, and Pharmacokinetics of MRG007 (ARR-217) in Participants With Unresectable Locally Advanced or Metastatic Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2025-07-25",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-06-26",
+      "studyFirstSubmitQcDate": "2025-07-04",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "ArriVent BioPharma, Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Lepu Biopharma Co., Ltd.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label, multi-center, phase I study to evaluate the safety, tolerability, efficacy, and pharmacokinetics of MRG007 (ARR-217) in patients with unresectable locally advanced or metastatic solid tumors."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Locally Advanced or Metastatic Solid Tumors",
+        "Colorectal Cancer",
+        "Gastric Cancer",
+        "Pancreatic Cancer"
+      ],
+      "keywords": [
+        "MRG007",
+        "Advanced or Metastatic Solid Tumors",
+        "CDH17",
+        "ARR-217",
+        "ADC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 572,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MRG007",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: MRG007"
+          ]
+        },
+        {
+          "label": "MRG007 and Bevacizumab",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: MRG007 and Bevacizumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MRG007",
+          "description": "MRG007 will be administrated as specified in the protocol.",
+          "armGroupLabels": [
+            "MRG007"
+          ],
+          "otherNames": [
+            "ARR-217"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "MRG007 and Bevacizumab",
+          "description": "MRG007 will be administered as specified in the protocol",
+          "armGroupLabels": [
+            "MRG007 and Bevacizumab"
+          ],
+          "otherNames": [
+            "ARR-217"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose Limiting Toxicity (DLT) - Phase Ia",
+          "timeFrame": "Baseline to Day 21 of the first treatment cycle"
+        },
+        {
+          "measure": "Serious Adverse Events (SAEs)",
+          "description": "Adverse events that are fatal, life-threatening, or result in hospitalization or prolonged hospitalization, persistent or significant disability/incapacity/substantial disruption of the ability to lead a normal life, congenital anomaly/birth defect or major medical events or reactions",
+          "timeFrame": "Baseline to 30 days after the last dose of study treatment"
+        },
+        {
+          "measure": "Treatment-Emergent Adverse Event (TEAE)",
+          "description": "AEs that occur or worsen on or after the first dose of study treatment",
+          "timeFrame": "Baseline to 30 days after the last dose of study treatment"
+        },
+        {
+          "measure": "Treatment-Related Adverse Event",
+          "description": "Any reaction, side effect, or untoward event that occurs during the course of the clinical trial is considered related to the study drug.",
+          "timeFrame": "Baseline to 30 days after the last dose of study treatment"
+        },
+        {
+          "measure": "Objective Response Rate (ORR) as assessed by investigator - Phase Ib",
+          "description": "ORR is defined as the proportions of patients with a complete response (CR) and partial response (PR). ORR will be assessed according to RECIST v1.1.",
+          "timeFrame": "Baseline to study completion (up to 24 months)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "1. Willing to sign the informed consent form and follow the requirements specified in the protocol.\n2. Life expectancy ≥ 3 months.\n3. Tumor specimen available for CDH17 testing, or agree to biopsy at baseline.\n4. Patients with histologically and cytologically confirmed advanced or metastatic solid tumor who have failed or intolerant to standard therapy, or without alternative standard therapy.\n5. Patients must have at least one measurable lesion according to the Response Evaluation Criteria in Solid Tumors (RECIST v1.1).\n6. The score of ECOG for performance status is 0 or 1.\n7. Organ functions and coagulation function must meet the basic requirements.\n8. Patients with childbearing potential must use effective contraception during the treatment and for 6 months after the last dose of treatment.\n\nExclusion Criteria:\n\n1. Patients with more than one cancer.\n2. Received CDH17-targeting anti-tumor therapy; received other investigational product, systemic corticosteroids or surgery for major organs within 4 weeks prior to the first dose; received anti-tumor therapy within 3 weeks or within 5 half-lives prior to the first dose, whichever is shorter; received radiotherapy within 2 weeks prior to the first dose; received strong CYP3A4 inducers or inhibitors within 2 weeks prior to the first dose or 5 half-lives, whichever is longer; investigational therapy within 4 weeks or 5 half-lives (whichever is shorter) prior to the first dose.\n3. ≥Grade 2 toxic reaction or abnormal value of laboratory test caused by previous anti-tumor treatment\n4. Symptomatic Central nervous system and/or meninges metastasis.\n5. History of severe cardiovascular diseases\n6. Cerebrovascular accident, pulmonary embolism, or deep venous thrombosis within 3 months prior to the first dose, implantable venous infusion port or catheter-related thrombosis, or superficial venous thrombosis\n7. History of previous or combined interstitial pneumonia, current interstitial pneumonia, or suspected interstitial pneumonia that cannot be ruled out through imaging during screening, severe chronic obstructive pulmonary disease with respiratory failure, severe pulmonary dysfunction, symptomatic bronchospasm, etc.\n8. Poorly controlled pleural, peritoneal, and pelvic effusion, or combined pericardial effusion\n9. Infection of active hepatitis B, active hepatitis C, or HIV\n10. Uncontrolled active bacterial, viral, fungal, rickettsial, or parasitic infections requiring intravenous anti-infection therapy within 2 weeks prior to the first study treatment\n11. Known allergic reactions to any component of MRG007, or known Grade≥3 allergic reactions to other prior anti-CDH17 (including investigational) or other monoclonal antibody.\n12. Other situations that are not suitable to participate a clinical trial per investigator's judgement\n13. Additional protocol-defined exclusion criteria apply",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "ULCA",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Dallas",
+          "status": "RECRUITING",
+          "city": "Irving",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Virginia",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Peking University Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Beijing Gobroad Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Chongqing Daping Hospital",
+          "status": "RECRUITING",
+          "city": "Chongqing",
+          "state": "Chongqing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Zhejiang",
+          "state": "Hangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Heilongjiang",
+          "state": "Harbin",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Hunan Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Changsha",
+          "state": "Hunan",
+          "country": "China"
+        },
+        {
+          "facility": "Cancer Hospital of Shandong First Medical University",
+          "status": "RECRUITING",
+          "city": "Shandong",
+          "state": "Jinan",
+          "country": "China"
+        },
+        {
+          "facility": "Renji Hospital Shanghai Jiaotong University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Zhongshan Hospital Fudan University",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D013274",
+          "term": "Stomach Neoplasms"
+        },
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        },
+        {
+          "id": "D013272",
+          "term": "Stomach Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

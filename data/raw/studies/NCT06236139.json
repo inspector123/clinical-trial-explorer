@@ -1,0 +1,434 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06236139",
+      "briefTitle": "Cell Therapy (STEAP1 CART) With Enzalutamide for the Treatment of Patients With Metastatic Castration-Resistant Prostate Cancer",
+      "officialTitle": "Phase 1/2 Dose-Escalation and Cohort Study of STEAP1 CART With Enzalutamide in Participants With mCRPC"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-11-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-03-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-01-09",
+      "studyFirstSubmitQcDate": "2024-01-29",
+      "studyFirstPostDateStruct": {
+        "date": "2024-02-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "PromiCell Therapeutics, Inc.",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I/II trial tests the safety and effectiveness of cell therapy (STEAP1 CART) with enzalutamide in treating patients with prostate cancer that continues to grow despite surgical or medical treatments to block androgen production (castration-resistant) and that has spread from where it first started (the prostate) to other places in the body (metastatic). Prostate cancer is the second leading cause of cancer deaths in men. Localized prostate cancer is often curable and even metastatic disease may respond to treatment for a few years. Despite multiple therapies, including hormone therapy and chemotherapy, metastatic castration-resistant prostate cancer (mCRPC) remains an incurable disease. Recently, adoptive cellular immunotherapies have been developed to transfer immunogenic cells to the patient to produce an anti-tumor response. Chimeric antigen receptor T (CART)-cell therapy is a type of treatment in which a patient's T-cells (a type of immune cell) are changed in the laboratory so they will attack tumor cells. T cells are taken from a patient's blood. Then the gene for a special receptor that binds to a certain protein on the patient's tumor cells is added to the T cells in the laboratory. The special receptor is called a chimeric antigen receptor (CAR). Large numbers of the CAR T cells are grown in the laboratory and given to the patient by infusion for treatment of certain cancers. Prostate stem cell antigen and prostate specific membrane antigen CAR T cell therapies have been shown to be safe and effective, but objective tumor responses remain rare. STEAP1 is an antigen that promotes cancer growth and spread and is found to be broadly expressed in mCRPC tissues. STEAP1 CART is CAR T cells that have been engineered with a STEAP1 antigen to better target prostate tumor cells. Enzalutamide is in a class of medications called androgen receptor inhibitors. It works by blocking the effects of androgen (a male reproductive hormone) to stop the growth and spread of cancer cells. Giving STEAP1 CART with enzalutamide may kill more tumor cells in patients with mCRPC.",
+      "detailedDescription": "OUTLINE: This is a dose escalation study of STEAP1 CART in combination with enzalutamide followed by a dose expansion study.\n\nPatients undergo leukapheresis then receive cyclophosphamide intravenously (IV) and fludarabine IV on days -5, -4 and -3 and STEAP1 CART IV on day 0. Patients may receive enzalutamide orally (PO) on day 0 then once daily (QD) in the absence of disease progression or unacceptable toxicity. Patients also undergo a tumor biopsy at baseline, day 14 and optionally at progression. Patients additionally undergo blood sample collection, nuclear medicine (NM) bone scan and computed tomography (CT) scan, or magnetic resonance imaging (MRI) or positron emission tomography (PET) scan throughout study. Additionally, patients may undergo echocardiography (ECHO) or multigated acquisition scan (MUGA) at screening.\n\nAfter completion of study treatment, patients are followed up at 2, 3, 4, 5, 6, 9, and 12 months then every 6 months up to year 5 followed by yearly up to year 15."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Carcinoma",
+        "Metastatic Prostate Adenocarcinoma",
+        "Stage IVB Prostate Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (STEAP1 CART, enzalutamide)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo leukapheresis then receive cyclophosphamide IV and fludarabine IV on days -5, -4 and -3 and STEAP1 CART IV on day 0. Patients may receive enzalutamide PO on day 0 then QD in the absence of disease progression or unacceptable toxicity. Patients also undergo a tumor biopsy at baseline, day 14 and optionally at progression. Patients additionally undergo blood sample collection, NM bone scan and CT scan, or MRI or PET scan throughout study. Additionally, patients may undergo ECHO or MUGA at screening.",
+          "interventionNames": [
+            "Biological: Anti-STEAP1 CAR T-cells",
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Scan",
+            "Procedure: Computed Tomography",
+            "Drug: Cyclophosphamide",
+            "Procedure: Echocardiography Test",
+            "Drug: Enzalutamide",
+            "Drug: Fludarabine",
+            "Procedure: Leukapheresis",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Multigated Acquisition Scan",
+            "Procedure: Positron Emission Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Anti-STEAP1 CAR T-cells",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Anti-STEAP1 CAR T Cells",
+            "Anti-STEAP1 CAR-T Cells",
+            "STEAP1 CAR-T Cells",
+            "STEAP1-targeting CAR T-cells"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy Procedure",
+          "description": "Undergo tumor biopsy",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Biopsy",
+            "BIOPSY_TYPE",
+            "Bx"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection",
+            "Sample Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Scan",
+          "description": "Undergo NM bone scan",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Bone Scintigraphy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT scan",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "(-)-Cyclophosphamide",
+            "2H-1,3,2-Oxazaphosphorine, 2-[bis(2-chloroethyl)amino]tetrahydro-, 2-oxide, monohydrate",
+            "Asta B 518",
+            "B-518",
+            "Carloxan",
+            "Ciclofosfamida",
+            "Ciclofosfamide",
+            "Cicloxal",
+            "Clafen",
+            "Claphene",
+            "CP monohydrate",
+            "CTX",
+            "CYCLO-cell",
+            "Cycloblastin",
+            "Cycloblastine",
+            "Cyclophospham",
+            "Cyclophosphamid monohydrate",
+            "Cyclophosphamide Monohydrate",
+            "Cyclophosphamidum",
+            "Cyclophosphan",
+            "Cyclophosphane",
+            "Cyclophosphanum",
+            "Cyclostin",
+            "Cyclostine",
+            "Cytophosphan",
+            "Cytophosphane",
+            "Cytoxan",
+            "Fosfaseron",
+            "Genoxal",
+            "Genuxal",
+            "Ledoxina",
+            "Mitoxan",
+            "Neosar",
+            "Revimmune",
+            "Syklofosfamid",
+            "WR- 138719",
+            "WR-138719",
+            "Frindovyx"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Echocardiography Test",
+          "description": "Undergo ECHO",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "EC",
+            "Echocardiography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Enzalutamide",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "ASP9785",
+            "MDV3100",
+            "Xtandi"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Fluradosa"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Leukapheresis",
+          "description": "Undergo leukapheresis",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Leukocytopheresis",
+            "Therapeutic Leukopheresis",
+            "Leukocyte Adsorptive Apheresis",
+            "White Blood Cell Reduction Apheresis"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Multigated Acquisition Scan",
+          "description": "Undergo MUGA",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Blood Pool Scan",
+            "Equilibrium Radionuclide Angiography",
+            "Gated Blood Pool Imaging",
+            "Gated Heart Pool Scan",
+            "MUGA",
+            "MUGA Scan",
+            "Multi-Gated Acquisition Scan",
+            "Radionuclide Ventriculogram Scan",
+            "Radionuclide Ventriculography",
+            "RNVG",
+            "SYMA Scanning",
+            "Synchronized Multigated Acquisition Scanning",
+            "RNV Scan"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET scan",
+          "armGroupLabels": [
+            "Treatment (STEAP1 CART, enzalutamide)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "proton magnetic resonance spectroscopic imaging",
+            "PT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of grade 3 or higher treatment related unexpected adverse events (AEs) (Phase I)",
+          "description": "Toxicity will be graded according to National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version (v) 5.0.",
+          "timeFrame": "Up to 28 days post infusion"
+        },
+        {
+          "measure": "Incidence of AEs (Phase II)",
+          "description": "Toxicity will be graded according to NCI CTCAE v 5.0.",
+          "timeFrame": "Up to 28 days post infusion"
+        },
+        {
+          "measure": "Response (Phase II)",
+          "description": "Response will be defined as best overall response rate by Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 and/or Prostate Cancer Working Group 3 (PCWG3) criteria.",
+          "timeFrame": "Up to 1 year post infusion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Tissue confirmation of prostate adenocarcinoma\n* Measurable disease by RECIST 1.1 criteria or bone only metastases with measurable PSA ( ≥ 1 ng/mL)\n* Must have progressed (at least 2 rising PSA levels with at least a 1-week interval and a minimum PSA of 1.0 ng/mL, progression per RECIST 1.1, or 2 or more new bone lesions by bone scan), after becoming castration-resistant\n* Have received the following for metastatic prostate cancer:\n\n  * At least two lines of treatment\n  * At least two Food and Drug Administration (FDA)-approved therapies with at least one being a second generation androgen receptor signaling inhibitor (e.g., abiraterone, darolutamide, apalutamide, or enzalutamide)\n  * All available targeted therapies for which they are eligible in the metastatic setting (e.g., PARP inhibitors for BRCA 1/2 and immune checkpoint inhibitor for MSI-H or TMB-H ≥ 10 mut/Mb)\n* Castrate levels of testosterone (\\< 50 ng/dL) with or without the use of androgen deprivation therapy (ADT)\n* 18 years or older at the time of enrollment\n* Capable of understanding and providing a written informed consent\n* Fertile male participants and their female partners must be willing to use an effective contraceptive method before, during, and for at least 4 months after the STEAP1 CART cell infusion\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n* Participants will be permitted to receive radiation therapy for palliative purposes throughout the study period, except during the 2-week period prior to undergoing leukapheresis\n* Serum creatinine =\\< 1.5 x upper limit of normal (ULN) or estimated creatinine clearance \\> 50 mL/min as calculated using the Cockcroft-Gault formula and not dialysis dependent\n* Total bilirubin ≤ 1.5 x ULN. Participants with suspected Gilbert syndrome may be included if Total bilirubin (Bili) \\> 3 mg/dL but no other evidence of hepatic dysfunction\n* Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \\< 5 x ULN\n* ≤ grade 1 dyspnea and oxygen saturation (SaO2) ≥ 92% on ambient air\n* If pulmonary function tests (PFTs) are performed based on the clinical judgement of the treating physician, participants with forced expiratory volume in 1 second (FEVI) \\>= 50% of predicted and diffusion capacity of the lung for carbon monoxide (DLCO) (corrected) of \\>= 40% of predicted will be eligible\n* Participants \\>= 60 years of age are required to have left ventricular ejection fraction (LVEF) evaluation performed within 1 year prior to lymphodepletion chemotherapy. LVEF may be established with echocardiogram or MUGA scan, and left ejection fraction must be \\>= 35%. Cardiac evaluation for other participants is at the discretion of the treating physician\n* Absolute neutrophil count (ANC) \\> 1500 cells/ mm\\^3\n* Hemoglobin \\>= 9 g/dL\n* Platelets \\> 100,000 per mm\\^3\n\nExclusion Criteria:\n\n* Expecting to conceive or father children for the duration of the trial through 4 months after T cell infusion\n* Active autoimmune disease: Participants with active autoimmune disease requiring immunosuppressive therapy are excluded. Case by case exemptions are possible with approval by principal investigator (PI)\n* Corticosteroid therapy at a dose equivalent of \\>15 mg of prednisone per day (or equivalent). Pulsed corticosteroid use for disease control is acceptable\n* Concurrent use of other investigational anti-cancer agents except for ADT\n* Active uncontrolled infection: human immunodeficiency virus (HIV) positive participants on highly active antiretroviral therapy (HAART) with a CD4 count \\> 500 cells/mm\\^3 are considered controlled, as are individuals with a history of hepatitis C who have successfully completed antiviral therapy with an undetectable viral load, and those with hepatitis B who have hepatitis well controlled on medication\n* Uncontrolled concurrent illness: Participants may not have uncontrolled or concurrent illness including, but not limited to, symptomatic congestive heart failure, unstable angina pectoris, or cardiac arrhythmia that would limit compliance with study requirements\n* Participants with brain metastasis\n* Active treatment for prior immune related adverse event to any immunotherapy: Participants receiving ongoing treatment for prior serious immune-related adverse events are excluded, with exception of hormone supplementation or corticosteroid therapy at equivalent of \\> 15 mg prednisone (or equivalent) per day, unless otherwise approved by PI\n* Significant underlying neurologic disease: Study participants must not have significant active underlying neurologic disease, unless approved by PI. Peripheral neuropathy related to diabetes or prior chemotherapy is acceptable\n* Other medical, social, or psychiatric factor that interferes with medical appropriateness and/or ability to comply with study, as determined by the PI\n* Known allergic reactions to any of the components of study treatments\n* Participants with no bridging therapy options according to the treating medical oncologist. The specific bridging treatment plan must be documented in the Electronic Medical Record (EMR) by the treating medical oncologist within 2 weeks of signing informed consent",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,287 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06034275",
+      "briefTitle": "Study of VIP943 in Subjects With Advanced CD123+ Hematologic Malignancies",
+      "officialTitle": "An Open-label, Multicenter Phase 1 Study to Characterize Safety, Tolerability, Preliminary Antitumor Activity, Pharmacokinetics, and Pharmacodynamics of VIP943 Monotherapy in Subjects With Advanced CD123+ Hematologic Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-09-13",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-05-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2025-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-09-05",
+      "studyFirstSubmitQcDate": "2023-09-05",
+      "studyFirstPostDateStruct": {
+        "date": "2023-09-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Vincerx Pharma, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Dose Escalation - Determine the maximum tolerated dose (MTD), if possible, or minimum optimal biologic dose (OBD), and evaluate the safety and tolerability of VIP943 in subjects with advanced CD123+ hematologic malignancies",
+      "detailedDescription": "Relapsed or refractory AML, MDS, or B-ALL subjects who are CD123 positive. Subjects must have exhausted all available standard therapies or be deemed ineligible for potential available therapies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "B-cell Acute Lymphoblastic Leukemia",
+        "High-risk Myelodysplastic Syndrome"
+      ],
+      "keywords": [
+        "ADC",
+        "Hematologic Malignancies",
+        "Leukemia",
+        "CD123",
+        "B-ALL",
+        "AML",
+        "MDS",
+        "Relapsed/ Refractory",
+        "Hematologic Diseases",
+        "Bone Marrow Diseases"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Sequential Assignment",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 36,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation of VIP943 (QW)",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects with AML, MDS, and B-ALL with CD123 expression will be administered VIP 943 in sequential ascending doses as a monotherapy via intravenous (IV) administration weekly (QW).",
+          "interventionNames": [
+            "Drug: VIP943 (QW)"
+          ]
+        },
+        {
+          "label": "Dose Escalation of VIP943 (BIW)",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects with AML, MDS, and B-ALL with CD123 expression will be administered VIP 943 in sequential ascending doses as a monotherapy via intravenous (IV) administration twice weekly (BIW).",
+          "interventionNames": [
+            "Drug: VIP943 (BIW)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "VIP943 (QW)",
+          "description": "VIP943 will be administered by IV Infusion weekly",
+          "armGroupLabels": [
+            "Dose Escalation of VIP943 (QW)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "VIP943 (BIW)",
+          "description": "VIP943 will be administered by IV Infusion bi-weekly",
+          "armGroupLabels": [
+            "Dose Escalation of VIP943 (BIW)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of DLT (Dose limit toxicity) of VIP943",
+          "timeFrame": "Cycle 1 Day 1 through Cycle 2 Day 1, where each cycle is up to 28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed AML, B-ALL or MDS. Subjects must have exhausted all available standard therapies or be deemed ineligible for potential available therapies.\n* Evidence of ≥5% bone marrow or blood blasts (acute leukemia) or ≥5% bone marrow or blood myeloblasts (MDS) to allow for assessment of drug activity.\n* Evidence of CD123 expression from a local laboratory.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 2\n\nExclusion Criteria:\n\n* Known central nervous system (CNS) metastases and/or carcinomatous meningitis.\n* Clinically significant cardiac disease including congestive heart failure \\> New York Heart Association (NYHA) Class II), evidence for coronary artery disease (eg, unstable angina (anginal symptoms at rest) or new-onset angina (within the last 6 months or myocardial infarction within the past 6 months before first dose.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "TriStar Bone Marrow Transplant",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D002051",
+          "term": "Burkitt Lymphoma"
+        },
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D020031",
+          "term": "Epstein-Barr Virus Infections"
+        },
+        {
+          "id": "D006566",
+          "term": "Herpesviridae Infections"
+        },
+        {
+          "id": "D004266",
+          "term": "DNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014412",
+          "term": "Tumor Virus Infections"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

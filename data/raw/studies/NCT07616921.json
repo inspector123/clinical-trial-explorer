@@ -1,0 +1,249 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07616921",
+      "briefTitle": "A Home-Based Exercise Intervention (CAREFit-BMT) in Improving Heart Function Among Patients With High Risk Acute Myeloid Leukemia Undergoing Stem Cell Transplant",
+      "officialTitle": "CAREFit-BMT Program to Improve Cardiac Reserve in High-Risk Acute Myeloid Leukemia Patients Preparing to Undergo Allogeneic Hematopoietic Stem Cell Transplantation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-05",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-04-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-04-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-05-15",
+      "studyFirstSubmitQcDate": "2026-05-26",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Center for Advancing Translational Sciences (NCATS)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies how well a home-based exercise intervention called Cardiorespiratory Fitness in Bone Marrow Transplant Program (CAREFit-BMT) works in improving heart function among patients with high risk acute myeloid leukemia (AML) undergoing stem cell transplant. Older adults and those with other medical conditions are at a higher risk for complications in the heart and blood vessels (cardiovascular). Older age at transplantation has been associated with nearly all cardiovascular complications occurring after stem cell transplant. This is likely explained by the structural and functional changes that occur in aging hearts as well as the larger burden of cardiovascular risk factors such as diabetes, high blood pressure, and obesity. CAREFit-BMT is a \"prehabilitation\" program, or exercise initiated prior to intensive therapy, that consists of aerobic exercises and strength training. CAREFit-BMT may be able to increase the likelihood of safe and successful transition to stem cell transplant in patients with high risk AML.",
+      "detailedDescription": "OUTLINE:\n\nPatients undergo at-home moderate-intensity aerobic exercises over 30 minutes, 5 days per week, as well as strength training over 15-30 minutes, 3 days per week for up to 12 weeks in the absence of unacceptable toxicity. Patients also undergo blood sample collection throughout the study.\n\nAfter completion of the study intervention, patients are followed for 12 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Supportive Care (CAREFit-BMT exercise program)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo at-home moderate-intensity aerobic exercises over 30 minutes, 5 days per week, as well as strength training over 15-30 minutes, 3 days per week for up to 12 weeks in the absence of unacceptable toxicity. Patients also undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Other: Aerobic Exercise",
+            "Other: Resistance Training",
+            "Procedure: Biospecimen Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Survey Administration",
+            "Other: Interview"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Aerobic Exercise",
+          "description": "Undergo moderate-intensity aerobic exercises",
+          "armGroupLabels": [
+            "Supportive Care (CAREFit-BMT exercise program)"
+          ],
+          "otherNames": [
+            "Aerobic Activity"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Resistance Training",
+          "description": "Undergo strength training",
+          "armGroupLabels": [
+            "Supportive Care (CAREFit-BMT exercise program)"
+          ],
+          "otherNames": [
+            "Strength Training"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood",
+          "armGroupLabels": [
+            "Supportive Care (CAREFit-BMT exercise program)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Supportive Care (CAREFit-BMT exercise program)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Supportive Care (CAREFit-BMT exercise program)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Interview",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Supportive Care (CAREFit-BMT exercise program)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Recruitment rates (Feasibility)",
+          "description": "Recruitment will be calculated as the proportion of eligible patients who provide informed consent, with 95% confidence intervals, and reasons for ineligibility or refusal summarized from screening logs.",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Retention rates (Feasibility)",
+          "description": "Retention will be defined as the proportion of enrolled participants who complete the post-intervention assessment, also with 95% confidence intervals.",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Adherence to program (Feasibility)",
+          "description": "Adherence will be evaluated from both aerobic and resistance training participation, including the percentage of prescribed sessions completed and average weekly minutes of moderate-intensity aerobic activity from wearable device data.",
+          "timeFrame": "At the end of the CAREFit-BMT program (Day 85)"
+        },
+        {
+          "measure": "Overall satisfaction (Feasibility): Acceptability of Intervention Measure mean score",
+          "description": "Acceptability will be assessed using validated instrument, Acceptability of Intervention Measure, summarized as means with standard deviations. Scores range from 1 to 5, with higher scores indicating greater acceptability.",
+          "timeFrame": "At the end of the CAREFit-BMT program (Day 85)"
+        },
+        {
+          "measure": "Overall satisfaction (Feasibility): Intervention Appropriateness Measure mean score",
+          "description": "Will be assessed using validated instrument, Intervention Appropriateness Measure, summarized as means with standard deviations. Scores range from 1 to 5, with higher scores indicating greater appropriateness.",
+          "timeFrame": "At the end of the CAREFit-BMT program (Day 85)"
+        },
+        {
+          "measure": "Overall satisfaction (Feasibility): Feasibility of Intervention Measure mean score",
+          "description": "Will be assessed using validated instrument, Feasibility of Intervention Measure, summarized as means with standard deviations. Scores range from 1 to 5, with higher scores indicating greater feasibility.",
+          "timeFrame": "At the end of the CAREFit-BMT program (Day 85)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18 years or older\n* Ability to understand and willingness to sign a written informed consent document\n* New diagnosis of acute myeloid leukemia at Fred Hutch\n* High-risk patients as defined by one, or more, of the following criteria:\n\n  * Age 65 years or older and/or\n  * Hematopoietic Cell Transplantation-Comorbidity Index (HCT-CI) score ≥ 3 (for patients 20 years old or older) and/or\n  * CARE-BMT score ≥ 5\n\n    * Note: HCT-CI and CARE-BMT scores will be measured at pre-screening by study staff\n* Able to exercise at low to moderate intensity, as evaluated by study staff\n* Access to a mobile smart phone\n* Able to read and write in English\n\nExclusion Criteria:\n\n* Orthopedic, neurologic, or other problems that prevent safe ambulation and protocol adherence. Information on prior falls and other recent orthopedic or neurologic problems will be used to make judgment about protocol eligibility\n* Recurrence of AML or diagnosis of other invasive cancer\n* Severe anemia (hemoglobin \\< 7 gm/dl)\n* History of severe aortic stenosis\n* New York Heart Association (NYHA) class IV heart failure\n* Severe pain with basic movement\n* Pregnant persons\n* Unable to give consent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

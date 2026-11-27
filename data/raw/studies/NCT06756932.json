@@ -1,0 +1,318 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06756932",
+      "briefTitle": "BGB-21447 (Bcl-2 Inhibitor) Combinations for Adults With Hormone-Receptor Positive (HR+)/Human Epidermal Growth Factor Receptor 2 Negative (HER2-) Metastatic Breast Cancer",
+      "officialTitle": "A Phase 1 Study to Investigate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Antitumor Activity of BGB-21447 (a Bcl-2 Inhibitor) Combinations for Patients With HR+/HER2- Metastatic Breast Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-07-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-12-24",
+      "studyFirstSubmitQcDate": "2024-12-24",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BeOne Medicines",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a dose escalation and dose expansion study to assess the safety and tolerability of BGB-21447 (a B-cell leukemia/lymphoma 2 inhibitor, Bcl-2i) in combination with fulvestrant, with or without BGB-43395 (cyclin-dependent kinase 4 inhibitor, CDK4i), in adults with HR+/HER2- metastatic breast cancer.",
+      "detailedDescription": "This new study will check how safe and helpful a potential anticancer drug called BGB-21447 (Bcl-2i) is. This drug will be tested in combination with fulvestrant, with or without BGB-43395 (CDK4i), in adults with metastatic breast cancer.\n\nHR+/HER2- tumors account for approximately 70% of all breast cancers and are responsible for most breast cancer-related deaths. While CDK4/6 inhibitors combined with endocrine therapy have improved outcomes for patients with HR+/HER2- metastatic breast cancer, patients eventually develop progressive disease on these therapies and require new treatments.\n\nBGB-21447 is an oral drug that is highly potent and selectively stops a protein called B-cell lymphoma-2 (Bcl-2). Bcl-2 proteins are often overexpressed in some cancers (like HR+ breast cancer) by keeping the cancer cells from dying. Disrupting this pathway is believed to lead to cell death.\n\nBGB-43395 is an oral drug that selectively stops a protein called cyclin-dependent kinase 4 (CDK4). CDK4 is a type of protein that regulates cell growth and division in your body.\n\nFulvestrant is a treatment that blocks estrogen receptors and reduces estrogen production. Fulvestrant has been approved to treat hormone receptor positive metastatic breast cancer to help stop the cancer cells from growing.\n\nThis combination might be a good way to fight cancer, aiming to give patients the best possible treatment. The study is designed to see if this combination is safe and works well."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hormone-receptor-positive Breast Cancer",
+        "HER2-negative Breast Cancer",
+        "Metastatic Breast Cancer"
+      ],
+      "keywords": [
+        "BGB-21447",
+        "BGB-43395",
+        "metastatic breast cancer",
+        "Bcl-2i",
+        "CDK4i"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1A: BGB-21447 + Fulvestrant",
+          "type": "EXPERIMENTAL",
+          "description": "Sequential cohorts of increasing dose levels of BGB-21447 will be evaluated in combination with fulvestrant.",
+          "interventionNames": [
+            "Drug: BGB-21447",
+            "Drug: Fulvestrant"
+          ]
+        },
+        {
+          "label": "Part 1B: BGB-21447 + BGB-43395 + Fulvestrant",
+          "type": "EXPERIMENTAL",
+          "description": "Sequential cohorts of increasing dose levels of BGB-21447 will be evaluated in combination with fulvestrant and BGB-43395.",
+          "interventionNames": [
+            "Drug: BGB-21447",
+            "Drug: Fulvestrant",
+            "Drug: BGB-43395"
+          ]
+        },
+        {
+          "label": "BGB-21447 + Fulvestrant Food Effect Substudy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive BGB-21447 at the recommended dose with a high-fat meal and under a fasted state in combination with fulvestrant.",
+          "interventionNames": [
+            "Drug: BGB-21447",
+            "Drug: Fulvestrant"
+          ]
+        },
+        {
+          "label": "Part 2: Dose Expansion, BGB-21447 + Fulvestrant",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive BGB-21447 at the recommended dose(s) for expansion determined in Part 1A in combination with fulvestrant.",
+          "interventionNames": [
+            "Drug: BGB-21447",
+            "Drug: Fulvestrant"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BGB-21447",
+          "description": "Administered orally.",
+          "armGroupLabels": [
+            "BGB-21447 + Fulvestrant Food Effect Substudy",
+            "Part 1A: BGB-21447 + Fulvestrant",
+            "Part 1B: BGB-21447 + BGB-43395 + Fulvestrant",
+            "Part 2: Dose Expansion, BGB-21447 + Fulvestrant"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fulvestrant",
+          "description": "Administered via intramuscular injection.",
+          "armGroupLabels": [
+            "BGB-21447 + Fulvestrant Food Effect Substudy",
+            "Part 1A: BGB-21447 + Fulvestrant",
+            "Part 1B: BGB-21447 + BGB-43395 + Fulvestrant",
+            "Part 2: Dose Expansion, BGB-21447 + Fulvestrant"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "BGB-43395",
+          "description": "Administered orally.",
+          "armGroupLabels": [
+            "Part 1B: BGB-21447 + BGB-43395 + Fulvestrant"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "description": "Number of participants with AEs and SAEs, including findings from physical examinations, electrocardiograms (ECGs), laboratory assessments, and AEs that meet protocol-defined dose-limiting toxicity criteria.",
+          "timeFrame": "From the first dose of study drug(s) to 30 days after the last dose; up to approximately 6 months"
+        },
+        {
+          "measure": "Part 1: Recommended Dose for Expansion (RDFE) of BGB-21447 in combination with fulvestrant and in combination with fulvestrant and BGB-43395",
+          "description": "RDFE of BGB-21447 in combination with fulvestrant and in combination with fulvestrant and BGB-43395 will be determined based upon the maximum tolerated dose (MTD) or maximum administered dose (MAD).",
+          "timeFrame": "From first dose of the study drug(s) to 30 days after the last dose or initiation of a new anticancer therapy, whichever occurs first, up to approximately 6 to 9 months"
+        },
+        {
+          "measure": "Part 2: Objective Response Rate (ORR)",
+          "description": "ORR is defined as the percentage of participants who had confirmed complete response (CR) or partial response (PR) as assessed by the investigator per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.",
+          "timeFrame": "Approximately 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed HR+/HER2- metastatic breast cancer. Part 1A and 1B: Participants must have received ≥ 1 prior line(s) of treatment for advanced/metastatic disease, including prior endocrine therapy and CDK4/6 inhibitor in either the adjuvant or advanced/metastatic setting. Part 2: Participants must have received 1-3 prior line(s) of treatment for advanced/metastatic disease, including prior endocrine therapy and CDK4/6 inhibitor in either the adjuvant or advanced/metastatic setting.\n* Female participants will be required (either continue ongoing or initiate as soon as feasible) to have ovarian function suppression using gonadotropin-releasing hormone (GnRH) agonists (such as goserelin) or be postmenopausal.\n* Male participants may be required to use GnRH agonists when being treated with fulvestrant at the discretion of the investigator.\n* Participants must have a stable Eastern Cooperative Oncology Group (ECOG) Performance Status of ≤ 1.\n* Adequate organ function.\n* Female participants of childbearing potential and nonsterile male participants with female partners of childbearing potential must be willing to use a highly effective method of birth control for the duration of the study and for 7 days after the last dose of BGB-21447, 6 months after the last dose of BGB-43395, and 2 years after the last dose of fulvestrant.\n* Food effect substudy only: Participants who are able and willing to fast overnight (≥ 10 hours) and consume a high-fat meal.\n\nExclusion Criteria:\n\n* Prior Bcl-2 inhibitor exposure. For triplet combination cohorts only: Prior therapy selectively targeting CDK4.\n* Known leptomeningeal disease or uncontrolled, untreated brain metastases.\n* Any malignancy ≤ 3 years before the first dose of study treatment(s) except for the specific cancer under investigation in this study and any locally recurring cancer that has been treated with curative intent (eg, treated papillary thyroid carcinoma, resected basal or squamous cell skin cancer, superficial bladder cancer, or carcinoma in situ of the cervix or breast).\n* For Part 1B: Uncontrolled diabetes.\n* History of hepatitis B or active Hepatitis C infection\n* China Only: Untreated chronic hepatitis B or chronic hepatitis B virus (HBV) carriers with HBV DNA \\> 500 IU/ml (or \\> 2500 copies/ml) at screening.\n\nNote: Other protocol defined Inclusion/Exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Iowa Hospitals and Clinics",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Md Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincents Hospital Sydney",
+          "status": "TERMINATED",
+          "city": "Darlinghurst",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Calvary Mater Newcastle",
+          "status": "RECRUITING",
+          "city": "Waratah",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Sunshine Coast University Private Hospital",
+          "status": "RECRUITING",
+          "city": "Birtinya",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter Maccallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Western Health Sunshine Hospital",
+          "status": "RECRUITING",
+          "city": "St Albans",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Linear Clinical Research",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Sun Yat Sen Memorial Hospital, Sun Yat Sen University (South)",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Zhengzhou University",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "state": "Henan",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Centerpudong",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Tianjin Medical University Cancer Institute and Hospital",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "state": "Tianjin Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

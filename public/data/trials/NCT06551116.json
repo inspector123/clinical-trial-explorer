@@ -1,0 +1,124 @@
+{
+  "id": "NCT06551116",
+  "title": "QuantifyHER: Quantitative Immunofluorescence and/or RT-qPCR for Measuring HER2 in HER2-low Metastatic Breast Cancer",
+  "acronym": null,
+  "studyType": "OBSERVATIONAL",
+  "phase": "NOT_COLLECTED",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "HER2-positive Metastatic Breast Cancer"
+  ],
+  "conditionGroups": [
+    "breast"
+  ],
+  "meshTerms": [],
+  "keywords": [],
+  "interventionNames": [
+    "CE-10-IVD"
+  ],
+  "summaryExcerpt": "This study will assess whether a quantitative, HER2 assay can accurately and reliably discriminate between responders and non-responders among patients with HER2 IHCI+ metastatic breast cancer who are receiving T-Dxd.",
+  "leadSponsor": {
+    "id": "abramson-cancer-center-at-penn-medicine",
+    "name": "Abramson Cancer Center at Penn Medicine",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 200,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 37,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-07-08",
+  "statusVerified": "2026-07",
+  "notes": [],
+  "officialTitle": "QuantifyHER: Quantitative Immunofluorescence and/or RT-qPCR for Measuring HER2 in HER2-low Metastatic Breast Cancer",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06551116",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "text",
+  "briefSummary": "This study will assess whether a quantitative, HER2 assay can accurately and reliably discriminate between responders and non-responders among patients with HER2 IHCI+ metastatic breast cancer who are receiving T-Dxd.",
+  "detailedDescription": null,
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Women and men age \\> 18 years\n* Metastatic breast cancer, histologically- confirmed. Any estrogen receptor (ER) status is allowed. ER status will be determined by local laboratory assessment utilizing ASCO/CAP guidelines.\n* Primary and/or metastatic tumor with 1+ level of expression of HER2 by immunohistochemistry as determined by local laboratory assessment utilizing ASCO/CAP guidelines.\n* Measurable disease by cross-sectional imaging at the start of treatment. Patients with measurable bone-only disease or active brain metastases are eligible.\n* Archival tissue available for biomarker assessment. One specimen should be the most recent metastatic biopsy. If HER2 1+ status was determined on a different specimen (either primary or metastatic tissue), that specimen is also required. Samples obtained from bone metastases that were processed via decalcification methods are not eligible.\n* Intention to initiate therapy with T-DXd (Enhertu) at FDA-approved dose and schedule as next line of therapy. If T-DXd was already initiated, patients must be registered within 30 days of initiation.\n* Ability to provide informed consent\n\nExclusion Criteria:\n\n* Concurrent Her2-overexpressing metastatic breast cancer (as confirmed by a metastatic biopsy with IHC 3+ or IHC 2+ with FISH amplified as per standard ASCO/CAP guidelines)",
+  "design": {
+    "studyType": "OBSERVATIONAL",
+    "observationalModel": "COHORT",
+    "timePerspective": "PROSPECTIVE"
+  },
+  "arms": [
+    {
+      "label": "HER2 Assay",
+      "type": null,
+      "description": "Analysis of HER2 expression via QIF and mRNA assays"
+    }
+  ],
+  "interventions": [
+    {
+      "name": "CE-10-IVD",
+      "type": "DIAGNOSTIC_TEST",
+      "description": "Leftover tumor tissue from a routine biopsy will be sent for analysis.",
+      "otherNames": [],
+      "armLabels": [
+        "HER2 Assay"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Real-World Objective Response Rate",
+      "timeFrame": "from date of first dose of T-DXd to date of last dose of T-DXd for each. Up to 100 months"
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "translational-breast-cancer-research-consortium",
+      "name": "Translational Breast Cancer Research Consortium",
+      "class": "OTHER"
+    },
+    {
+      "id": "danaher-inc",
+      "name": "Danaher Inc.",
+      "class": "UNKNOWN"
+    }
+  ],
+  "fredHutchSites": [
+    {
+      "facility": "University of Washington - Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 37
+    }
+  ],
+  "startDate": {
+    "value": "2024-10-10",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2029-09-01",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2029-09-01",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2024-08-13",
+  "hasResults": false
+}

@@ -1,0 +1,785 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06743126",
+      "briefTitle": "SUPRAME-ACTengine® IMA203 vs. Investigator's Choice of Treatment in Previously Treated, Unresectable or Metastatic Cutaneous Melanoma",
+      "officialTitle": "A Prospective, Multicenter, Open-label, Randomized, Actively Controlled, Parallel-group Phase 3 Clinical Trial to Evaluate Efficacy, Safety, and Tolerability of IMA203 Versus Investigator's Choice of Treatment in Patients With Previously Treated, Unresectable or Metastatic Cutaneous Melanoma (ACTengine® IMA203-301)",
+      "acronym": "SUPRAME"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-01-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-08-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-12-11",
+      "studyFirstSubmitQcDate": "2024-12-16",
+      "studyFirstPostDateStruct": {
+        "date": "2024-12-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Immatics US, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial is a prospective, multicenter, open-label, randomized, actively controlled, parallel-group Phase 3 clinical trial to evaluate the efficacy, safety and tolerability of treatment with IMA203 administered at the recommended phase 2 dose versus investigator's choice of treatment in patients with previously treated, unresectable or metastatic cutaneous melanoma or mucosal melanoma (MM).\n\nFor patients interested in additional information on how to participate, please follow this link: https://mytomorrows.com/trials/suprame/en-us/",
+      "detailedDescription": "SCREENING: Patient eligibility will be determined by protocol inclusion/exclusion criteria including HLA (human leukocyte antigen) screening. Leukapheresis for potential manufacturing of the IMA203 cellular product may be performed, if patients are positive HLA-A\\*02:01 or one of its P-group alleles and meet the eligibility criteria for leukapheresis.\n\nMANUFACTURING: IMA203 products will be made from the patients' white blood cells.\n\nTREATMENT- Experimental arm: Lymphodepletion with cyclophosphamide and fludarabine will occur in the days before the IMA203 product infusion to improve the duration of time that IMA203 product stays in the body. The T-cell infusion will be administered at an authorized treatment center.\n\nAfter the IMA203 product infusion, a low dose of IL-2 will be given subcutaneously for up to 10 days.\n\nTREATMENT- Control arm: Investigator's choice of treatment approved by the respective competent authority (nivolumab plus relatlimab \\[Opdualag®\\], lifileucel, nivolumab, pembrolizumab, ipilimumab, or chemotherapy \\[e.g., dacarbazine, temozolomide, paclitaxel, alb-bound paclitaxel, or paclitaxel plus carboplatin\\]) as determined by the site investigator in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Melanoma, Cutaneous Malignant",
+        "Mucosal Melanoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 450,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Experimental arm",
+          "type": "EXPERIMENTAL",
+          "description": "Non-myeloablative chemotherapy for lymphodepletion (LD) over 4 days using fludarabine (FLU) and cyclophosphamide (CY), one-time administration of IMA203, and adjunctive therapy with low dose interleukin (IL)-2 for up to 10 days, starting approximately 24 h after IMA203 infusion, optional bridging therapy",
+          "interventionNames": [
+            "Biological: IMA203"
+          ]
+        },
+        {
+          "label": "Control arm- investigator's choice",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Investigator's choice of treatment approved by the respective Competent Authority (nivolumab plus relatlimab \\[Opdualag®\\], lifileucel, nivolumab, pembrolizumab, ipilimumab, or chemotherapy \\[e.g., dacarbazine, temozolomide, paclitaxel, alb-bound paclitaxel, or paclitaxel plus carboplatin\\]) as determined by the site investigator in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC), optional bridging therapy.",
+          "interventionNames": [
+            "Biological: nivolumab plus relatlimab",
+            "Biological: lifileucel",
+            "Biological: nivolumab",
+            "Biological: pembrolizumab",
+            "Biological: ipilimumab",
+            "Drug: Dacarbazine",
+            "Drug: temozolomide",
+            "Drug: paclitaxel",
+            "Drug: paclitaxel plus carboplatin",
+            "Drug: Albumin-Bound Paclitaxel"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203",
+          "description": "one-time administration of IMA203, and adjunctive therapy with low dose interleukin (IL)-2 for up to 10 days, starting approximately 24 h after IMA203 infusion, optional bridging therapy",
+          "armGroupLabels": [
+            "Experimental arm"
+          ],
+          "otherNames": [
+            "anzutresgene autoleucel",
+            "anzu-cel"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "nivolumab plus relatlimab",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Opdualag®"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "lifileucel",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "AMTAGVI"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "nivolumab",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Opdivo®"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "pembrolizumab",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Keytruda®"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "ipilimumab",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Yervoy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Dacarbazine",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "DTIC-Dome"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "temozolomide",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Temodar"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "paclitaxel",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Taxol"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "paclitaxel plus carboplatin",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Carbo/Taxol®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Albumin-Bound Paclitaxel",
+          "description": "in accordance with current respective prescribing information (PI) and/or summary of product characteristics (SmPC)",
+          "armGroupLabels": [
+            "Control arm- investigator's choice"
+          ],
+          "otherNames": [
+            "Abraxane®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival assessed by BICR",
+          "description": "progression-free survival (PFS), centrally assessed (by blinded independent central review) using RECIST 1.1",
+          "timeFrame": "up to 5 years post first treatment of last patient"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Pathologically confirmed and documented cutaneous melanoma or mucosal melanoma. CM patients (including acral melanoma and melanoma of unknown primary) and mucosal melanoma patients with unresectable or metastatic disease\n* Positive for HLA-A\\*02:01 or one of its P-group alleles\n* Adequate selected organ function per protocol\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-1\n* Disease progression (resistance, toxicity) on or after at least one PD-1 inhibitor, applied either as monotherapy or in combination with other therapies as treatment for unresectable or metastatic melanoma\n* Patients with BRAF mutation should have been treated with one prior line of BRAF-directed therapy (with or without a MEK inhibitor) prior to initial eligibility assessment, unless deemed not clinically indicated at Investigator's discretion due to concurrent medical condition, prior toxicity, or if declined by the patient\n* Life expectancy more than 6 months\n* Measurable disease according to Response Evaluation Criteria in Solid Tumors (RECIST 1.1)\n* Female patient of childbearing potential must use adequate contraception from randomization until 12 months after the infusion of IMA203 or in line with the instructions provided for investigator's choice treatment (in the control arm)\n* Male patient must agree to use effective contraception or be abstinent while on study and for 6 months after the infusion of IMA203 or in line with the instructions provided for investigator's choice treatment (in the control arm)\n* The patient must have recovered from any side effects of prior therapy to Grade 1 or lower prior to randomization and prior to trial treatment start.\n\nExclusion Criteria:\n\n* Uveal melanoma\n* History of other malignancies (except for adequately treated basal or squamous cell carcinoma or carcinoma in situ) within the last 3 years\n* Serious autoimmune disease Note: At the discretion of the investigator, these patients may be included if their disease is well controlled without the use of immunosuppressive agents.\n* History of cardiac conditions as per protocol\n* Prior allogenic stem cell transplantation or solid organ transplantation\n* Concurrent severe and/or uncontrolled medical disease that could compromise participation in the study\n* History of or current immunodeficiency disease or prior treatment compromising immune function at the discretion of the treating physician\n* History of hypersensitivity to CY, FLU, or IL-2 or presence of any contraindications and other limitations for planned treatment with investigator's choice as laid down in the current versions of the respective PIs / SmPCs\n* Known hypersensitivity to any of the rescue medications\n* History of or current immunodeficiency disease or prior treatment compromising immune function at the discretion of the investigator\n* Positive for HIV infection or with active hepatitis B virus (HBV) or active hepatitis C virus (HCV) infection.\n* Any condition contraindicating leukapheresis\n* Pregnant or breastfeeding\n* Any other condition that would, in the investigator's or sponsor's judgment, contraindicate the patient's participation in the clinical trial because of safety concerns or compliance with clinical trial procedures (e.g., psychiatric disorders or substance dependence, neurological impairment)\n* Patient has received systemic corticosteroids within 2 weeks prior to leukapheresis,\n* Patient has received surgery or other anti-cancer therapies, any agent that is likely to suppress bone marrow function, or investigational medicinal products within 7 days prior to leukapheresis.\n* Patients with any active infection or ongoing reactivation of infection\n* Patients who underwent non-myeloablative lymphodepletion prior to cell therapy within the last 6 months\n* Prior treatment with IMA203\n* Patients with ascites, pleural or pericardial effusion which requires repeated (2 within 4 weeks) or continuous paracentesis, thoracentesis or pericardiocentesis within last 2 months\n* Patients with LDH greater than 2.0-fold ULN\n* Concurrent treatment in another clinical trial or a device study that could interfere with the IMA203 treatment or planned investigator's choice treatment\n* Patients with active brain metastases or leptomeningeal metastases\n* Patient has received any investigational therapies, inactivated vaccines, chronic use of systemic corticosteroids or IV antibiotics within 1 week prior to randomization, or live vaccines within 4 weeks prior to randomization\n* Patient has received any anti-cancer therapy (prior anti-cancer treatment or bridging therapy) or radiotherapy within 1 week prior to start of trial treatment\n* Other protocol defined inclusion/exclusion criteria could apply",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Honor Health Research Institute",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope National Medical Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Helen Diller Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado, Anschutz Medical Campus",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami - Sylvester Comprehensive Cancer Cente",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth, Orlando",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute, Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of MD Greenebaum Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health System/Morristown Medical Center",
+          "status": "RECRUITING",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "UNC Hospitals, The University of North Carolina at Chapel Hill",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic, Taussig Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Cancer Institute Franz Clinic",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Lehigh Valley Topper Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Allentown",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania, Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jeffersion University, Sidney Kimmel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Avera Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor University",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute, University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth University",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Cross Cancer Institute, Alberta",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "BC Cancer - Vancouver",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "University Health Network, Princess Margaret Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre hospitalier de l'Université de Montréal (CHUM)",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire De Lille",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France"
+        },
+        {
+          "facility": "Assistance Publique Hopitaux De Paris, Hôpital Saint Louis",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Universitatsklinikum Koeln",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "state": "Northrhine-W Estphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charite Universitaetsmedizin Berlin KöR",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Bonn AöR",
+          "status": "RECRUITING",
+          "city": "Bonn",
+          "country": "Germany"
+        },
+        {
+          "facility": "Technische Universitaet Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Erlangen AöR",
+          "status": "RECRUITING",
+          "city": "Erlangen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Essen AöR",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Goethe University Frankfurt",
+          "status": "RECRUITING",
+          "city": "Frankfurt am Main",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Medical Center Hamburg-Eppendorf",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Heidelberg AöR",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaet Leipzig",
+          "status": "RECRUITING",
+          "city": "Leipzig",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsmedizin der Johannes Gutenberg-Universitaet Mainz KöR",
+          "status": "RECRUITING",
+          "city": "Mainz",
+          "country": "Germany"
+        },
+        {
+          "facility": "Het Nederlands Kanker Instituut-Antoni van Leeuwenhoek Ziekenhuis Stichting",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Universitair Medisch Centrum Groningen",
+          "status": "RECRUITING",
+          "city": "Groningen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+          "status": "RECRUITING",
+          "city": "Rotterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Cambridge University Hospitals NHS Foundation Trust, Addenbrooke's Hospital",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Greater Glasgow and Clyde NHS, Beatson West of Scotland Cancer Center",
+          "status": "RECRUITING",
+          "city": "Glasgow",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Guy's and St Thomas' NHS Foundation Trust, Guy's Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Oxford University Hospitals NHS Foundation Trust, Churchill Hospital",
+          "status": "RECRUITING",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University of Southampton NHS Foundation Trust, Southampton General Hospital",
+          "status": "RECRUITING",
+          "city": "Southampton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000096142",
+          "term": "Melanoma, Cutaneous Malignant"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

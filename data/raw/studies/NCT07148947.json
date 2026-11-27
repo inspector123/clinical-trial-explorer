@@ -1,0 +1,238 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07148947",
+      "briefTitle": "Pacritinib With Standard of Care Azacitidine or Decitabine as a Bridge to Allogeneic Hematopoietic Stem Cell Transplant for Patients With Accelerated and Blast Phase Myeloproliferative Neoplasms",
+      "officialTitle": "A Phase 2 Trial Investigating the Addition of Pacritinib to a Hypomethylating Agent as a Bridge to Allogeneic Hematopoietic Stem Cell Transplant in Patients With Accelerated and Blast Phase Myeloproliferative Neoplasms"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-03-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-22",
+      "studyFirstSubmitQcDate": "2025-08-22",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Swedish Orphan Biovitrum",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests if adding pacritinib to standard of care azacitidine or decitabine increases the number of patients able to proceed to hematopoietic stem cell transplantation (bridging) for patients with accelerated and blast phase myeloproliferative neoplasms. Pacritinib may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth. Azacitidine and decitabine are in a class of medications called hypomethylation agents. They work by helping the bone marrow produce normal blood cells and by killing abnormal cells in the bone marrow. Cedazuridine is in a class of medications called cytidine deaminase inhibitors. It prevents the breakdown of decitabine, making it more available in the body so that decitabine will have a greater effect. Adding pacritinib to standard of care azacitidine or decitabine may increase the number of patients able to proceed to hematopoietic stem cell transplantation for patients with accelerated and blast phase myeloproliferative neoplasms.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive pacritinib orally (PO) twice daily (BID) on days 1-28 of each cycle, starting 7 days before or 30 days after standard of care hypomethylating agent (HMA) bridge therapy. Cycles repeat every 28 days for 6 cycles. Patients receive HMA bridge therapy per treating physician's standard institutional practice with azacitidine intravenously (IV) or subcutaneously (SC), or decitabine IV or cedazuridine/decitabine PO per standard of care. Treatment is given in the absence of unacceptable toxicity. Patents also undergo bone marrow aspiration and/or biopsy and blood sample collection during screening and as clinically indicated throughout the study.\n\nAfter completion of study treatment, patients are followed up periodically for up to 5 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Accelerated Phase Myeloproliferative Neoplasm",
+        "Blast Phase Myeloproliferative Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (pacritinib and HMA bridge therapy)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive pacritinib PO BID on days 1-28 of each cycle, starting 7 days before or 30 days after standard of care HMA bridge therapy. Cycles repeat every 28 days for 6 cycles. Patients receive HMA bridge therapy per treating physician's standard institutional practice with azacitidine IV or SC, or decitabine IV or cedazuridine/decitabine PO per standard of care. Treatment is given in the absence of unacceptable toxicity. Patents also undergo bone marrow aspiration and/or biopsy and blood sample collection during screening and as clinically indicated throughout the study.",
+          "interventionNames": [
+            "Drug: Pacritinib",
+            "Drug: Decitabine",
+            "Drug: Decitabine and Cedazuridine",
+            "Drug: Azacitidine",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pacritinib",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ],
+          "otherNames": [
+            "Oral JAK2 Inhibitor SB1518",
+            "SB 1518",
+            "SB-1518",
+            "SB1518"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Decitabine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ],
+          "otherNames": [
+            "5-Aza-2'-deoxycytidine",
+            "Dacogen",
+            "Decitabine for Injection",
+            "Deoxyazacytidine",
+            "Dezocitidine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Decitabine and Cedazuridine",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ],
+          "otherNames": [
+            "ASTX 727",
+            "ASTX-727",
+            "ASTX727",
+            "C-DEC",
+            "CDA Inhibitor E7727/Decitabine Combination Agent ASTX727",
+            "Cedazuridine/Decitabine Combination Agent ASTX727",
+            "Cedazuridine/Decitabine Tablet",
+            "DEC-C",
+            "Inaqovi",
+            "Inqovi"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Azacitidine",
+          "description": "Given IV or SC",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ],
+          "otherNames": [
+            "5 AZC",
+            "5-AC",
+            "5-Azacitidine",
+            "5-Azacytidine",
+            "5-AZC",
+            "Azacytidine",
+            "Azacytidine, 5-",
+            "Ladakamycin",
+            "Mylosar",
+            "U-18496",
+            "Vidaza"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Biopsy",
+          "description": "Undergo bone marrow biopsy",
+          "armGroupLabels": [
+            "Treatment (pacritinib and HMA bridge therapy)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of patients who receive hematopoietic stem cell transplant",
+          "description": "Will be estimated and reported with a 95% confidence interval using methodology to account for the two-stage design.",
+          "timeFrame": "Up to 9 months from starting treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* History of myeloproliferative neoplasms (MPN) as defined by the 2016 and 2022 World Health Organization criteria, with now pathologically confirmed ≥ 5% blasts in the bone marrow or peripheral blood. Prior MPNs could include polycythemia vera, essential thrombocythemia, primary myelofibrosis, secondary myelofibrosis, MPN-unclassifiable, and myelodysplastic syndrome (MDS)/MPN overlap syndromes\n* Outside diagnostic material is acceptable. Internal review at the study institution of outside peripheral blood and/or bone marrow slides is recommended. Flow cytometric analysis of peripheral blood and/or bone marrow should be performed according to institutional practice guidelines\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-2 OR Karnofsky ≥ 60%\n* Serum creatinine clearance ≥ 50 ml/min calculated by the Cockcroft-Gault Equation (assessed within 14 days of study day 1)\n* Total bilirubin ≤ 3 (total bilirubin \\> 3 is allowable if thought due to Gilbert's disease, hemolysis, or MPN disease) (assessed within 14 days of study day 1)\n* Aspartate aminotransferase (AST)/alanine aminotransferase (ALT) \\< 3 x upper limits of normal (ULN) (total bilirubin \\> 3 is allowable if thought due to Gilbert's disease, hemolysis, or MPN disease) (assessed within 14 days of study day 1)\n* Patient is considered a potential transplant candidate. The attending/treating physician will determine transplant candidacy at the time of consent\n* Intention to initiate therapy with an HMA per treating physician's standard institutional practice. Allowable HMAs include:\n\n  * Azacitidine given IV or SC\n  * Decitabine given IV, and\n  * Decitabine given orally (as Inqovi \\[cedazuridine/decitabine\\]). If the HMA was already initiated, patients must be registered and start pacritinib within 30 days of initiation\n* Hyperleukocytosis, white blood cell (WBC) \\> 100,000/μL, or with concern for other complications of high tumor burden or leukostasis (e.g. hypoxia, disseminated intravascular coagulation) can be treated with leukapheresis or may receive up to 2 doses of cytarabine (up to 500 mg/m\\^2/dose) any time prior to enrollment\n* Women of child-bearing potential and men must be agree to use a highly effective method of contraception, starting at the first dose of study therapy through 90 days after the last dose of study therapy\n* Capable of providing valid informed consent\n\nExclusion Criteria:\n\n* Previous treatment with chemotherapy (e.g. hypomethylating agents or cytarabine-based regimens) for MPN (does not include the first cycle of treatment with an allowable HMA initiated within 30 days prior to start of pacritinib). Prior temporary measures to control blood counts is allowed. Prior treatment with hydroxyurea, interferons or JAK inhibitor therapy (including pacritinib) is allowed\n* Active systemic fungal, bacterial, viral, or other infection, unless disease is under treatment with anti-microbials and/or controlled or stable (e.g. if specific, effective therapy is not available/feasible or desired \\[e.g. chronic viral hepatitis, HIV\\])\n* Known hypersensitivity to any study drug\n* Females who are pregnant or breastfeeding (Women of childbearing potential \\[WOCBP\\] must have a negative serum pregnancy test within 14 days prior to enrollment)\n* Treatment with any other anti-MDS/leukemia investigational agent within 2 weeks of start of study drugs\n* Corrected QT interval (QTC) \\> 480 msec as measured by the Fridericia formula (changing of medications/supplementing electrolytes is allowed to determine if this helps QTc reduce to \\< 480 msec)\n* Concurrent use of a strong CYP3A4 inhibitor or inducer at enrollment that cannot be discontinued (washout period ≥ 5 half-lives prior to day 1)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

@@ -1,0 +1,951 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07409272",
+      "briefTitle": "A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer",
+      "officialTitle": "A Phase 3, Double-blind, Placebo-controlled, Randomized Study to Assess the Efficacy and Safety of ASP3082 in Combination With mFOLFIRINOX or NALIRIFOX as First-line Treatment in Participants With KRAS G12D Mutated Metastatic Pancreatic Adenocarcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-02-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-08-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-08-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-02-09",
+      "studyFirstSubmitQcDate": "2026-02-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Astellas Pharma Global Development, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Pancreatic cancer is difficult to diagnose early. By the time people have been diagnosed, the cancer has usually spread to other parts of the body (metastatic). The standard treatment is chemotherapy, but other treatments are needed to improve outcomes in people with pancreatic cancer. The first treatment that people usually receive is chemotherapy. At the time this study started, some of the main standard chemotherapies for pancreatic cancer were mFOLFIRINOX or NALIRIFOX.\n\nGenes give your body instructions on how to make proteins. Proteins are needed to keep the body working properly. Many types of cancer are caused by changes in certain genes, making them faulty. Many people with pancreatic cancer have a faulty KRAS gene. One such change in the KRAS gene is called a G12D mutation. Researchers are looking for ways to stop the actions of abnormal proteins made from the KRAS G12D mutation.\n\nThis study is about setidegrasib given with chemotherapy in people with pancreatic cancer who have the KRAS G12D mutation. Before setidegrasib can become an approved treatment, clinical studies need to be completed to understand how it works and how safe it is.\n\nThe main aim is to learn if people who are given setidegrasib with chemotherapy live for longer than people who are given placebo with chemotherapy. Other aims are to learn if setidegrasib delays the cancer and symptoms returning, how the body processes setidegrasib, and its safety, when given with chemotherapy.\n\nPeople in this study will be adults with metastatic pancreatic cancer with the G12D mutation in their KRAS gene. Surgery or radiotherapy will not be an option to cure their cancer.\n\nPeople cannot take part if the cancer cells have spread to the thin tissue covering the brain and spinal cord (leptomeningeal disease), have symptoms of cancer in the brain or nervous system, or have recently had some other cancers that required treatment.\n\nIn this study, people are given either setidegrasib with mFOLFIRINOX or NALIRIFOX chemotherapy, or a placebo with mFOLFIRINOX or NALIRIFOX chemotherapy. Whether people receive setidegrasib or placebo is decided by chance. The study doctor decides which chemotherapy (mFOLFIRINOX or NALIRIFOX) people receive. People will only receive NALIRIFOX chemotherapy (with setidegrasib or placebo) after the safety of setidegrasib with NALIRIFOX chemotherapy has been confirmed in another ongoing setidegrasib study. All of the study treatments are given slowly through a tube into a vein (infusion). People will continue to receive study treatment until their cancer gets worse, they can't tolerate the study treatment, they start other cancer treatment, they or the doctor decides the person should stop receiving study treatment, or sadly they pass away. There will be safety checks at each visit, and the doctors will continue to check for medical problems and people's wellbeing throughout the study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pancreatic Cancer",
+        "Metastatic Pancreatic Cancer",
+        "Metastatic Pancreatic Adenocarcinoma"
+      ],
+      "keywords": [
+        "Pancreatic Cancer",
+        "Metastatic Pancreatic Cancer",
+        "Metastatic Pancreatic Adenocarcinoma",
+        "ASP3082",
+        "setidegrasib",
+        "KRAS G12D",
+        "PDAC",
+        "mFOLFIRINOX",
+        "NALIRIFOX"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 614,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Setidegrasib plus chemotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive setidegrasib once weekly plus mFOLFIRINOX (oxaliplatin, leucovorin \\[folinic acid or levofolinate\\], irinotecan and 5-FU) or NALIRIFOX (liposomal irinotecan, oxaliplatin, leucovorin \\[or levofolinate\\] and 5 FU) chemotherapy on a 28-day cycle.",
+          "interventionNames": [
+            "Drug: Setidegrasib",
+            "Drug: Oxaliplatin",
+            "Drug: Leucovorin",
+            "Drug: Irinotecan",
+            "Drug: fluorouracil",
+            "Drug: liposomal irinotecan"
+          ]
+        },
+        {
+          "label": "Placebo plus chemotherapy",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Participants will receive placebo once weekly plus mFOLFIRINOX (oxaliplatin, leucovorin \\[folinic acid or levofolinate\\], irinotecan and 5-FU) or NALIRIFOX (liposomal irinotecan, oxaliplatin, leucovorin \\[or levofolinate\\] and 5 FU) chemotherapy on a 28-day cycle.",
+          "interventionNames": [
+            "Drug: Oxaliplatin",
+            "Drug: Leucovorin",
+            "Drug: Irinotecan",
+            "Drug: fluorouracil",
+            "Drug: liposomal irinotecan",
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Setidegrasib",
+          "description": "Intravenous infusion",
+          "armGroupLabels": [
+            "Setidegrasib plus chemotherapy"
+          ],
+          "otherNames": [
+            "ASP3082"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin",
+          "description": "Intravenous infusion",
+          "armGroupLabels": [
+            "Placebo plus chemotherapy",
+            "Setidegrasib plus chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Leucovorin",
+          "description": "Intravenous infusion",
+          "armGroupLabels": [
+            "Placebo plus chemotherapy",
+            "Setidegrasib plus chemotherapy"
+          ],
+          "otherNames": [
+            "folinic acid",
+            "levofolinate"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Irinotecan",
+          "description": "Intravenous infusion",
+          "armGroupLabels": [
+            "Placebo plus chemotherapy",
+            "Setidegrasib plus chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "fluorouracil",
+          "description": "Intravenous infusion",
+          "armGroupLabels": [
+            "Placebo plus chemotherapy",
+            "Setidegrasib plus chemotherapy"
+          ],
+          "otherNames": [
+            "5-FU"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "liposomal irinotecan",
+          "description": "Intravenous infusion",
+          "armGroupLabels": [
+            "Placebo plus chemotherapy",
+            "Setidegrasib plus chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Intravenous Infusion",
+          "armGroupLabels": [
+            "Placebo plus chemotherapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "description": "OS is defined as the time from the date of randomization until the date of death from any cause.",
+          "timeFrame": "Up to 3.5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant has histologically confirmed metastatic pancreatic ductal adenocarcinoma (PDAC) with documented Kirsten rat sarcoma viral oncogene homolog (KRAS) G12D mutation based on local or central testing (confirmation of a participant's positive KRAS G12D mutation result must be available prior to randomization).\n* Participant has no option for surgical resection or radiotherapy with curative intent.\n* Participant consents to and provides a baseline tumor tissue specimen for the study during screening. The sample must meet the requirements described in the laboratory manual and the tumor sample guidance.\n* Participant has an Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 or 1 within 7 days prior to randomization.\n* Participant has adequate organ function as indicated by the following laboratory values within 7 days prior to randomization (if a participant has received a recent blood transfusion, the latest laboratory tests must be obtained ≥ 14 days after any blood transfusion). The laboratory values prior to the initiation of the first dose of setidegrasib/placebo (or mFOLFIRINOX/NALIRIFOX, if chemotherapy is administered during the screening period) should be used to determine eligibility. Participants who receive mFOLFIRINOX/NALIRIFOX during the screening period must meet these criteria within 7 days prior to the start of on-treatment chemotherapy (i.e., C1D1).\n* Participant agrees not to participate in another interventional study while receiving study intervention in the present study (participant who is currently in the follow-up period of an interventional clinical trial is allowed).\n\nExclusion Criteria:\n\n* Participant has neuroendocrine, acinar pancreatic carcinoma or pancreatic cancer with squamous/adenosquamous features.\n* Participant has another prior malignancy active (i.e., requiring treatment, including hormonal therapies, or intervention) within the previous 2 years different from the primary malignancy for this study, except for local malignancies that have been apparently cured, such as basal or squamous cell skin cancer, superficial bladder cancer or carcinoma in situ of the cervix or breast, which are allowed.\n* Participant has chronic inflammatory bowel disease, bowel obstruction and/or severe uncontrolled diarrhea.\n* Participant has peripheral sensory neuropathy with functional impairment.\n* Participant has ascites and/or pleural effusion that require invasive interventions within 30 days prior to randomization or have an indwelling drainage catheter.\n* Participant has symptomatic pulmonary embolism or pulmonary embolism not being treated with anticoagulation.\n* Participant has a history of interstitial lung disease or pulmonary fibrosis.\n* Participant has uncontrolled seizure disorder or refractory to antiepileptics.\n* Participant has known homozygous uridine diphosphate glucuronosyltransferase 1A1 (UGT1A1) polymorphism.\n* Participant has had a myocardial infarction, unstable angina or coronary artery bypass surgery within 6 months prior to randomization or currently has an uncontrolled illness including but not limited to symptomatic congestive heart failure, clinically significant cardiac disease (e.g., cardiomyopathy, infiltrative cardiac disease, etc.), unstable angina pectoris, cardiac arrhythmia, obligate use of a cardiac pacemaker or long QT interval (QT) syndrome.\n* Participant has received any prior systemic therapy for their metastatic PDAC (except with up to 2 doses \\[i.e., 28 days; 1 cycle\\] of mFOLFIRINOX or NALIRIFOX during the screening period. If a participant received \\[neo\\]adjuvant chemotherapy, tumor recurrence or disease progression must have occurred ≥ 6 months after completing the last dose of the \\[neo\\]adjuvant therapy).\n* Participant has had prior treatment with a KRAS G12D-targeted agent.\n* Participant has a corrected QT interval by Fridericia (QTcF) (single electrocardiogram \\[ECG\\]) \\> 470 msec during the screening period.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner Gateway Medical Center - Banner MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arizona Cancer Center - North Campus",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Cancer Center",
+          "status": "RECRUITING",
+          "city": "Fort Smith",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Crosson Cancer Institute at Providence St. Jude Medical Center in Fullerton",
+          "status": "RECRUITING",
+          "city": "Fullerton",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCI Health - Irvine",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai - Cedars-Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Hoag Mem Hosp Presbyterian",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health-Chao Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Hartford Healthcare",
+          "status": "RECRUITING",
+          "city": "Hartford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist MD Anderson Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Health Medical Group Oncology",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Medical Center - Miami Beach",
+          "status": "RECRUITING",
+          "city": "Miami Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth, Orlando",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Piedmont Healthcare - Piedmont Physicians Medical Oncology Atlanta",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University Health - Indiana University Melvin and Bren Simon Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Hematology Oncology of Indiana",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Elizabeth Medical Center, Inc. DBA St. Elizabeth Health Care",
+          "status": "RECRUITING",
+          "city": "Edgewood",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Maryland School - Division of Hematology/Oncology",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health - University of Michigan Medical Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer, Detroit",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Allina Health Cancer Institute - Hematology Cancer Care Services",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "HealthPartners Frauenshuh Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "HealthPartners Cancer Center at Regions Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy CH Chub O'Reilly Cancer Center",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "The Alvin J. Siteman Cancer Center - Center for Advanced Med",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy David C. Pratt Cancer Center - St. - Mercy Research - David C. Pratt Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Joseph Hospital - Cancer Centers - St. Vincent Frontier Cancer Center",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Dartmouth Hitchcock Medical Center",
+          "status": "RECRUITING",
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering - Hackensack - Memorial Sloan Kettering Basking Ridge",
+          "status": "RECRUITING",
+          "city": "Basking Ridge",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - Monmouth",
+          "status": "RECRUITING",
+          "city": "Middletown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Bergen",
+          "status": "RECRUITING",
+          "city": "Montvale",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health - Overlook Medical Center",
+          "status": "RECRUITING",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Commack",
+          "status": "RECRUITING",
+          "city": "Commack",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Westchester",
+          "status": "RECRUITING",
+          "city": "Harrison",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Long Island Mineola",
+          "status": "RECRUITING",
+          "city": "Mineola",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - Main Campus",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Stony Brook Medicine - Stony Brook Cancer Center",
+          "status": "RECRUITING",
+          "city": "Stony Brook",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Nassau",
+          "status": "RECRUITING",
+          "city": "Uniondale",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "White Plains Hospital Center for Cancer Care - Oncology",
+          "status": "RECRUITING",
+          "city": "White Plains",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Facilities Design and Construction - Energy Advancement and Innovation Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Oklahoma City - Mercy Coletta Cancer Center - Oklahoma City",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University - OHSU Knight Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "AGH Singer Research Institute",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Brown University Health Cancer Institute - Division of Hematology/Oncology",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Medical Center at Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Houston Methodist Office of Graduate - Houston Methodist Neal Cancer Center at Texas Medical Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Utah Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "UVA Emily Couric Cancer Center",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Inova Schar Cancer Institute Clinical Trials",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Mason Franciscan Health - Virginia Mason Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center - Advanced Cancer Research Group",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Site BR55021",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Sun Yat-sen Memorial Hospital of Sun Yat-sen University",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Center - Xuhui Campus",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Site FR33021",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33004",
+          "status": "RECRUITING",
+          "city": "Brest",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33013",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33007",
+          "status": "RECRUITING",
+          "city": "Grenoble",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33026",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33028",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33034",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33027",
+          "status": "RECRUITING",
+          "city": "Vandœuvre-lès-Nancy",
+          "country": "France"
+        },
+        {
+          "facility": "Site FR33022",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Site DE49020",
+          "status": "RECRUITING",
+          "city": "Münster",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Site DE49013",
+          "status": "RECRUITING",
+          "city": "Bochum",
+          "country": "Germany"
+        },
+        {
+          "facility": "Site DE49001",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Chugoku-Shikoku Group - Shikoku Cancer Center",
+          "status": "RECRUITING",
+          "city": "Matsuyama",
+          "state": "Ehime",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyushu Group - Kyushu Cancer Center",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "state": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Nara Medical University Hospital",
+          "status": "RECRUITING",
+          "city": "Kashihara-shi",
+          "state": "Nara",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital",
+          "status": "RECRUITING",
+          "city": "Sakai",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "The University of Osaka Hospital",
+          "status": "RECRUITING",
+          "city": "Suita",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "The University of Tokyo Hospital",
+          "status": "RECRUITING",
+          "city": "Bunkyo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Japanese Foundation for Cancer Research - The Cancer Institute Hospital of JFCR",
+          "status": "RECRUITING",
+          "city": "Koto",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Yamaguchi University Hospital",
+          "status": "RECRUITING",
+          "city": "Ube-shi",
+          "state": "Yamaguchi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Aichi Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka Prefectural Hospital Organization - Osaka International Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Keio University Hospital",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Site PL48003",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Site KR82004",
+          "status": "RECRUITING",
+          "city": "Cheongju-si",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82015",
+          "status": "RECRUITING",
+          "city": "Incheon",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82006",
+          "status": "RECRUITING",
+          "city": "Seongnam-si",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82002",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82010",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82012",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82013",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site KR82014",
+          "status": "RECRUITING",
+          "city": "Suwon",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Site ES34007",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "state": "Andalusia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Site ES34023",
+          "status": "RECRUITING",
+          "city": "Lleida",
+          "state": "Catalonia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Site ES34002",
+          "status": "RECRUITING",
+          "city": "Santiago de Compostel",
+          "state": "Galicia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Site ES34001",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "state": "Navarra, Comunidad Foral de",
+          "country": "Spain"
+        },
+        {
+          "facility": "Site ES34004",
+          "status": "RECRUITING",
+          "city": "Castellon",
+          "country": "Spain"
+        },
+        {
+          "facility": "Site TW88603",
+          "status": "RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Site TW88605",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Site GB44001",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Site GB44007",
+          "status": "RECRUITING",
+          "city": "Cottingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Site GB44010",
+          "status": "RECRUITING",
+          "city": "Ipswich",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Site GB44019",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Site GB44032",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Site GB44031",
+          "status": "RECRUITING",
+          "city": "Maidstone",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Site GB44020",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

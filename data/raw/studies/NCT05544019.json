@@ -1,0 +1,576 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05544019",
+      "briefTitle": "Study of SGR-1505 in Mature B-Cell Neoplasms",
+      "officialTitle": "A Phase 1, Open-Label, Multicenter, Dose Escalation Study of SGR-1505 as Monotherapy in Subjects With Mature B-Cell Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-02",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-04-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-11",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-11",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-08-19",
+      "studyFirstSubmitQcDate": "2022-09-14",
+      "studyFirstPostDateStruct": {
+        "date": "2022-09-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Schrödinger, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate safety and tolerability and to determine the maximum tolerated dose (MTD) or maximum administered dose (MAD) and/or recommended dose (RD) of SGR-1505.",
+      "detailedDescription": "This is a study of SGR-1505, an oral inhibitor of MALT1, in subjects with relapsed/refractory (R/R) B-cell lymphomas to evaluate the safety, pharmacokinetics (PK), pharmacodynamics (PD), maximum tolerated dose (MTD) or maximum administered dose (MAD) and/or recommended dose (RD) of SGR-1505. Exploratory cohorts will evaluate additional PK, PD, preliminary anti-tumor activity, and safety to establish the SGR-1505 RD. A planned amendment will evaluate SGR-1505 in combination with other anti-cancer agents, such as BTK and BCL-2 inhibitors, in patients with specific B-cell malignancies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Mature B-Cell Neoplasm",
+        "Non Hodgkin Lymphoma",
+        "DLBCL",
+        "Waldenstrom Macroglobulinemia",
+        "MALT Lymphoma",
+        "Follicular Lymphoma",
+        "Pediatric-Type Follicular Lymphoma",
+        "IRF4 Gene Rearrangement",
+        "EBV-Positive DLBCL, Nos",
+        "Burkitt Lymphoma",
+        "Plasmablastic Lymphoma",
+        "High-grade B-cell Lymphoma",
+        "Primary Cutaneous Follicle Center Lymphoma",
+        "Primary Effusion Lymphoma",
+        "Mantle Cell Lymphoma",
+        "DLBCL Germinal Center B-Cell Type",
+        "Primary Mediastinal Large B Cell Lymphoma",
+        "T-Cell/Histiocyte Rich Lymphoma",
+        "ALK-Positive Large B-Cell Lymphoma",
+        "Primary Cutaneous Diffuse Large B-Cell Lymphoma",
+        "Splenic Marginal Zone Lymphoma",
+        "Chronic Lymphocytic Leukemia",
+        "Nodal Marginal Zone Lymphoma",
+        "HHV8-Positive DLBCL, Nos",
+        "Lymphoplasmacytic Lymphoma",
+        "Duodenal-Type Follicular Lymphoma"
+      ],
+      "keywords": [
+        "MALT1",
+        "NF-kB",
+        "Waldenstrom Macroglobulinemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 98,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "description": "Up to 9 dose levels in total will be evaluated across two dosing schedules. Eligible patients will be assigned to a dose level cohort according to an accelerated titration design that will transition to a traditional 3+3 dose escalation.",
+          "interventionNames": [
+            "Drug: SGR-1505"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SGR-1505",
+          "description": "SGR-1505 will be administered orally.",
+          "armGroupLabels": [
+            "Dose Escalation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Nature, severity, and number of incidences of adverse events (AEs), serious AEs (SAEs), and AEs leading to treatment discontinuation.",
+          "timeFrame": "Throughout the study, up to 2 years."
+        },
+        {
+          "measure": "Nature and number of incidences of dose limiting toxicity (DLT).",
+          "description": "A DLT is an AE that requires treatment interruption.",
+          "timeFrame": "The first 21 days."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject must have a history of histologically or cytologically confirmed mature B-cell malignancy.\n* Subject must have measurable or detectable disease according to the applicable disease-specific classification system and meet criteria for initiation of treatment.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Life expectancy ≥ 12 weeks.\n\nExclusion Criteria:\n\n* The subject is in need of immediate cytoreductive therapy (unless the patient has no remaining treatment choice with potential benefit).\n* Subject has previous invasive malignancy in the last 2 years.\n* Subject has a known allergy to SGR-1505 or excipients of SGR-1505.\n* Subject has symptomatic or active CNS involvement of disease.\n* Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding that would place the participant at increased risk to the use of an investigational drug.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner Health - MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care Hospital - Helen F Graham Cancer Center",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Napa Research",
+          "status": "RECRUITING",
+          "city": "Pompano Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Regional Cancer Care Associates",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Cornell",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Gabrail Cancer & Research Center",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University - The James Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University - Knight Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Rhode Island Hospital",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "AP-HP Hôpital Henri-Mondor",
+          "status": "RECRUITING",
+          "city": "Créteil",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Azienda Ospedaliera Nazionale SS. Antonio e Biagio e C. Arrigo - Presidio Ospedaliero SS Antonio e Biagio e Cesare Arrigo, Ospedale Civile",
+          "status": "RECRUITING",
+          "city": "Alessandria",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST Grande Ospedale Metropolitano Niguarda",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Ospedale San Raffaele",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "AOU Citta della Salute e della Scienza di Torino - Ospedale le Molinette",
+          "status": "RECRUITING",
+          "city": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera - Universitaria Integrata di Verona - Ospedale Borgo Roma",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Institute of Oncology, ARENSIA Exploratory Medicine",
+          "status": "RECRUITING",
+          "city": "Chisinau",
+          "country": "Moldova"
+        },
+        {
+          "facility": "Uniwersyteckie Centrum Kliniczne, Osrodek Badan Klinicznych Wczesnych Faz",
+          "status": "RECRUITING",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Wojewodzkie Wielospecjalistyczne Centrum Onkologii i Traumatologii im. M. Kopernika w Lodzi",
+          "status": "RECRUITING",
+          "city": "Lodz",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "ARENSIA Institutul Oncologic Prof. Dr. Alexandru Trestioreanu Bucuresti",
+          "status": "RECRUITING",
+          "city": "Bucharest",
+          "country": "Romania"
+        },
+        {
+          "facility": "ARENSIA Institutul Oncologic Prof. Dr. Ion Chiricuta Cluj Napoca",
+          "status": "RECRUITING",
+          "city": "Cluj-Napoca",
+          "country": "Romania"
+        },
+        {
+          "facility": "Institut Catala d'Oncologia - L'Hospitalet",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Quironsalud Madrid",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "START Madrid - CIOCC",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "START Madrid - Hospital Fundacion Jimenez Diaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra - Pamplona",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Salamanca",
+          "status": "RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "ARENSIA Research Clinic at Harmony Health Clinic",
+          "status": "RECRUITING",
+          "city": "Kyiv",
+          "country": "Ukraine"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008258",
+          "term": "Waldenstrom Macroglobulinemia"
+        },
+        {
+          "id": "D018442",
+          "term": "Lymphoma, B-Cell, Marginal Zone"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        },
+        {
+          "id": "D046248",
+          "term": "Pyloric Stenosis, Hypertrophic"
+        },
+        {
+          "id": "D002051",
+          "term": "Burkitt Lymphoma"
+        },
+        {
+          "id": "D000069293",
+          "term": "Plasmablastic Lymphoma"
+        },
+        {
+          "id": "D054685",
+          "term": "Lymphoma, Primary Effusion"
+        },
+        {
+          "id": "D020522",
+          "term": "Lymphoma, Mantle-Cell"
+        },
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D011707",
+          "term": "Pyloric Stenosis"
+        },
+        {
+          "id": "D017219",
+          "term": "Gastric Outlet Obstruction"
+        },
+        {
+          "id": "D013272",
+          "term": "Stomach Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D020031",
+          "term": "Epstein-Barr Virus Infections"
+        },
+        {
+          "id": "D006566",
+          "term": "Herpesviridae Infections"
+        },
+        {
+          "id": "D004266",
+          "term": "DNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014412",
+          "term": "Tumor Virus Infections"
+        },
+        {
+          "id": "D016403",
+          "term": "Lymphoma, Large B-Cell, Diffuse"
+        },
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

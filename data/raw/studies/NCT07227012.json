@@ -1,0 +1,780 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07227012",
+      "briefTitle": "Symbiotic-GI-13: A Study to Learn About Study Medicine Called PF-08634404 as a Single Treatment and Combination Treatment in Adult Participants With a Liver Cancer Called Hepatocellular Carcinoma, That is Too Advanced to be Removed by Surgery and May Have Spread to Other Parts of the Body.",
+      "officialTitle": "AN INTERVENTIONAL OPEN-LABEL PHASE 1B/2 STUDY TO EVALUATE SAFETY, PHARMACOKINETICS, AND PRELIMINARY EFFICACY OF PF-08634404 AS MONOTHERAPY AND COMBINATION THERAPY IN ADULT PARTICIPANTS WITH UNRESECTABLE LOCALLY ADVANCED OR METASTATIC HEPATOCELLULAR CARCINOMA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-10-18",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-10-17",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-11-07",
+      "studyFirstSubmitQcDate": "2025-11-07",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Pfizer",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to learn about the effects of study medicine (PF-08634404) when given alone or with another antibody (ipilimumab) for the treatment of a type of liver cancer called hepatocellular carcinoma (HCC) that is either locally advanced (spread to nearby tissues) or has spread to other parts of the body.\n\nTo join the study, participants must meet the following conditions:\n\n* Be 18 years or older.\n* Have locally advanced or metastatic HCC.\n* Is not a candidate for complete surgical or loco-regional therapies.\n* Have not received any whole-body treatment for HCC.\n\nParticipants will receive PF-08634404 either alone or in combination with ipilimumab. The medicine will be given through intravenous (IV) infusions, which means it will be administered directly into a vein. All treatments will take place at clinical trial sites, where trained medical staff will monitor participants during and after each visit."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma, Hepatocellular",
+        "Hepatocellular Cancer",
+        "Hepatocellular Carcinoma",
+        "Unresectable Hepatocellular Carcinoma",
+        "Liver Neoplasms",
+        "Advanced Hepatocellular Carcinoma",
+        "Metastatic Hepatocellular Carcinoma"
+      ],
+      "keywords": [
+        "Hepatocellular Carcinoma",
+        "Liver cancer",
+        "Liver Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 138,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1b",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be allocated to sequential dose levels of PF-08634404 and ipilimumab.",
+          "interventionNames": [
+            "Biological: PF-08634404",
+            "Biological: Ipilimumab"
+          ]
+        },
+        {
+          "label": "Phase 2",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be randomized to receive either PF-08634404 monotherapy or PF-08634404 combined with ipilimumab.",
+          "interventionNames": [
+            "Biological: PF-08634404",
+            "Biological: Ipilimumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "PF-08634404",
+          "description": "Solution for infusion",
+          "armGroupLabels": [
+            "Phase 1b",
+            "Phase 2"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ipilimumab",
+          "description": "Solution for infusion",
+          "armGroupLabels": [
+            "Phase 1b",
+            "Phase 2"
+          ],
+          "otherNames": [
+            "YERVOY"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants With Adverse Events",
+          "description": "Adverse Events as characterized by type, frequency, severity (as graded by NCI CTCAE version 5.0), timing, seriousness, and relationship to study intervention.",
+          "timeFrame": "Through end of study and up to approximately 24 months"
+        },
+        {
+          "measure": "Phase 1b: Number of participants with Dose limiting toxicities (DLT)",
+          "description": "DLTs are a predefined set of adverse events that are at least possibly related to any or all of the study interventions. The number of participants who experienced DLTs during the DLT observation period.",
+          "timeFrame": "Through 90 days after the last dose of study intervention; Approximately 24 months"
+        },
+        {
+          "measure": "Phase 2: Confirmed Overall Response Rate (ORR) using RECIST 1.1 as assessed by investigator",
+          "description": "ORR is the proportion of participants with a best overall response (BOR) of confirmed CR or confirmed PR per RECIST 1.1 by investigator.",
+          "timeFrame": "Approximately 24 months"
+        },
+        {
+          "measure": "Phase 2: Recommended dose of PF-08634404 in combination with ipilimumab",
+          "description": "The doses of PF-08634404 and ipilimumab selected to be used in combination based on safety, tolerability, pharmacokinetics, and initial anti-tumor efficacy from Phase 2.",
+          "timeFrame": "Approximately 24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age or older at screening.\n* Locally advanced or metastatic HCC with diagnosis confirmed by histology/cytology or clinically by AASLD criteria (for patients with cirrhosis). Participants without cirrhosis require histological confirmation of diagnosis.\n* Disease that is not amenable to curative surgical and/or locoregional therapies, or progressive disease after surgical and/or locoregional therapies.\n* At least 1 measurable (as defined by RECIST 1.1 per investigator) and untreated lesion.\n* Adequate hepatic, liver, and renal function\n* No prior systemic therapy for HCC.\n* ECOG performance status 0 or 1\n* Child-Pugh Class A\n\nKey Exclusion Criteria:\n\n* Moderate or severe ascites.\n* History of hepatic encephalopathy.\n* Participants with known active CNS lesions, including leptomeningeal metastasis, brainstem, meningeal, or spinal cord metastases or compression.\n* Clinically significant risk of hemorrhage or fistula.\n* Participants with any history of another malignancy within 3 years.\n* History of allogeneic organ transplantation and allogeneic hematopoietic stem cell transplantation.\n* Participants with active autoimmune diseases requiring systemic treatment within the past 2 years.\n* Clinically significant cardiovascular disease within 6 months prior to the first dose.\n* Major surgery or severe trauma within 4 weeks prior to the first dose or planned major surgery during the study.\n* History of severe bleeding tendency or coagulation dysfunction.\n* History of severe ulcers, unhealed wounds, gastrointestinal perforation, abdominal fistula, gastrointestinal obstruction, intra-abdominal abscess, or acute gastrointestinal bleeding, including bleeding event due to esophageal and/or gastric varices, within 6 months prior to the first dose.\n* Participants with acute, chronic or symptomatic infections.\n* Participants with history of immunodeficiency.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Building",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Hospital",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Chao Family Comprehensive Cancer Center and Ambulatory Care",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCI Health - Irvine Infusion Pharmacy ACC",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCI Health - Irvine",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "START Los Angeles, LLC",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Keck Hospital of USC",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Los Angeles General Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC/Norris Comprehensive Cancer Center / Investigational Drug Services",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC/Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "LACN Century City",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health - Chao Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Keck Medical Center of USC Pasadena",
+          "status": "RECRUITING",
+          "city": "Pasadena",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Pharmacy",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center at Speros",
+          "status": "RECRUITING",
+          "city": "Land O' Lakes",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center at SouthShore",
+          "status": "RECRUITING",
+          "city": "Ruskin",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center - International Plaza",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center - McKinley Campus",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt McKinley Hospital",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center at Wesley Chapel",
+          "status": "RECRUITING",
+          "city": "Wesley Chapel",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Shiloh",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center - Shiloh",
+          "status": "RECRUITING",
+          "city": "Shiloh",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Brigham and Women's Hospital (BWH)",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute - Chestnut Hill",
+          "status": "RECRUITING",
+          "city": "Newton",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Allina Health Cancer Institute - Mercy Hospital",
+          "status": "RECRUITING",
+          "city": "Coon Rapids",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Allina Health Cancer Institute - Abbott Northwestern Hospital",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center Outpatient Pharmacy",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic in Rochester, Minnesota",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Allina Health Cancer Institute - United Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center - St. Peters",
+          "status": "RECRUITING",
+          "city": "City of Saint Peters",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center - West County",
+          "status": "RECRUITING",
+          "city": "Creve Coeur",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center - North County",
+          "status": "RECRUITING",
+          "city": "Florissant",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Hospital of Kansas City",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Barnes-Jewish Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine - Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center - South County",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Health Medical Oncology",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Office of Clinical Research",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Renown Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Reno",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center Cary",
+          "status": "RECRUITING",
+          "city": "Cary",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center - Investigational Chemotherapy Service",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University - Main Hospital and Clinics",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center Raleigh",
+          "status": "RECRUITING",
+          "city": "Raleigh",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "AHN Allegheny General Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "AHN Cancer Institute at Allegheny General Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Moody Outpatient Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Parkland Health & Hospital System",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center - Simmons Cancer Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center Simmons Cancer Center - Redbird",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "'University of Texas Southwestern Medical Center - Simmons Cancer Center Pharmacy",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center-William P. Clements Jr. University Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center-Zale Lipshy Pavilion University Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University Of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Simmons Cancer Center- Fort Worth Pharmacy",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Simmons Cancer Center - Richardson/Plano",
+          "status": "RECRUITING",
+          "city": "Richardson",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Simmons Cancer Center-Richardson/Plano Pharmacy",
+          "status": "RECRUITING",
+          "city": "Richardson",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Mason Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center- Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern Medical University Nanfang Hospital",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Zhongshan Hospital,Fudan University",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Aichi Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital- Osaka Medical Campus",
+          "status": "RECRUITING",
+          "city": "Sakai",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Chuo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Hospital Organization Kyushu Cancer Center",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC - Dorado Office",
+          "status": "RECRUITING",
+          "city": "Dorado",
+          "state": "United States of America",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC - Mayaguez Office",
+          "status": "RECRUITING",
+          "city": "Mayagüez",
+          "state": "United States of America",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC - Ponce Office",
+          "status": "RECRUITING",
+          "city": "Ponce",
+          "state": "United States of America",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC",
+          "status": "RECRUITING",
+          "city": "San Juan",
+          "state": "United States of America",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Pan American Center for Oncology Trials, LLC - Ciudadela Office",
+          "status": "RECRUITING",
+          "city": "San Juan",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Taichung Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006528",
+          "term": "Carcinoma, Hepatocellular"
+        },
+        {
+          "id": "D008113",
+          "term": "Liver Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D008107",
+          "term": "Liver Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

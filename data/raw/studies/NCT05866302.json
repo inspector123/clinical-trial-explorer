@@ -1,0 +1,181 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05866302",
+      "briefTitle": "Parametric Response Mapping (PRM) for the Detection of Chronic Lung Injury in Hematopoietic Cell Transplant Recipients",
+      "officialTitle": "Parametric Response Mapping (PRM) for the Detection of Chronic Lung Injury in Hematopoietic Cell Transplant Recipients. A Multi-center, Observational Trial."
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-05-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-05",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-04-13",
+      "studyFirstSubmitQcDate": "2023-05-09",
+      "studyFirstPostDateStruct": {
+        "date": "2023-05-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Michigan Rogel Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The study will have two separate patient cohorts: Cohort 1 will include patients with newly diagnosed chronic graft versus host disease (GVHD), whereas cohort 2 will include patients with newly diagnosed chronic lung disease (CLD). For cohort 1, the primary objective will be to characterize PRM metrics at the onset of chronic GVHD and determine if a PRM signature is present that will predict 1-year CLD free survival. For cohort 2, the primary objective will focus on characterizing PRM at the onset of CLD and determine if PRM can predict the trajectory in lung function decline in affected patients."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Lung Disease",
+        "Hematopoietic Cell Transplantation",
+        "Graft Versus Host Disease"
+      ],
+      "keywords": [
+        "Parametric response mapping"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITHOUT_DNA",
+        "description": "Samples will be processed and shipped to an outside lab."
+      },
+      "enrollmentInfo": {
+        "count": 375,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1: Newly diagnosed chronic GVHD",
+          "description": "All subjects will undergo a non-contrast, high resolution CT scan with inspiratory and expiratory imaging, pulmonary function testing (PFT) and serologic biomarker studies upon entry. A total of 300 subjects (200 adults, 100 pediatric) will be enrolled. Patients in cohort 1 who develop CLD prior to the 12-month period will transition to cohort 2 at that time. PFT is recommended every 3 months over a 12 month period. Plasma samples will be collected at entry and at 12 months."
+        },
+        {
+          "label": "Cohort 2: Newly diagnosed chronic lung disease (CLD)",
+          "description": "All subjects will undergo a non-contrast, high resolution CT scan with inspiratory and expiratory imaging, pulmonary function testing (PFT) and serologic biomarker studies upon entry. A total of 75 subjects (50 adults, 25 pediatric) will be enrolled. PFT is recommended every 3 months over a 12 month period. Plasma samples will be collected at entry and at 12 months."
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "1-year CLD free survival (Cohort 1)",
+          "description": "The time to develop CLD or death over 12 months of follow-up in both pediatric and adult subjects will be determined. we will classify subjects into comparison groups of (1) high PRMfSAD (\\>30%), (2) high PRMPD (\\>40%) or (3) neither high PRMfSAD nor high PRMPD (PRMNorm group). The two primary analyses are to compare 1-year CLD-free survival between the high PRMfSAD and PRMNorm groups and separately between the high PRMPD and PRMNorm groups, using two-sided, two-sample logrank tests with an overall 5% type I error, adjusted for 2 comparisons using the Bonferroni method",
+          "timeFrame": "up to 12 months from enrollment"
+        },
+        {
+          "measure": "FEV1 decline (Cohort 2)",
+          "description": "Trajectory of FEV1 decline over a 12-month period in patients with newly diagnosed CLD. To evaluate PRM as a predictor of \"lung function decline\" in patients with an established diagnosis of CLD.",
+          "timeFrame": "up to 12 months from enrollment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* For both Cohorts 1 and 2:\n* Age ≥ 36 months. There is no upper age limit.\n* Receipt of an allogeneic HCT. There are no exclusions to study entry based upon primary diagnosis, hematopoietic cell source, conditioning regimen, donor type, degree of donor-recipient HLA match, or current organ function.\n* All patients and/or their parents or legal guardians must sign a written informed consent. Assent, when appropriate, will be obtained according to institutional guidelines.\n* Cohort 1 (Chronic Graft Versus Host Disease): Diagnosis of chronic GVHD in at least 1 organ system within the prior 3 months. NIH Consensus Criteria for chronic GVHD are required to establish the diagnosis. (https://pubmed.ncbi.nlm.nih.gov/25529383/)\n* Cohort 2 (Chronic Lung Disease, CLD) Diagnosis of CLD within the prior 100 days, including either Bronchiolitis Obliterans Syndrome (BOS) or Restrictive lung disease (RLD), with each defined as follows: Bronchiolitis Obliterans Syndrome (BOS): (NIH Consensus Criteria)31 a.FEV1 \\< 75% predicted, with a decline in absolute FEV1 \\> 10% compared to pretransplant baseline or within the prior 2 years, b.FEV1/VC or FEV1/FVC \\< 0.7 , c. Absence of an alternative diagnosis, including COPD exacerbation, asthma, and active respiratory tract infection, as determined by appropriate clinical investigations that may include chest imaging, microbiologic cultures, and/or bronchoscopy, d. One of two supportive features of BOS: i. Evidence of air trapping by PFTs: RV\\>120%, or elevated RV/TLC (\\>20% of predicted), ii. High resolution chest CT with inspiratory and expiratory cuts that show findings that are consistent with small airways disease including (but not exclusive of) air trapping, bronchial wall thickening, or bronchiectasis. Restrictive Lung Disease (RLD): a. ≥ 20% decline in FEV1 from baseline, coupled with ≥ 10% decline in total lung capacity (TLC) from baseline. If measurements of TLC are not available, then a ≥ 20% decline in FVC from baseline may be substituted for RLD.32, b.Radiographic opacities or infiltrates on chest radiograph or CT. Such changes may include, but are not limited to the presence of ground glass opacities, reticular changes, septal thickening, fibrotic changes or areas of consolidation.\n* Patients unable to perform PFT. For cohort 1, patient's too young (or physically unable) to perform PFT's remain eligible provided they meet all other eligibility criteria. For cohort 2, children too young (or physically unable) to perform PFT's are eligible provided they exhibit both clinical and radiographic features (on CT) consistent with CLD. Clinical features would include dyspnea, cough, and/or SpO2 \\< 93% on room air. Radiographic features may include, but are not limited to the presence of air trapping, bronchial wall thickening, or bronchiectasis.\n\nExclusion Criteria:\n\n* Relapse of a patient's primary malignancy post-HCT, or the development of any secondary \"hematologic\" malignancy post-HCT.\n* The presence of an active, uncontrolled infection.\n* Patients who would require intubation solely for the purposes of obtaining a CT scan for PRM imaging. (In contrast, if a clinical CT is being performed as routine medical care to evaluate a patient's lung function, the patient is eligible and PRM imaging may be performed from that CT.)",
+      "sex": "ALL",
+      "minimumAge": "36 Months",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Pediatric and adult HCT populations",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Stanford Hospital",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Michigan Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

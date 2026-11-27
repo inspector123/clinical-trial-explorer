@@ -1,0 +1,219 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06295965",
+      "briefTitle": "Clonal Hematopoiesis and Therapy-Emergent Myeloid Neoplasms in Patients With Cancers, CHANCES Study",
+      "officialTitle": "Clonal Hematopoiesis and Therapy-Emergent Myeloid Neoplasms in Patients With Cancers (CHANCES)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-01-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-02-06",
+      "studyFirstSubmitQcDate": "2024-02-28",
+      "studyFirstPostDateStruct": {
+        "date": "2024-03-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is being done to investigate clonal hematopoiesis and therapy-emergent myeloid neoplasms in patients with ovarian or other solid cancers. Researchers want to identify risk factors for developing these blood cancers as well as if there is/are a genetic/environmental component(s) to developing blood cancer.",
+      "detailedDescription": "OUTLINE: This is an observational study.\n\nPatients undergo blood sample collection and complete surveys on study. Patients' medical records are also reviewed."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Fallopian Tube Carcinoma",
+        "Recurrent Ovarian Carcinoma",
+        "Recurrent Primary Peritoneal Carcinoma",
+        "Recurrent Malignant Solid Neoplasm",
+        "Clonal Cytopenia of Undetermined Significance",
+        "Clonal Hematopoiesis",
+        "Idiopathic Cytopenia of Undetermined Significance",
+        "Non-Neoplastic Hematopoietic and Lymphoid Cell Disorder",
+        "Ovarian Carcinoma",
+        "Myeloid Neoplasm Post Cytotoxic Therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 2000,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Observational",
+          "description": "Patients undergo blood sample collection and complete surveys on study. Patients' medical records are also reviewed.",
+          "interventionNames": [
+            "Other: Non-Interventional Study"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Non-Interventional Study",
+          "description": "Non-interventional study",
+          "armGroupLabels": [
+            "Observational"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determine the correlation between baseline TP53m VAF in blood with CH expansion in OC patients",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Identify risk of TMN for OC survivors with and without TP53m CH treated with platinum chemotherapy and PARP inhibitors",
+          "description": "Measurement Tool: will measure by BM biopsy confirmation done by local hematologist",
+          "timeFrame": "Through study completion, up to 5 years"
+        },
+        {
+          "measure": "Define the trajectories of clonal evolution and mechanisms of transformation from non-cancerous TP53m to TMN",
+          "description": "Measurement Tool: the variant allele fraction of the blood clone",
+          "timeFrame": "Through study completion, up to 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects who have or have had ovarian, peritoneal, or fallopian tube carcinoma who have a life expectancy of greater than 6 months and:\n\n  * Have completed or plan to complete at least 5 cycles of platinum-based chemotherapy\n\nOR\n\n* Subjects who have or have had a solid tumor diagnosis and any of the following:\n\n  * At least 4 months of exposure to a PARP inhibitor\n  * Diagnosis of a blood disorder including, but not limited to, clonal hematopoiesis of indeterminate potential, cytopenia of unknown significance, or therapy-related myeloid neoplasm\n\nExclusion Criteria:\n\n* Individuals with a life expectancy of less than 6 months",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Subjects who have had ovarian, peritoneal, or fallopian tube cancer and have completed or plan to complete at least 5 cycles of platinum-based chemotherapy or subjects who have had a solid tumor diagnosis and have received at least 4 months of PARP inhibitor and/or been diagnosed with a blood disorder.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005185",
+          "term": "Fallopian Tube Neoplasms"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005184",
+          "term": "Fallopian Tube Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

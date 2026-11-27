@@ -1,0 +1,262 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07083960",
+      "briefTitle": "OM336 in Autoimmune Cytopenias",
+      "officialTitle": "An Open-Label, Phase 1b, Multiple Ascending Dose Study of OM336 in Participants With Active Autoimmune Cytopenias"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-08-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-09",
+      "studyFirstSubmitQcDate": "2025-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Lakefront Biotherapeutics West LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "An early-phase clinical trial evaluating the safety, tolerability, and pharmacokinetics of subcutaneously dosed OM336 in adult participants with autoimmune cytopenias.",
+      "detailedDescription": "An open-label, multicenter, ascending dose study, evaluating safety, tolerability, and PK/ADA of OM336 in autoimmune cytopenias."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "AIHA - Warm Autoimmune Hemolytic Anemia",
+        "AIHA - Cold Autoimmune Hemolytic Anemia",
+        "ITP - Immune Thrombocytopenia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "OM336 Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive OM336 via subcutaneous injection in ascending dose cohorts",
+          "interventionNames": [
+            "Drug: OM336"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OM336",
+          "description": "OM336 is an engineered bispecific antibody directed against BCMA and CD3",
+          "armGroupLabels": [
+            "OM336 Dose Escalation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety and Tolerability",
+          "description": "Incidence and severity of treatment emergent adverse events (TEAEs)",
+          "timeFrame": "12 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Active autoimmune cytopenia\n* Relapsed/refractory after ≥1 prior treatment\n* Body weight ≥ 55 kg\n* Willing to comply with and study requirements and procedures\n\nKey Exclusion Criteria:\n\n* Previous treatment with a BCMA-targeted therapy\n* Clinically significant infection within 3 months of screening\n* Major surgery or splenectomy within 3 months of screening or planned during the study\n* Pregnant or breastfeeding",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Medstar",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "The Canberra Hospital",
+          "status": "RECRUITING",
+          "city": "Canberra",
+          "state": "Australian Capital Territory",
+          "country": "Australia"
+        },
+        {
+          "facility": "Liverpool Hospital",
+          "status": "RECRUITING",
+          "city": "Sydney",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Center South Brisbane",
+          "status": "RECRUITING",
+          "city": "Brisbane",
+          "state": "Queensland",
+          "country": "Australia"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000744",
+          "term": "Anemia, Hemolytic, Autoimmune"
+        },
+        {
+          "id": "D016553",
+          "term": "Purpura, Thrombocytopenic, Idiopathic"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000743",
+          "term": "Anemia, Hemolytic"
+        },
+        {
+          "id": "D000740",
+          "term": "Anemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D011696",
+          "term": "Purpura, Thrombocytopenic"
+        },
+        {
+          "id": "D011693",
+          "term": "Purpura"
+        },
+        {
+          "id": "D001778",
+          "term": "Blood Coagulation Disorders"
+        },
+        {
+          "id": "D057049",
+          "term": "Thrombotic Microangiopathies"
+        },
+        {
+          "id": "D013921",
+          "term": "Thrombocytopenia"
+        },
+        {
+          "id": "D001791",
+          "term": "Blood Platelet Disorders"
+        },
+        {
+          "id": "D000095542",
+          "term": "Cytopenia"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D006470",
+          "term": "Hemorrhage"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012877",
+          "term": "Skin Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,266 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04472338",
+      "briefTitle": "Prostate Cancer Screening for People at Genetic Risk for Aggressive Disease, PATROL Study",
+      "officialTitle": "PATROL: Prostate Cancer Screening for People AT Genetic Risk FOr Aggressive Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-05",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-05-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-08-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-08-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-07-10",
+      "studyFirstSubmitQcDate": "2020-07-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-07-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        },
+        {
+          "name": "Canary Foundation",
+          "class": "OTHER"
+        },
+        {
+          "name": "CureBRCA",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study investigates ways to detect prostate cancer earlier in people at genetic risk for disease that forms, grows, or spreads quickly (aggressive). Studying samples of blood, urine, and/or tissue in the laboratory may help doctors further understand the genetics of prostate cancer and help identify ways to detect cancer earlier, thereby improving treatment and methods of early detection in the future.",
+      "detailedDescription": "OUTLINE:\n\nParticipants undergo collection of blood, urine, and/or tissue samples every 6-12 months, when any biopsy occurs, and if relevant, at time of curative therapy and 3-9 months after completion of curative therapy for up to 3 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prostate Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Blood, urine, tissue"
+      },
+      "enrollmentInfo": {
+        "count": 450,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Screening (biospecimen collection)",
+          "description": "Participants undergo collection of blood, urine, and/or tissue samples every 12 months, when any biopsy occurs, and if relevant, at time of curative therapy and 12 months after completion of curative therapy.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Other: Laboratory Biomarker Analysis",
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood, urine, and/or tissue samples",
+          "armGroupLabels": [
+            "Screening (biospecimen collection)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Laboratory Biomarker Analysis",
+          "description": "Correlative studies",
+          "armGroupLabels": [
+            "Screening (biospecimen collection)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Quality-of-Life Assessment",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening (biospecimen collection)"
+          ],
+          "otherNames": [
+            "Quality of Life Assessment"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening (biospecimen collection)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Positive predictive values (PPVs) of age-based prostate specific antigen (PSA) thresholds",
+          "description": "To estimate PPVs of age-based PSA thresholds for biopsy referral in this patient population, will first fit a logistic regression model to estimate the odds that biopsy leads to a prostate cancer diagnosis. The regression will have a binary indicator of prostate cancer diagnosis as the response variable, patient age at biopsy (categorized as \\< 50, 50-59, or \\>= 60 years to correspond to the age-based PSA thresholds) as a fixed effect, and a unique patient identifier as a random effect to account for possibly repeated biopsies. Will then convert the estimated odds that biopsy leads to a prostate cancer diagnosis within each age category into corresponding probabilities of this outcome-i.e., PPV point estimates and associated 95% confidence intervals-using the inverse logit function.",
+          "timeFrame": "Up to 10 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* People with prostates ≥40 years of age\n* Documented germline pathogenic variant in known or suspected genes associated with prostate cancer risk.\n\nExclusion Criteria:\n\n* Prior diagnosis of prostate cancer\n* Medical contraindication to any of the study procedures (e.g., prostate biopsy)\n* For all cancer types except non-melanoma skin cancer, any cancer treatment with curative intent within the past 12 months (e.g., surgery, radiation, chemotherapy, immunotherapy)\n* Prior or concurrent participation in an interventional clinical trial aimed at preventing cancer for people with germline variants associated with increased prostate cancer risk\n* Unable to provide written informed consent\n* Unable or unwilling to complete clinical care and study procedures as indicated by the study protocol.",
+      "healthyVolunteers": true,
+      "sex": "MALE",
+      "genderBased": true,
+      "genderDescription": "People with prostates",
+      "minimumAge": "40 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Germline carriers of pathogenic or likely pathogenic mutations in genes associated with increased risk of prostate cancer",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "OHSU Knight Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania/Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Health Science Center at San Antonio",
+          "status": "TERMINATED",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

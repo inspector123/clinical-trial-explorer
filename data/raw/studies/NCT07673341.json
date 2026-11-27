@@ -1,0 +1,226 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07673341",
+      "briefTitle": "[18F]FTT Positron Emission Tomography/Computed Tomography to Predict Treatment Response in Patients Scheduled to Receive Gemcitabine, Cisplatin, and Durvalumab for Newly Diagnosed Cholangiocarcinoma",
+      "officialTitle": "Imaging PARP Expression in Cholangiocarcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-10-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-07-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-06-22",
+      "studyFirstSubmitQcDate": "2026-06-22",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies whether \\[18F\\]FTT can be used with positron emission tomography (PET)/computed tomography (CT) imaging to predict treatment response in patients scheduled to receive gemcitabine, cisplatin, and durvalumab (GCD) for newly diagnosed cholangiocarcinoma. PET/CT is an imaging technique that utilizes PET and CT in a single machine. PET is an established imaging technique that utilizes small amounts of radioactivity attached to very minimal amounts of tracer, in the case of this trial, \\[18F\\]FTT, to make detailed, computerized pictures of areas inside the body where the tracer is used. CT utilizes x-rays that traverse body from the outside. CT images provide an exact outline of organs and potential inflammatory tissue where it occurs in the patient's body. \\[18F\\]FTT targets and binds to poly (ADP-ribose) polymerase 1 (PARP1). Some cholangiocarcinoma tumor cells may express PARP1 which may make it easier to see them on PET/CT. Research has shown that tumor cells that express PARP1 may not respond well to GCD treatment. Researchers hope that by using \\[18F\\]FTT with PET/CT imaging they will be able to detect which patients have tumor cells that express PARP1, which may help predict treatment response in patients scheduled to receive GCD for newly diagnosed cholangiocarcinoma.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive \\[18F\\]FTT intravenously (IV) and 60, 90, or 150 minutes later undergo PET/CT within 30 days prior to day 1 cycle 1 of GCD and 12 weeks after starting GCD in the absence of unacceptable toxicity. Patients also undergo CT and/or magnetic resonance imaging (MRI) throughout the study.\n\nAfter completion of study intervention, patients are followed up at week 24 and then up to 6 months after completing GCD treatment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cholangiocarcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Diagnostic ([18F]FTT PET/CT)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive \\[18F\\]FTT IV and 60, 90, or 150 minutes later undergo PET/CT within 30 days prior to day 1 cycle 1 of GCD and 12 weeks after starting GCD in the absence of unacceptable toxicity. Patients also undergo CT and/or MRI throughout the study.",
+          "interventionNames": [
+            "Procedure: Computed Tomography",
+            "Radiation: Fluorine F 18 Fluorthanatrace",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Positron Emission Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo PET/CT and/or CT",
+          "armGroupLabels": [
+            "Diagnostic ([18F]FTT PET/CT)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Fluorine F 18 Fluorthanatrace",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Diagnostic ([18F]FTT PET/CT)"
+          ],
+          "otherNames": [
+            "[18F]FluorThanatrace",
+            "[18F]FTT",
+            "FLUORTHANATRACE F-18"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Diagnostic ([18F]FTT PET/CT)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Diagnostic ([18F]FTT PET/CT)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Relationship between standardized uptake value maximum (SUVmax) and overall response rate",
+          "description": "Baseline SUVmax will be extracted from a region of interest (ROI) placed on the tumor lesion of interest using a 40% threshold. Will assess overall response rate at 24 ± 2 weeks after starting GCD by using Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria. Response will be analyzed as a binary outcome. Differences in baseline SUVmax between responders and non-responders will be evaluated using the Wilcoxon rank-sum test. Logistic regression models will be used to estimate the direction and magnitude of association, with response as the dependent variable and SUVmax as the predictor. Odds ratios and 95% confidence intervals will be reported. Analysis will focus on estimation of effect sizes and the direction and magnitude of associations of the primary endpoints, overall response rate and SUVmax of the most avid lesion, rather than formal hypothesis testing alone. Boxplots will be used to visualize the distribution of SUVmax by responders group.",
+          "timeFrame": "At baseline and 24 weeks after starting gemcitabine, cisplatin, and durvalumab (GCD)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient must have histologically confirmed cholangiocarcinoma\n* Patient must be newly diagnosed and have not yet been treated\n* Patient planned to receive GCD per standard-of-care\n* Patient must have evaluable disease or at least one measurable lesion that can be assessed at baseline by CT (or MRI) per RECIST 1.1\n* Age ≥ 18 years\n* For women of childbearing potential, a negative serum pregnancy test is required within 7 days prior to \\[18F\\]FTT PET imaging\n* Men and women of reproductive potential need to agree to employ acceptable forms of contraception throughout their participation in the study that meet requirements for GCD treatment per standard of care\n* Patient is willing and able to comply with the protocol for the duration of the study including undergoing all study procedures\n* Ability to understand and the willingness to sign a written informed consent document. Informed consent must be provided prior to any study specific procedures\n\nExclusion Criteria:\n\n* Pregnant or breastfeeding women\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018281",
+          "term": "Cholangiocarcinoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

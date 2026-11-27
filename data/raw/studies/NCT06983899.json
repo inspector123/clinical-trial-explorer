@@ -1,0 +1,318 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06983899",
+      "briefTitle": "Exercise Training for the Improvement of Immune Activity and Treatment Outcomes During Immunotherapy for Non-small Cell Lung Cancer, BOOST Trial",
+      "officialTitle": "Boosting the Effects of Immunotherapy Through Exercise Training in Patients With Lung Cancer: The BOOST Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-01-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-05-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-05-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-04-30",
+      "studyFirstSubmitQcDate": "2025-05-14",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies how well exercise training works in improving immune activity and treatment tolerance and response in patients with non-small cell lung cancer (NSCLC) who are receiving immunotherapy. Immunotherapy may induce changes in the body's immune system and may interfere with the ability of tumor cells to grow and spread. The use of immunotherapy for the treatment of NSCLC has been rapidly increasing. Although immunotherapy have shown great potential in cancer therapy, not all patients benefit from this therapy and resistance to it can occur. This could be due to poor immune activity. It has been shown that exercise can enhance systemic immune activity in various ways. The exercise training used in this study is aerobic interval training. Aerobic interval training increases the heart rate and the body's use of oxygen and alternates short periods of intense aerobic exercise with less intense recovery periods. This may cause biological changes which may improve immune activity and treatment response in patients with NSCLC who are receiving immunotherapy.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I: Patients complete virtual home-based aerobic interval training sessions with a trained exercise specialist via stationary bike over approximately 60 minutes once a week (QW) during weeks 1-4, twice a week (BIW) during weeks 5-8, and three times a week (TIW) during weeks 9-24 in the absence of unacceptable toxicity. Patients also receive a stationary bike, heart rate (HR) monitor, blood pressure (BP) monitor, oxygen saturation (SPO2) monitor, and a general healthy lifestyle guidebook for cancer patients and survivors on study. Patients also undergo blood sample collection, dual-energy x-ray absorptiometry (DEXA), pulmonary function test (PFT), physical fitness and function tests, and questionnaires throughout the study.\n\nARM II: Patients receive a general healthy lifestyle guidebook for cancer patients and survivors on study. Patients also undergo blood sample collection, DEXA, PFT, physical fitness and function tests, and questionnaires throughout the study.\n\nAfter completion of study intervention, patients are followed up at week 26 and then every 3 months up to the completion of immunotherapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Non-Small Cell Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (aerobic training sessions, equipment, guidebook)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients complete virtual home-based aerobic interval training sessions with a trained exercise specialist via stationary bike over approximately 60 minutes QW during weeks 1-4, BIW during weeks 5-8, and TIW during weeks 9-24 in the absence of unacceptable toxicity. Patients also receive a stationary bike, HR monitor, BP monitor, SPO2 monitor, and a general healthy lifestyle guidebook for cancer patients and survivors on study. Patients also undergo blood sample collection, dual-energy x-ray absorptiometry (DEXA), pulmonary function test (PFT), physical fitness and function tests, and questionnaires throughout the study.",
+          "interventionNames": [
+            "Other: Aerobic Exercise",
+            "Other: Exercise Intervention",
+            "Other: Educational Intervention",
+            "Procedure: Dual X-ray Absorptiometry",
+            "Other: Electronic Health Record Review",
+            "Other: Cardiopulmonary Exercise Testing",
+            "Other: Physical Performance Testing",
+            "Other: Questionnaire Administration",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Pulmonary Function Test"
+          ]
+        },
+        {
+          "label": "Arm II (guidebook)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive a general healthy lifestyle guidebook for cancer patients and survivors on study. Patients also undergo blood sample collection, dual-energy x-ray absorptiometry (DEXA), pulmonary function test (PFT), physical fitness and function tests, and questionnaires throughout the study.",
+          "interventionNames": [
+            "Other: Educational Intervention",
+            "Procedure: Dual X-ray Absorptiometry",
+            "Other: Electronic Health Record Review",
+            "Other: Cardiopulmonary Exercise Testing",
+            "Other: Physical Performance Testing",
+            "Other: Questionnaire Administration",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Pulmonary Function Test"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Aerobic Exercise",
+          "description": "Complete virtual home-based aerobic interval training sessions",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)"
+          ],
+          "otherNames": [
+            "Aerobic Activity"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Exercise Intervention",
+          "description": "Receive stationary bike, HR monitor, BP monitor, SPO2 monitor",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Receive general healthy lifestyle guidebook",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ],
+          "otherNames": [
+            "Education for Intervention",
+            "Intervention by Education",
+            "Intervention through Education",
+            "Intervention, Educational"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Dual X-ray Absorptiometry",
+          "description": "Undergo DEXA",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ],
+          "otherNames": [
+            "BMD scan",
+            "bone mineral density scan",
+            "DEXA",
+            "DEXA (Bone Density)",
+            "DEXA Scan",
+            "dual energy x-ray absorptiometric scan",
+            "Dual Energy X-ray Absorptiometry",
+            "Dual X-Ray Absorptometry",
+            "DXA",
+            "DXA SCAN"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Cardiopulmonary Exercise Testing",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ],
+          "otherNames": [
+            "CPET",
+            "CPX"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Physical Performance Testing",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ],
+          "otherNames": [
+            "Physical Fitness Testing",
+            "Physical Function Testing"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Pulmonary Function Test",
+          "description": "Undergo PFT",
+          "armGroupLabels": [
+            "Arm I (aerobic training sessions, equipment, guidebook)",
+            "Arm II (guidebook)"
+          ],
+          "otherNames": [
+            "PFT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Mean difference in neutrophil-to-lymphocyte ratio (NLR)",
+          "description": "The primary analysis will follow an intention-to-treat approach, using a two-sample t-test to compare changes in NLR from baseline between the groups.",
+          "timeFrame": "Baseline (Week 1) and post-intervention (Week 26)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years.\n* Histologically diagnosed with NSCLC.\n* Currently receiving immunotherapy with a minimum of one month of treatment completed.\n* Having a plan to continue immunotherapy for at least 24 weeks (i.e., study intervention period) at the time of recruitment.\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-2, indicating the ability to fulfill physical fitness and function assessments.\n* Able to understand and willingness to provide study consent.\n\nExclusion Criteria:\n\n* Participating in ≥ 150 minutes of moderate-to-vigorous aerobic exercise per week over the past month. This study targets insufficiently active persons to assess the effect of the described exercise intervention, where additional exercise done regularly will contaminate the intervention outcomes.\n* Having medical conditions clinically unstable or uncontrollable, with medications that are deemed high-risk for exercise participation by the study team in consultation with the treating oncologist, using the electric medical record (EMR) and Physical Activity Readiness Questionnaire (PAR-Q). This includes but is not limited to: recent (\\< 6 months) myocardial infarction, uncontrolled arrhythmias, decompensated heart failure, unstable angina, symptomatic severe aortic stenosis, uncontrolled hypertension (≥ 180/110 mmHg), uncontrolled diabetes (hemoglobin A1c \\[HbA1c\\] \\> 10% with symptoms), severe chronic obstructive pulmonary disease requiring hospitalization in past 3 months, and bone metastases with imminent fracture risk. These exclusions are based on the American College of Sports Medicine (ACSM)'s Guidelines for Exercise Testing and Prescription and the American Association of Cardiovascular and Pulmonary Rehabilitation (AACPR)'s Guidelines for Cardiac Rehabilitation Programs for safe exercise in clinical populations.\n* Having a high risk for noncompliance with study procedures, including but not limited to: informed consent, participation in outcome assessments, completion of fasting blood draws, attendance at scheduled sessions, adherence to supervised virtual exercise sessions, and appropriate use of provided monitoring equipment (e.g., heart rate monitor, blood pressure monitor, SpO2 monitor). This determination will be based on a composite assessment of the following factors: history of missed oncology appointments (i.e., three or more uninformed no-shows in the prior six months) and poor responsiveness to study communications (i.e., three or more repeated unreturned calls or emails during the recruitment stage). We will also consider any demonstrated difficulty following instructions during initial scheduling or onboarding, or clinical concern raised by the referring provider. Participants meeting one or more of these criteria likely to impair participation will be considered ineligible.\n* Patients who are non-English speaking that would prevent their participation in the participant survey.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

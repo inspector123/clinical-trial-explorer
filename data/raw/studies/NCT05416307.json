@@ -1,0 +1,412 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05416307",
+      "briefTitle": "Open-label Study of ELA026 in Participants With Secondary Hemophagocytic Lymphohistiocytosis (sHLH)",
+      "officialTitle": "A Multipart, Open-label, Single-arm, Multicenter Study to Evaluate the Safety, Efficacy and Pharmacokinetics of ELA026 in Participants With Secondary Hemophagocytic Lymphohistiocytosis (sHLH)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-05-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-06-06",
+      "studyFirstSubmitQcDate": "2022-06-08",
+      "studyFirstPostDateStruct": {
+        "date": "2022-06-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Electra Therapeutics Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Hemophagocytic lymphohistiocytosis is a rare, aggressive and life-threatening syndrome of excessive immune activation. Secondary hemophagocytic lymphohistiocytosis (sHLH) is the most common form of this disease and is typically associated with several other clinical conditions (eg, malignancy associated HLH (mHLH), infection, or autoimmune disease). ELA026 is a fully human immunoglobulin G1 (IgG1) signal regulatory protein (SIRP)-directed monoclonal antibody designed to deplete the myeloid and T cells driving the inflammation. The purpose of this study is to assess the safety, efficacy pharmacokinetics and pharmacodynamics of ELA026 in participants with sHLH.",
+      "detailedDescription": "This study consists of two parts: Phase 1b (Part 1) and Phase 2/3 (Part 2).\n\nPart 1 is designed to evaluate the safety, efficacy, pharmacodynamics, and pharmacokinetics of ELA026 in pediatric and adult participants with treatment-naïve (TN) and relapsed/refractory sHLH. The main objectives of Part 1 are to determine the safety of ELA026 administered intravenously (IV) and subcutaneously (SC) to participants with sHLH and to identify the recommended Phase 3 dose and schedule for ELA026. Participants will be enrolled into a dose-escalating cohort (Cohort 1) followed by two fixed dose cohorts (Cohorts 2-3) treated over 12-weeks.\n\nPart 2 (SURPASS) is designed as an open-label, single-arm, multicenter, historical control registrational study to evaluate ELA026 in newly diagnosed TN adult and pediatric sHLH participants. All participants are diagnosed with HLH-2004 criteria unless indicated. Cohort A (primary cohort) will enroll newly diagnosed TN participants ≥18 years old with mHLH. Cohort B (exploratory cohort) will enroll participants including ≥18 years old participants with TN sHLH not triggered by malignancy; ≥18 years old participants with newly diagnosed TN mHLH diagnosed by biomarker criteria but not meeting HLH-2004 diagnostic criteria; and 6 to 17 year old participants with newly diagnosed TN sHLH (due to any trigger). For 6 to 12 year old participants, there is a safety lead-in cohort with refractory sHLH.\n\nPart 1 is closed to recruitment and Part 2 is recruiting for eligible participants."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Secondary Hemophagocytic Lymphohistiocytosis (sHLH)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 156,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1 ELA026",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort 1: Single dose escalation up to 3.0 mg/kg IV or SC.\n\nCohort 2: priming dose: 0.1 mg/kg IV on Day 1; 0.3 mg/kg IV on Day 2 - 4, followed by weekly maintenance doses of 1 mg/kg IV/SC from Day 8 to Day 81.\n\nCohort 3: priming dose: 0.1 mg/kg IV on Day 1; 0.3 mg/kg IV on Days 2 - 4, followed by twice weekly maintenance doses of 0.5 mg/kg IV/SC from Day 8 to Day 81.",
+          "interventionNames": [
+            "Drug: ELA026"
+          ]
+        },
+        {
+          "label": "Part 2 ELA026",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort A and Cohort B: priming dose: 0.1 mg/kg IV/SC on Day 1; loading dose 0.3 mg/kg IV/SC on Days 2 - 4, followed by twice weekly maintenance doses of 0.5 mg/kg (IV/SC) from Day 8 to Day 81.",
+          "interventionNames": [
+            "Drug: ELA026"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ELA026",
+          "description": "Multiple doses of ELA026",
+          "armGroupLabels": [
+            "Part 1 ELA026",
+            "Part 2 ELA026"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: Number of Participant with Incidence of Treatment-Emergent Adverse Events (TEAEs) [Safety and tolerability]",
+          "description": "Incidence of adverse events (AEs) including dose-limiting toxicities (DLTs), serious adverse events (SAEs), deaths, AEs leading to withdrawal from study",
+          "timeFrame": "Up to Week 12"
+        },
+        {
+          "measure": "Part 2 (Cohort A): 56-day Survival Rate in Participants with mHLH and Have Lymphoma as the Cancer Trigger",
+          "timeFrame": "56 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria for Part 1:\n\n1. ≥12 years at the time of HLH diagnosis (Cohort 1).\n2. ≥6 years at the time of HLH diagnosis (Cohort 2-3).\n3. Treatment naïve or relapsed/refractory (Cohorts 1 and 2).\n4. Treatment naïve or early refractory (Cohort 3).\n5. Participant with sHLH confirmed criteria based on fulﬁlling 5 out of 8 HLH-2004 diagnostic criteria.\n\nKey Inclusion Criteria for Part 2:\n\n1. Cohort A: Adults with newly diagnosed, treatment-naïve, malignancy-associated sHLH.\n2. Cohort B: Adults with newly diagnosed, treatment-naïve, non-malignancy-associated sHLH.\n3. Cohort B: Adults with newly diagnosed, treatment-naïve, malignancy-associated sHLH, diagnosed by OHI index.\n4. Cohort B: 13 to 17 years olds with newly diagnosed, treatment-naïve sHLH.\n5. Cohort B: 6 to 12 year olds, with refractory sHLH (safety lead-in cohort).\n6. Cohort B: 6 to 12 year olds, with newly diagnosed, treatment-naïve sHLH (after completion of safety lead-in cohort).\n\nKey Exclusion Criteria for Part 1:\n\n1. Known or previous treatment for primary HLH\n2. Any other significant concurrent, uncontrolled medical condition that in the opinion of the Investigator contraindicates participation in this study\n3. Unknown trigger for sHLH\n4. Active, relapsed/refractory malignancy for which no suitable therapies are available to treat the malignancy triggering the HLH\n5. Allogeneic hemopoietic stem cell transplant (HSCT) within 100 days of the first dose of ELA026.\n6. Ongoing administration of any therapies used to treat HLH (excluding dexamethasone)\n7. Live or attenuated vaccine received within 6 weeks or bacille Calmette-Guerin (BCG) vaccine within 12 weeks prior to Screening\n\nKey Exclusion Criteria for Part 2:\n\n1. Refractory sHLH (except for the safety lead-in cohort for 6-12 year olds in Cohort B).\n2. Known or suspected primary or hereditary HLH.\n3. Severe organ dysfunction.\n4. Any other signiﬁcant concurrent, uncontrolled medical condition that contraindicates participation in this study or prohibits completion of study procedures.\n5. End-stage malignancy for which no suitable therapies are available to treat the malignancy triggering the HLH.\n6. Allogeneic hemopoietic stem cell transplant within 30 days prior to enrollment.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "6 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham School of Medicine",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Phoenix Children's Hospital",
+          "status": "COMPLETED",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Los Angeles",
+          "status": "COMPLETED",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "MedStar Georgetown University Hospital",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins All Children's Hospital",
+          "status": "RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Healthcare of Atlanta - Center for Advanced Pediatrics",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "National Institute of Allergy and Infectious Diseases (NIAID)",
+          "status": "RECRUITING",
+          "city": "Rockville",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cornell University",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Main Campus",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center - Seattle Cancer Care Alliance (SCCA) Location",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medizinische Universität Innsbruck",
+          "status": "WITHDRAWN",
+          "city": "Innsbruck",
+          "country": "Austria"
+        },
+        {
+          "facility": "Medical University of Vienna",
+          "status": "COMPLETED",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Universitätsklinikum Jena",
+          "status": "RECRUITING",
+          "city": "Jena",
+          "state": "Thuringia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Schwarzwald-Baar Klinikum Villingen-Schwenningen",
+          "status": "RECRUITING",
+          "city": "Villingen-Schwenningen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Azienda Ospedaliero Universitaria Meyer",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Istituto Giannina Gaslini",
+          "status": "RECRUITING",
+          "city": "Genova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Ca' Granda, Ospedale Maggiore Policlinico",
+          "status": "COMPLETED",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS San Gerardo dei Tintori (Ospedale San Gerardo)",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedale Università di Padova",
+          "status": "RECRUITING",
+          "city": "Padova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Bambino Gesu' Roma",
+          "status": "WITHDRAWN",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto di Ricovero e Cura a Carattere Scientifico (IRCCS) - Materno-Infantile Burlo Garofolo",
+          "status": "RECRUITING",
+          "city": "Trieste",
+          "country": "Italy"
+        },
+        {
+          "facility": "Amsterdam Universitair Medische Centra - Locatie Academisch Medisch Centrum",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "state": "Noord-Holland - NET",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Radboud Universitair Medisch Centrum",
+          "status": "RECRUITING",
+          "city": "Nijmegen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus UMC",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Rotterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Wilhelmina Kinderziekenhuis",
+          "status": "RECRUITING",
+          "city": "Utrecht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra - Madrid",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid - SPA",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra - Pamplona",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "state": "Navarre - SPA",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen del Rocio",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "state": "Sevilla - SPA",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari i Politecnic La Fe",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "state": "Valencia - SPA",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital 12 de Octubre, Madrid",
+          "status": "WITHDRAWN",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Ramon y Cajal",
+          "status": "COMPLETED",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital La Fe Valencia",
+          "status": "WITHDRAWN",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "University College London Hospitals NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "England - UK",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

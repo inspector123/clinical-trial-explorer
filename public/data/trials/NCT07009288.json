@@ -1,0 +1,177 @@
+{
+  "id": "NCT07009288",
+  "title": "A Study of Time-Restricted Eating in Childhood Cancer Survivors",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "NA",
+  "fredHutchSiteStatus": "NOT_YET_RECRUITING",
+  "conditions": [
+    "Childhood Cancer Survivors"
+  ],
+  "conditionGroups": [
+    "several-or-unspecified-cancers"
+  ],
+  "meshTerms": [],
+  "keywords": [],
+  "interventionNames": [
+    "Children's Oncology Group Heart Health Link",
+    "Monthly weights",
+    "Fasting",
+    "Calls",
+    "Participant Questionnaires",
+    "Dried blood spot"
+  ],
+  "summaryExcerpt": "This study will look at whether motivational sessions (including regular calls with a trained health coach) in combination with time-restricted eating (TRE) is an effective way to achieve weight loss and lower cardiometabolic risk in adult…",
+  "leadSponsor": {
+    "id": "memorial-sloan-kettering-cancer-center",
+    "name": "Memorial Sloan Kettering Cancer Center",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 300,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 4,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-09-03",
+  "statusVerified": "2026-09",
+  "notes": [],
+  "officialTitle": "Decreasing Cardiometabolic Risk in Childhood Cancer Survivors: The STRENGTH (Survivors Engaged in Time-Restricted EatiNG After THerapy) Study",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT07009288",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "text",
+  "briefSummary": "This study will look at whether motivational sessions (including regular calls with a trained health coach) in combination with time-restricted eating (TRE) is an effective way to achieve weight loss and lower cardiometabolic risk in adult survivors of childhood cancer. The researchers will look at how effective this intervention is compared to the usual approach, which is to review educational materials and measure weight once a month. This study will not provide treatment for any disease or cancer.",
+  "detailedDescription": null,
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Enrolled in the Childhood Cancer Survivor Study (a cohort of 5+ year survivors of childhood cancer diagnosed at age \\< 21 between 1970-1999 at 31 participating institutions in North America)\n* Are ≥18 years old\n* Self-reported body mass index ≥ 25 kg/m2\n* Are not pregnant or do not intend to become pregnant in the next year\n* Stable weight over the past 3 months (+/- 10 pounds)\n* If on oral medication for insulin resistance (ie, metformin), elevated blood pressure, or dyslipidemia, medication dose must be stable (ie, unchanged \\> 3 months)\n* Have internet access (can be via smartphone or computer). If neither device is available, the study can loan participants a Wi-Fi enabled device.\n\nExclusion Criteria:\n\n* Do not reside in the United States\n* Do not speak English\n* Eating window \\< 12 hours per 24-hour day\n* On insulin or GLP-1 agonist\n* Diagnosis of type 1 diabetes mellitus\n* Enrolled in a formal weight management program or other weight loss trial\n* History of an eating disorder",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "masking": "TRIPLE",
+    "maskedParties": [
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+    ],
+    "primaryPurpose": "PREVENTION"
+  },
+  "arms": [
+    {
+      "label": "Intervention Group",
+      "type": "EXPERIMENTAL",
+      "description": "Participants will be instructed to participate in time-restricted eating, building to a 16-hour fast per day (not eating or drinking calorie-enriched beverages such as soda or nutritional shakes for a 16-hour window, such as 6pm -10am or 7pm-11am). These participants will also receive motivational phone/video calls with a trained health coach, daily text message reminders of when to start and stop their fasting, and monthly weight check-ins."
+    },
+    {
+      "label": "Control Group",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "Participants will receive the standard of care electronic handouts through the Way to Health platform, and monthly weight check-ins."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Children's Oncology Group Heart Health Link",
+      "type": "OTHER",
+      "description": "Educational materials on healthy lifestyle behaviors.",
+      "otherNames": [],
+      "armLabels": [
+        "Control Group"
+      ]
+    },
+    {
+      "name": "Monthly weights",
+      "type": "OTHER",
+      "description": "Weight (kg): measured remotely via Withings Body + scale, Height, weight, waist circumference, BP, and % body fat",
+      "otherNames": [],
+      "armLabels": [
+        "Control Group",
+        "Intervention Group"
+      ]
+    },
+    {
+      "name": "Fasting",
+      "type": "OTHER",
+      "description": "(14-hour fast x 2 weeks; 15-hour fast x- 1 week; 16-hour fast for the remainder of the active intervention)",
+      "otherNames": [],
+      "armLabels": [
+        "Intervention Group"
+      ]
+    },
+    {
+      "name": "Calls",
+      "type": "OTHER",
+      "description": "Month 1-3: Bi-weekly call using motivational interviewing Months 4-6: Monthly call using motivational interviewing Support via SMS text",
+      "otherNames": [],
+      "armLabels": [
+        "Intervention Group"
+      ]
+    },
+    {
+      "name": "Participant Questionnaires",
+      "type": "OTHER",
+      "description": "Questions on worry, perceived self-efficacy, health beliefs and knowledge of late effects (adapted from EQUAL study), Behavioral Risk Factor Surveillance System, Physical Activity Questionnaire, Link to Automated Self-Administered 24-Hour (ASA24) Dietary Assessment Tool with accompanying sleep module",
+      "otherNames": [],
+      "armLabels": [
+        "Intervention Group"
+      ]
+    },
+    {
+      "name": "Dried blood spot",
+      "type": "OTHER",
+      "description": "Glucose, insulin, hemoglobin A1c, lipids. Measured remotely in the fasting state via dried blood spots in the participant's home.",
+      "otherNames": [],
+      "armLabels": [
+        "Control Group",
+        "Intervention Group"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Percent change in weight",
+      "timeFrame": "at 12 months"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Research Center (Data Collection Only)",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "NOT_YET_RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 4
+    }
+  ],
+  "startDate": {
+    "value": "2025-05-27",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2030-05-01",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2031-05-01",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-06-06",
+  "hasResults": false
+}

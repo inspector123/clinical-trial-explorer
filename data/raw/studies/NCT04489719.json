@@ -1,0 +1,236 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04489719",
+      "briefTitle": "Impact of DNA Repair Pathway Alterations on Sensitivity to Radium-223 in Bone Metastatic Castration-resistant Prostate Cancer",
+      "officialTitle": "The Impact of DNA Repair Pathway Alterations Identified by Circulating Tumor DNA on Sensitivity to Radium-223 in Bone Metastatic Castration-Resistant Prostate Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-04-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-08-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-08-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-07-23",
+      "studyFirstSubmitQcDate": "2020-07-23",
+      "studyFirstPostDateStruct": {
+        "date": "2020-07-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Bayer",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study investigates how well radium-223 works in treating patients with castration-resistant prostate cancer than has spread to the bones (bone metastases). Prostate cancer is the most common cancer in men and the second leading cause of cancer death. Furthermore, many men with notably advanced disease have been found to have abnormalities in DNA repair. The purpose of this research is to study the role of a DNA repair pathway in prostate cancer, specifically in response to administration of radium-223, an FDA-approved drug known to cause DNA damage to cancerous cells. Understanding how defects in the DNA repair pathway affects radium-223 treatment of prostate, may help doctors help plan effective treatment in future patients.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive standard of care radium Ra 223 dichloride given by intravenous (IV) bolus every 4 weeks for up to 6 cycles. Patients undergo collection of blood every 1-3 months during radium Ra 223 dichloride treatment.\n\nAfter completion of study, patients are followed up every 3 months for up to 5 years from the date of treatment completion."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Castration-Resistant Prostate Carcinoma",
+        "Metastatic Malignant Neoplasm in the Bone",
+        "Metastatic Prostate Carcinoma",
+        "Stage IVB Prostate Cancer AJCC v8"
+      ],
+      "keywords": [
+        "Prostate"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "whole blood"
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Observational (biospecimen collection)",
+          "description": "Patients receive standard of care radium Ra 223 dichloride given by IV bolus every 4 weeks for up to 6 cycles. Patients undergo collection of blood every 1-3 months during radium Ra 223 dichloride treatment.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Other: Questionnaire Administration",
+            "Drug: Radium Ra 223 Dichloride"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood samples",
+          "armGroupLabels": [
+            "Observational (biospecimen collection)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Observational (biospecimen collection)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Radium Ra 223 Dichloride",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Observational (biospecimen collection)"
+          ],
+          "otherNames": [
+            "Alpharadin",
+            "BAY 88-8223",
+            "BAY88-8223",
+            "Radium 223 Dichloride",
+            "RADIUM RA-223 DICHLORIDE",
+            "Radium-223 Dichloride",
+            "Xofigo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response rate",
+          "description": "Response will be defined as having one or both of the following: confirmed prostate specific antigen (PSA) decline of \\>= 30% from baseline AND/OR confirmed alkaline phosphatase (ALP) decline \\>= 30% from baseline. Response is evaluated throughout the course of treatment until the post-radium-223 end of treatment laboratory studies. Confirmation of response by PSA and/or ALP requires a second consecutive value obtained \\>= 2 weeks after the first with sustained \\>= 30% decline. Characterization of response rate to radium-223 in the DRD patient population will be assessed by binomial proportion with Clopper-Pearson exact 2-sided 95% confidence intervals.",
+          "timeFrame": "Up to 1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient must be \\>= 18 years of age\n* Patient must have histopathologic diagnosis of prostate cancer\n* Patient must have castration-resistant prostate cancer\n* Patient must have radiographic evidence of bone metastasis\n* Patients must be symptomatic from prostate cancer\n* Patient must have plans to undergo treatment with radium-223\n* Patient must have a PSA level \\>= 10 ng/mL\n* Patient must have castrate testosterone levels demonstrated within the last 3 months prior to screening\n* Patient must have anticipated survival \\> 3 months\n* Patient must be willing and able to authorize consent\n* Patient must be willing and able to comply with the protocol, including follow-up visits\n\nExclusion Criteria:\n\n* Patient must not have visceral metastasis\n* Patients on regimens of radium-223 in combination with other antineoplastic agents are excluded\n\n  \\* Bone-targeted only therapy (e.g. denosumab or zoledronic acid) will be allowed\n* Patients who have received prior radium-223\n* Patients who have received prior platinum containing chemotherapy\n* Absolute neutrophil count (ANC) \\< 1.5 x 10\\^9/L\n* Hemoglobin (HB) \\< 9 g/dL\n* Platelets (PLT) \\< 100 x 10\\^9/L\n* Any condition which, in the investigator's opinion, makes the subject unsuitable for trial participation",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with mCRPC with bone metastases who are undergoing treatment with radium-223",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Johns Hopkins University",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Bozeman Health Deaconess Hospital",
+          "status": "COMPLETED",
+          "city": "Bozeman",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin-Madison",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

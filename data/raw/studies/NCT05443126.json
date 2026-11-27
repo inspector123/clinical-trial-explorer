@@ -1,0 +1,493 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05443126",
+      "briefTitle": "A Study of EP0031 (Lunbotinib) in Patients With Advanced RET-altered Malignancies",
+      "officialTitle": "A Modular, Open-label, Phase I/II Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Efficacy of EP0031 in Patients With Advanced RET-altered Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-09-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-06-24",
+      "studyFirstSubmitQcDate": "2022-07-01",
+      "studyFirstPostDateStruct": {
+        "date": "2022-07-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Ellipses Pharma",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The aim of this study is to assess the safety, side effects and effectiveness of EP0031 (Lunbotinib) in patients with advanced RET-altered non-small cell lung cancer (NSCLC) in monotherapy and in combination with standard of care (SOC) chemotherapy.",
+      "detailedDescription": "EP0031 is being investigated in this modular, interventional Phase I/II dose escalation and dose expansion study to investigate the optimal dose in adult patients with advanced RET-altered NSCLC. Currently there are no approved RET-targeted treatments for patients who progress on first-generation Selective RET Inhibitors (SRIs). However, it is proposed that EP0031 can overcome resistance mechanisms to first generation SRIs, as EP0031 is a potent and selective RET inhibitor with broad activity against common RET fusions and mutations. Phase I (dose escalation and optimization) has completed for this study and determined the Recommended Phase 2 Dose (RP2D). The study is now in Phase 2, assessing the safety, tolerability and efficacy of EP0031 given in combination with SOC chemotherapy in RET fusion positive NSCLC participants."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "NSCLC"
+      ],
+      "keywords": [
+        "selective RET-inhibitor",
+        "NSCLC",
+        "RET",
+        "EP0031",
+        "A400",
+        "Chemotherapy",
+        "lunbotinib"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 265,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "RET fusion-positive NSCLC (treatment naïve i.e. no prior therapy) in combination w/ SOC chemotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort for eligible patients with no prior first line treatment with a 1st gen SRI or chemotherapy.\n\nEP0031 capsules at the recommended dose, taken once daily, in combination with doublet platinum-based SOC chemotherapy, both administered on Day 1 of 21-day cycles for 4 cycles, followed by EP0031 plus pemetrexed maintenance until progressive disease (PD), unacceptable toxicity or patient withdrawal",
+          "interventionNames": [
+            "Drug: EP0031",
+            "Drug: Platinum chemotherapy",
+            "Drug: Pemetrexed"
+          ]
+        },
+        {
+          "label": "RET fusion-positive NSCLC (post-SRI) in combination w/ SOC chemotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Cohort for eligible patients treated previously with a 1st gen SRI.\n\nCOHORT IS NOW CLOSED TO RECRUITMENT.\n\nEP0031 capsules at the recommended dose, taken once daily, in combination with doublet platinum-based SOC chemotherapy, both administered on Day 1 of 21-day cycles for 4 cycles, followed by EP0031 plus pemetrexed maintenance until progressive disease (PD), unacceptable toxicity or patient withdrawal",
+          "interventionNames": [
+            "Drug: EP0031",
+            "Drug: Platinum chemotherapy",
+            "Drug: Pemetrexed"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EP0031",
+          "description": "EP0031 is a potent next-generation selective RET-inhibitor (SRI)",
+          "armGroupLabels": [
+            "RET fusion-positive NSCLC (post-SRI) in combination w/ SOC chemotherapy",
+            "RET fusion-positive NSCLC (treatment naïve i.e. no prior therapy) in combination w/ SOC chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Platinum chemotherapy",
+          "description": "One of either Cisplatin or Carboplatin. Both agents are potent platinum-based antineoplastic/alkylating agents administered as an IV infusion according to local practice and labels.",
+          "armGroupLabels": [
+            "RET fusion-positive NSCLC (post-SRI) in combination w/ SOC chemotherapy",
+            "RET fusion-positive NSCLC (treatment naïve i.e. no prior therapy) in combination w/ SOC chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pemetrexed",
+          "description": "Pemetrexed is a chemotherapy medication and antifolate metabolic inhibitor administered as an IV infusion according to local practice and labels.",
+          "armGroupLabels": [
+            "RET fusion-positive NSCLC (post-SRI) in combination w/ SOC chemotherapy",
+            "RET fusion-positive NSCLC (treatment naïve i.e. no prior therapy) in combination w/ SOC chemotherapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Module B: Incidence of Dose-limiting Toxicity (DLTs ) during the first 21 days of EP0031 given in combination with SOC chemotherapy treatment",
+          "timeFrame": "First 21 days of treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nApplicable to all participants:\n\n1. Must be ≥18 years of age, with documented RET-altered NSCLC\n2. Participants should be well informed and consented about alternative treatment options including approved RET-targeted therapies\n3. ECOG performance status of 0 or 1 and life expectancy \\>3 months at screening\n4. Ability to understand and provide written informed consent and able to participate in all required evaluations and procedures\n5. Measurable disease defined by RECIST v1.1\n6. Must have locally advanced or metastatic NSCLC with RET fusion who are eligible to receive platinum-based doublet chemotherapy.\n7. First line patients: Must not have received a Selective RET inhibitor or chemotherapy. Prior adjuvant and neo-adjuvant therapies (chemotherapy, radiotherapy, immunotherapy, biologic therapy, investigational agents), or definitive radiation/chemoradiation with or without regimens including immunotherapy, biologic therapy, investigational agents, are permitted as long as treatment was completed at least 12 months prior. Palliative radiotherapy for symptom management (eg, bone metastases) is permitted up to 2 weeks prior to treatment start.\n\nExclusion Criteria:\n\nParticipants with any of the following will not be included in the study:\n\n1. Any known major driver gene alterations other than RET.\n2. Spinal cord compression or brain metastases. Patients with stable brain metastases can be enrolled.\n3. Active infection requiring systemic antibiotic, antifungal, or antiviral medication\n4. Severe or uncontrolled medical condition or psychiatric condition\n5. Chronic glomerulonephritis or renal transplant\n6. Participants with active hepatitis B infection or active hepatitis C\n7. Participants with active HIV infection. Patients living with HIV may be eligible if they have adequate CD4+ T-cell count and no history of AIDS-defining opportunistic infections in the past 12 months\n8. Receipt of any strong inhibitor or inducer of CYP3A4\n9. Impaired hepatic or renal function, inadequate bone marrow reserve or organ function\n10. Any clinically important abnormalities in rhythm, conduction, or morphology on resting ECG or any factor that increases the risk of QTc prolongation or of arrhythmic events , or congestive heart failure Grade III-IV according to the New York Heart Association, myocardial infarction, or unstable angina within the previous 6 months\n11. Uncontrolled hypertension\n12. Corneal ulceration or untreated keratitis at screening",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "David Geffen School of Medicine at UCLA",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford University",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialist",
+          "status": "TERMINATED",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami - Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists & Research Institute",
+          "status": "RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "RUSH University Medical Center",
+          "status": "TERMINATED",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Evanston",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky",
+          "status": "TERMINATED",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos",
+          "status": "TERMINATED",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University - Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Portland Medical Centre",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University",
+          "status": "WITHDRAWN",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "TERMINATED",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University - School of Medicine",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington - Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Institut Bergonié",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Centre François Baclesse",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Assistance Publique - Hôpitaux de Marseille",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Charité Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Köln",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Ludwig-Maximilians-Universität München (LMU)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "München",
+          "country": "Germany"
+        },
+        {
+          "facility": "Centro di Riferimento Oncologico IRCCS",
+          "status": "RECRUITING",
+          "city": "Aviano",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCSS AOU Bologna",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale Tumori Regina Elena",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliero-Universitaria San Luigi Gonzaga",
+          "status": "RECRUITING",
+          "city": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Uniwersyteckie Centrum Kliniczne",
+          "status": "RECRUITING",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Hospital Universitario de A Coruña",
+          "status": "RECRUITING",
+          "city": "A Coruña",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Insular de Gran Canaria",
+          "status": "RECRUITING",
+          "city": "Las Palmas de Gran Canaria",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Madrid Sanchinarro",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Virgen de la Victoria de Malaga",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Tawam Hospital",
+          "status": "RECRUITING",
+          "city": "Al Ain City",
+          "state": "Abu Dhabi Emirate",
+          "country": "United Arab Emirates"
+        },
+        {
+          "facility": "Sheik Shakhbout Medical City (SSMC)",
+          "status": "RECRUITING",
+          "city": "Abu Dhabi",
+          "country": "United Arab Emirates"
+        },
+        {
+          "facility": "Cleveland Clinic Abu Dhabi (CCAD)",
+          "status": "RECRUITING",
+          "city": "Abu Dhabi",
+          "country": "United Arab Emirates"
+        },
+        {
+          "facility": "University College London Hospital (UCLH)",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Guy's and St Thomas' Hospital NHSFT",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden NHSFT",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie Hospital NHSFT",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Sheffield Teaching Hospitals NHSFT",
+          "status": "WITHDRAWN",
+          "city": "Sheffield",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

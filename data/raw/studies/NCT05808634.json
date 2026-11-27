@@ -1,0 +1,224 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05808634",
+      "briefTitle": "Phase 1 Study Evaluating BA3182 in Patients With Advanced Adenocarcinoma.",
+      "officialTitle": "An Open-label, Multicenter, Phase 1 Study Evaluating the Safety, Pharmacokinetics, and Efficacy of BA3182, a Bispecific Epithelial Cell Adhesion Molecule (EpCAM)/CD3 Antibody, in Patients With Advanced Adenocarcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-07-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09-15",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-09-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-03-17",
+      "studyFirstSubmitQcDate": "2023-04-10",
+      "studyFirstPostDateStruct": {
+        "date": "2023-04-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BioAtla, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The objective of this study is to assess safety and efficacy of BA3182 in Advanced Adenocarcinoma",
+      "detailedDescription": "This is a multi-center, open-label, Phase 1 study designed to evaluate the safety, tolerability, PK, immunogenicity, and antitumor activity of BA3182 in patients with advanced adenocarcinoma."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Adenocarcinoma"
+      ],
+      "keywords": [
+        "Advanced",
+        "Metastatic",
+        "Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 168,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "BA3182",
+          "type": "EXPERIMENTAL",
+          "description": "All Patients will receive BA3182",
+          "interventionNames": [
+            "Drug: BA3182"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BA3182",
+          "description": "Conditionally active biologic (CAB)-bispecific T-cell engager antibody construct targeting EpCAM",
+          "armGroupLabels": [
+            "BA3182"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: Assess dose limiting toxicity as defined in the protocol",
+          "description": "Phase 1 Part 1: Safety Profile of BA3182",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Part 1: Assess maximum tolerated dose as defined in the protocol",
+          "description": "Phase 1 Part 1: Safety Profile of BA3182",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Part 2: Confirmed overall response rate (ORR) per RECIST v1.1",
+          "description": "Phase 1 Part 2: Antitumor activity of BA3182",
+          "timeFrame": "Up to 24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed locally advanced unresectable or metastatic adenocarcinoma\n* Age ≥ 18 years\n* Adequate renal function\n* Adequate liver function\n* Adequate hematological function\n* Have an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n\nExclusion Criteria:\n\n* Patients must not have clinically significant cardiac disease.\n* Patients must not have known non-controlled CNS metastasis.\n* Patients must not have active autoimmune disease or a documented history of autoimmune disease.\n* Patients must not have a history of ≥ Grade 3 allergic reactions to mAb therapy as wellas known or suspected allergy or intolerance to any agent given during this study.\n* Patients must not incomplete recovery from the effects of major surgery or significant traumatic injury before the first dose of study treatment.\n* Patients must not have known human immunodeficiency virus (HIV) infection, active hepatitis B and/or hepatitis C.\n* Patients must not be women who are pregnant or breast feeding.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "UC Irvine",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "The Christ Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

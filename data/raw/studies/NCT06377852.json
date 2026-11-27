@@ -1,0 +1,838 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06377852",
+      "briefTitle": "The CDK4/6 Inhibitor Dosing Knowledge (CDK) Study",
+      "officialTitle": "Comparing Oral Drug Dosing Strategies in Older Patients With Metastatic Breast Cancer to Maximize Tolerance and Reduce Discontinuation: The CDK4/6 Inhibitor Dosing Knowledge (CDK) Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-10-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-08-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-09-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-04-08",
+      "studyFirstSubmitQcDate": "2024-04-17",
+      "studyFirstPostDateStruct": {
+        "date": "2024-04-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "American Society of Clinical Oncology",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Patient-Centered Outcomes Research Institute",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to generate evidence on an alternative dosing strategy for CDK4/6 inhibitors to help more patients with Metastatic Breast Cancer (MBC) (age ≥ 60 years) tolerate side effects and stay on treatment longer, to derive the most clinical benefit from these drugs.\n\nThe primary objective of the CDK Study is to compare time to treatment discontinuation (TTD) on the approved dosing for palbociclib (125 mg orally daily on days 1-21 of 28-day cycle) or ribociclib (600 mg orally daily on days 1-21 of 28-day cycle) vs. TTD using titrated dosing approach with the same schedule but starting at a lower dose of palbociclib (100 mg or 75 mg) or ribociclib (400 mg or 200 mg) and escalating the dose if well-tolerated in combination with provider/patient choice endocrine therapy (aromatase inhibitor (AI) or fulvestrant) in patients age 60 or older with HR+/HER2- MBC. The secondary and exploratory objectives will generate evidence needed to personalize treatment decisions by comparing patient-centric secondary outcomes and evaluating baseline factors.\n\nTogether with their treating physician, participants will choose the CDK4/6 inhibitor (palbociclib or ribociclib) and which endocrine therapy (aromatase inhibitor or fulvestrant) of their choice but will be randomized to either Arm 1 (indicated dosing) or Arm 2 (titrated dosing).\n\nNote: Telehealth visits are allowed at any time per institutional guidelines. In addition, the study allows for remote consenting per institutional guidelines.",
+      "detailedDescription": "The CDK4/6 Inhibitor Dosing Knowledge Study (CDK Study) will study CDK4/6 inhibitor dosing regimens in patients 60 or older with Metastatic Breast Cancer (MBC). The overarching goal of this pragmatic, randomized trial is to compare an \"indicated\" dosing approach, as listed on the FDA-approved drug label, that starts at the full dose of a CDK4/6 inhibitor (palbociclib or ribociclib) with dose reduction based on tolerability versus a \"titrated\" dosing approach that starts at a lower dose of a CDK4/6 inhibitor and then titrates up to full dose as tolerated. CDK4/6 inhibitors will be given in combination with endocrine therapy (either an aromatase inhibitor (AI) or fulvestrant) based on the choice of the treating clinician.\n\nThe primary endpoint will be time to treatment discontinuation (TTD), defined as the time from randomization to last dose of the CDK4/6 inhibitor. The hypothesis is that starting low and escalating as tolerated will help older patients (\\> 60 years) stay on therapy longer. Eligibility criteria are broad to allow patients who are not typically included in clinical trials to participate, allowing for a more representative sample of participants. The investigators will conduct sub-group analyses based on age (60-64 years vs. 65-74 years vs. ≥75 years) and baseline frailty scores. This study builds upon the lessons learned from prior studies with CDK4/6 inhibitors. The investigators will augment the standard assessment of treatment toxicities assessed by the health care team with prospectively collected patient-reported outcomes data to better reflect how participants tolerate the different dosing approaches."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Breast Cancer"
+      ],
+      "keywords": [
+        "MBC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "500 patients will be enrolled, 250 per arm (Arm 1 being indicated dose, Arm 2 being titrated dose).",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 500,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm 1: Indicated Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Arm 1 of the study is the indicated dosing regimen, provided in the FDA approved drug label: participants will start cycle 1 with either 125mg dose of palbociclib or 600mg dose of ribociclib, in combination with endocrine therapy (AI or fulvestrant).",
+          "interventionNames": [
+            "Drug: Palbociclib 125mg",
+            "Drug: Ribociclib 600mg"
+          ]
+        },
+        {
+          "label": "Arm 2: Titrated Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Arm 2 is the titrated dosing regimen: participants will start cycle 1 with either 100 mg or 75 mg dose of palbociclib or 400 mg or 200 mg dose of ribociclib, in combination with endocrine therapy (AI or fulvestrant). For cycle 2 and for subsequent cycles, escalation to the indicated dose will be based on treatment tolerance.",
+          "interventionNames": [
+            "Drug: Ribociclib",
+            "Drug: Palbociclib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Palbociclib 125mg",
+          "description": "Arm 1: Indicated dosing for palbociclib (125 mg orally daily on days 1-21 of 28-day cycle)",
+          "armGroupLabels": [
+            "Arm 1: Indicated Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ribociclib 600mg",
+          "description": "Arm 1: Indicated dosing of ribociclib (600 mg orally daily on days 1-21 of 28-day cycle)",
+          "armGroupLabels": [
+            "Arm 1: Indicated Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ribociclib",
+          "description": "Arm 2: Titrated dosing approach with the same schedule but starting at a lower dose of ribociclib (400 mg or 200 mg) and escalating the dose if well-tolerated in combination with provider/patient choice of endocrine therapy.",
+          "armGroupLabels": [
+            "Arm 2: Titrated Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Palbociclib",
+          "description": "Arm 2: Titrated dosing approach with the same schedule but starting at a lower dose of palbociclib (100 mg or 75 mg) and escalating the dose if well-tolerated in combination with provider/patient choice of endocrine therapy.",
+          "armGroupLabels": [
+            "Arm 2: Titrated Dose"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time to Treatment Discontinuation (TTD)",
+          "description": "Our primary outcome is time to CDK4/6 inhibitor discontinuation (TTD): the number of days between randomization and the last day the patient takes any dose of the same CDK4/6 inhibitor (regardless of drug holds, dose changes",
+          "timeFrame": "up to 48 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Hormone receptor positive (HR+) HER2 negative metastatic breast cancer. Cut-off values for positive/negative staining should be as per standard practice in accordance with ASCO/CAP (American Society of Clinical Oncology/College of American Pathologists) guidelines. Verification of histology is preferred at the time of recurrence and where not possible or necessary in the judgment of the treating physician, the study will accept histology from the initial diagnosis.\n2. Candidate for planned endocrine therapy in combination with 1st use of palbociclib or ribociclib, in the metastatic setting. The planned endocrine partner can be an aromatase inhibitor (letrozole, anastrozole, exemestane) or fulvestrant, selected through patient/provider choice.\n3. Aged 60 years or older\n4. Adequate bone marrow and organ function. Laboratory values must be within normal institutional limits, or within ranges as indicated below, or demonstrate minor abnormalities that are deemed clinically non-significant by the investigator.\n\n   * Absolute neutrophil count ≥ 1,000/µL\n   * Total bilirubin ≤ 1.5 x institutional upper limit of normal (ULN) (participants with documented Gilbert's disease are allowed total bilirubin up to 5X ULN)\n   * AST (SGOT)/ALT (SGPT) \\<3 x institutional ULN, or ≤ 5 x ULN for subjects with documented metastatic disease to the liver.\n5. Baseline QTc ≤ 480 ms (only for ribociclib patients)\n6. Ability to understand and the willingness to provide informed consent. Note: Remote consent is allowed per institutional guidelines.\n\nExclusion Criteria:\n\n1. Previous treatment with a CDK4/6 inhibitor for metastatic breast cancer, or previous treatment within the past 12 months with a CDK4/6 inhibitor in the neo/adjuvant breast cancer setting.\n2. Received greater than 60 days (in the metastatic setting) of the specific endocrine therapy agent planned as partner to the CDK4/6 inhibitor in the study at the time of randomization.\n3. Known history of intolerance or allergy to the planned agents used in this trial.\n4. Uncontrolled intercurrent illness that, as evaluated by the treating clinician, would hinder compliance with study requirements.\n5. Concurrent therapy with other investigational agents or anticancer therapy beyond aromatase inhibitors or fulvestrant. Note: radiation is allowed at any time.\n6. Rapidly progressive brain metastases. Note: only applies to patients with known brain metastases. Brain imaging not required for enrollment.\n7. Active or chronic Hepatitis B or C are eligible provided they meet liver function laboratory criteria and are not on medication with a known interaction with the study agents.\n8. Current use of drugs that have known potential to prolong the QT interval (e.g., antiarrhythmic drugs), for patients on ribociclib. Note: If concomitant use cannot be avoided, monitor ECG when initiating, during concomitant use, and as clinically indicated. Refer to crediblemeds.org as a resource.\n9. Prior or concurrent malignancies that are undergoing active treatment.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "60 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Chandler",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Glendale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Goodyear",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Mesa",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Mesa",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Ironwood Cancer & Research Centers",
+          "status": "RECRUITING",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Medical Foundation",
+          "status": "RECRUITING",
+          "city": "Eureka",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Medical Foundation",
+          "status": "RECRUITING",
+          "city": "Santa Rosa",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Anschutz Medical Campus",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Cherry Creek Medical Center",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Highlands Ranch Hospital",
+          "status": "RECRUITING",
+          "city": "Highlands Ranch",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Derby",
+          "status": "RECRUITING",
+          "city": "Derby",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Fairfield",
+          "status": "RECRUITING",
+          "city": "Fairfield",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital at Glastonbury",
+          "status": "RECRUITING",
+          "city": "Glastonbury",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Greenwich",
+          "status": "RECRUITING",
+          "city": "Greenwich",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Guilford",
+          "status": "RECRUITING",
+          "city": "Guilford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital at Saint Francis",
+          "status": "RECRUITING",
+          "city": "Hartford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital - Yale New Haven Health",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University/Yale Cancer Center/Yale School of Medicine",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - North Haven",
+          "status": "RECRUITING",
+          "city": "North Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Torrington",
+          "status": "RECRUITING",
+          "city": "Torrington",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Trumbull",
+          "status": "RECRUITING",
+          "city": "Trumbull",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital Care Center - Waterbury",
+          "status": "RECRUITING",
+          "city": "Waterbury",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital - Waterford",
+          "status": "RECRUITING",
+          "city": "Waterford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Plantation",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University Winship Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Liberty County Cancer Care",
+          "status": "RECRUITING",
+          "city": "Hinesville",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Pembroke Medical Oncology & St Joseph's/Candler Oncology Infusion Suite",
+          "status": "RECRUITING",
+          "city": "Pembroke",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Lewis Cancer and Research Pavilion",
+          "status": "RECRUITING",
+          "city": "Savannah",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Candler Medical Oncology Practice and Infusion",
+          "status": "RECRUITING",
+          "city": "Statesboro",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Center",
+          "status": "RECRUITING",
+          "city": "Crown Point",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Center-Dyer",
+          "status": "RECRUITING",
+          "city": "Dyer",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Mary Medical Center",
+          "status": "RECRUITING",
+          "city": "Hobart",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Powers Health Cancer Research Foundation",
+          "status": "RECRUITING",
+          "city": "Munster",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Center",
+          "status": "RECRUITING",
+          "city": "Valparaiso",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Kansas Cancer Center",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "The Jackson Laboratory (JAX) - Harold Alfond Center for Cancer Care",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "The Jackson Laboratory (JAX) - Northern Light Cancer Care",
+          "status": "RECRUITING",
+          "city": "Brewer",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Brigham Cancer Center Foxborough",
+          "status": "RECRUITING",
+          "city": "Foxborough",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute Merrimack Valley",
+          "status": "RECRUITING",
+          "city": "Methuen",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Brigham Cancer Center at Milford Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Milford",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Brigham Cancer Center at South Shore Health",
+          "status": "RECRUITING",
+          "city": "Weymouth",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber/New Hampshire Oncology-Hematology",
+          "status": "RECRUITING",
+          "city": "Londonderry",
+          "state": "New Hampshire",
+          "country": "United States"
+        },
+        {
+          "facility": "Englewood Hospital",
+          "status": "RECRUITING",
+          "city": "Englewood",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Capital Health Medical Center - Hopewell",
+          "status": "RECRUITING",
+          "city": "Pennington",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn Medicine - Princeton Health",
+          "status": "RECRUITING",
+          "city": "Plainsboro",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Lovelace Medical Center - Saint Joseph Square",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Lovelace Women's Hospital",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Presbyterian Kaseman Hospital",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of New Mexico Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Medical Center",
+          "status": "RECRUITING",
+          "city": "Las Cruces",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Presbyterian Rust Medical Center/Jorgensen Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rio Rancho",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Albemarle",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Concord",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Forest City",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Gastonia",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Huntersville",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Lincolnton",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Matthews",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Monroe",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Shelby",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center - West Chester Hospital",
+          "status": "RECRUITING",
+          "city": "West Chester",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn Medicine - Lancaster General Hospital",
+          "status": "RECRUITING",
+          "city": "Lancaster",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Capital Health Hematology Oncology Specialists",
+          "status": "RECRUITING",
+          "city": "Newton",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn Medicine - Perelman Center for Advanced Medicine",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn Medicine - Pennsylvania Hospital",
+          "status": "RECRUITING",
+          "city": "Philidelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn Medicine - Chester County Hospital",
+          "status": "RECRUITING",
+          "city": "West Chester",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Smilow Cancer Hospital - Westerly",
+          "status": "RECRUITING",
+          "city": "Westerly",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Joseph's Candler Bluffton Campus",
+          "status": "RECRUITING",
+          "city": "Bluffton",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "SC Cancer Specialists - Hilton Head at St. Joseph's/Candler",
+          "status": "RECRUITING",
+          "city": "Hilton Head Island",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Rock Hill",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Memorial Healthcare",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center at Overlake Cancer Center",
+          "status": "RECRUITING",
+          "city": "Bellevue",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Bonney Lake",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Federal Way",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Gig Harbor",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center at EvergreenHealth",
+          "status": "RECRUITING",
+          "city": "Kirkland",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Olympia",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Puyallup",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center at University of Washington-Northwest",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

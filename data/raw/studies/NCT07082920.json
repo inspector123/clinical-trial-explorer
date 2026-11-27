@@ -1,0 +1,245 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07082920",
+      "briefTitle": "A Study of JNJ-78278343 in Combination With JNJ-95298177 for Treatment of Prostate Cancer",
+      "officialTitle": "A Phase 1b Study of JNJ-78278343, a T-cell Redirecting Agent Targeting Human Kallikrein 2 (KLK2), in Combination With JNJ-95298177, an Antibody Drug Conjugate Targeting Prostate Specific Membrane Antigen, for Prostate Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-11-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-22",
+      "studyFirstSubmitQcDate": "2025-07-22",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Janssen Research & Development, LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to identify the recommended phase 2 combination dose (RP2CD) of JNJ-78278343 in combination with JNJ-95298177 in Part 1 (Dose confirmation) of the study and to determine how safe and tolerable the RP2CD of JNJ-7827834 and JNJ-95298177 with or without JNJ-87189401 is for treatment of participants with metastatic castration-resistant prostate cancer (mCRPC; a stage of prostate cancer where the cancer has spread beyond the prostate and is resistant to hormonal therapy) in Part 2 (Dose expansion) of study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prostatic Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 140,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1: Dose Confirmation",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive JNJ-78278343 in combination with JNJ-95298177 in a dose de-escalation schedule in accordance with the Bayesian Optimal Interval Design (BOIN) design to determine the recommended phase 2 combination dose (RP2CD) regimen.",
+          "interventionNames": [
+            "Drug: JNJ-78278343",
+            "Drug: JNJ-95298177"
+          ]
+        },
+        {
+          "label": "Part 2: Dose Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive JNJ-78278343 in combination with JNJ-95298177 at the RP2CD as determined in Part 1 of the study with or without JNJ-87189401 to confirm the safety and anti-tumor activity.",
+          "interventionNames": [
+            "Drug: JNJ-78278343",
+            "Drug: JNJ-95298177",
+            "Drug: JNJ-87189401"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "JNJ-78278343",
+          "description": "JNJ-78278343 will be administered intravenously.",
+          "armGroupLabels": [
+            "Part 1: Dose Confirmation",
+            "Part 2: Dose Expansion"
+          ],
+          "otherNames": [
+            "Pasritamig"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "JNJ-95298177",
+          "description": "JNJ-95298177 will be administered intravenously.",
+          "armGroupLabels": [
+            "Part 1: Dose Confirmation",
+            "Part 2: Dose Expansion"
+          ],
+          "otherNames": [
+            "ARX517"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "JNJ-87189401",
+          "description": "JNJ-87189401 will be administered.",
+          "armGroupLabels": [
+            "Part 2: Dose Expansion"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants With Adverse Events (AEs) by Severity",
+          "description": "An AE is any untoward medical occurrence in a participant participating in a clinical study that does not necessarily have a causal relationship with the pharmaceutical/biological agent under study. Severity will be graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) version 5.0. Severity scale ranges from Grade 1 (Mild) to Grade 5 (Death). Grade 1= Mild, Grade 2= Moderate, Grade 3= Severe, Grade 4= Life-threatening and Grade 5= Death related to adverse event. Cytokine release syndrome (CRS) and immune effector cell associated neurotoxicity syndrome (ICANS) will be graded according to the American Society for Transplantation and Cellular Therapy (ASTCT) guidelines and ocular events will be graded using the alternative scale provided in the protocol.",
+          "timeFrame": "Up to 2 years 2 months"
+        },
+        {
+          "measure": "Part 1: Number of Participants With Dose-Limiting Toxicity (DLT)",
+          "description": "High grade hematologic or non-hematologic toxicities with exceptions and/or toxicities leading to treatment discontinuation will be regarded as DLT.",
+          "timeFrame": "Up To Day 22"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed adenocarcinoma of the prostate. Primary small cell carcinoma, carcinoid tumor, neuroendocrine (NE) carcinoma, or large cell NE carcinoma arising in the prostate are not allowed; however, adenocarcinomas with NE features (for example \\[e.g.\\], immunohistochemistry \\[IHC\\] with both androgen receptor \\[AR\\]- and NE-marker positivity) are allowed\n* Must have metastatic castration-resistant prostate cancer (mCRPC)\n* PSA must measure at least 2 nanograms per milliliters (ng/mL) at screening\n* Measurable or evaluable disease\n* Prior orchiectomy or medical castration; or, for participants who have not undergone orchiectomy, must be receiving ongoing androgen deprivation therapy with a gonadotropin-releasing hormone (GnRH) analog (agonist or antagonist) prior to the first dose of study drug and must continue this therapy throughout the treatment phase\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n\nExclusion criteria:\n\n* Toxicity related to prior anticancer therapy that has not returned to grade less than or equal to (\\<=) 1 or baseline levels (except for alopecia and vitiligo)\n* Known allergies, hypersensitivity, or intolerance to any of the components (e.g., excipients) of JNJ-78278343, JNJ-95298177, or JNJ-87189401\n* Participants with leptomeningeal disease or brain metastases, with the exception of participants with definitively, locally treated brain metastases that are clinically stable and asymptomatic greater than (\\>) 2 weeks, and who are off corticosteroid treatment for at least 2 weeks prior to first dose of study treatment\n* Treatment with any anti-cancer or investigational agents within 14 days prior to the first dose of study treatment; specific requirements for certain anti-cancer therapies are as follows:\n\n  1. Any T-cell redirecting treatment (e.g., CD3-directed bispecific or Chimeric Antigen Receptor T-cell \\[CAR-T\\] therapy) within 90 days prior to the first dose of study treatment\n  2. Immune checkpoint inhibitors within 6 weeks prior to the first dose of study treatment\n  3. Radium (Ra) 223 dichloride within 28 days prior to the first dose of study treatment\n  4. Any prior treatment with kallikrein-related peptidase 2 (KLK2)-targeted therapy\n  5. Any prior prostate-specific membrane antigen (PSMA)-targeting therapy (that is \\[i.e.\\], participants who received PSMA-targeting radioconjugates are excluded) \\[Parts 2A and 2B only\\]. Prior PSMA RLT is allowed in Part 1 and required for Part 2C and Part 2D but last dose must be \\>3 months prior to the first dose of study treatment\n  6. Any prior antibody drug conjugates (ADCs) with microtubule inhibitor payloads (e.g., auristatins, maytansinoids, tubulysins)\n* Any serious underlying medical conditions or other issue that would impair the ability of the participant to receive or tolerate the planned treatment at the investigational site to understand the informed consent, or any condition for which, in the opinion of the investigator, participation would not be in the best interest of the participant or that could prevent, limit, or confound the protocol-specified assessments",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Florida Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "The Christie Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Marsden Hospital (Sutton)",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

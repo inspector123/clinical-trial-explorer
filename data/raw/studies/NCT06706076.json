@@ -1,0 +1,546 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06706076",
+      "briefTitle": "A Study of BH-30643 in Subjects With Locally Advanced or Metastatic NSCLC Harboring EGFR and/or HER2 Mutations",
+      "officialTitle": "A Phase 1/2 Open-Label, Multicenter, First-in-Human Study of the Safety, Tolerability, Pharmacokinetics, and Antitumor Activity of BH-30643 in Adult Subjects With Locally Advanced or Metastatic NSCLC Harboring EGFR and/or HER2 Mutations (SOLARA)",
+      "acronym": "SOLARA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-01-09",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-01-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-11-19",
+      "studyFirstSubmitQcDate": "2024-11-22",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BlossomHill Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This Phase1/2, open label, multicenter study will assess the safety, tolerability, pharmacokinetics (PK), pharmacodynamics and preliminary anti-tumor activity of BH-30643 in patients with NSCLC having EGFR and/or HER2 mutations.\n\nPhase 1 will determine the recommended Phase 2 dose (RP2D) and, if applicable, the maximum tolerated dose (MTD) of BH-30643, both as a monotherapy and in combination with chemotherapy.\n\nPhase 2 will further evaluate the antitumor efficacy and safety in specified cohorts determined by EGFR/HER2 mutation subtypes and/or treatment history at the RP2D, as well as the population PK.",
+      "detailedDescription": "BH-30643 is a novel, orally available, non-covalent, macrocyclic, mutant selective OMNI-EGFR inhibitor that targets a broad diversity of mutations in the EGFR kinase domain. These include EGFR classical mutations (e.g., ex19del and L858R) as well as less common (atypical) mutations (including G719X, S768I, L861Q, E709X, and beyond). BH-30643 also overcomes a variety of mutations which can cause resistance to previously approved EGFR TKIs (including both C797S and T790M). BH-30643 was designed to be selective over wildtype EGFR and HER2."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "NSCLC (Advanced Non-small Cell Lung Cancer)"
+      ],
+      "keywords": [
+        "NSCLC",
+        "Locally Advanced NSCLC",
+        "Metastatic NSCLC",
+        "Non-small Cell Lung Cancer",
+        "HER2 mutation",
+        "EGFR mutation",
+        "EGFR classical mutation",
+        "EGFR atypical mutation",
+        "EGFR exon20 insertion",
+        "EGFR uncommon mutation",
+        "EGFR resistant mutation",
+        "BH-30643",
+        "Tyrosine kinase inhibitor",
+        "TKI",
+        "EGFR",
+        "OMNI-EGFR",
+        "EGFR kinase domain mutations",
+        "EGFR common mutation",
+        "EGFR activating mutation",
+        "Ex19del",
+        "EGFR del E746_A750",
+        "Exon 19 deletion",
+        "L858R",
+        "C797S",
+        "C797G",
+        "C797X",
+        "T790M",
+        "G719X",
+        "G724X",
+        "L718V",
+        "L718X",
+        "L861Q",
+        "S768I",
+        "S768X",
+        "E709X",
+        "L747X",
+        "Exon 19 insertion",
+        "L833X",
+        "L861X",
+        "V769X",
+        "V834X"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 675,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1 Monotherapy Dose Escalation and Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "* BH-30643 monotherapy for dose escalation\n* BH-30643 monotherapy for dose expansion/optimization at doses determined from dose escalation data",
+          "interventionNames": [
+            "Drug: BH-30643"
+          ]
+        },
+        {
+          "label": "Phase 1 Combination Dose Escalation and Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "* BH-30643 combo therapy with Carboplatin/Pemetrexed for dose escalation\n* BH-30643 combo therapy with Carboplatin/Pemetrexed for dose expansion /optimization at doses determined from dose escalation data",
+          "interventionNames": [
+            "Drug: BH-30643 combo therapy with Carboplatin/Pemetrexed"
+          ]
+        },
+        {
+          "label": "Phase 2",
+          "type": "EXPERIMENTAL",
+          "description": "BH-30643 administered at the RP2D dose determined in Phase 1",
+          "interventionNames": [
+            "Drug: BH-30643"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BH-30643",
+          "description": "BH-30643 will be provided as either 10 mg or 40 mg capsules or tablets. Subjects will take BH-30643 orally depending on their dose level assignment.",
+          "armGroupLabels": [
+            "Phase 1 Monotherapy Dose Escalation and Expansion"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "BH-30643 combo therapy with Carboplatin/Pemetrexed",
+          "description": "BH-30643 will be provided as either 10 mg or 40 mg capsules or tablets in combo therapy with Carboplatin/Pemetrexed. Subjects will take BH-30643 orally depending on their dose level assignment. Carboplatin/Pemetrexed will be administered according to standard of care",
+          "armGroupLabels": [
+            "Phase 1 Combination Dose Escalation and Expansion"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "BH-30643",
+          "description": "BH-30643 will be provided as either 10 mg or 40 mg capsules. Subjects will take BH-30643 orally depending on their dose level assignment",
+          "armGroupLabels": [
+            "Phase 1 Monotherapy Dose Escalation and Expansion",
+            "Phase 2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose-limiting toxicities (DLTs) (Phase 1, Dose Escalation)",
+          "description": "Assess dose-limiting toxicities (DLTs) as defined in the study protocol.",
+          "timeFrame": "Within the first 21 days of the first dose of BH-30643."
+        },
+        {
+          "measure": "Recommended Phase 2 dose (RP2D) (Phase 1, Dose Expansion/Optimization)",
+          "description": "Determine the RP2D for Phase 2.",
+          "timeFrame": "Within 21 days of last participant dosed during Dose Expansion/Optimization."
+        },
+        {
+          "measure": "Objective Response Rate (ORR) (Phase 2)",
+          "description": "Determine ORR as assessed by Blinded Independent Central Review (BICR).",
+          "timeFrame": "Approximately 3 years after the first participant dosed."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* ≥ 18 years or legal adult.\n* Pathologically confirmed diagnosis of locally advanced or metastatic NSCLC with EGFR or HER2 mutations in the kinase domain of exons 18, 19, 20, or 21.\n* Has at least 1 measurable target extracranial lesion according to RECIST v1.1.\n* Eastern Cooperative Oncology Group Performance Status ≤ 1.\n* Has a life expectancy of ≥ 3 months.\n* Has adequate hematologic, hepatic, and renal function.\n\n  * The above are a summary; other Inclusion Criteria details may apply.\n\nExclusion Criteria:\n\n* History of any concurrent malignancy within the previous 2 years.\n* Known other oncogenic driver alterations (eg, moderate or high MET amplification) or histological transformation (eg, to small cell carcinoma, etc.).\n* Unresolved toxicities from prior therapies.\n* Any significant and uncontrolled medical condition, such as infection.\n* Active or history of interstitial lung disease from any cause\n* Clinically significant cardiovascular event within 6 months or significant history of major organ.\n\n  * The above are a summary; other Exclusion Criteria details may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Hospital - Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "The Regents of the University of California - Irvine, CA Campus",
+          "status": "RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars-Sinai Cancer at Cedars Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford University Medical Center",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University - Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cancer Research Institution - Florida Cancer Specialist",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine - Northwestern Memorial Hospital Galter Pavilion",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Health",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Hospital - Rochester, MN",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura & Isaac Perlmutter Cancer Center at NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University, Sidney Kimmel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute, LLC",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas - M.D. Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Virginia",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Austin Health",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cross Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "Prince of Wales Hospital",
+          "status": "RECRUITING",
+          "city": "Shatin",
+          "state": "New Territories",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "Queen Mary Hospital",
+          "status": "RECRUITING",
+          "city": "Hong Kong",
+          "country": "Hong Kong"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kindai University Hospital",
+          "status": "RECRUITING",
+          "city": "Osakasayama-shi",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Tsukiji",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Sarawak General Hospital",
+          "status": "RECRUITING",
+          "city": "Kuching",
+          "state": "Sarawak",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "National University Hospital",
+          "status": "RECRUITING",
+          "city": "Kent Ridge",
+          "country": "Singapore"
+        },
+        {
+          "facility": "National Cancer Centre - Singapore",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Taichung Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,1376 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07357727",
+      "briefTitle": "A Phase 3 Study of Pelabresib (DAK539) and Ruxolitinib in Myelofibrosis (MF)",
+      "officialTitle": "A Phase 3, Randomized, Double-blind, Active-control Study of Pelabresib (DAK539) and Ruxolitinib vs. Placebo and Ruxolitinib in Adult Patients With Myelofibrosis Who Are JAK Inhibitor Naive",
+      "acronym": "MANIFEST-3"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-05-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-05-17",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-01-15",
+      "studyFirstSubmitQcDate": "2026-01-21",
+      "studyFirstPostDateStruct": {
+        "date": "2026-01-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this trial is to evaluate whether treatment with pelabresib in combination with ruxolitinib leads to improved clinical outcomes compared to ruxolitinib alone in patients with primary myelofibrosis (PMF), post-polycythemia vera myelofibrosis (PPV-MF), or post-essential thrombocythemia myelofibrosis (PET-MF) who have not previously received Janus kinase (JAK) inhibitor therapy.",
+      "detailedDescription": "The study for each participant is composed of several distinct periods: a screening period, a study treatment period, and a post-treatment follow-up phase.\n\n1. Screening Period:\n\n   The screening period lasts for up to 28 days prior to Cycle 1 Day 1, which marks the beginning of treatment. During this time, the participant's eligibility for the study is confirmed, informed consent is obtained, and all required baseline assessments are completed.\n2. Treatment Period:\n\n   The treatment period begins on Cycle 1 Day 1, which is the point of randomization and the start of study treatment. This period continues until the participant permanently discontinues study treatment, which may occur due to disease progression, unacceptable toxicity, participant withdrawal, or other reasons specified in the protocol. Throughout this period, participants receive study drugs in 21-day cycles, with pelabresib or placebo administered for 14 days and ruxolitinib given continuously. Regular site visits and assessments are conducted according to the Schedule of Activities.\n3. Safety Follow-up Period:\n\n   The safety follow-up period extends for 30 days (with a window of plus or minus 3 days) after the participant receives their last dose of pelabresib or placebo. During this period, participants are monitored for any late-onset adverse events or safety concerns that may arise after discontinuing the study treatment.\n4. Efficacy Follow-up Period:\n\n   Following the safety follow-up, efficacy follow-up visits are scheduled every 12 weeks for participants who have not shown evidence of disease progression, meaning there is no documented progression of splenomegaly or leukemic transformation and no new therapy for myelofibrosis has been started. The purpose of this follow-up is to continue monitoring efficacy endpoints, such as spleen imaging, laboratory assessments, and bone marrow biopsies, until either disease progression occurs or a new therapy is initiated.\n5. Survival Follow-up Period:\n\nOnce a participant enters the survival follow-up phase, follow-up visits are conducted every 12 weeks and may be performed remotely. This phase applies to participants who have experienced documented disease progression or have started a new therapy for myelofibrosis. The aim of survival follow-up is to monitor overall survival and to collect ongoing data regarding disease status and any subsequent therapies the participant may receive."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Primary Myelofibrosis (PMF)",
+        "Post-polycythemia Vera Myelofibrosis (PPV-MF)",
+        "Post-essential Thrombocythemia Myelofibrosis (PET-MF)"
+      ],
+      "keywords": [
+        "Pelabresib (DAK539)",
+        "Ruxolitinib",
+        "Adult participants",
+        "Myelofibrosis (MF)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 460,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm 1: Pelabresib + Ruxolitinib",
+          "type": "EXPERIMENTAL",
+          "description": "Participants in this arm receive pelabresib (DAK539) orally once daily for 14 days of each 21-day cycle, in combination with ruxolitinib, which is taken orally twice daily throughout each cycle. Participants may continue receiving study treatment until they experience unacceptable toxicity, disease progression, or until either the investigator or the participant decides to discontinue treatment.",
+          "interventionNames": [
+            "Drug: Pelabresib",
+            "Drug: Ruxolitinib"
+          ]
+        },
+        {
+          "label": "Arm 2: Placebo + Ruxolitinib",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Participants in this arm receive a matching placebo orally once daily for 14 days of each 21-day cycle, together with ruxolitinib, which is also taken orally twice daily throughout each cycle.\n\nParticipants may continue receiving study treatment until they experience unacceptable toxicity, disease progression, or until either the investigator or the participant decides to discontinue treatment.",
+          "interventionNames": [
+            "Drug: Ruxolitinib",
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pelabresib",
+          "description": "Pelabresib monohydrate tablets",
+          "armGroupLabels": [
+            "Arm 1: Pelabresib + Ruxolitinib"
+          ],
+          "otherNames": [
+            "DAK539"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib",
+          "description": "Ruxolitinib phosphate tablets",
+          "armGroupLabels": [
+            "Arm 1: Pelabresib + Ruxolitinib",
+            "Arm 2: Placebo + Ruxolitinib"
+          ],
+          "otherNames": [
+            "INC424"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Matches pelabresib",
+          "armGroupLabels": [
+            "Arm 2: Placebo + Ruxolitinib"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants with Splenic Response (SVR35) by Central Radiology Reads at Week 24 in participants with baseline total symptom score (TSS) ≥ 25",
+          "description": "Spleen Response (SVR35) is defined as achieving a reduction of at least 35 percent in spleen volume from baseline to Week 24, as measured by magnetic resonance imaging (MRI) or computed tomography (CT) scan, and assessed by a centralized radiology review in participants with baseline TSS ≥ 25.",
+          "timeFrame": "Week 24"
+        },
+        {
+          "measure": "Absolute change from baseline in total symptom score (TSS) at Week 24 in participants with baseline TSS ≥ 25",
+          "description": "Symptom improvement at Week 24 is defined as the absolute change from baseline in the total symptom score (TSS) at Week 24, as measured by the Myelofibrosis Symptom Assessment Form version 4.0 (MFSAF v4.0) in participants with baseline TSS ≥ 25.",
+          "timeFrame": "Baseline, Week 24"
+        },
+        {
+          "measure": "Number of Participants with Splenic Response (SVR35) by Central Radiology Reads at Week 24 in participants with baseline TSS ≥ 15",
+          "description": "Spleen Response (SVR35) is defined as achieving a reduction of at least 35 percent in spleen volume from baseline to Week 24, as measured by magnetic resonance imaging (MRI) or computed tomography (CT) scan, and assessed by a centralized radiology review in participants with baseline TSS ≥ 15.",
+          "timeFrame": "Week 24"
+        },
+        {
+          "measure": "Absolute change from baseline in total symptom score (TSS) at Week 24 in participants with baseline TSS ≥ 15",
+          "description": "Symptom improvement at Week 24 is defined as the absolute change from baseline in the total symptom score (TSS) at Week 24, as measured by the Myelofibrosis Symptom Assessment Form version 4.0 (MFSAF v4.0) in participants with baseline TSS ≥ 15.",
+          "timeFrame": "Baseline, Week 24"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Participants have diagnosis of primary myelofibrosis (PMF) or post-polycythemia vera myelofibrosis (post-PV MF) or post-essential thrombocythemia myelofibrosis (post-ET MF) according to the International Consensus Classification (ICC) of Myeloid Neoplasms and Acute Leukemias 2022\n* DIPSS risk category of intermediate-1, intermediate-2 or high-risk\n* Spleen volume ≥ 450 cm3 by CT or MRI scan (local read sufficient if no central read available)\n* Have an average TSS of ≥15 within 7 days prior to randomization, using MFSAF v. 4.0 (at least 4 out of 7 TSS assessments required for average calculation)\n* Participants with an Eastern Cooperative Oncology Group (ECOG) performance status score of 0, 1, or 2\n* Blasts \\<5% in peripheral blood. Assessment of blasts in peripheral blood is mandatory at screening\n* Platelet count ≥ 100 x 10\\^9/L in the absence of growth factors or transfusions for the previous 4 weeks\n\nKey Exclusion Criteria:\n\n* Prior splenectomy at any time or splenic irradiation in the previous 6 months\n* Prior hematopoietic cell transplant or participant anticipated to receive a hematopoietic cell transplant within 24 weeks from the date of randomization\n* Blasts ≥ 5% in bone marrow if results available at screening or history of accelerated phase (AP) or leukemic transformation\n* History of a malignancy (other than MF, PPV-MF or PET-MF) in the past 3 years in need of systemic treatment\n* Received any approved or investigational agent other than hydroxyurea or anagrelide for the treatment of MF within 14 days of first dose of study treatment or within 5 half-lives of the approved or investigational agent, whichever is longer\n* Prior treatment with any JAK inhibitor or Bromodomain and extraterminal domain (BET) inhibitor\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Rocky Mountain Cancer Centers",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University School Of Medicine",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialist South Reg",
+          "status": "RECRUITING",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "The Anderson Family Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Jupiter",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami NS Ins Baptist Health S FL",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Orlando Health Clinical Trials",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists-North",
+          "status": "RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists East",
+          "status": "RECRUITING",
+          "city": "Stuart",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "H Lee Moffitt Cancer Center and Research Institute",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Winship Cancer Institute of Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Hospital",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Franciscan Health Indianapolis",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "American Oncology Partners PA Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Michigan Med University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Summit Medical Group Oncology",
+          "status": "RECRUITING",
+          "city": "Berkeley Heights",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack University Medical",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "New York Oncology Hematology P C",
+          "status": "RECRUITING",
+          "city": "Albany",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Medical Center New York Presbyterian",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Novant Health Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Research USD Fargo",
+          "status": "RECRUITING",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Central South",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology PA Dallas Presbyterian Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Texas Oncology Northeast Texas",
+          "status": "RECRUITING",
+          "city": "Tyler",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch Cancer Research",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "CABA",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital de Clinicas Jose de San Martin",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "state": "Buenos Aires F.D.",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Italiano de Buenos Aires",
+          "status": "RECRUITING",
+          "city": "CABA",
+          "country": "Argentina"
+        },
+        {
+          "facility": "FUNDALEU",
+          "status": "RECRUITING",
+          "city": "Capital Federal",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Privado de Cordoba",
+          "status": "RECRUITING",
+          "city": "Córdoba",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Graz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Salzburg",
+          "country": "Austria"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Sankt Pölten",
+          "country": "Austria"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Woluwe-Saint-Lambert",
+          "state": "Brussels Capital",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Goiânia",
+          "state": "Goiás",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Curitiba",
+          "state": "Paraná",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Grupo ELORA",
+          "status": "RECRUITING",
+          "city": "Florianópolis",
+          "state": "Santa Catarina",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Barretos",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Jewish General Hospital",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hefei",
+          "state": "Anhui",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Nantong",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Nanchang",
+          "state": "Jiangxi",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Changchun",
+          "state": "Jilin",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Jinan",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Yantai",
+          "state": "Shandong",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kunming",
+          "state": "Yunnan",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Wenzhou",
+          "state": "Zhejiang",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Chongqing",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Dalian",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Shenyang",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "country": "China"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Ostrava",
+          "state": "Poruba",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Brno",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hradec Králové",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Olomouc",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Angers",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Brest",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Le Kremlin-Bicêtre",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Lens",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Nîmes",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Pessac",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Poitiers",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Strasbourg",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Vandœuvre-lès-Nancy",
+          "country": "France"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Mannheim",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Jena",
+          "state": "Thuringia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Aachen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Cottbus",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Erlangen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hanover",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Minden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Chhatrapati Sambhajinagar",
+          "state": "Maharashtra",
+          "country": "India"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Pune",
+          "state": "Maharashtra",
+          "country": "India"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Rishikesh",
+          "state": "Uttarakhand",
+          "country": "India"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kolkata",
+          "state": "West Bengal",
+          "country": "India"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Delhi",
+          "country": "India"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "state": "BO",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Meldola",
+          "state": "FC",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "state": "FI",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "state": "MB",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Palermo",
+          "state": "PA",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Padova",
+          "state": "PD",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "state": "RM",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Torino",
+          "state": "TO",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Verona",
+          "state": "VR",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Novara",
+          "country": "Italy"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Toyoake",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kamogawa",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Sapporo",
+          "state": "Hokkaido",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kobe",
+          "state": "Hyōgo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Shiwa-Gun",
+          "state": "Iwate",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kamakura",
+          "state": "Kanagawa",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tsu",
+          "state": "Mie-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kurashiki",
+          "state": "Okayama-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Suita",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bunkyo Ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bunkyo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Chūō",
+          "state": "Yamanashi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kumamoto",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Miyazaki",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "George Town",
+          "state": "Pulau Pinang",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kota Kinabalu",
+          "state": "Sabah",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kuching",
+          "state": "Sarawak",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Johor Bahru",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kuala Selangor",
+          "country": "Malaysia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Puebla City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "state": "North Holland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Utrecht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Katowice",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Lublin",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Skorzewo",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Torun",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Wałbrzych",
+          "country": "Poland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Suwon",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Jeonju",
+          "state": "Jeollabuk-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Yangcheon Gu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Busan",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Icheon",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Donostia / San Sebastian",
+          "state": "Gipuzkoa",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Pozuelo de Alarcón",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "El Palmar",
+          "state": "Murcia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "state": "Navarre",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Alicante",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Las Palmas GC",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "León",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Basel",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bern",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Geneva",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Genolier",
+          "country": "Switzerland"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Changhua",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kaohsiung City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Sakarya",
+          "state": "Adapazari",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Istanbul",
+          "state": "Fatih",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "state": "Kecioren",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Bursa",
+          "state": "Nilufer",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Istanbul",
+          "state": "Pendik",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "state": "Sihhiye Altindag",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Kocaeli",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Samsun",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "status": "RECRUITING",
+          "city": "Hanoi",
+          "country": "Vietnam"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D055728",
+          "term": "Primary Myelofibrosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

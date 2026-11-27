@@ -1,0 +1,471 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07124078",
+      "briefTitle": "A Study to Evaluate Axatilimab Versus Best Available Therapy in Pediatric Participants With Chronic Graft-Versus-Host Disease After at Least 2 Prior Lines of Systemic Therapy (AGAVE-256)",
+      "officialTitle": "A Phase 2, Randomized, Open-Label Study of Axatilimab Versus Best Available Therapy in Pediatric Participants With Chronic Graft-Versus-Host Disease After at Least 2 Prior Lines of Systemic Therapy (AGAVE-256)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-05-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-01-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-08",
+      "studyFirstSubmitQcDate": "2025-08-08",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Incyte Corporation",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will be conducted to compare Axatilimab Versus Best Available Therapy in Pediatric Participants With Chronic Graft Versus Host Disease After at Least 2 Prior Lines of Systemic Therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Graft-versus-host-disease"
+      ],
+      "keywords": [
+        "cGVHD"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Axatilimab",
+          "type": "EXPERIMENTAL",
+          "description": "Axatilimab at the protocol-defined dose.",
+          "interventionNames": [
+            "Drug: INCA034176"
+          ]
+        },
+        {
+          "label": "Best available Treatment (BAT)",
+          "type": "EXPERIMENTAL",
+          "description": "Best Available Therapy (BAT) will be selected by the Investigator for each participant. BAT may not include experimental agents (i.e. those not approved for the treatment of any indication) as well as a limited number of other selected drugs in accordance with the protocol-defined requirements.",
+          "interventionNames": [
+            "Drug: Best available Treatment (BAT)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "INCA034176",
+          "description": "Axatilimab at the protocol-defined dose.",
+          "armGroupLabels": [
+            "Axatilimab"
+          ],
+          "otherNames": [
+            "Axatilimab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Best available Treatment (BAT)",
+          "description": "Best Available Therapy (BAT) will be selected by the Investigator for each participant. BAT may not include experimental agents (i.e. those not approved for the treatment of any indication) as well as a limited number of other selected drugs in accordance with the protocol-defined requirements.",
+          "armGroupLabels": [
+            "Best available Treatment (BAT)"
+          ],
+          "otherNames": [
+            "BAT could include:",
+            "• Calcineurin inhibitor (cyclosporine or tacrolimus)",
+            "• Extracorporeal photopheresis (ECP)",
+            "• Mycophenolate mofetil (MMF)",
+            "• A mammalian target of rapamycin (mTOR) inhibitor (everolimus or sirolimus)",
+            "• Rituximab",
+            "• Imatinib",
+            "• Methotrexate",
+            "• Ibrutinib"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Objective Response (OR) at 6 months",
+          "description": "Defined as complete response (CR) or partial response (PR) at 6 months (Cycle 7 Day 1, 28-day cycles) in the absence of new systemic therapy for cGVHD. Responses defined by the 2014 NIH consensus criteria.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "United States (US): Best overall Response (BOR)",
+          "description": "Defined as a best response of CR or PR in the first 6 months (up to and including Cycle 7 Day 1) in the absence of new systemic therapy for cGVHD.",
+          "timeFrame": "Up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Aged 2 to \\< 18 years at the time of randomization.\n* Active, moderate to severe cGVHD, requiring systemic immune suppression.\n* Participants with refractory or recurrent cGVHD who have received at least 2 lines of systemic therapy, including corticosteroids and ruxolitinib.\n* Concomitant use of systemic corticosteroids is allowed. Participants on systemic corticosteroids must be on a stable dose of corticosteroids for at least 2 weeks prior to C1D1. Topical and inhaled corticosteroid agents are allowed.\n* Participants must accept to be treated with one of the following BAT options on C1D1: CNI (cyclosporine or tacrolimus), ECP, MMF, an mTOR inhibitor (everolimus or sirolimus), rituximab, imatinib, methotrexate, ibrutinib, or pentostatin.\n* History of allo-HCT from any donor HLA type (related or unrelated donor with any degree of HLA matching) using any graft source (bone marrow, peripheral blood stem cells, or cord blood). Recipients of myeloablative, nonmyeloablative, or reduced-intensity conditioning are eligible.\n\nExclusion Criteria:\n\n* Receipt of more than 1 prior allo-HCT. Prior autologous HCT is allowed, including autologous CAR T-cell therapy given before the allo-SCT.\n* Documented evidence of relapse of the primary hematologic disease or receipt of treatment for relapse after allo-SCT, including DLI for treatment of any malignancy relapse, including molecular relapse. Autologous and allogeneic donor-derived CAR T-cell therapy after allo-SCT are not allowed. Note: Participants who received DLI solely for the management of mixed chimerism or as part of the planned transplant procedure and not for treatment of malignancy relapse (including molecular relapse), are eligible.\n* Systemic treatment with CNIs or mTOR inhibitors started within 2 weeks prior to C1D1.\n* Severe renal impairment, that is, GFR \\< 30 mL/min/1.73 m2 as estimated using modified Schwartz formula, or end-stage renal disease on dialysis.\n* Impaired liver function, defined as total bilirubin \\> 1.5 × ULN or ALT \\> 3 × ULN or AST \\> 3 × ULN in participants with no evidence of liver cGVHD.\n* History of acute or chronic pancreatitis.\n* Active, symptomatic myositis.\n* Female adolescent participants who are pregnant or breastfeeding.\n\nOther protocol-defined Inclusion/Exclusion Criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "2 Years",
+      "maximumAge": "17 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope Medical Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children'S Hospital Los Angeles Specialt",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Lucile Packard Child Hospital End",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Childrens National Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Florida Health",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Gainesville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Adventhealth Pediatric Cellular Therapy and Blood and Marrow Transplant",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Childrens Healthcare of Atlanta",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Childrens Hospital of Pittsburgh",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Hôpital Universitaire Des Enfants Reine Fabiola",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universite Catholique de Louvain (Ucl) - Cliniques Universitaires Saint-Luc",
+          "status": "RECRUITING",
+          "city": "Woluwe-Saint-Lambert",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Charite Campus Virchow",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Der Johann Wolfgang Goethe-Universitaet",
+          "status": "RECRUITING",
+          "city": "Frankfurt am Main",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Freiburg Kinder- Und Jugendklinik (Kjk)",
+          "status": "RECRUITING",
+          "city": "Freiburg im Breisgau",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Hamburg-Eppendorf",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Medizinische Hochschule Hannover (Mhh) - Zentrum Fuer Kinderheilkunde Und Jugendmedizin - Klinik Fue",
+          "status": "RECRUITING",
+          "city": "Hanover",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Regensburg",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Regensburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Irccs - Aou Di Bologna - Sant'Orsola Malpighi",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Irccs Istituto G. Gaslini, Universita Di Genova",
+          "status": "RECRUITING",
+          "city": "Genova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Irccs San Gerardo Dei Tintori",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Di Padova",
+          "status": "RECRUITING",
+          "city": "Padua",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Irccs Policlinico San Matteo Di Pavia Oncoematologia Pediatrica, Universita Di Pavia",
+          "status": "RECRUITING",
+          "city": "Pavia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Irccs Ospedale Pediatrico Bambino Gesu",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "Hospital Universitario Vall D'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Sant Joan de Deu Barcelona - Children'S Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Esplugues de Llobregat",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Infantil Unversitario Nino Jesus",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Regional Universitario de Malaga- Hospital Materno Infantil",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen de La Arrixaca",
+          "status": "RECRUITING",
+          "city": "Murcia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Universitat de Valencia - Hospital Universitari I Politecnic La Fe de Valencia (Hospital La Fe Bulev",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Birmingham Children'S Hospital - Birmingham Women'S and Children'S Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Addenbrooke'S Hospital - Cambridge University Hospitals Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Hospital For Children - Glasgow Health Board",
+          "status": "RECRUITING",
+          "city": "Glasgow",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leeds Childrens Hospital",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Mary'S Hospital, Paddington - Imperial College Healthcare Nhs Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Great Ormond Street Hospital Nhs Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Manchester Children'S Hospital - Manchester University Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Victoria Infirmary - the Newcastle Upon Tyne Hospitals Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Newcastle",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Sheffield Children'S Hospital - Sheffield Children'S Nhs Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Sheffield",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

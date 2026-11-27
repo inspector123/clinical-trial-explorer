@@ -1,0 +1,317 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06501196",
+      "briefTitle": "A Study of BH-30236 in Relapsed/ Refractory Acute Myelogenous Leukemia and Higher Risk Myelodysplastic Syndrome",
+      "officialTitle": "A Phase 1/1b Open-Label, Dose Escalation, First-in- Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Preliminary Anti-leukemic Activity of the Orally Available CDC-Like Kinase (CLK) Inhibitor, BH-30236, in Adults With Relapsed or Refractory Acute Myelogenous Leukemia (R/R AML) or Higher-Risk Myelodysplastic Syndrome (HR-MDS)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-06-17",
+      "studyFirstSubmitQcDate": "2024-07-08",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BlossomHill Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Study BH-30236-01 is a first-in-human (FIH), Phase 1/1b, open-label, dose escalation and expansion study in participants with relapsed/refractory acute myelogenous leukemia (R/R AML) or higher-risk myelodysplastic syndrome (HR-MDS).\n\nPhase 1, Part 1 Dose Escalation - Monotherapy will evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and preliminary efficacy of BH-30236 administered orally. Approximately 50 participants may be enrolled in Phase 1, Part 1 Dose Escalation - Monotherapy.\n\nPhase 1, Part 2 Dose Escalation - Combination with Venetoclax will evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and preliminary efficacy of BH-30236 administered as a combination therapy with venetoclax. Approximately 48 participants may be enrolled in Phase 1, Part 2 Dose Escalation - Combination with Venetoclax.\n\nPhase 1b (Dose Expansion) will follow Phase 1 to further understand the relationships among dose, exposure, toxicity, tolerability, and clinical activity. Up to 72 participants may be enrolled in Phase 1b of the study as a monotherapy or in combination with venetoclax.",
+      "detailedDescription": "This is a Phase 1/1b, multi-center, open-label, dose escalation, first-in-human study to evaluate the safety, tolerability, PK, PD, and preliminary anti-leukemic activity of the CLK inhibitor, BH-30236 as a monotherapy or in combination with venetoclax, in adult participants with R/R AML or HR-MDS.\n\nThe study consists of three parts: Phase 1, Part 1 Dose Escalation - Monotherapy, Phase 1, Part 2 Dose Escalation - Combination with Venetoclax, and Phase 1b Dose Expansion.\n\nPhase 1, Part 1 Dose Escalation - Monotherapy is anticipated to enroll approximately 50 participants to evaluate the safety, tolerability, PK, PD, and preliminary anti-leukemic activity of BH-30236, as well as determine the MTD and/or the preliminary recommended dose(s) for expansion (RDEs).\n\nPhase 1, Part 2 Dose Escalation - Combination with Venetoclax is anticipated to enroll approximately 48 participants to evaluate the safety, tolerability, PK, PD, and preliminary anti-leukemic activity of BH-30236, as well as determine the MTD and/or the preliminary recommended dose(s) for expansion (RDEs).\n\nPhase 1 will follow a Bayesian optimal interval (BOIN) design dose escalation, where participants will receive ascending doses of BH-30236 to determine the recommended RDEs.\n\nPhase 1b Dose Expansion will enroll approximately 72 participants to evaluate the safety, tolerability, and preliminary anti-leukemic activity of BH-30236 as a monotherapy or in combination with venetoclax at selected RDEs determined in Phase 1 Dose Escalation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Leukemia",
+        "Leukemia, Myeloid",
+        "Leukemia, Myeloid, Acute",
+        "Preleukemia",
+        "Myelodysplastic Syndromes",
+        "Refractory Acute Myeloid Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 170,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation Cohort - Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "BH-30236 Monotherapy for Dose Escalation",
+          "interventionNames": [
+            "Drug: BH-30236"
+          ]
+        },
+        {
+          "label": "Dose Escalation Cohort - Combination with Venetoclax",
+          "type": "EXPERIMENTAL",
+          "description": "BH-30236 in Combination with Venetoclax for Dose Escalation.",
+          "interventionNames": [
+            "Drug: BH-30236",
+            "Drug: Venetoclax"
+          ]
+        },
+        {
+          "label": "Dose Expansion Cohort - Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "BH-30236 based on Monotherapy dose escalation data.",
+          "interventionNames": [
+            "Drug: BH-30236"
+          ]
+        },
+        {
+          "label": "Dose Expansion Cohort - Combination with Venetoclax",
+          "type": "EXPERIMENTAL",
+          "description": "BH-30236 in Combination with Venetoclax based on Dose Escalation data",
+          "interventionNames": [
+            "Drug: BH-30236",
+            "Drug: Venetoclax"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BH-30236",
+          "description": "BH-30236 will be provided as either a 5 mg, 15 mg or 30 mg tablet. Participants will take BH-30236 tablets orally depending on their dose level assignment.",
+          "armGroupLabels": [
+            "Dose Escalation Cohort - Combination with Venetoclax",
+            "Dose Escalation Cohort - Monotherapy",
+            "Dose Expansion Cohort - Combination with Venetoclax",
+            "Dose Expansion Cohort - Monotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Venetoclax",
+          "description": "Venetoclax will be provided as 10 mg, 50 mg or 100 mg tablets. Participants will take venetoclax orally per label instructions.",
+          "armGroupLabels": [
+            "Dose Escalation Cohort - Combination with Venetoclax",
+            "Dose Expansion Cohort - Combination with Venetoclax"
+          ],
+          "otherNames": [
+            "venclexta, venclyxto"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose Escalation: Frequency of dose limiting toxicities (DLTs)",
+          "description": "DLTs are dose-limiting toxicities as defined in the study protocol.",
+          "timeFrame": "Dose-limiting toxicities are collected during the first treatment cycle (28 days)"
+        },
+        {
+          "measure": "Dose Escalation and Expansion: Safety evaluation of BH-30236: Number of participants with treatment-related adverse events as assessed by National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+          "description": "Frequency, severity and relationship to study drug of AEs and SAEs",
+          "timeFrame": "From first dose until 28 days after last dose of BH-30236"
+        },
+        {
+          "measure": "Dose Expansion: Composite Complete Remission (CR) Rate",
+          "description": "Composite CR rate disease assessment in accordance with the following guidelines: European Leukemia Network (ELN) 2022 for acute myelogenous leukemia (AML) and International Working Group (IWG) 2023 for myelodysplastic syndrome (MDS).",
+          "timeFrame": "From first dose of BH-30236 until disease progression (up to approximately 1 year)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* ≥18 years.\n* Diagnosis of relapsed/refractory acute myelogenous leukemia (R/R) AML or higher-risk myelodysplastic syndrome (HR-MDS) with ≥5% bone marrow blast at time of inclusion.\n* Prior treatment history must include 1-5 prior lines of therapy.\n* ECOG performance status ≤2.\n* Adequate organ function evidenced by the following laboratory values:\n* Hepatic: Transaminase levels aspartate aminotransferase \\[AST\\]/ alanine transaminase \\[ALT\\] ≤ 2.5 × upper limit of normal (ULN). In cases of liver involvement by AML or MDS, AST and ALT \\< 5.0 × ULN is acceptable. Total bilirubin ≤ 1.5 × ULN in the absence of documented Gilbert's disease.\n* Renal: Measured or calculated creatinine clearance ≥ 60 mL/min (Cockcroft-Gault formula)\n\nThe above are a summary, other inclusion criteria details may apply.\n\nExclusion Criteria:\n\n* Diagnosis of acute promyelocytic leukemia or chronic myeloid leukemia with blast crisis.\n* Prior allogeneic HSCT within 3 months or donor lymphocyte infusion within 30 days of start of therapy;\n* Active and uncontrolled infections.\n* Unresolved AEs greater than Grade from prior therapies.\n* History of other active malignancy (with certain exceptions)\n* Prior treatment with a CLK inhibitor.\n* Any acute or chronic graft versus host disease requiring systemic therapy within 4 weeks prior to study drug administration with the exception of topical steroids or the equivalent of 20 mg of prednisone or less.\n\nThe above is a summary, other exclusion criteria details may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope Medical Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine - Northwestern Memorial Hospital Galter Pavilion",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University Wexner Medical Center - James Cancer Hosp",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas M.D. Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Clinical Science Center",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D011289",
+          "term": "Preleukemia"
+        },
+        {
+          "id": "D009190",
+          "term": "Myelodysplastic Syndromes"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D011230",
+          "term": "Precancerous Conditions"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

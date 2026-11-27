@@ -1,0 +1,242 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04864054",
+      "briefTitle": "GPC3-Targeted T-Cell Therapy (ECT204) in Adults With Advanced HCC",
+      "officialTitle": "An Open-Label, Dose Escalation, Multi-Center Phase I/II Clinical Trial of ECT204 T-Cell Therapy in Adults With Advanced Hepatocellular Carcinoma (HCC)",
+      "acronym": "ARYA-3"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-03-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-04-14",
+      "studyFirstSubmitQcDate": "2021-04-26",
+      "studyFirstPostDateStruct": {
+        "date": "2021-04-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Eureka Therapeutics Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label, multi-center, Phase 1/2 clinical trial evaluating the safety, tolerability, and efficacy of ECT204, an investigational ARTEMIS® T-cell therapy, in adult subjects with GPC3-positive hepatocellular carcinoma (HCC) who have experienced disease progression on, or intolerance to, prior systemic therapy.",
+      "detailedDescription": "ECT204 is an autologous T-cell product built on the ARTEMIS® Cell Receptor platform, incorporating two GPC3-targeting surface components: an antibody-T-cell receptor (AbTCR) and a chimeric stimulating receptor (CSR). Each subject's T cells are collected and genetically modified ex vivo to co-express these receptors, then re-administered to selectively recognize and eliminate GPC3-expressing HCC tumor cells.\n\nThe study consists of a completed Phase 1 and a Phase 2 expansion cohort. Phase 1 used a traditional 3+3 dose-escalation design to determine the recommended Phase 2 dose (RP2D), followed by an RP2D confirmatory cohort to further characterize safety. Phase 2 evaluates a multi-infusion strategy of up to four ECT204 infusions administered across two treatment cycles, with the second cycle administered to subjects who achieve stable disease or better at the Month 2 assessment.\n\nThe active assessment period extends for 2 years (24 months) after the first ECT204 infusion (Day 0). Subjects then enter long-term follow-up (LTFU) for ongoing safety and overall survival assessments through Year 15."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hepatocellular Carcinoma",
+        "Liver Cancer, Adult",
+        "Liver Neoplasm",
+        "Metastatic Liver Cancer"
+      ],
+      "keywords": [
+        "Hepatocellular Carcinoma",
+        "Advanced HCC",
+        "Late-Stage HCC",
+        "Liver Cancer",
+        "Liver Neoplasm",
+        "Metastatic Liver Cancer",
+        "Metastatic HCC",
+        "T-cell therapy",
+        "Immunotherapy",
+        "HCC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation, RP2D Confirmatory, and Expansion (Phase 1/2 Single Arm)",
+          "type": "EXPERIMENTAL",
+          "description": "Dose Escalation Cohort: Participants receive a single infusion of ECT204 at one of four predefined dose levels on Day 0 (completed).\n\nRP2D Confirmatory Cohort: Participants receive ECT204 at the RP2D on Day 0 and may receive a second infusion approximately one month later.\n\nExpansion Cohort: Participants receive multiple infusions of ECT204 at the RP2D, beginning on Day 0, with subsequent infusions administered according to the protocol-defined schedule.",
+          "interventionNames": [
+            "Biological: ECT204 T cells"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "ECT204 T cells",
+          "description": "ECT204 is an autologous T-cell therapy whereby a subject's own T cells are transduced with a lentiviral vector expressing the ECT204 transgene.",
+          "armGroupLabels": [
+            "Dose Escalation, RP2D Confirmatory, and Expansion (Phase 1/2 Single Arm)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To assess the safety and tolerability of ECT204.",
+          "description": "Type, frequency, and severity of adverse events (AEs), including treatment-emergent AEs (TEAEs), treatment-related AEs (TRAEs), serious adverse events (SAEs), adverse events of special interest (AESIs), clinically significant laboratory abnormalities recorded as AEs, and AEs leading to permanent discontinuation.",
+          "timeFrame": "Up to 2 years (active assessment period); additional long-term follow-up (LTFU) up to 15 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed HCC, that is unresectable, recurrent, and/or metastatic.\n* GPC3-positive tumor expression confirmed by immunohistochemistry (IHC).\n\n  * For the dose-escalation cohort: ≥10-20% tumor cells, ≥2+ IHC.\n  * Beginning with the RP2D confirmatory cohort: ≥ 50% tumor cells, 2+/3+ IHC.\n* Must have received at least first-line systemic therapy for HCC and have experienced disease progression on, or intolerance to, that therapy.\n* Life expectancy of at least 4 months per the Investigator's opinion.\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-1.\n* Measurable disease by RECIST v1.1.\n* Child-Pugh score of A6 or better.\n* Adequate organ function.\n\nExclusion Criteria:\n\n* Pre-existing illness (e.g., symptomatic congestive heart failure) that would limit compliance with study requirements.\n* Active, uncontrolled systemic bacterial, fungal, or viral infection. Subjects with Human Immunodeficiency Virus (HIV), hepatitis B, or hepatitis C are eligible provided their infection is being treated and the viral load is controlled.\n* History of malignancy other than HCC within 5 years before screening, except adequately treated basal cell or squamous cell skin cancer, in situ cervical cancer, or other malignancies with low risk of recurrence.\n* Known brain metastases or other active central nervous system (CNS) involvement, including leptomeningeal disease. Subjects with brain metastases that have been adequately treated (no evident neurological deficit and no steroid or anti-epileptic therapy for brain metastases) are eligible.\n* Pregnant or lactating women.\n* Currently receiving or ending (\\< 14 days from date of consent) liver tumor-directed therapy (e.g., radiation, ablation, embolization), or hepatic surgery.\n* Concurrently receiving other investigational agents, biological, chemical, or radiation therapies, while participating in the study.\n* Active autoimmune disease requiring systemic immunosuppressive therapy.\n* Presence of portal vein tumor thrombus (PVTT) classified as grade Vp4, or any invasion into the inferior vena cava (IVC), except for subjects with IVC invasion who have been treated and radiographically stable for at least 6 months prior to screening.\n* Ascites requiring active treatment, such as a requirement for paracentesis or escalation of diuretic doses. Exception: Subjects maintained on a stable dose of diuretics with controlled, asymptomatic ascites are eligible.\n* Active gastrointestinal (GI) bleeding event ≥ Grade 3 per National Cancer Institute (NCI) Common Terminology for Adverse Events (CTCAE), version 5.0, within 6 months prior to screening.\n* Coagulation abnormality defined as international normalized ratio (INR) \\> 1.7, unless the elevation is due to therapeutic anticoagulation that, in the Investigator's judgment, can be safely managed in the context of study procedures.\n* History of organ transplant.\n* HCC involving greater than 50% of the liver volume.\n* Experienced allergies to any component of the study drug (ECT204), mouse immunoglobulin, or iron-dextran, or have a history of severe hypersensitivity, including anaphylaxis.\n* Previously received other gene therapy (e.g., chimeric antigen receptor T-cell \\[CAR-T\\] therapy); exception: prior oncolytic virus therapy is permitted.).\n* Contraindication for undergoing leukapheresis procedure or receipt of conditioning agents",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kansas University Medical Center, Principal Investigator:",
+          "status": "COMPLETED",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "COMPLETED",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Einstein Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Sciences University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern, Harold C. Simmons Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center, University of Washington",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "National Taiwan University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006528",
+          "term": "Carcinoma, Hepatocellular"
+        },
+        {
+          "id": "D008113",
+          "term": "Liver Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D008107",
+          "term": "Liver Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

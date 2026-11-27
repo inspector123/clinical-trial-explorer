@@ -1,0 +1,293 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06528301",
+      "briefTitle": "A Phase 1 Study of UB-VV111 With and Without Rapamycin in Relapsed/Refractory CD19+ B-cell Malignancies",
+      "officialTitle": "A Phase 1, Multicenter, Open-label Study of UB-VV111 in Combination With Rapamycin in Relapsed/Refractory (R/R) CD19+ B-cell Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-03-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-25",
+      "studyFirstSubmitQcDate": "2024-07-25",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Umoja Biopharma",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a Phase 1 dose-escalation and dose-confirmation study to evaluate the safety and antitumor activity of UB-VV111. The study will enroll patients with relapsed/refractory large B-cell lymphoma (LBCL) and chronic lymphocytic leukemia (CLL)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lymphoma, B-Cell",
+        "Lymphoma, Non-Hodgkin (NHL)",
+        "Lymphoma, Large B-Cell, Diffuse (DLBCL)",
+        "Chronic Lymphocytic Leukemia (CLL)"
+      ],
+      "keywords": [
+        "CAR T",
+        "CD19",
+        "chimeric antigen receptor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 106,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "UB-VV111",
+          "type": "EXPERIMENTAL",
+          "description": "A single dose of UB-VV111 will be administered.",
+          "interventionNames": [
+            "Genetic: UB-VV111"
+          ]
+        },
+        {
+          "label": "UB-VV111 + rapamycin",
+          "type": "EXPERIMENTAL",
+          "description": "A single dose of UB-VV111 will be administered followed by treatment with rapamycin.",
+          "interventionNames": [
+            "Genetic: UB-VV111",
+            "Drug: rapamycin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "UB-VV111",
+          "description": "UB-VV111 is a gene therapy that generates CD19 CAR T cells in the body.",
+          "armGroupLabels": [
+            "UB-VV111",
+            "UB-VV111 + rapamycin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "rapamycin",
+          "description": "Rapamycin is an FDA-approved drug.",
+          "armGroupLabels": [
+            "UB-VV111 + rapamycin"
+          ],
+          "otherNames": [
+            "Rapamune, sirolimus"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage of participants with common adverse events (AEs)",
+          "description": "Percentage of participants with commonly reported AEs overall and by severity",
+          "timeFrame": "Up to 2 years after UB-VV111 administration"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. 18 years or older\n2. Provides voluntary written informed consent\n3. Relapsed or refractory large B-cell lymphoma (LBCL) or chronic lymphocytic leukemia (CLL)\n4. Measurable disease according to Lugano 2014 criteria (LBCL) or iwCLL 2018 (CLL).\n5. No serious concomitant diseases or active/uncontrolled infections\n6. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n7. Adequate organ function\n8. Patients who have previously received CD19-directed therapy must have biopsy confirming CD19 expression following completion of prior CD19-directed therapy.\n\nExclusion Criteria:\n\n1. Women who are pregnant or breastfeeding\n2. Current isolated central nervous system (CNS) involvement\n3. Prior allogeneic bone marrow transplant, gene therapy, or adoptive cell transfer (exceptions include tumor-infiltrating lymphocytes and CAR T cells)\n4. History of or active human immunodeficiency virus (HIV)\n5. Active hepatitis B or C\n6. Systemic immunodeficiency diseases, except for well-controlled Type I diabetes or thyroid disease\n7. Ongoing CNS disease that would preclude neurologic assessment\n8. Uncontrolled angina or other acute heart disease\n9. Currently receiving treatment in another interventional clinical trial.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The David and Etta Jonas Center for Cellular Therapy",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "START Midwest",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine/Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnatti Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Royal North Shore Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "St. Vincent's Hospital Melbourne",
+          "status": "RECRUITING",
+          "city": "Fitzroy",
+          "state": "Victoria",
+          "country": "Australia"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

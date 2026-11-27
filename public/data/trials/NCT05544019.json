@@ -1,0 +1,190 @@
+{
+  "id": "NCT05544019",
+  "title": "Study of SGR-1505 in Mature B-Cell Neoplasms",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Mature B-Cell Neoplasm",
+    "Non Hodgkin Lymphoma",
+    "DLBCL",
+    "Waldenstrom Macroglobulinemia",
+    "MALT Lymphoma",
+    "Follicular Lymphoma",
+    "Pediatric-Type Follicular Lymphoma",
+    "IRF4 Gene Rearrangement",
+    "EBV-Positive DLBCL, Nos",
+    "Burkitt Lymphoma",
+    "Plasmablastic Lymphoma",
+    "High-grade B-cell Lymphoma",
+    "Primary Cutaneous Follicle Center Lymphoma",
+    "Primary Effusion Lymphoma",
+    "Mantle Cell Lymphoma",
+    "DLBCL Germinal Center B-Cell Type",
+    "Primary Mediastinal Large B Cell Lymphoma",
+    "T-Cell/Histiocyte Rich Lymphoma",
+    "ALK-Positive Large B-Cell Lymphoma",
+    "Primary Cutaneous Diffuse Large B-Cell Lymphoma",
+    "Splenic Marginal Zone Lymphoma",
+    "Chronic Lymphocytic Leukemia",
+    "Nodal Marginal Zone Lymphoma",
+    "HHV8-Positive DLBCL, Nos",
+    "Lymphoplasmacytic Lymphoma",
+    "Duodenal-Type Follicular Lymphoma"
+  ],
+  "conditionGroups": [
+    "leukemia",
+    "lymphoma",
+    "myeloma"
+  ],
+  "meshTerms": [
+    "Lymphoma, Non-Hodgkin",
+    "Waldenstrom Macroglobulinemia",
+    "Lymphoma, B-Cell, Marginal Zone",
+    "Lymphoma, Follicular",
+    "Pyloric Stenosis, Hypertrophic",
+    "Burkitt Lymphoma",
+    "Plasmablastic Lymphoma",
+    "Lymphoma, Primary Effusion",
+    "Lymphoma, Mantle-Cell",
+    "Leukemia, Lymphocytic, Chronic, B-Cell"
+  ],
+  "keywords": [
+    "MALT1",
+    "NF-kB",
+    "Waldenstrom Macroglobulinemia"
+  ],
+  "interventionNames": [
+    "SGR-1505"
+  ],
+  "summaryExcerpt": "The purpose of this study is to evaluate safety and tolerability and to determine the maximum tolerated dose (MTD) or maximum administered dose (MAD) and/or recommended dose (RD) of SGR-1505.",
+  "leadSponsor": {
+    "id": "schrodinger-inc",
+    "name": "Schrödinger, Inc.",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 98,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 36,
+  "countryCount": 8,
+  "lastUpdatePosted": "2026-02-13",
+  "statusVerified": "2026-02",
+  "notes": [],
+  "officialTitle": "A Phase 1, Open-Label, Multicenter, Dose Escalation Study of SGR-1505 as Monotherapy in Subjects With Mature B-Cell Malignancies",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT05544019",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "The purpose of this study is to evaluate safety and tolerability and to determine the maximum tolerated dose (MTD) or maximum administered dose (MAD) and/or recommended dose (RD) of SGR-1505.",
+  "detailedDescription": "This is a study of SGR-1505, an oral inhibitor of MALT1, in subjects with relapsed/refractory (R/R) B-cell lymphomas to evaluate the safety, pharmacokinetics (PK), pharmacodynamics (PD), maximum tolerated dose (MTD) or maximum administered dose (MAD) and/or recommended dose (RD) of SGR-1505. Exploratory cohorts will evaluate additional PK, PD, preliminary anti-tumor activity, and safety to establish the SGR-1505 RD. A planned amendment will evaluate SGR-1505 in combination with other anti-cancer agents, such as BTK and BCL-2 inhibitors, in patients with specific B-cell malignancies.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject must have a history of histologically or cytologically confirmed mature B-cell malignancy.\n* Subject must have measurable or detectable disease according to the applicable disease-specific classification system and meet criteria for initiation of treatment.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Life expectancy ≥ 12 weeks.\n\nExclusion Criteria:\n\n* The subject is in need of immediate cytoreductive therapy (unless the patient has no remaining treatment choice with potential benefit).\n* Subject has previous invasive malignancy in the last 2 years.\n* Subject has a known allergy to SGR-1505 or excipients of SGR-1505.\n* Subject has symptomatic or active CNS involvement of disease.\n* Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding that would place the participant at increased risk to the use of an investigational drug.",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "Dose Escalation",
+      "type": "EXPERIMENTAL",
+      "description": "Up to 9 dose levels in total will be evaluated across two dosing schedules. Eligible patients will be assigned to a dose level cohort according to an accelerated titration design that will transition to a traditional 3+3 dose escalation."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "SGR-1505",
+      "type": "DRUG",
+      "description": "SGR-1505 will be administered orally.",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Escalation"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Nature, severity, and number of incidences of adverse events (AEs), serious AEs (SAEs), and AEs leading to treatment discontinuation.",
+      "timeFrame": "Throughout the study, up to 2 years."
+    },
+    {
+      "measure": "Nature and number of incidences of dose limiting toxicity (DLT).",
+      "timeFrame": "The first 21 days."
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 16
+    },
+    {
+      "country": "Spain",
+      "siteCount": 6
+    },
+    {
+      "country": "Italy",
+      "siteCount": 5
+    },
+    {
+      "country": "Poland",
+      "siteCount": 3
+    },
+    {
+      "country": "France",
+      "siteCount": 2
+    },
+    {
+      "country": "Romania",
+      "siteCount": 2
+    },
+    {
+      "country": "Moldova",
+      "siteCount": 1
+    },
+    {
+      "country": "Ukraine",
+      "siteCount": 1
+    }
+  ],
+  "startDate": {
+    "value": "2023-04-10",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2027-11",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2027-11",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2022-09-16",
+  "hasResults": false
+}

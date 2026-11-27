@@ -1,0 +1,250 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05067595",
+      "briefTitle": "Fecal Microbiota Transplant and Dietary Fiber Supplementation for the Treatment of Gut Graft Versus Host Disease",
+      "officialTitle": "A Randomized, Controlled, Phase I Study of Fecal Microbiota Transplant and Dietary Fiber Supplementation in Graft Versus Host Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-01-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-12-10",
+      "studyFirstSubmitQcDate": "2021-09-30",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I trial studies how well fecal microbiota transplant and dietary fiber supplementation work in treating patients with gut graft versus host disease. Fecal microbiota transplant entails inoculating donor stool into a recipient's gastrointestinal tract. Changing the gut microbiome by fecal microbiota transplant and fiber supplementation may help treat gut graft versus host disease.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 4 arms.\n\nARM I: Patients receive upper FMT capsules orally (PO) over 5 days or via post-pyloric or nasogastric (NG) feeding tube over 2 days.\n\nARM II: Patients undergo lower FMT via colonoscopy on day 0.\n\nARM III: Patients receive upper FMT capsules PO over 5 days or via post-pyloric or NG feeding tube over 2 days. Patients also receive fiber supplementation PO or via post-pyloric or NG feeding tube from the first day of FMT administration and up to 6 weeks post FMT.\n\nARM IV: Patients undergo lower FMT via colonoscopy on day 0. Patients also receive fiber supplementation PO or via post-pyloric or NG feeding tube from day 0 up to 6 weeks post FMT.\n\nPatients also undergo tissue, stool, stool swabs, and blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up for 365 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Intestinal Graft Versus Host Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 72,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (upper FMT)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive upper FMT capsules PO over 5 days or via post-pyloric or NG feeding tube over 2 days. Patients also undergo tissue, stool, stool swabs, and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Biological: Fecal Microbiota Transplantation",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Arm II (Lower FMT)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo lower FMT via colonoscopy on day 0. Patients also undergo tissue, stool, stool swabs, and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Procedure: Colonoscopy",
+            "Biological: Fecal Microbiota Transplantation",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Arm III (upper FMT, fiber supplementation)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive upper FMT capsules PO over 5 days or via post-pyloric or NG feeding tube over 2 days. Patients also receive fiber supplementation PO or via post-pyloric or NG feeding tube from the first day of FMT administration and up to 6 weeks post FMT. Patients also undergo tissue, stool, stool swabs, and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Biological: Fecal Microbiota Transplantation",
+            "Dietary Supplement: Nutritional Supplementation",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Arm IV (Lower FMT, fiber supplementation)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo lower FMT via colonoscopy on day 0. Patients also receive fiber supplementation PO or via post-pyloric or NG feeding tube from day 0 up to 6 weeks post FMT. Patients also undergo tissue, stool, stool swabs, and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Procedure: Colonoscopy",
+            "Biological: Fecal Microbiota Transplantation",
+            "Dietary Supplement: Nutritional Supplementation",
+            "Other: Survey Administration",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Colonoscopy",
+          "description": "Undergo lower FMT via colonoscopy",
+          "armGroupLabels": [
+            "Arm II (Lower FMT)",
+            "Arm IV (Lower FMT, fiber supplementation)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Fecal Microbiota Transplantation",
+          "description": "Given upper FMT PO or via post-pyloric or NG feeding tube",
+          "armGroupLabels": [
+            "Arm I (upper FMT)",
+            "Arm III (upper FMT, fiber supplementation)"
+          ],
+          "otherNames": [
+            "Fecal Material Transplantation",
+            "Fecal Transplantation",
+            "FMT",
+            "Poo Transplant",
+            "Poop Transplant",
+            "Stool Transplant"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Fecal Microbiota Transplantation",
+          "description": "Undergo lower FMT via colonoscopy",
+          "armGroupLabels": [
+            "Arm II (Lower FMT)",
+            "Arm IV (Lower FMT, fiber supplementation)"
+          ],
+          "otherNames": [
+            "Fecal Material Transplantation",
+            "Fecal Transplantation",
+            "FMT",
+            "Poo Transplant",
+            "Poop Transplant",
+            "Stool Transplant"
+          ]
+        },
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "Nutritional Supplementation",
+          "description": "Given dietary fiber supplementation PO or via post-pyloric or NG feeding tube",
+          "armGroupLabels": [
+            "Arm III (upper FMT, fiber supplementation)",
+            "Arm IV (Lower FMT, fiber supplementation)"
+          ],
+          "otherNames": [
+            "Supplementation"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (upper FMT)",
+            "Arm II (Lower FMT)",
+            "Arm III (upper FMT, fiber supplementation)",
+            "Arm IV (Lower FMT, fiber supplementation)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo tissue, stool, stool swabs, and blood sample collection",
+          "armGroupLabels": [
+            "Arm I (upper FMT)",
+            "Arm II (Lower FMT)",
+            "Arm III (upper FMT, fiber supplementation)",
+            "Arm IV (Lower FMT, fiber supplementation)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Bacterial composition of stool",
+          "description": "Analyses will consist of summary statistics of the bacterial diversity in the microbiome (e.g., the alpha diversity, the abundance of bacterial species associated with protection from graft versus host disease \\[GvHD\\]).",
+          "timeFrame": "At baseline"
+        },
+        {
+          "measure": "Bacterial genes in stool",
+          "description": "Specifically abundance of genes related to fiber fermentation and short chain fatty acids production metabolites in stool, specifically short chain fatty acids will be assessed.",
+          "timeFrame": "At baseline"
+        },
+        {
+          "measure": "Incidence of adverse events",
+          "description": "Will by assessed by computing the total number of adverse events (AE)s and serious adverse events (SAE)s, the number per patient, and the number of patients with at least one event. The type of AE/SAE and whether the AE/SAE is related to the fecal microbiota transplant (FMT) or not will be tabulated. These summaries will be computed overall as well as by randomization arm and stratification factor (steroid-responsive, versus steroid-dependent or -refractory disease status). The odds will be compared of at least one SAE per patient by randomization arm and stratification factor using logistic regression with independent variables for route of FMT administration, fiber supplementation, and steroid-responsive, versus steroid-dependent or -refractory disease status. Interaction terms will be considered between these factors and may use exact or firth logistic regression in the event that some categories have zero patients with a SAE.",
+          "timeFrame": "Up to 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age or older\n* History of allogeneic hematopoietic stem cell transplant in the past 365 days\n* Post-engraftment, defined by time period following three consecutive days of sustained neutrophil engraftment with an absolute neutrophil count of at least 500 cells/mm\\^3\n* Mild to severe acute GI GvHD, at least stage 1, as measured by one of the following:\n\n  * Modified Glucksberg criteria for GI GvHD averaged over 3 consecutive days and without another explanation for diarrhea such as laxative use or infection. In patients who have already had GI biopsy, biopsy histology must be compatible with GVHD, although biopsy is not required\n  * Biopsy evidence of GI GVHD in the upper or lower GI tract\n\nExclusion Criteria:\n\n* History of previous serious adverse events associated with FMT\n* History of bowel perforation in the last 90 days\n* History of gastrointestinal resection in the last 90 days\n* History of small bowel obstruction without surgical intervention in the last 30 days, or 90 days with surgery, or history of large bowel obstruction in last 90 days\n* History of diverticulitis in the last 60 days\n* History of celiac disease confirmed by serologic testing or small bowel biopsy\n* History of severe dietary allergy as designated by World Allergy Organization Subcutaneous Immunotherapy Systemic Reaction Grading System grade 2 or more\n* Subjects who are cytomegalovirus (CMV) seronegative at the time of enrollment as indicated by clinical testing unless the fecal microbiota transplant (FMT) donor is CMV seronegative with negative plasma polymerase chain reaction (PCR) assays for CMV.\n* Known allergies to loperamide, sodium chloride, glycerol, theobroma oil, hide bovine gelatin, sodium lauryl sulfate, colorants FD\\&C, titanium dioxide, polyethylene glycol, sodium sulfate, sodium bicarbonate, sodium phosphate, benzalkonium chloride, disodium EDTA or potassium chloride.\n* Currently pregnant, planning to become pregnant or breastfeeding during the study period. Women of childbearing potential (those who are not post-menopausal or post-hysterectomy) must be negative for pregnancy per urine pregnancy test at enrollment\n* Individuals with the ability to conceive children who are not willing to abstain from sexual activity or use an effective form of birth control during the duration of the study\n* Unwilling or unable to participate in study procedures including oral intake of FMT, colonoscopy, fiber supplementation, collection of stool samples and completion study surveys\n* Cannot reasonably and safely participate in the study in the opinion of the investigators",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

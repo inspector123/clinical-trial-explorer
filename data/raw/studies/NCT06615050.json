@@ -1,0 +1,478 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06615050",
+      "briefTitle": "A Study of Tacrolimus/Methotrexate/Ruxolitinib Versus Post-Transplant Cyclophosphamide/Tacrolimus/Mycophenolate Mofetil in Non-Myeloablative/Reduced Intensity Conditioning Allogeneic Peripheral Blood Stem Cell Transplantation (BMT CTN 2203)",
+      "officialTitle": "A Randomized, Multicenter, Phase III Trial of Tacrolimus/Methotrexate/Ruxolitinib Versus Post-Transplant Cyclophosphamide/Tacrolimus/Mycophenolate Mofetil in Non-Myeloablative/Reduced Intensity Conditioning Allogeneic Peripheral Blood Stem Cell Transplantation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-04-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2031-01-17",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-01-17",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-09-06",
+      "studyFirstSubmitQcDate": "2024-09-25",
+      "studyFirstPostDateStruct": {
+        "date": "2024-09-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Incyte Corporation",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Blood and Marrow Transplant Clinical Trials Network",
+          "class": "NETWORK"
+        },
+        {
+          "name": "National Institutes of Health (NIH)",
+          "class": "NIH"
+        },
+        {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        },
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to assess Tacrolimus/Methotrexate/Ruxolitinib versus Post-Transplant Cyclophosphamide/Tacrolimus/Mycophenolate Mofetil in Non-Myeloablative/Reduced Intensity Conditioning Allogeneic Peripheral Blood Stem Cell Transplantation"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Graft-versus-host Disease (GVHD)"
+      ],
+      "keywords": [
+        "Graft-versus-host Disease (GVHD)",
+        "Chronic GvHD (cGvHD)",
+        "steroid-refractory",
+        "ruxolitinib",
+        "Janus kinase inhibitor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 572,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Finding Run-In Group 1: Tac/MTX/Ruxolitnib Dose 1",
+          "type": "EXPERIMENTAL",
+          "description": "Tacrolimus/ methotrexate/ ruxolitinib (Tac/MTX/Rux) at the protocol defined doses.",
+          "interventionNames": [
+            "Drug: Tacrolimus (Tac)",
+            "Drug: Methotrexate (MTX)",
+            "Drug: Ruxolitinib (Rux)"
+          ]
+        },
+        {
+          "label": "Dose Finding Run-In Group 2: Tac/MTX/Ruxolitnib Dose 2",
+          "type": "EXPERIMENTAL",
+          "description": "Tacrolimus/ methotrexate/ ruxolitinib (Tac/MTX/Rux) at the protocol defined doses.",
+          "interventionNames": [
+            "Drug: Tacrolimus (Tac)",
+            "Drug: Methotrexate (MTX)",
+            "Drug: Ruxolitinib (Rux)"
+          ]
+        },
+        {
+          "label": "Main Study Group A: Tac/MTX/Ruxolitnib",
+          "type": "EXPERIMENTAL",
+          "description": "Tacrolimus/ methotrexate/ ruxolitinib (Tac/MTX/Rux) at the protocol defined doses.",
+          "interventionNames": [
+            "Drug: Tacrolimus (Tac)",
+            "Drug: Methotrexate (MTX)",
+            "Drug: Ruxolitinib (Rux)"
+          ]
+        },
+        {
+          "label": "Main Study Group B: PTCy/Tac/MMF",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Post-transplant cyclophosphamide/ tacrolimus/ mycophenolate mofetil (PTCy/Tac/MMF) at the protocol defined doses.",
+          "interventionNames": [
+            "Drug: Tacrolimus (Tac)",
+            "Drug: Cyclophosphamide",
+            "Drug: Mycophenolate mofetil (MMF)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tacrolimus (Tac)",
+          "description": "Tablet or intravenously (IV)",
+          "armGroupLabels": [
+            "Dose Finding Run-In Group 1: Tac/MTX/Ruxolitnib Dose 1",
+            "Dose Finding Run-In Group 2: Tac/MTX/Ruxolitnib Dose 2",
+            "Main Study Group A: Tac/MTX/Ruxolitnib",
+            "Main Study Group B: PTCy/Tac/MMF"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Methotrexate (MTX)",
+          "description": "Intravenously (IV)",
+          "armGroupLabels": [
+            "Dose Finding Run-In Group 1: Tac/MTX/Ruxolitnib Dose 1",
+            "Dose Finding Run-In Group 2: Tac/MTX/Ruxolitnib Dose 2",
+            "Main Study Group A: Tac/MTX/Ruxolitnib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib (Rux)",
+          "description": "Tablet",
+          "armGroupLabels": [
+            "Dose Finding Run-In Group 1: Tac/MTX/Ruxolitnib Dose 1",
+            "Dose Finding Run-In Group 2: Tac/MTX/Ruxolitnib Dose 2",
+            "Main Study Group A: Tac/MTX/Ruxolitnib"
+          ],
+          "otherNames": [
+            "Jakafi, INCB018424"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Intravenously (IV)",
+          "armGroupLabels": [
+            "Main Study Group B: PTCy/Tac/MMF"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Mycophenolate mofetil (MMF)",
+          "description": "Tablet or intravenously (IV)",
+          "armGroupLabels": [
+            "Main Study Group B: PTCy/Tac/MMF"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "GVHD-free survival (GFS)",
+          "description": "GFS will be defined as the elapsed time between the date of transplant to Grade III-IV acute graft-versus host disease (GVHD), chronic GVHD requiring systemic immune suppression, or death by any cause.",
+          "timeFrame": "Up to 24 months post-transplant (Day 0)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18.0 years or older at the time of enrollment.\n* Participants undergoing allogeneic HCT for one of the following indications:\n\n  * Acute leukemia or chronic myelogenous leukemia with no circulating blasts and with less than 5% blasts in the bone marrow. Therapy related myeloid neoplasms are allowed.\n  * Myelodysplasia/chronic myelomonocytic leukemia with no circulating blasts and with less than 10% blasts in the bone marrow (higher blast percentage allowed in MDS due to lack of differences in outcomes with \\< 5% versus 5-10% blasts in this disease). Therapy related myeloid neoplasms are allowed.\n  * Lymphoma \\[follicular lymphoma, Hodgkin lymphoma, diffuse large B cell lymphoma, mantle cell lymphoma, peripheral T-cell lymphoma, angioimmunoblastic T-cell lymphoma and anaplastic large cell lymphoma\\].\n* Planned NMA/reduced intensity conditioning regimen.\n* Participants must have a related or unrelated PBSC donor as follows:\n\n  * Sibling donor must be a 6/6 match for HLA-A and -B at intermediate (or higher) resolution, and -DRB1 at high resolution using DNA-based typing and must be willing to donate peripheral blood stem cells and meet institutional criteria for donation. HLA-matched parents and children may be used as donors.\n  * Unrelated donor must be a 7/8 or 8/8 match at HLA-A, -B, -C and -DRB1 at high resolution using DNA-based typing. Unrelated donor must be willing to donate peripheral blood stem cells and meet NMDP criteria for donation.\n  * Donor selection must comply with 21 CFR 1271.\n* Cardiac function: Left ventricular ejection fraction at least 45%.\n* Estimated glomerular filtration rate greater than 60 ml/min/1.73 m2 using the 2021 CKD-EPI formula Note: For eligibility, GFR by 2021 CKD-EPI is required. A baseline creatinine clearance by Cockcroft-Gault should be done to establish baseline CrCl for ruxolitinib dosing.\n* Pulmonary function: DLCO corrected for hemoglobin at least 40% and FEV1 predicted at least 50%.\n* Liver function: AST/ALT \\< 3x ULN; Total bilirubin \\< 2 mg/dL excluding Gilbert's syndrome or hemolysis.\n* Karnofsky Performance Score of at least 60%.\n* Female participants (unless postmenopausal for at least one year before the screening visit, or surgically sterilized), agree to practice two effective methods of contraception at the same time, or agree to completely abstain from heterosexual intercourse, from the time of signing the informed consent through 15 months post-transplant. Fertility preservation methods will be left to institutional standards.\n* Male participants (even if surgically sterilized), of partners of women of childbearing potential must agree to one of the following: practice effective barrier contraception or abstain from heterosexual intercourse from the time of signing the informed consent through 15 months post-transplant.\n* Plans for the use of targeted small molecule inhibitor post-transplant maintenance therapy must be disclosed upon enrollment and must be used irrespective of the outcome of the randomization. Planned use of investigational maintenance agents is not permitted. Planned hypomethylating agents as maintenance therapy is not permitted.\n* Voluntary written consent obtained prior to the performance of any study-related procedure that is not a part of standard medical care, with the understanding that consent may be withdrawn by the participant at any time without prejudice to future medical care.\n\nExclusion Criteria:\n\n* Prior allogeneic transplant.\n* Active CNS involvement by malignant cells.\n* Participants with secondary AML arising from myeloproliferative neoplasms or secondary AML arising from overlap syndromes, including CMML and MDS/MPN syndromes; participants with secondary AML arising from myelodysplastic neoplasm are eligible.\n* Participants with primary, post-Essential Thrombocythemia (post-ET) and post-Polycythemia Vera (post-PV) myelofibrosis.\n* Participants with uncontrolled bacterial, viral, or fungal infections (currently taking medication and with progression or no clinical improvement) at time of enrollment.\n* Active or inadequately treated latent infection with Mycobacterium tuberculosis (i.e., TB).\n* Presence of clinically significant fluid collection (ascites, pleural or pericardial effusion) that interferes with methotrexate clearance or makes methotrexate use contraindicated.\n* Participants seropositive for human immunodeficiency virus (HIV) with detectable viral load. HIV+ participants with an undetectable viral load on antiviral therapy are eligible.\n* Evidence of uncontrolled hepatitis B virus (HBV) or hepatitis C virus (HCV). The study allows:\n\n  * Positive HBV serology with undetectable viral load and ongoing antiviral prophylaxis to prevent potential HBV reactivation.\n  * Positive HCV serology with quantitative PCR for plasma HCV RNA below the lower limit of detection, with or without concurrent antiviral HCV treatment.\n* Arterial or venous thrombosis including DVT, PE, stroke, and myocardial infarction within six (6) months prior to enrollment or New York Heart Association (NYHA) Class III or IV heart failure, uncontrolled angina, severe uncontrolled ventricular arrhythmias, or electrocardiographic evidence of acute ischemia. Catheter-associated DVT is not exclusionary.\n* Female participants who are pregnant (as per institutional practice) or lactating.\n* Participants with a serious medical or psychiatric illness likely to interfere with participation in this clinical study.\n* Participants with prior malignancies except resected non-melanoma skin cancer or treated cervical carcinoma in situ. Cancer treated with curative intent ≥ 5 years previously will be allowed. Cancer treated with curative intent \\< 5 years previously must be reviewed and approved by the Protocol Officer or Chairs.\n* Planned use of ATG or alemtuzumab in conditioning regimen.\n* Planned use of prophylactic donor leukocyte infusions.\n* Prior use of ruxolitinib.\n* Prior use of immune checkpoint inhibitors (i.e., PD1, PDL1, CTLA4 modulators) within six (6) months prior to conditioning.\n* For participants with 7/8 HLA-matched donors:\n\n  * Donor specific antibodies (DSAs) directed at the mismatched donor allele.\n  * Any use of desensitization protocols.\n* Treatment with any other Investigational Medicinal Product (IMP) is not allowed while on study treatment. An IMP is defined as medications without any known FDA or EMA approved indications.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Stanford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Blood and Marrow Transplant Group of Georgia",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Hospital Authority",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Hospital",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina At Chapel Hill",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor College of Medicine",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth University, North Hospital",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        },
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

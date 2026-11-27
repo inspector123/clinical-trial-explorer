@@ -1,0 +1,302 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07112053",
+      "briefTitle": "A Vaccine (STEMVAC) With Standard Endocrine-Based Therapy or Chemotherapy for the Treatment of Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer",
+      "officialTitle": "A Phase II Study of STEMVAC Vaccine Therapy for Patients With Hormone Receptor Positive Metastatic Breast Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2025-11-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-18",
+      "studyFirstSubmitQcDate": "2025-08-05",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies how well a vaccine, STEMVAC, works in combination with standard endocrine-based therapy (ET) with a CDK4/6 targeted drug therapy, or with the chemotherapy drug capecitabine, in treating patients with hormone receptor (HR)-positive, HER2-negative breast cancer that has spread from where it first started (primary site) to other places in the body (metastatic). STEMVAC is designed to target proteins that cancer cells use when they become more aggressive and start to spread, and it is believed to work by boosting the immune system to recognize and destroy the invader tumor cells that are causing the disease. Standard ET is treatment that adds, blocks, or removes hormones in order to slow or stop the growth of cancer. Standard CDK4/6 inhibitors, including abemaciclib, may stop the growth of tumor cells and may kill them by blocking some of the enzymes needed for cell growth. Capecitabine is in a class of medications called antimetabolites. It is taken up by tumor cells and breaks down into fluorouracil, a substance that kills tumor cells. Giving STEMVAC in combination with standard ET or chemotherapy may be an effective treatment for metastatic HR positive, HER2 negative breast cancer.",
+      "detailedDescription": "OUTLINE: Patients with ET-sensitive disease are assigned to Cohort 1, while patients with ET-resistant disease are assigned to Cohort 2.\n\nCOHORT 1: After completion of 2 cycles of standard of care (SOC) ET + CDK4/6 inhibitor (CDK4/6i) therapy or abemaciclib alone, patients receive STEMVAC intradermally (ID) on the following schedule: 1) Three \"priming\" doses every 28 days; 2) Two \"booster\" doses at 6 and 9 months after \"priming\" dose #1; and 3) Additional \"booster\" doses every 6 months in the absence of disease progression or unacceptable toxicity. Patients also undergo image-guided biopsies for research purposes, as well as collection of blood samples and computed tomography (CT) or positron emission tomography (PET) scans throughout the trial.\n\nCOHORT 2: After completion of 1 cycle of SOC capecitabine treatment, patients receive STEMVAC ID on the following schedule: 1) Three \"priming\" doses every 28 days; 2) Two \"booster\" doses at 6 and 9 months after \"priming\" dose #1; and 3) Additional \"booster\" doses every 6 months in the absence of disease progression or unacceptable toxicity. Patients also undergo image-guided biopsies for research purposes, collection of blood samples, and fluoroestradiol (FES) positron emission tomography (PET) scans, as well as CT or PET scans throughout the trial.\n\nAfter completion of study treatment, patients are followed every 6 months for 3 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anatomic Stage IV Breast Cancer AJCC v8",
+        "Metastatic HER2-Negative Breast Carcinoma",
+        "Metastatic Hormone Receptor-Positive Breast Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1 (STEMVAC, ET + CDK4/6i)",
+          "type": "EXPERIMENTAL",
+          "description": "After completion of 2 cycles of SOC ET + CDK4/6i therapy or abemaciclib alone, patients receive STEMVAC ID on the following schedule: 1) Three \"priming\" doses every 28 days; 2) Two \"booster\" doses at 6 and 9 months after \"priming\" dose #3; and 3) Additional \"booster\" doses every 6 months in the absence of disease progression or unacceptable toxicity. Patients also undergo image-guided biopsies, as well as collection of blood samples and CT or PET scans throughout the trial.",
+          "interventionNames": [
+            "Biological: CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+            "Procedure: Computed Tomography",
+            "Drug: Cyclin-Dependent Kinase 4 Inhibitor",
+            "Drug: Cyclin-Dependent Kinase 6 Inhibitor",
+            "Drug: Hormone Therapy",
+            "Procedure: Positron Emission Tomography",
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Drug: Abemaciclib"
+          ]
+        },
+        {
+          "label": "Cohort 2 (STEMVAC, capecitabine)",
+          "type": "EXPERIMENTAL",
+          "description": "After completion of 1 cycle of SOC capecitabine treatment, patients receive STEMVAC ID on the following schedule: 1) Three \"priming\" doses every 28 days; 2) Two \"booster\" doses at 6 and 9 months after \"priming\" dose #3; and 3) Additional \"booster\" doses every 6 months in the absence of disease progression or unacceptable toxicity. Patients also undergo image-guided biopsies, collection of blood samples, and FES PET scans, as well as CT or PET scans throughout the trial.",
+          "interventionNames": [
+            "Biological: CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+            "Drug: Capecitabine",
+            "Procedure: Computed Tomography",
+            "Drug: F-18 16 Alpha-Fluoroestradiol",
+            "Procedure: Positron Emission Tomography",
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+          "description": "Given ID",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)",
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "STEMVAC",
+            "STEMVAC Th1 Polyepitope Plasmid-based Vaccine",
+            "CD105/Yb-1/SOX2/CDH3/MDM2 Plasmid Vaccine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Capecitabine",
+          "description": "Given SOC capecitabine",
+          "armGroupLabels": [
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "Ro 09-1978/000",
+            "Xeloda"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT or ultrasound-guided biopsies",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)",
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclin-Dependent Kinase 4 Inhibitor",
+          "description": "Given SOC CDK4/6i",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)"
+          ],
+          "otherNames": [
+            "CDK4 Inhibitor"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclin-Dependent Kinase 6 Inhibitor",
+          "description": "Given SOC CDK4/6i",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)"
+          ],
+          "otherNames": [
+            "CDK6 Inhibitor"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "F-18 16 Alpha-Fluoroestradiol",
+          "description": "Undergo FES PET",
+          "armGroupLabels": [
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "16 alpha-fluroestradiol-17 beta",
+            "F-18 FES",
+            "FES",
+            "Fluorine-18 16 alpha-fluoroestradiol",
+            "Fluoroestradiol F-18"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Hormone Therapy",
+          "description": "Given SOC ET",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)"
+          ],
+          "otherNames": [
+            "Chemotherapy-Hormones/Steroids",
+            "Endocrine Therapy",
+            "Hormonal",
+            "Hormonal Therapy",
+            "hormone treatment",
+            "Hormones"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET or FES PET",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)",
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy Procedure",
+          "description": "Undergo image-guided biopsies",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)",
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "Biopsy",
+            "BIOPSY_TYPE",
+            "Bx"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood samples",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)",
+            "Cohort 2 (STEMVAC, capecitabine)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Abemaciclib",
+          "description": "Given SOC abemaciclib",
+          "armGroupLabels": [
+            "Cohort 1 (STEMVAC, ET + CDK4/6i)"
+          ],
+          "otherNames": [
+            "LY 2835219",
+            "LY-2835219",
+            "LY2835219",
+            "Verzenio"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of adverse events (AEs)",
+          "description": "Safety and systemic toxicity will be determined by chemical and clinical parameters evaluated at various time points. Toxicity grading will be evaluated according to the National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events version 6.0 and monitoring of AEs will be done per Food and Drug Administration and NCI guidelines. The type and grade of toxicities noted during the immunization regimen will be summarized. The duration of toxicities will also be summarized using descriptive statistics such as mean and standard deviation. All AEs noted by the investigator will be tabulated according to the affected body system. The frequency and severity of adverse events will be summarized with a proportion and a 95% confidence interval (CI).",
+          "timeFrame": "Up to 3 years after completion of study treatment"
+        },
+        {
+          "measure": "Incidence of immunogenicity",
+          "description": "Will be defined as the sum of the interferon gamma enzyme-linked immunosorbent spot of all STEMVAC antigens on blood samples collected pre-vaccine as compared to 1-month post dose #3 of the STEMVAC vaccine and again after 2 booster doses of STEMVAC vaccine. Both incidence and magnitude will be assessed. Immune responses will be summarized with mean and standard deviation or median and range (if skewness is observed) over time, the change over time will be summarized with graphs, and also analyzed using linear mixed-effects regression models with normalizing transformation if necessary.",
+          "timeFrame": "Pre-vaccine up to after 2 booster doses of STEMVAC vaccine (Up to 40 weeks)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must be at least ≥ 18 years of age\n* Histologically confirmed hormone receptor positive metastatic breast cancer: Tumors that are positive for estrogen receptor (ER) and/or progesterone receptor (PR)\n* HER2-negative or HER2-low will be included and defined as:\n\n  * 0-1+ HER2 expression by immunohistochemistry (IHC) OR\n  * Fluorescence in situ hybridization (FISH) negative OR\n  * HER2 2+ and FISH negative\n  * HER2 low per standard of care in breast cancer\n* Patients should be receiving the following therapies to be eligible for the study:\n\n  * Cohort 1: First or second line of endocrine therapy in the metastatic setting, in combination with a CDK4/6 inhibitor. Patients must have completed at least 2 cycles of CDK4/6 inhibitor. Patients who have stopped endocrine therapy for intolerance but remain on abemaciclib monotherapy will be considered for enrollment at the PI's discretion\n  * Cohort 2: Progressed on endocrine-based therapies and after completion of at least 1 cycle of capecitabine\n* Subjects with Eastern Cooperative Oncology Group (ECOG) Performance Status Score of 0 or 1\n* Willing to undergo up to two serial biopsies while on study\n* Have at least 1 site of disease confirmed by the treating oncologist that could be biopsied during treatment\n* White blood cell (WBC) ≥ 2000/mm\\^3 (within 28 days of receiving the study vaccine)\n* Lymphocyte count ≥ 500/mm\\^3 (within 28 days of receiving the study vaccine)\n* Absolute neutrophil count (ANC) ≥ 800/µL (within 28 days of receiving the study vaccine)\n* Platelets ≥ 75,000/µL (within 28 days of receiving the study vaccine)\n* Total bilirubin ≤ 1.5 x institutional upper limit of normal (ULN), except patients with Gilbert's syndrome in whom total bilirubin must be ≤ 3.0 mg/dL (within 28 days of receiving the study vaccine)\n* Aspartate aminotransferase (AST)/alanine aminotransferase (ALT) ≤ 3 x institutional upper limit of normal (ULN) (within 28 days of receiving the study vaccine)\n* Creatinine ≤ 2.0 mg/dL or creatinine clearance \\> 30 mL/min (within 28 days of receiving the study vaccine)\n* Patients of child-bearing potential must agree to use dual methods of contraception and have a negative urine pregnancy test at screening, and male patients must use an effective barrier method of contraception if sexually active with a female of child-bearing potential. Acceptable methods of contraception are condoms with contraceptive foam, oral, implantable or injectable contraceptives, contraceptive patch, intrauterine device, diaphragm with spermicidal gel, or a sexual partner who is surgically sterilized or postmenopausal. Effective methods of contraception must be used throughout the study and until the end of treatment on study\n* Must have recovered from major infections and/or surgical procedures; and in the opinion of the investigator, not have any significant active concurrent medical illnesses or condition precluding protocol treatment\n\nExclusion Criteria:\n\n* Patients with any of the following cardiac conditions:\n\n  * Symptomatic restrictive cardiomyopathy\n  * Dilated cardiomyopathy\n  * Unstable angina within 4 months prior to enrollment\n  * New York Heart Association functional class III-IV heart failure on active treatment\n  * Symptomatic pericardial effusion\n  * Uncontrolled hypertension\n  * Uncontrolled cardiac arrhythmias\n* Patients with any autoimmune disease/comorbidity that require chronic steroids or immunosuppressants\n* A non-breast malignancy requiring radiation or systemic therapy within last 5 years\n* Known hypersensitivity reaction to the granulocyte-macrophage colony-stimulating factor (GM-CSF) adjuvant; any known contra-indication to GM-CSF\n* Pregnant or breast feeding\n* Known history of human immunodeficiency virus (HIV) infection, hepatitis B (e.g., hepatitis B virus surface antigen \\[HBsAg\\] reactive), or hepatitis C (e.g., hepatitis C virus \\[HCV\\] ribonucleic acid \\[RNA\\] \\[qualitative\\] is detected)\n* Major surgery within the 4 weeks prior to initiation of study vaccine\n* Current use of immunosuppressive agents or systemic corticosteroids. Topical, ocular, intra-articular, intranasal, and inhalational corticosteroids (with minimal systemic absorption) are allowed. Patients who have received systemic corticosteroids ≤ 30 days prior to starting study drug will be excluded\n* Patient is currently enrolled in any other clinical protocol or investigational trial that involves administration of experimental therapy and/or therapeutic devices, or investigational drug\n\n  * NOTE: Biomarker or tissue collection or any other non-interventional clinical trial enrollment is allowed\n* Must be 14 days between a non-study vaccine and any STEMVAC vaccination\n\n  * NOTE: The minimum of 14 days does not apply to the tetanus and diphtheria (Td) vaccine\n* Any condition that may interfere with the patient's participation in the study per treating oncologist",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

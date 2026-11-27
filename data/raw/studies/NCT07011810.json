@@ -1,0 +1,259 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07011810",
+      "briefTitle": "Axatilimab for Sclerotic Chronic Graft-versus-Host Disease",
+      "officialTitle": "Axatilimab for Sclerotic Chronic Graft-Versus-Host Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-08-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-08-10",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-02-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-06-02",
+      "studyFirstSubmitQcDate": "2025-06-02",
+      "studyFirstPostDateStruct": {
+        "date": "2025-06-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Incyte Corporation",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests how well axatilimab works in treating patients with thickening or hardening (sclerosis) of the skin related to chronic graft-versus-host disease after a donor stem cell transplant. Chronic graft-versus-host disease (cGVHD) remains a major complication of donor stem cell transplants. Sclerosis, while not associated with a higher risk of death, can lead to serious disabilities. Usual treatments for cGVHD can be associated with significant side effects and unsatisfactory outcomes. A monoclonal antibody, like axatilimab, is a type of protein that can bind to certain targets in the body, such as molecules that cause the body to make an immune response (antigens). Axatilimab blocks a receptor and depletes cells that may be involved in the development of inflammation and fibrosis in cGVHD. Giving axatilimab may improve or prevent worsening of sclerosis related to cGVHD in patients after a donor stem cell transplant.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive axatilimab IV over 30 minutes on days 1 and 15 of cycles 1-6 and then on day 1 of remaining cycles. Cycles repeat every 28 days for up to 24 cycles in the absence of disease progression or unacceptable toxicity. Patients also undergo blood sample collection throughout the study. Additionally, patients may undergo optional skin biopsies and optional skin flexibility assessments throughout the study.\n\nAfter completion of study treatment, patients are followed up at 30 days then for up to 2 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Graft Versus Host Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (axatilimab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive axatilimab IV over 30 minutes on days 1 and 15 of cycles 1-6 and then on day 1 of remaining cycles. Cycles repeat every 28 days for up to 24 cycles in the absence of disease progression or unacceptable toxicity. Patients also undergo blood sample collection throughout the study. Additionally, patients may undergo optional skin biopsies and optional skin flexibility assessments throughout the study.",
+          "interventionNames": [
+            "Biological: Axatilimab",
+            "Procedure: Biospecimen Collection",
+            "Other: Questionnaire Administration",
+            "Procedure: Skin Biopsy",
+            "Procedure: Skin Measurement"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Axatilimab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (axatilimab)"
+          ],
+          "otherNames": [
+            "Anti-M-CSFR Monoclonal Antibody SNDX-6352",
+            "Axatilimab-csfr",
+            "INCA 034176",
+            "INCA 34176",
+            "INCA-034176",
+            "INCA-34176",
+            "INCA034176",
+            "INCA34176",
+            "Niktimvo",
+            "SNDX 6352",
+            "SNDX-6352",
+            "SNDX6352",
+            "UCB6352"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (axatilimab)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (axatilimab)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Skin Biopsy",
+          "description": "Undergo optional skin biopsy",
+          "armGroupLabels": [
+            "Treatment (axatilimab)"
+          ],
+          "otherNames": [
+            "Biopsy of Skin"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Skin Measurement",
+          "description": "Undergo optional skin flexibility assessment",
+          "armGroupLabels": [
+            "Treatment (axatilimab)"
+          ],
+          "otherNames": [
+            "Myoton PRO"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall response rate (ORR) in sclerotic manifestations",
+          "description": "Will be defined as the proportion of patients with objective response per 2014 National Institutes of Health (NIH) skin and joint criteria.",
+          "timeFrame": "Up to 24 weeks, cycle 7 day 1 (cycle length = 28 days)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults aged 18 and older\n* Ability to understand and willingness to sign a written informed consent document\n* Allogeneic stem cell transplant, with active cGVHD requiring systemic treatment. Active cGVHD is defined as the presence of signs and symptoms of cGVHD diagnosed per the 2014 National Institutes of Health (NIH) Consensus Development Project on Criteria for Clinical trials in cGVHD\n* Sclerotic skin score 2-3 or PROM \\< 24 or Joints/Fascia score 2-3 due to cGVHD\n* Initial diagnosis of sclerosis within the past 12 months.\n\n  * For example, if a patient is diagnosed with sclerosis on 01/01/2026, they remain eligible through 01/01/2027\n* No new non-corticosteroid systemic immunosuppressive agent within 28 days prior to screening, unless there is a plan to stop them no later than 21 days after the first dose of axatilimab. Receipt of systemic corticosteroids ≤ 1 mg/kg prednisone or prednisone equivalent daily is allowed at the time of enrollment and may be continued after axatilimab initiation\n* If patient has been previously treated with systemic immunosuppression for sclerosis, one of the following two conditions must be true: (a) the systemic immunosuppressive treatment(s) were given for at least 60 days and the sclerotic cGVHD either did not respond, progressed, or initially improved but has not continued to improve in the last 6 weeks; (b) the systemic immunosuppressive treatment(s) were given for less than 60 days due to lack of sclerotic cGVHD response, sclerotic cGVHD progression, toxicity or logistic reasons and have or will be stopped no later than 21 days after the first dose of axatilimab\n* Karnofsky performance status ≥ 60%\n* Absolute neutrophil count ≥ 1.0 x 10\\^9/L (evaluated during the 28-day screening period)\n* Platelet count ≥ 50 x 10\\^9/L (evaluated during the 28-day screening period) (without transfusion within 2 weeks of study entry)\n* If no suspected or proven liver cGVHD, alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤ 2.5 x upper limit of normal (ULN) (evaluated during the 28-day screening period) unless due to Gilbert's disease\n* If no suspected or proven liver cGVHD, total bilirubin ≤ 1.5 x ULN (evaluated during the 28-day screening period) unless due to Gilbert's disease\n* For patients with suspected or documented liver cGVHD, ALT and AST ≤ 5 x ULN (evaluated during the 28-day screening period) unless due to Gilbert's disease\n* For patients with suspected or documented liver cGVHD, total bilirubin ≤ 1.5 x ULN (evaluated during the 28-day screening period) unless due to Gilbert's disease\n* Estimated creatinine clearance ≥ 30 mL/min based on the institutional formula\n* Male and female participants of reproductive potential must be willing to employ highly effective and acceptable forms of contraception from screening through 90 days after the last dose of study treatment.\n\n  * Adolescent and adult male patients capable of fathering a child who are non-sterilized and who are not abstinent and intend to be sexually active with a female partner of childbearing potential must use two methods of birth control from the time of screening throughout the total duration of the study intervention treatment period and 90 days after the last dose of study intervention. Male patients should refrain from sperm donation throughout this period\n  * Female patients of childbearing potential who are not abstinent and intend to be sexually active with a non-sterilized male partner must use at least one highly effective method of contraception from the time of screening throughout the total duration of the study intervention treatment period and 90 days after the last dose of study intervention. Periodic abstinence, the rhythm method, and the withdrawal method are not acceptable methods of birth control. Female patients should also refrain from breastfeeding throughout this period\n  * Female subjects of childbearing potential must have a negative serum pregnancy test within 72 hours prior to treatment initiation. Females of childbearing potential are defined as sexually mature females without prior hysterectomy or who have had any evidence of menses in the past 12 months. However, females who have been amenorrheic for 12 or more months are still considered to be of childbearing potential if the amenorrhea is possibly due to prior chemotherapy, anti-estrogens, or ovarian suppression\n\nExclusion Criteria:\n\n* Hospitalization for evaluation or management of an infection within 28 days prior to screening\n* History or other evidence of significant organ dysfunction that would make the patient, in the opinion of the investigator, unsuitable for the study\n* On more than 1 mg/kg/day prednisone or prednisone equivalent\n* History of non-compliance\n* History or other evidence of uncontrolled psychiatric illness that that would limit compliance with study requirements\n* Receipt of an investigational agent within 28 days prior to screening\n* Any evidence (histologic, cytogenetic, molecular, hematologic, or mixed) of relapse of the underlying cancer or post-transplant lymphoproliferative disease at the time of screening\n* Diagnosed with another malignancy (other than malignancy for which transplant was performed) within 3 years of study enrollment, unless previously treated with curative intent (e.g. complete resected basal or squamous cell carcinoma of the skin)\n* Active hepatitis B (defined as hepatitis B virus \\[HBV\\] surface antigen positive and HBV core antibody positive, with positive HBV deoxyribonucleic acid \\[DNA\\], or HBV positive core antibody alone with positive HBV DNA) or hepatitis C (defined as positive hepatitis C \\[HCV\\] antibody with positive HCV ribonucleic acid \\[RNA\\])\n* Suspected active or untreated/inadequately treated latent tuberculosis (as confirmed by a positive QuantiFERON® test or other tuberculosis blood test if untreated)\n* History of clinically significant acute pancreatitis within 3 years prior to enrollment or evidence of chronic pancreatitis\n* History of myositis\n* Pregnant or breastfeeding\n* Previous exposure to colony stimulating factor 1 receptor (CSF-1R) therapies",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

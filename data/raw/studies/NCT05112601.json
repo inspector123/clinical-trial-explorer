@@ -1,0 +1,1313 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05112601",
+      "briefTitle": "Testing Nivolumab With or Without Ipilimumab in Deficient Mismatch Repair System (dMMR) Recurrent Endometrial Carcinoma",
+      "officialTitle": "A Randomized Phase II Trial of Nivolumab and Ipilimumab Compared to Nivolumab Monotherapy in Patients With Deficient Mismatch Repair System Recurrent Endometrial Carcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-06-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2032-07-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-07-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-11-06",
+      "studyFirstSubmitQcDate": "2021-11-06",
+      "studyFirstPostDateStruct": {
+        "date": "2021-11-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "National Cancer Institute (NCI)",
+        "class": "NIH"
+      },
+      "collaborators": [
+        {
+          "name": "NRG Oncology",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests whether the combination of nivolumab and ipilimumab is better than nivolumab alone to shrink tumors in patients with deficient mismatch repair system (dMMR) endometrial carcinoma that has come back after a period of time during which the cancer could not be detected (recurrent). Deoxyribonucleic acid (DNA) mismatch repair (MMR) is a system for recognizing and repairing damaged DNA. In 2-3% of endometrial cancers this may be due to a hereditary condition resulted from gene mutation called Lynch Syndrome (previously called hereditary nonpolyposis colorectal cancer or HNPCC). MMR deficient cells usually have many DNA mutations. Tumors that have evidence of mismatch repair deficiency tend to be more sensitive to immunotherapy. There is some evidence that nivolumab with ipilimumab can shrink or stabilize cancers with deficient mismatch repair system. However, it is not known whether this will happen in endometrial cancer; therefore, this study is designed to answer that question. Monoclonal antibodies, such as nivolumab and ipilimumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving nivolumab in combination with ipilimumab may be better than nivolumab alone in treating dMMR recurrent endometrial carcinoma.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To assess efficacy in terms of progression-free survival (PFS) for immunotherapy with dual immune checkpoint blockade (nivolumab/ipilimumab) versus (vs.) monotherapy (nivolumab) in patients with recurrent mismatch repair (MMR) deficient endometrial carcinoma with measurable or non-measurable (detectable) disease.\n\nSECONDARY OBJECTIVES:\n\nI. To evaluate the overall survival (OS) as estimated from time of enrollment to last follow-up or death.\n\nII. To evaluate the objective response rate by Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 in those with measurable disease at start of treatment.\n\nIII. To evaluate progression-free survival at 6 months. IV. To evaluate the nature, frequency and degree of toxicity as assessed by the Common Terminology Criteria for Adverse Events (CTCAE) version (v) 5.0.\n\nV. To evaluate PFS and objective response rate in patients with prior anti-PD1/PDL1 therapy and compare efficacy of dual immune checkpoint inhibition vs. anti-PD1 monotherapy.\n\nOUTLINE: Patients are randomized into 1 of 2 arms.\n\nARM I: Patients receive nivolumab intravenously (IV) over 30 minutes on day 1 of each cycle and ipilimumab IV over 90 minutes on day 1 of every other cycle. Cycles repeat every three weeks. Treatment with nivolumab and ipilimumab repeats for up to 8 cycles in the absence of disease progression, unacceptable toxicity, or complete response (CR). Patients then receive nivolumab alone on day 1 of each cycle. Cycles repeat every 4 weeks in the absence of disease progression, unacceptable toxicity, or CR.\n\nARM II: Patients receive nivolumab IV over 30 minutes on day 1 of each cycle. Treatment repeats every 3 weeks for up to 8 cycles, then every 4 weeks thereafter in the absence of disease progression, unacceptable toxicity, or CR.\n\nMAINTENANCE THERAPY: Patients achieving CR on Arm I or II receive nivolumab for an additional 12 months in the absence of disease progression or unacceptable toxicity.\n\nAdditionally, all patients may optionally undergo collection of tissue samples on study as well as blood samples throughout the trial. All patients also undergo computed tomography (CT) scan and/or magnetic resonance imaging (MRI) throughout the trial.\n\nPatients are followed every 3 months for 2 years, and then, every 6 months for 3 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometrial Adenocarcinoma",
+        "Endometrial Clear Cell Adenocarcinoma",
+        "Endometrial Dedifferentiated Carcinoma",
+        "Endometrial Endometrioid Adenocarcinoma",
+        "Endometrial Mixed Cell Adenocarcinoma",
+        "Endometrial Mucinous Adenocarcinoma",
+        "Endometrial Undifferentiated Carcinoma",
+        "Endometrioid Adenocarcinoma",
+        "Recurrent Endometrial Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 81,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (nivolumab and ipilimumab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive nivolumab IV over 30 minutes on day 1 of each cycle and ipilimumab IV over 90 minutes on day 1 of every other cycle. Cycles repeat every three weeks. Treatment with nivolumab and ipilimumab repeats for up to 8 cycles in the absence of disease progression, unacceptable toxicity, or CR. Patients then receive nivolumab alone on day 1 of each cycle. Cycles repeat every 4 weeks in the absence of disease progression, unacceptable toxicity, or CR.\n\nMAINTENANCE THERAPY: Patients achieving CR receive nivolumab for an additional 12 months in the absence of disease progression or unacceptable toxicity.\n\nAdditionally, patients may optionally undergo collection of tissue samples on study as well as blood samples throughout the trial. Patients also undergo CT scan and/or MRI throughout the trial.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Biological: Ipilimumab",
+            "Procedure: Magnetic Resonance Imaging",
+            "Biological: Nivolumab"
+          ]
+        },
+        {
+          "label": "Arm II (nivolumab)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive nivolumab IV over 30 minutes on day 1 of each cycle. Treatment repeats every 3 weeks for up to 8 cycles, then every 4 weeks thereafter in the absence of disease progression, unacceptable toxicity, or CR.\n\nMAINTENANCE THERAPY: Patients achieving CR receive nivolumab for an additional 12 months in the absence of disease progression or unacceptable toxicity.\n\nAdditionally, patients may optionally undergo collection of tissue samples on study as well as blood samples throughout the trial. Patients also undergo CT scan and/or MRI throughout the trial.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Procedure: Magnetic Resonance Imaging",
+            "Biological: Nivolumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of tissue and/or blood samples",
+          "armGroupLabels": [
+            "Arm I (nivolumab and ipilimumab)",
+            "Arm II (nivolumab)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT",
+          "armGroupLabels": [
+            "Arm I (nivolumab and ipilimumab)",
+            "Arm II (nivolumab)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Ipilimumab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I (nivolumab and ipilimumab)"
+          ],
+          "otherNames": [
+            "Anti-Cytotoxic T-Lymphocyte-Associated Antigen-4 Monoclonal Antibody",
+            "BMS 734016",
+            "BMS-734016",
+            "BMS734016",
+            "Ipilimumab Biosimilar CS1002",
+            "MDX 010",
+            "MDX-010",
+            "MDX-CTLA4",
+            "MDX010",
+            "Yervoy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Arm I (nivolumab and ipilimumab)",
+            "Arm II (nivolumab)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Nivolumab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Arm I (nivolumab and ipilimumab)",
+            "Arm II (nivolumab)"
+          ],
+          "otherNames": [
+            "ABP 206",
+            "BCD-263",
+            "BMS 936558",
+            "BMS-936558",
+            "BMS936558",
+            "CMAB819",
+            "MDX 1106",
+            "MDX-1106",
+            "MDX1106",
+            "NIVO",
+            "Nivolumab Biosimilar ABP 206",
+            "Nivolumab Biosimilar BCD-263",
+            "Nivolumab Biosimilar CMAB819",
+            "ONO 4538",
+            "ONO-4538",
+            "ONO4538",
+            "Opdivo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival (PFS)",
+          "description": "The statistical test used for decision making is the stratified, standardized log-rank test (Z) based on PFS. For the safety lead-in analysis, the primary endpoint is the observation of at least one dose-limiting toxicity (DLT) in the first 3 cycles of treatment. Patients are classified as having a DLT in 3 cycles or receiving adequate treatment.",
+          "timeFrame": "From study entry to time of progression or death, whichever occurs first, or date of last contact if neither progression nor death has occurred, assessed up to 5 years after randomization"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with measurable or non-measurable (detectable) recurrent endometrial cancer\n* Measurable disease will be defined and monitored by RECIST v 1.1. Measurable disease is defined per RECIST 1.1 criteria as at least one lesion that can be accurately measured in at least one dimension (longest diameter to be recorded). Each lesion must be \\>= 10 mm when measured by computed tomography (CT) or magnetic resonance imaging (MRI). Lymph nodes must be \\>= 15 mm in short axis when measured by CT or MRI\n* Non-measurable (detectable) disease in a patient is defined in this protocol per RECIST 1.1 criteria as one who does not have measurable disease but has at least one of the following conditions:\n\n  * All other lesions (or sites of disease), including small lesions (longest diameter \\<10 mm or pathological lymph nodes with \\>= 10 to \\< 15 mm short axis), are considered non-measurable disease\n  * Ascites and/or pleural effusion attributed to tumor\n  * Solid and/or cystic abnormalities on radiographic imaging that do not meet RECIST 1.1 definitions for target lesions\n* Patients must have endometrial cancer with deficient mismatch repair system. All patients must have institutional immunohistochemistry (IHC) and/or microsatellite instability (MSI) testing to determine mismatch repair (MMR) status. MMR deficiency is defined as lack of expression of one or more mismatch repair proteins (MLH1, PMS2, MSH2, MSH6, EPCAM) by immunohistochemistry and/or presence of microsatellite instability high using the National Cancer Institute (NCI)-5plex and Promega v1.2 assays, or institutional standards (e.g. next-generation sequencing \\[NGS\\] panel)\n\n  * Method(s) of detection of MMR deficiency will be recorded for each patient. An institutional pathology report, and additional reports if available, documenting these results must be submitted. Patients with \"equivocal\" results on MMR testing by immunohistochemistry may be eligible if they have documented evidence of microsatellite instability by MSI testing or by next generation sequencing assays. MMR testing by IHC may be used to resolve equivocal/indeterminate MSI results\n* Histologic confirmation of the original primary tumor is required (submission of pathology report(s) is required). Patients with the following histologic types are eligible: Endometrioid adenocarcinoma, mucinous adenocarcinoma, dedifferentiated/undifferentiated carcinoma, clear cell adenocarcinoma, mixed epithelial carcinoma, adenocarcinoma not otherwise specified (N.O.S.)\n* Patients may have received 1-2 prior lines of systemic therapy:\n\n  * Prior anti-PD1/PD-L1 therapy is allowed if given in combination with chemotherapy or radiation therapy in adjuvant or primary metastatic/recurrent settings. Patients must have had a complete response and have disease progression/relapse with treatment-free interval of 12 months or more from last dose of therapy with immune check inhibition\n* Patients may have received prior radiation therapy for treatment of endometrial cancer. Prior radiation therapy may have included pelvic radiation therapy, extended field pelvic/para aortic radiation therapy, intravaginal brachytherapy, and/or palliative radiation therapy. All radiation therapy must be completed at least 4 weeks prior to registration\n* Patients may have received prior hormonal therapy for treatment of endometrial cancer. All hormonal therapy must be discontinued at least three weeks prior to registration\n* Any other prior therapy directed at the malignant tumor including chemotherapy, targeted agents, biologic agents, immunologic agents, and any investigational agents, must be discontinued at least 4 weeks prior to registration (6 weeks for nitrosoureas or mitomycin C)\n* Age \\>= 18\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0, 1, or 2\n* Platelets \\>= 100,000/mcl\n* Absolute neutrophil count (ANC) \\>= 1,500/mcl\n* Creatinine =\\< 1.5 x institutional/laboratory upper limit of normal (ULN)\n* Total serum bilirubin level =\\< 1.5 x ULN (patients with known Gilbert's disease who have bilirubin level =\\<3 x ULN may be enrolled)\n* Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) =\\< 3 x ULN\n* Adequate oxygen saturation via pulse oximeter (CTCAE v.5.0 hypoxia \\< grade 2 within 28 days prior to registration)\n* Thyroid-stimulating hormone (TSH) within normal limits (TSH \\< ULN allowed in euthyroid patients on thyroid replacement therapy). TSH testing is only required if clinically indicated\n* Patients must have recovered from effects of recent surgery, radiotherapy or chemotherapy. At least 4 weeks must have elapsed since major surgery\n* As clinically indicated, patients with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Functional Classification. To be eligible for this trial, patients should be class 2B or better and have a corrected QT (QTc) interval \\< 450 msec\n* The effects of nivolumab, and ipilimumab on the developing human fetus are unknown. For this reason and because nivolumab and ipilimumab are known to be teratogenic, women of child-bearing potential (WOCBP) must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for 5 months after the last dose of investigational drug. Women of childbearing potential must have a negative serum or urine pregnancy test (minimum sensitivity 25 IU/L or equivalent units of human chorionic gonadotropin \\[HCG\\]) within 24 hours prior to the start of nivolumab. Women must not be breastfeeding. Women who are not of childbearing potential (i.e., who are postmenopausal or surgically sterile) do not require contraception\n\n  * WOCBP is defined as any female who has experienced menarche and who has not undergone surgical sterilization (hysterectomy or bilateral oophorectomy) or who is not postmenopausal. Menopause is defined clinically as 12 months of amenorrhea in a woman over 45 in the absence of other biological or physiological causes. In addition, women under the age of 55 must have a documented serum follicle stimulating hormone (FSH) level less than 40 mIU/mL\n* Patients with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial\n* Human immunodeficiency virus (HIV)-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months of registration are eligible for this trial\n* Patients with evidence of chronic hepatitis B virus (HBV) infection must have an undetectable HBV viral load on suppressive therapy, if indicated\n* Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load\n* Patients with treated brain metastases are eligible if follow-up brain imaging after central nervous system (CNS)-directed therapy shows no evidence of progression and the patient is stable off steroids for at least one month\n* The patient or a legally authorized representative must provide study-specific informed consent prior to study entry and, for patients treated in the United States (U.S.), authorization permitting release of personal health information\n* Patients with vitiligo, endocrine deficiencies including thyroiditis managed with replacement hormones including physiologic corticosteroids are eligible\n* Patients with rheumatoid arthritis and other arthropathies, Sjogren's syndrome and psoriasis controlled with topical medication and patients with positive serology, such as antinuclear antibodies (ANA), anti-thyroid antibodies should be evaluated for the presence of target organ involvement and potential need for systemic treatment but should otherwise be eligible\n\nExclusion Criteria:\n\n* Patients with a diagnosis of endometrial serous carcinoma or carcinosarcoma\n* Patients who received prior anti-PD1/PD-L1 therapy and had grade 3-4 or recurring grade 2 immune-related toxicities that led to dose delay or discontinuation of immunotherapy due to those toxicities\n* Patients who received anti-CTLA-4 therapy or other immunotherapeutic agents\n* Patients on chronic steroid therapy except those on replacement therapy at a daily dose of 10mg or less prednisone or equivalent\n* Patients on immunosuppressive therapy, with the exception of:\n\n  * Intra-nasal, inhaled, topical or local steroid injections\n  * Premedication for hypersensitivity reaction\n* Patients with active autoimmune disease or history of autoimmune disease that might recur, which may affect vital organ function or require immune suppressive treatment including systemic corticosteroids, should be excluded. These include but are not limited to patients with a history of immune related neurologic disease, multiple sclerosis, autoimmune (demyelinating) neuropathy, Guillain-Barre syndrome, myasthenia gravis; systemic autoimmune disease such as systemic lupus erythematosus (SLE), connective tissue diseases, scleroderma, inflammatory bowel disease (IBD), Crohn's, ulcerative colitis, hepatitis; and patients with a history of toxic epidermal necrolysis (TEN), Stevens-Johnson syndrome, or phospholipid syndrome should be excluded because of the risk of recurrence or exacerbation of disease\n* Patients with known immune impairment who may be unable to respond to anti-CTLA-4 antibody\n* Patients with uncontrolled intercurrent illness including, but not limited to: ongoing or active infection (except for uncomplicated urinary tract infection), interstitial lung disease or active, non-infectious pneumonitis, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Women who are pregnant or unwilling to discontinue nursing\n* Prior therapy with CTLA-4 inhibitors, or any other antibody or drug specifically targeting T-cell co-stimulation or immune checkpoint pathways\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to nivolumab, and/or ipilimumab including severe hypersensitivity reactions to any monoclonal antibody",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham Cancer Center",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University Cancer and Blood Center LLC",
+          "status": "SUSPENDED",
+          "city": "Athens",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Augusta University Medical Center",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Alphonsus Cancer Care Center-Boise",
+          "status": "SUSPENDED",
+          "city": "Boise",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Cancer Institute - Boise",
+          "status": "RECRUITING",
+          "city": "Boise",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Alphonsus Cancer Care Center-Caldwell",
+          "status": "SUSPENDED",
+          "city": "Caldwell",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Kootenai Health - Coeur d'Alene",
+          "status": "RECRUITING",
+          "city": "Coeur d'Alene",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Cancer Institute - Fruitland",
+          "status": "RECRUITING",
+          "city": "Fruitland",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Cancer Institute - Meridian",
+          "status": "RECRUITING",
+          "city": "Meridian",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Alphonsus Cancer Care Center-Nampa",
+          "status": "SUSPENDED",
+          "city": "Nampa",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Luke's Cancer Institute - Nampa",
+          "status": "RECRUITING",
+          "city": "Nampa",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Kootenai Clinic Cancer Services - Post Falls",
+          "status": "RECRUITING",
+          "city": "Post Falls",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Kootenai Clinic Cancer Services - Sandpoint",
+          "status": "RECRUITING",
+          "city": "Sandpoint",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois",
+          "status": "SUSPENDED",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle at The Riverfront",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Effingham",
+          "status": "RECRUITING",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Mattoon/Charleston",
+          "status": "RECRUITING",
+          "city": "Mattoon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle BroMenn Medical Center",
+          "status": "RECRUITING",
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Institute Normal",
+          "status": "RECRUITING",
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "RECRUITING",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "IU Health North Hospital",
+          "status": "SUSPENDED",
+          "city": "Carmel",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Center - Crown Point",
+          "status": "RECRUITING",
+          "city": "Crown Point",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Oncology LLC",
+          "status": "RECRUITING",
+          "city": "Dyer",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Center - Hobart",
+          "status": "RECRUITING",
+          "city": "Hobart",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Mary Medical Center",
+          "status": "RECRUITING",
+          "city": "Hobart",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University/Melvin and Bren Simon Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Catherine Hospital",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "The Community Hospital",
+          "status": "RECRUITING",
+          "city": "Munster",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Women's Diagnostic Center - Munster",
+          "status": "RECRUITING",
+          "city": "Munster",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Center - Valparaiso",
+          "status": "RECRUITING",
+          "city": "Valparaiso",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa/Holden Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "The James Graham Brown Cancer Center at University of Louisville",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "UofL Health Medical Center Northeast",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Maine Medical Center- Scarborough",
+          "status": "RECRUITING",
+          "city": "Scarborough",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "Bronson Battle Creek",
+          "status": "RECRUITING",
+          "city": "Battle Creek",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Grand Rapids Hospitals - Butterworth Hospital",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Grand Rapids Hospital",
+          "status": "SUSPENDED",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Bronson Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "West Michigan Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Beacon Kalamazoo Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Muskegon Hospital",
+          "status": "SUSPENDED",
+          "city": "Muskegon",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Niles Hospital",
+          "status": "RECRUITING",
+          "city": "Niles",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer and Hematology Centers of Western Michigan - Norton Shores",
+          "status": "SUSPENDED",
+          "city": "Norton Shores",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Reed City Hospital",
+          "status": "RECRUITING",
+          "city": "Reed City",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Marie Yeager Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Saint Joseph Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Munson Medical Center",
+          "status": "RECRUITING",
+          "city": "Traverse City",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health - West",
+          "status": "RECRUITING",
+          "city": "Wyoming",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital",
+          "status": "RECRUITING",
+          "city": "Coon Rapids",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health - Deer River Clinic",
+          "status": "RECRUITING",
+          "city": "Deer River",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Miller-Dwan Hospital",
+          "status": "RECRUITING",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Fairview Southdale Hospital",
+          "status": "RECRUITING",
+          "city": "Edina",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Minnesota Oncology - Edina",
+          "status": "RECRUITING",
+          "city": "Edina",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Hibbing Clinic",
+          "status": "RECRUITING",
+          "city": "Hibbing",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Abbott-Northwestern Hospital",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Park Nicollet Clinic - Saint Louis Park",
+          "status": "RECRUITING",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Regions Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "United Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Sandstone",
+          "status": "RECRUITING",
+          "city": "Sandstone",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Francis Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Shakopee",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Virginia Clinic",
+          "status": "RECRUITING",
+          "city": "Virginia",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "MU Health - University Hospital/Ellis Fischel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Hospital of Anaconda",
+          "status": "RECRUITING",
+          "city": "Anaconda",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Billings Clinic Cancer Center",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Frontier Cancer Center",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Health West End Clinic",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Bozeman Health Deaconess Hospital",
+          "status": "RECRUITING",
+          "city": "Bozeman",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Benefis Sletten Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Great Falls",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Logan Health Medical Center",
+          "status": "RECRUITING",
+          "city": "Kalispell",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Medical Center",
+          "status": "RECRUITING",
+          "city": "Missoula",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Women's Cancer Center of Nevada",
+          "status": "RECRUITING",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "University of New Mexico Cancer Center",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "State University of New York Upstate Medical University",
+          "status": "RECRUITING",
+          "city": "Syracuse",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Wilmot Cancer Institute at Webster",
+          "status": "RECRUITING",
+          "city": "Webster",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Women's Cancer Care Raleigh",
+          "status": "RECRUITING",
+          "city": "Raleigh",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Essentia Health Cancer Center-South University Clinic",
+          "status": "RECRUITING",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "UHHS-Chagrin Highlands Medical Center",
+          "status": "RECRUITING",
+          "city": "Beachwood",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital South",
+          "status": "RECRUITING",
+          "city": "Centerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Geauga Hospital",
+          "status": "RECRUITING",
+          "city": "Chardon",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Good Samaritan Hospital - Cincinnati",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Case Western Reserve University",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Cancer Center/Fairview Hospital",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Foundation",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Hillcrest Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Mayfield Heights",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "UH Seidman Cancer Center at Lake Health Mentor Campus",
+          "status": "RECRUITING",
+          "city": "Mentor",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Parma Medical Center",
+          "status": "RECRUITING",
+          "city": "Parma",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "UH Seidman Cancer Center at Saint John Medical Center",
+          "status": "RECRUITING",
+          "city": "Westlake",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oklahoma Cancer Specialists and Research Institute-Tulsa",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tulsa",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Alphonsus Cancer Care Center-Ontario",
+          "status": "SUSPENDED",
+          "city": "Ontario",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Portland Medical Center",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Saint Vincent Medical Center",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Heritage Valley Health System Beaver",
+          "status": "RECRUITING",
+          "city": "Beaver",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center at Butler Health System",
+          "status": "RECRUITING",
+          "city": "Butler",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center - Passavant - Cranberry",
+          "status": "RECRUITING",
+          "city": "Cranberry Township",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center Erie",
+          "status": "RECRUITING",
+          "city": "Erie",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center at UPMC Horizon",
+          "status": "RECRUITING",
+          "city": "Farrell",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Centers - Arnold Palmer Pavilion",
+          "status": "RECRUITING",
+          "city": "Greensburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "IRMC Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indiana",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Johnstown/John P. Murtha Regional Cancer Center",
+          "status": "RECRUITING",
+          "city": "Johnstown",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center at UPMC McKeesport",
+          "status": "RECRUITING",
+          "city": "McKeesport",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center at Rocco And Nancy Ortenzio Cancer Pavilion",
+          "status": "RECRUITING",
+          "city": "Mechanicsburg",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center - Monroeville",
+          "status": "RECRUITING",
+          "city": "Monroeville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center in Coraopolis",
+          "status": "RECRUITING",
+          "city": "Moon Township",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center - Part of Frick Hospital",
+          "status": "RECRUITING",
+          "city": "Mount Pleasant",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Arnold Palmer Cancer Center Medical Oncology Norwin",
+          "status": "RECRUITING",
+          "city": "N. Huntingdon",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center-Natrona Heights",
+          "status": "RECRUITING",
+          "city": "Natrona Heights",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center - New Castle",
+          "status": "RECRUITING",
+          "city": "New Castle",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Magee Womens Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Saint Margaret",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Mercy Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Passavant Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC-Saint Clair Hospital Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center at UPMC Northwest",
+          "status": "RECRUITING",
+          "city": "Seneca",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Cancer Center-Washington",
+          "status": "RECRUITING",
+          "city": "Washington",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC West Mifflin-Cancer Center Jefferson",
+          "status": "RECRUITING",
+          "city": "West Mifflin",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Women and Infants Hospital",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Parkland Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Fort Worth",
+          "status": "SUSPENDED",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Clinical Center at Richardson/Plano",
+          "status": "RECRUITING",
+          "city": "Richardson",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia Cancer Center",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Henrico Doctor's Hospital",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Comprehensive Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Cancer Institute-Edmonds",
+          "status": "RECRUITING",
+          "city": "Edmonds",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Cancer Institute-Issaquah",
+          "status": "RECRUITING",
+          "city": "Issaquah",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Medical Center-First Hill",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Duluth Clinic Ashland",
+          "status": "RECRUITING",
+          "city": "Ashland",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Wisconsin Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ashland",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018269",
+          "term": "Carcinoma, Endometrioid"
+        },
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

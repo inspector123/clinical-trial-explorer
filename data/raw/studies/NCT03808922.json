@@ -1,0 +1,468 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03808922",
+      "briefTitle": "Phase III DAS181 Lower Tract PIV Infection in Immunocompromised Subjects (Substudy: DAS181 for COVID-19): RCT Study",
+      "officialTitle": "A Phase III Randomized Placebo-Controlled Study to Examine the Efficacy and Safety of DAS181 for the Treatment of Lower Respiratory Tract Parainfluenza Infection in Immunocompromised Subjects"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-05-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-09-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-01-16",
+      "studyFirstSubmitQcDate": "2019-01-16",
+      "studyFirstPostDateStruct": {
+        "date": "2019-01-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Ansun Biopharma, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will seek to enroll immunocompromised patients with Lower Tract parainfluenza infection.\n\nIt also contains a sub-study to enroll patients with severe COVID-19.",
+      "detailedDescription": "Eligible subjects (i.e., those meeting the Inclusion / Exclusion criteria) will be enrolled in one of four cohorts based on the following criteria:\n\nCohort 1:\n\nAll eligible subjects in the PoI who are ≥18 year old subjects with a PIV infection and meet all of the following criteria:\n\n1.1 Meet criteria for being severely immunocompromised 1.2 Prior to the onset of PIV infection, had no ongoing need for oxygen therapy due to a chronic respiratory condition (e.g., COPD, sleep apnea) and are assessed as acutely hypoxemic due to their PIV infection 1.3 At the time of randomization are not on mechanical, bi-level or continuous positive airway pressure (Bi-PAP or CPAP) ventilation 1.4 Have no known concurrent respiratory viral coinfection(s)\n\nCohort 2:\n\nAll eligible subjects in the PoI who are ≥18 year old with a PIV infection (including those with PIV and another SAD-RV) who do not meet one or more of the listed criteria for Cohort 1.\n\nCohort 3:\n\nAll eligible subjects in the PoI who are \\<18 year old subjects with a PIV infection (including those with PIV and another concurrent SAD-RV). There is no lower age limit for this cohort.\n\nCohort 4:\n\nAll eligible subjects in the PoI with a respiratory infection due to any SAD-RV infection except PIV. Eligible subjects with both PIV and an additional concurrent SAD-RV, will be enrolled for either Cohorts 2 or 3 depending on their age. There is no lower age limit for this cohort.\n\nSub-Study:\n\nPatients with Severe COVID-19"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lower Respiratory Tract Infection",
+        "Parainfluenza",
+        "Immunocompromised",
+        "COVID-19"
+      ],
+      "keywords": [
+        "Parainfluenza",
+        "PIV",
+        "Immunocompromised",
+        "Lower Respiratory Tract Infection",
+        "LRTI",
+        "COVID19",
+        "SARS-CoV-2",
+        "Coronavirus",
+        "Ansun"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 274,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1 and Cohort 2 Treatment",
+          "type": "EXPERIMENTAL",
+          "description": "DAS181 4.5mg qd x 7 OR 10 days",
+          "interventionNames": [
+            "Drug: DAS181"
+          ]
+        },
+        {
+          "label": "Cohort 1 and Cohort 2 Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo qd x 7 OR 10 days",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Cohort 3",
+          "type": "EXPERIMENTAL",
+          "description": "DAS181 4.5mg qd x 7 OR 10 days (≥ 40 kg) DAS181 2.5mg qd x 7 OR 10 days (\\< 40kg)",
+          "interventionNames": [
+            "Drug: DAS181 OL"
+          ]
+        },
+        {
+          "label": "Cohort 4",
+          "type": "EXPERIMENTAL",
+          "description": "DAS181 4.5mg qd x 7 OR 10 days",
+          "interventionNames": [
+            "Drug: DAS181 OL"
+          ]
+        },
+        {
+          "label": "DAS181 COVID-19 Treatment",
+          "type": "EXPERIMENTAL",
+          "description": "DAS181 4.5mg q12h x 7 OR 10 days",
+          "interventionNames": [
+            "Drug: DAS181 COVID-19"
+          ]
+        },
+        {
+          "label": "DAS181 COVID-19 Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo q12h x 7 OR 10 days",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DAS181",
+          "description": "DAS181 4.5mg nebulized qd x 7 OR 10 days",
+          "armGroupLabels": [
+            "Cohort 1 and Cohort 2 Treatment"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Placebo nebulized qd x 7 OR 10 days",
+          "armGroupLabels": [
+            "Cohort 1 and Cohort 2 Placebo",
+            "DAS181 COVID-19 Placebo"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "DAS181 COVID-19",
+          "description": "DAS181 4.5mg nebulized q12h/day x 7 OR 10 days",
+          "armGroupLabels": [
+            "DAS181 COVID-19 Treatment"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "DAS181 OL",
+          "description": "DAS181 4.5mg nebulized qd x 7 OR 10 days ≥ 40kg DAS181 2.5mg nebulized qd x 7 OR 10 days \\< 40kg",
+          "armGroupLabels": [
+            "Cohort 3",
+            "Cohort 4"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percent of subjects who Return to Room Air (RTRA) (main study)",
+          "description": "Removal of all oxygen support (with stable SpO2)",
+          "timeFrame": "by Day 28"
+        },
+        {
+          "measure": "Percent of subjects with improved COVID-19 Clinical Status Scale (sub-study)",
+          "timeFrame": "Day 14"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. At the time of randomization, requires supplemental oxygen ≥2 LPM due to hypoxemia.\n2. Immunocompromised, as defined by one or more of the following:\n\n   * Received an autologous or allogeneic hematopoietic stem cell transplantation (HSCT) at any time in the past\n   * Received a solid organ transplant at any time in the past\n   * Has been or is currently being treated with chemotherapy for hematologic malignancies (e.g., leukemia, myeloma, lymphoma) and/or solid tumor malignancies (e.g., lung, breast, brain cancer) at any time in the past\n   * Has an immunodeficiency due to congenital abnormality (only applicable to subjects age \\< 18 years old) or pre-term birth (only applicable to subjects age ≤ 2 years old)\n3. Has, within 3 days prior to randomization, a confirmed LRTI with a sialic acid dependent respiratory virus\n4. If female, subject must meet one of the following conditions:\n\n   * Not be of childbearing potential or\n   * Be of childbearing potential and have a negative urine/serum pregnancy test and agrees to practice an acceptable method of contraception\n5. Non-vasectomized males are required to practice effective birth control methods\n6. Capable of understanding and complying with procedures as outlined in the protocol\n7. Provides signed informed consent prior to the initiation of any screening or study-specific procedures\n\nFor COVID-19 sub study:\n\n1. Be ≥18 years of age\n2. Provide adequate medical history to permit accurate stratification (but health status may be healthy, high-risk conditions, or immunocompromised).\n3. Prior to SARS CoV 2 infection, has the ability to carry out self-care activities of daily living (basic ADL)\n4. Have lower respiratory tract infection (LRTI) confirmed by CT imaging, with or without contrast, to involve at least 2 lobes of the lung.\n5. Has laboratory-confirmation of the presence of SARS CoV 2 in the respiratory tract by at least one of the following samples\n6. Satisfy inclusion criteria #1, 4, 5, 6, 7 of the main study\n\nExclusion Criteria:\n\n1. Subjects may not be on hospice care or, in the opinion of the investigator, have a low chance of survival during the first 10 days of treatment\n2. Subjects with Alanine Aminotransferase (ALT), Aspartate Aminotransferase (AST), or Alkaline Phosphatase (ALP) ≥3x ULN and Total Bilirubin (TBILI) ≥2x ULN Note: Subjects with ALT/AST/ALP ≥ 3x ULN AND TB ≥2x ULN that have been chronically stable (for \\>1 year on more than one assessments) due to known liver pathology including malignancy (primary or metastasis), chronic medications, transplantation, or chronic infection will not be excluded\n3. Female subjects breastfeeding or planning to breastfeed at any time through 30 days after the last dose of study drug\n4. Subjects taking any other investigational drug used to treat pulmonary infection.\n5. Psychiatric or cognitive illness or recreational drug/alcohol use that, in the opinion of the principal investigator, would affect subject safety and/or compliance\n6. Subjects with known hypersensitivity to DAS181 and/or any of its components\n7. Subjects with severe sepsis due to either their baseline SAD-RV infection or a concurrent viral, bacterial, or fungal infection and meet at least one of the following criteria:\n\n   * Has evidence of vital organ failure outside of the lung (e.g., liver, kidney)\n   * Requires vasopressors to maintain blood pressure\n\nFor COVID-19 sub study:\n\n1. Subjects requiring invasive mechanical, Bi-PAP or CPAP ventilation at randomization.\n2. Subjects receiving any other investigational or empiric treatment for SARS-2-CoV (either as part of a clinical trial or under emergency approval (approved agents for the management of symptoms, e.g., fever, are permitted).\n3. Subjects who are known HIV-positive (and not undetectable at most recent HIV RNA assessment)\n4. Subjects who are currently taking immunomodulating biologics (e.g, interferons, interleukin)\n5. Subjects with severe sepsis due to either their SARS-CoV-2 infection or a concurrent viral, bacterial, or fungal infection and meeting at least one of the following criteria:\n\n   * Have evidence of vital organ failure outside of the lung (e.g., liver, kidney)\n   * Require vasopressors to maintain blood pressure\n6. Subjects meeting exclusion criteria #2, 3, 5 and 6 of the main study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Davis Health System",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Ann & Robert H. Lurie Children's Hospital of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa Health Care",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Medical Center",
+          "status": "RECRUITING",
+          "city": "Fairway",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "The Johns Hopkins Hospital",
+          "status": "WITHDRAWN",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Brigham and Women's Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University",
+          "status": "WITHDRAWN",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Cornell Medical College",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cincinnati Children's Hospital Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University",
+          "status": "WITHDRAWN",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center Health System",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor College of Medicine",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Health System",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Seattle Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Medical College Pulmonary Clinic",
+          "status": "COMPLETED",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Westmead Hospital",
+          "status": "TERMINATED",
+          "city": "Sydney",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Shanghai Pulmonary Hospital",
+          "status": "TERMINATED",
+          "city": "Yangpu",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "TERMINATED",
+          "city": "Seoul",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "TERMINATED",
+          "city": "Seoul",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "National Cheng Kung University Hospital",
+          "status": "TERMINATED",
+          "city": "Tainan",
+          "state": "Tainan",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018184",
+          "term": "Paramyxoviridae Infections"
+        },
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018701",
+          "term": "Mononegavirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

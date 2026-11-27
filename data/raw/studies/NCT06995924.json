@@ -1,0 +1,269 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06995924",
+      "briefTitle": "Improving Uptake of Surveillance in Colorectal Cancer Survivors Through Navigation and Web Education",
+      "officialTitle": "A Pilot Trial to Evaluate the Effectiveness of Navigation, Interactive Web Education, or the Combination of Both to Promote Guideline-Concordant Colorectal Cancer Surveillance Care"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-11-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-05-21",
+      "studyFirstSubmitQcDate": "2025-05-21",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This pilot clinical trial looks at whether patient navigation services, an interactive web education intervention, called Current Together After Cancer (CTAC), or both navigation and CTAC works to improve the uptake of surveillance in patients with stage I-III colorectal cancer (CRC). Post-treatment surveillance is critical to detect recurrence early, yet many CRC survivors do not receive recommended surveillance care. Surveillance is a complex process that includes laboratory tests, cross-sectional imaging, and endoscopic procedures. Patient navigation services, interactive web education, or a combination of both may improve surveillance care for patients with stage I-III colorectal cancer.",
+      "detailedDescription": "OUTLINE:\n\nPatients are assigned to 1 of 3 arms based on the clinic location they receive cancer care at.\n\nARM A: Patients receive access to navigation services, including education on surveillance care, reminders to complete care and assistance in scheduling surveillance, within 3 months of standard of care surgical resection for stage I-III CRC.\n\nARM B: Patients receive access to the CTAC intervention, which includes self-directed, interactive web-based education about surveillance and a checklist of care, within 3 months of standard of care surgical resection for stage I-III CRC.\n\nARM C: Patients receive access to navigation services, including education on surveillance care, reminders to complete care and assistance in scheduling surveillance, and access to the CTAC intervention, which includes self-directed, interactive web-based education about surveillance and a checklist of care, within 3 months of standard of care surgical resection for stage I-III CRC.\n\nPatients are followed up at 3 months post study-enrollment and 12-18 months after surgical resection."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stage I Colorectal Cancer AJCC v8",
+        "Stage II Colorectal Cancer AJCC v8",
+        "Stage III Colorectal Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 75,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (navigation)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive access to navigation services, in person, via telephone or via electronic conferencing platform, including education on surveillance care, reminders to complete care and assistance in scheduling surveillance, within 3 months of standard of care surgical resection.",
+          "interventionNames": [
+            "Other: Electronic Health Record Review",
+            "Behavioral: Patient Navigation",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Arm B (CTAC)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive access to the online CTAC intervention, which includes self-directed, interactive education about surveillance and a checklist of care, within 3 months of standard of care surgical resection.",
+          "interventionNames": [
+            "Other: Educational Intervention",
+            "Other: Electronic Health Record Review",
+            "Other: Internet-Based Intervention",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Arm C (navigation and CTAC)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive access to navigation services, in person, via telephone or via electronic conferencing platform, including education on surveillance care, reminders to complete care and assistance in scheduling surveillance, and access to the online CTAC intervention, which includes self-directed, interactive education about surveillance and a checklist of care, within 3 months of standard of care surgical resection.",
+          "interventionNames": [
+            "Other: Educational Intervention",
+            "Other: Electronic Health Record Review",
+            "Other: Internet-Based Intervention",
+            "Behavioral: Patient Navigation",
+            "Other: Survey Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Complete self-directed interactive education",
+          "armGroupLabels": [
+            "Arm B (CTAC)",
+            "Arm C (navigation and CTAC)"
+          ],
+          "otherNames": [
+            "Education for Intervention",
+            "Intervention by Education",
+            "Intervention through Education",
+            "Intervention, Educational"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A (navigation)",
+            "Arm B (CTAC)",
+            "Arm C (navigation and CTAC)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Internet-Based Intervention",
+          "description": "Receive access to CTAC",
+          "armGroupLabels": [
+            "Arm B (CTAC)",
+            "Arm C (navigation and CTAC)"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Patient Navigation",
+          "description": "Receive patient navigation services",
+          "armGroupLabels": [
+            "Arm A (navigation)",
+            "Arm C (navigation and CTAC)"
+          ],
+          "otherNames": [
+            "Patient Navigator Program"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A (navigation)",
+            "Arm B (CTAC)",
+            "Arm C (navigation and CTAC)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Completion of colonoscopy (stage I colorectal carcinoma patients)",
+          "timeFrame": "Up to 18 months post-surgical resection"
+        },
+        {
+          "measure": "Completing any colonoscopy, carcinoembryonic antigen tumor marker (CEA), and cross-sectional imaging (stage II-III colorectal carcinoma patients)",
+          "description": "Will compare rates of surveillance care completion 1-year (up to 18 months accounting for delays that may be due to inability accessing endoscopy) post-surgical resection across groups using chi-square tests. Will use a multivariable logistic regression model to test for factors that may be associated with increased or decreased surveillance care including patient-level demographic factors (e.g., age, sex, etc.) and available clinic-level factors (e.g., clinic size, etc.).",
+          "timeFrame": "Up to 18 months post-surgical resection"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 due to disease and clinic population\n* Stage I-III CRC survivor within 3 months post-surgical resection\n* Being seen at a participating clinic\n* Ability to understand and complete surveys in English",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Benaroya Research Institute at Virginia Mason",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

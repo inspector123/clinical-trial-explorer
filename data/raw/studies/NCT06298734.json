@@ -1,0 +1,237 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06298734",
+      "briefTitle": "High-Intensity Exercise and High-Fiber Diet for Immunotherapy Outcomes in Melanoma Patients: The DUO Trial",
+      "officialTitle": "Modulating Immune-Microbiome Axis Through High-Intensity Exercise and High-Fiber Diet for Immunotherapy Outcomes in Melanoma Patients: The DUO Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-07-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-03-01",
+      "studyFirstSubmitQcDate": "2024-03-01",
+      "studyFirstPostDateStruct": {
+        "date": "2024-03-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "World Cancer Research Fund International",
+          "class": "OTHER"
+        },
+        {
+          "name": "American Association for Cancer Research",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether high-intensity exercise and high-fiber diet are feasible and improve various health outcomes among participants with advanced melanoma receiving immunotherapy.\n\nThe names of the groups in this research study are:\n\n* High-Intensity Exercise (EX)\n* High-fiber Diet (DT)\n* Combined High-Intensity Exercise and High-Fiber Diet (COMB)\n* Attention Control (AC)",
+      "detailedDescription": "This single-center, four-arm, pilot randomized research study is to test if high-intensity exercise and high-fiber diet are feasible and effective in improving the gut microbiome health, immune function, physical fitness, treatment-related side effects, and treatment outcomes in participants with advanced melanoma receiving immunotherapy. Participants will be randomized into 1 of 4 study groups: Group A Exercise, Group B Diet, Group C Combined, and Group D Attention Control. Randomization means a participant will be placed into an intervention group by chance.\n\nThe information learned by doing this research may help determine whether participating in such lifestyle interventions are tolerable during immunotherapy and exert health benefits among melanoma participants.\n\nThe research study procedures include screening for eligibility, study visits, stool samples, blood tests, and questionnaires.\n\nParticipation in this study is expected to last up to a total of 9 weeks.\n\nIt is expected about 40 people will take part in this research study.\n\nThis study is sponsored by the World Cancer Research Fund International and American Association for Cancer Research."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Melanoma (Skin)",
+        "Skin Cancer",
+        "Advanced Melanoma"
+      ],
+      "keywords": [
+        "Melanoma",
+        "Skin Cancer",
+        "Advanced Melanoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group A: High-Intensity Exercise (EX)",
+          "type": "EXPERIMENTAL",
+          "description": "10 participants will complete:\n\n* In-office baseline visit.\n* Virtual exercise sessions 3x weekly.\n* Post-intervention in-office visit.",
+          "interventionNames": [
+            "Behavioral: Exercise Program"
+          ]
+        },
+        {
+          "label": "Group B: High-Fiber Diet (DT)",
+          "type": "EXPERIMENTAL",
+          "description": "10 participants will complete:\n\n* In-office baseline visit.\n* 1x weekly appointment with research staff to review to review diet adherence.\n* Post-intervention in-office visit.",
+          "interventionNames": [
+            "Behavioral: Diet Program"
+          ]
+        },
+        {
+          "label": "Group C: Combined High-Intensity Exercise and High-fiber Diet (COMB)",
+          "type": "EXPERIMENTAL",
+          "description": "10 participants will complete:\n\n* In-office baseline visit.\n* Virtual exercise sessions 3x weekly.\n* 1x weekly appointment with research staff via Zoom platform to review to review diet adherence. Diet appointment may be combined with exercise session appointment.\n* Post-intervention in-office visit.",
+          "interventionNames": [
+            "Behavioral: Exercise Program",
+            "Behavioral: Diet Program"
+          ]
+        },
+        {
+          "label": "Group D: Attention Control (AC)",
+          "type": "NO_INTERVENTION",
+          "description": "10 participants will complete:\n\n* In-office baseline visit.\n* Participants will receive a general healthy lifestyle guidebook.\n* Pot-intervention in-office visit."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Exercise Program",
+          "description": "A high-intensity interval training, aerobic exercise program virtually supervised, home-based, and appointment-based program under direct one-on-one supervision by a trained oncology exercise specialist. Sessions will be conducted via the Zoom platform. Participants will be provided with home stationary bike, heart rate monitor, blood pressure monitor. For participants who do not have a smart device, a Wi-Fi enabled tablet will be provided.",
+          "armGroupLabels": [
+            "Group A: High-Intensity Exercise (EX)",
+            "Group C: Combined High-Intensity Exercise and High-fiber Diet (COMB)"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Diet Program",
+          "description": "A virtual dietary consultation program supervised by trained research staff. Appointments will be conducted via the Zoom platform. Participants will receive an education handout at the baseline visit.",
+          "armGroupLabels": [
+            "Group B: High-Fiber Diet (DT)",
+            "Group C: Combined High-Intensity Exercise and High-fiber Diet (COMB)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of Participants Completing the Intervention Sessions",
+          "description": "The primary outcome is feasibility and will be assessed by the proportion of participants completing the intervention sessions with \\>70% completion considered feasible.",
+          "timeFrame": "Post-intervention (Week 10)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18 years.\n* Histologically diagnosed with melanoma.\n* Having been or newly receiving immunotherapy for at least one month.\n* Having a plan to continue immunotherapy for at least 8 weeks at the time of recruitment.\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-2, indicating the ability to fulfill physical fitness and function assessments.\n* Ability to understand and willingness to provide informed consent.\n\nExclusion Criteria:\n\n* Participating in ≥ 150 minutes of moderate-to-vigorous aerobic exercise per week over the past month.\n* Consuming ≥ 30 grams/day of dietary fiber over the past month.\n* Having chronic medical conditions that are clinically unstable or uncontrolled with medications, deemed high-risk for exercise. These include but are not limited to unstable cardiac diseases, uncontrolled diabetes, and bone metastases with imminent risk of fracture.\n* Having a high risk for noncompliance with study procedures. This will be determined by the study team based on the history of missed oncology appointments (i.e., ≥3 no-shows in 6 months) and poor responsiveness during recruitment (i.e., ≥3 unreturned contacts).\n* Patients who are non-English speaking and cannot complete the participant surveys.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

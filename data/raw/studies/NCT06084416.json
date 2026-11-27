@@ -1,0 +1,323 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06084416",
+      "briefTitle": "A Study of Sovilnesib in Subjects With Ovarian Cancer",
+      "officialTitle": "A Phase 1b Dose Optimization Study of Sovilnesib (an Oral KIF18A Inhibitor) in Subjects With Selected Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-04-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-11",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-10-10",
+      "studyFirstSubmitQcDate": "2023-10-10",
+      "studyFirstPostDateStruct": {
+        "date": "2023-10-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Volastra Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a phase 1b study to assess the safety, tolerability, pharmacokinetics (PK), and preliminary efficacy of sovilnesib at different dose levels to establish the optimal dose of sovilnesib in subjects with selected advanced solid tumors.",
+      "detailedDescription": "This is a phase 1b study of sovilnesib in subjects with advanced solid tumors. The focus of the proposed clinical study is to establish the optimal dose of sovilnesib for further clinical development.\n\nAn adaptive multi-cohort design will be used to assess the safety, tolerability, PK, and efficacy of multiple dose levels in parallel to establish the RP2D of sovilnesib.\n\nThe study will be conducted in two parts: Part 1 and Part 2. Part 1 is a randomized dose optimization phase in the biomarker-unselected platinum resistant HGSOC patient population. Part 2 is a randomized dose optimization phase in the p16 positive (biomarker-selected) platinum resistant HGSOC patient population. Depending on the emerging data of the Part 1 dose optimization stage, consideration will be given to initiate sub-study cohort(s) in other selected locally advanced or metastatic tumor types to provide additional safety, PK/PD and preliminary efficacy data. Early stopping rules for safety based on a Bayesian Toxicity Monitoring Design and for futility based on a Bayesian Efficacy Monitoring via Predictive Probability Design will be applied.\n\nSovilnesib will be given orally in 28-day cycles at selected dose levels of interest. Dosing will continue until disease progression, unacceptable toxicity, withdrawal of consent, or other stopping criteria are met."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "High Grade Serous Adenocarcinoma of Ovary",
+        "Fallopian Tube Cancer",
+        "Primary Peritoneal Carcinoma",
+        "Chromosomal Instability"
+      ],
+      "keywords": [
+        "KIF18A Inhibitor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 150,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Level 1",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive sovilnesib once daily at Dose Level 1 in 28-day cycles.",
+          "interventionNames": [
+            "Drug: Sovilnesib"
+          ]
+        },
+        {
+          "label": "Dose Level 2",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive sovilnesib once daily at Dose Level 2 in 28-day cycles.",
+          "interventionNames": [
+            "Drug: Sovilnesib"
+          ]
+        },
+        {
+          "label": "Dose Level 3",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive sovilnesib once daily at Dose Level 3 in 28-day cycles.",
+          "interventionNames": [
+            "Drug: Sovilnesib"
+          ]
+        },
+        {
+          "label": "Dose Level 4",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive sovilnesib once daily at Dose Level 4 in 28-day cycles.",
+          "interventionNames": [
+            "Drug: Sovilnesib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sovilnesib",
+          "description": "Sovilnesib tablets will be given orally.",
+          "armGroupLabels": [
+            "Dose Level 1",
+            "Dose Level 2",
+            "Dose Level 3",
+            "Dose Level 4"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determination of the Recommended Phase 2 Dose (RP2D) of Sovilnesib",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Frequency and duration of Serious Adverse Events (SAEs) graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) version 5.0",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Frequency and duration of Treatment-related Adverse Events (AEs) graded per NCI-CTCAE version 5.0",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Frequency and duration of Treatment-Emergent AEs (TEAEs) graded per NCI-CTCAE version 5.0",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Frequency of Dose Interruptions and Permanent Treatment Discontinuations",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "measure": "Objective Response Rate (ORR) as assessed by Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1",
+          "timeFrame": "Up to 24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* All Parts: Age ≥ 18 years, ECOG Performance Status ≤ 1, at least 1 site of measurable disease evaluable by CT scan or MRI per RECIST 1.1, able to take oral medication without alteration\n* Histologically confirmed locally advanced, inoperable, or metastatic tumor.\n* High Grade Serous Ovarian Cancer, Fallopian Tube or Primary Peritoneal Cancer - histologically confirmed; locally advanced, inoperable or metastatic; p16 positive (Part 2 only); platinum resistant (defined as radiographic progression/recurrence \\<180 days after last dose of ≥ 4 cycles of platinum containing therapy) or refractory; prior bevacizumab treatment, unless ineligible or intolerant; if germline and/or somatic BRCA1/2 mutation, previously treated with PARP-inhibitor (unless ineligible or intolerant).\n\nKey Exclusion Criteria:\n\n* Part 1 only: MSI-H, dMMR, POLE gene hotspot mutated, or known hypermutator phenotype\n* Endometrioid, clear cell, mucinous, sarcomatoid, low-grade/borderline ovarian tumor or mixed tumors containing any of the above histologies\n* Previously received KIF18A inhibitor\n* Leptomeningeal disease, or new or progressive CNS metastases or spinal cord compression\n* Cardiac parameters: MI, PE, CABG, severe/unstable angina or stroke ≤ 6 months, NYHA Class ≥ II, LVEF \\< 50%\n* Any gastrointestinal condition (e.g. malabsorption syndrome, surgical anastomosis, short bowel syndrome) that might affect the absorption of oral medications including the study drug",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "The University of Alabama at Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arkansas for Medical Sciences",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Hoag Memorial Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgia Cancer Center Augusta University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "OU Health Stephenson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "MUSC Hollings Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005185",
+          "term": "Fallopian Tube Neoplasms"
+        },
+        {
+          "id": "D043171",
+          "term": "Chromosomal Instability"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005184",
+          "term": "Fallopian Tube Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D002869",
+          "term": "Chromosome Aberrations"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D042822",
+          "term": "Genomic Instability"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

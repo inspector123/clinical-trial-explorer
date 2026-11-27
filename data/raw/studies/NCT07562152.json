@@ -1,0 +1,770 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07562152",
+      "briefTitle": "Atebimetinib + GnP as a First Line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
+      "officialTitle": "A Phase 3 Randomized, Open-Label Study of Atebimetinib in Combination With the Modified Gemcitabine and Nab-Paclitaxel Regimen Versus the Standard Gemcitabine and Nab-Paclitaxel Regimen for the Treatment of Patients With Metastatic Pancreatic Ductal Pancreatic Adenocarcinoma Cancer (MAPKeeper 301)",
+      "acronym": "MAPKeeper 301"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-06-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-04-20",
+      "studyFirstSubmitQcDate": "2026-04-24",
+      "studyFirstPostDateStruct": {
+        "date": "2026-05-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Immuneering Corporation",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of atebimetinib in combination with modified GnP compared with SOC GnP alone.",
+      "detailedDescription": "This is a global, randomized, open-label, Phase 3 study designed to evaluate whether treatment with atebimetinib plus a modified schedule of gemcitabine and nab-paclitaxel will improve overall survival compared with standard gemcitabine and nab-paclitaxel when given as first-line treatment in patients with metastatic pancreatic adenocarcinoma.\n\nPatients will be randomized to one of two arms: Arm A with atebimetinib + gemcitabine and nab-paclitaxel (modified dosing schedule) or Arm B with gemcitabine and nab-paclitaxel."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pancreatic Cancer",
+        "Pancreatic Cancer Metastatic",
+        "PDAC",
+        "PDAC - Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Ductal Adenocarcinoma",
+        "Pancreatic Adenocarcinoma Metastatic",
+        "Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "Pancreatic Adenocarcinoma"
+      ],
+      "keywords": [
+        "mitogen-activated protein kinase (MAPK)",
+        "MAPK",
+        "MEK",
+        "metastatic cancer",
+        "gemcitabine",
+        "nab-paclitaxel",
+        "nab-p",
+        "atebimetinib",
+        "KRAS",
+        "pan-RAS"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 570,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Atebimetinib + mGnP",
+          "type": "EXPERIMENTAL",
+          "description": "Atebimetinib in combination with modified gemcitabine and nab-paclitaxel for first line pancreatic adenocarcinoma",
+          "interventionNames": [
+            "Drug: Atebimetinib",
+            "Drug: mGnP"
+          ]
+        },
+        {
+          "label": "GnP",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Standard of care gemcitabine and nab-paclitaxel for first line pancreatic adenocarcinoma",
+          "interventionNames": [
+            "Drug: GnP"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Atebimetinib",
+          "description": "Once daily oral tablets",
+          "armGroupLabels": [
+            "Atebimetinib + mGnP"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "GnP",
+          "description": "Standard of care regimen for intravenous infusions of gemcitabine and nab-paclitaxel weekly for three weeks followed by one week without an infusion",
+          "armGroupLabels": [
+            "GnP"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "mGnP",
+          "description": "Biweekly intravenous infusions of chemotherapy (gemcitabine and nab-paclitaxel)",
+          "armGroupLabels": [
+            "Atebimetinib + mGnP"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival",
+          "description": "The OS of participants with atebimetinib in combination with mGnP versus GnP",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Must be ≥18 years of age\n* Must have confirmed diagnosis according to AJCC staging as follows:\n\n  * Metastatic pancreatic adenocarcinoma within 12 weeks prior to screening\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n* Participants must be treatment naive as follows:\n\n  * First-line PDAC participants will have received no previous systemic anti-cancer therapy\n* Must have evidence of measurable disease (at least one target lesion) per RECIST v1.1 criteria\n* Adequate organ function, hepatic function, coagulation studies and protocol determined clinical laboratory values\n\nExclusion Criteria:\n\n* Inability to swallow oral medications\n* Participant has squamous, adenosquamous, neuroendocrine (carcinoid, islet cell) or acinar pancreatic carcinoma\n* Participants with only locally advanced disease\n* Symptomatic, untreated, or actively progressing known central nervous system (CNS) metastases",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Clearview Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Huntsville",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Diego",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Poudre Valley Health Care, Inc",
+          "status": "RECRUITING",
+          "city": "Fort Collins",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers",
+          "status": "RECRUITING",
+          "city": "Lone Tree",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Hematology Oncology Associates of the Treasure Coast",
+          "status": "RECRUITING",
+          "city": "Port Saint Lucie",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - South",
+          "status": "RECRUITING",
+          "city": "Sarasota",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - North",
+          "status": "RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Cancer Specialists - East",
+          "status": "RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Piedmont Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Piedmont Healthcare",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Illinois Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Arlington Heights",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "OSF Medical Center",
+          "status": "RECRUITING",
+          "city": "Peoria",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center",
+          "status": "RECRUITING",
+          "city": "Fairway",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Maryland Oncology",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Missouri Cancer Associates",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Comprehensive Cancer Centers",
+          "status": "RECRUITING",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Regional Cancer Care",
+          "status": "RECRUITING",
+          "city": "Belleville",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Astera Cancer Care",
+          "status": "RECRUITING",
+          "city": "East Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "FirstHealth of the Carolinas",
+          "status": "RECRUITING",
+          "city": "Pinehurst",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Cancer Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Taylor Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Maumee",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Willamette Valley Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Avera Cancer Institute Research",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "West Cancer Center",
+          "status": "RECRUITING",
+          "city": "Germantown",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - West Texas",
+          "status": "RECRUITING",
+          "city": "Abilene",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Austin",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology Gulf Coast",
+          "status": "RECRUITING",
+          "city": "Webster",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Blue Ridge Cancer Care",
+          "status": "RECRUITING",
+          "city": "Blacksburg",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Mason Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Nepean Cancer Care Centre",
+          "status": "RECRUITING",
+          "city": "Kingswood",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Calvary Mater Newcastle",
+          "status": "RECRUITING",
+          "city": "Waratah",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Genesiscare",
+          "status": "RECRUITING",
+          "city": "Waratah",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Icon Cancer Centre - Chermside",
+          "status": "RECRUITING",
+          "city": "Chermside",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Princess Alexandra Hospital",
+          "status": "RECRUITING",
+          "city": "Woolloongabba",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cancer Research South Australia",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Bayside Health",
+          "status": "RECRUITING",
+          "city": "Frankston East",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Fiona Stanley Hospital",
+          "status": "RECRUITING",
+          "city": "Murdoch",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "One Clinical Research",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Institute of Clinical Oncology",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "state": "TB",
+          "country": "Georgia"
+        },
+        {
+          "facility": "Caucasus Medical Centre",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "state": "TB",
+          "country": "Georgia"
+        },
+        {
+          "facility": "LTD \"Multiprofile Clinic Consilium Medulla\"",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "state": "TB",
+          "country": "Georgia"
+        },
+        {
+          "facility": "SLK-Kliniken Heilbronn GMBH",
+          "status": "RECRUITING",
+          "city": "Heilbronn",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Elblandklinikum Riesa",
+          "status": "RECRUITING",
+          "city": "Riesa",
+          "state": "Saxony",
+          "country": "Germany"
+        },
+        {
+          "facility": "BKVMK",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "state": "BD",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Pankreasz Betegsegek Intezete, Semmelweis University",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "state": "BU",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Orszagos Onkologiai Intezet",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "state": "BU",
+          "country": "Hungary"
+        },
+        {
+          "facility": "University of Debrecen",
+          "status": "RECRUITING",
+          "city": "Debrecen",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Pratia MCM Kraków",
+          "status": "RECRUITING",
+          "city": "Krakow",
+          "country": "Poland"
+        },
+        {
+          "facility": "Pratia Poznań",
+          "status": "RECRUITING",
+          "city": "Poznan",
+          "country": "Poland"
+        },
+        {
+          "facility": "Pratia S.A.",
+          "status": "RECRUITING",
+          "city": "Wroclaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Futuremeds Wrocław",
+          "status": "RECRUITING",
+          "city": "Wroclaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "FutureMeds SRL - Galaţi",
+          "status": "RECRUITING",
+          "city": "Galati",
+          "state": "GL",
+          "country": "Romania"
+        },
+        {
+          "facility": "SC Sigmedical S.R.L",
+          "status": "RECRUITING",
+          "city": "Suceava",
+          "country": "Romania"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Regional Universitario de Málaga",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "state": "MA",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Instituto de Investigacion Sanitaria de Aragon (IIS-A)",
+          "status": "RECRUITING",
+          "city": "Zaragoza",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Hospitals Coventry and Warwickshire NHS Trust",
+          "status": "RECRUITING",
+          "city": "Coventry",
+          "state": "COV",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College London Hospitals",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "LND",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Imperial College Healthcare NHS",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "LND",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Scri Uk, Ltd",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "LND",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "state": "MAN",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

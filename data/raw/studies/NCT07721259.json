@@ -1,0 +1,224 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07721259",
+      "briefTitle": "A Vaccine (STEMVAC) for Improving Survival in Patients With Triple-Negative Breast Cancer and Moderate or Extensive Residual Cancer Burden",
+      "officialTitle": "A Multiantigen Vaccine (STEMVAC) for Adjuvant Treatment of Patients With Moderate or Extensive Residual Triple-Negative Breast Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-12-15",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-07-16",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-07-16",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-07-17",
+      "studyFirstSubmitQcDate": "2026-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "United States Department of Defense",
+          "class": "FED"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial evaluates whether a multi-antigen vaccine called STEMVAC improves disease-free survival after surgery in patients with triple-negative breast cancer (TNBC) and moderate or extensive residual cancer burden. TNBC has an aggressive clinical course and poorer disease-free survival compared to other subtypes. While patients who have no remaining tumor in the breast or lymph nodes after surgery have excellent long-term outcomes, patients with moderate or extensive residual cancer burden remain at high risk for early disease return and poorer prognosis. STEMVAC is designed to target proteins that tumor cells use when they become more aggressive and start to spread, and it is believed to work by boosting the immune system to recognize and destroy the invader tumor cells that are causing the disease. Giving STEMVAC after surgery may improve disease-free survival rates in TNBC patients with moderate or extensive residual cancer burden.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM A: Patients receive CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope plasmid deoxyribonucleic acid (DNA) vaccine (STEMVAC) with recombinant granulocyte-macrophage colony-stimulating factor (GM-CSF) intradermally (ID) every 3 weeks for 3 doses. Patients then receive booster vaccines ID 9 weeks after vaccine 3 and 18 weeks after booster 1. Patients also undergo collection of blood samples throughout the trial.\n\nARM B: Patients receive GM-CSF ID every 3 weeks for 3 doses. Patients then receive booster vaccines ID 9 weeks after vaccine 3 and 18 weeks after booster 1. Patients also undergo collection of blood samples throughout the trial.\n\nAfter completion of study treatment, patients are followed up at 3 weeks after their last vaccination and then every 6 months for 3 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anatomic Stage I Breast Cancer AJCC v8",
+        "Anatomic Stage II Breast Cancer AJCC v8",
+        "Anatomic Stage III Breast Cancer AJCC v8",
+        "Triple-Negative Breast Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (STEMVAC, GM-CSF)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive STEMVAC with GM-CSF ID every 3 weeks for 3 doses. Patients then receive booster vaccines ID 9 weeks after vaccine 3 and 18 weeks after booster 1. Patients also undergo collection of blood samples throughout the trial.",
+          "interventionNames": [
+            "Biological: CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+            "Drug: Recombinant Granulocyte-Macrophage Colony-Stimulating Factor",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Arm B (GM-CSF)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive GM-CSF ID every 3 weeks for 3 doses. Patients then receive booster vaccines ID 9 weeks after vaccine 3 and 18 weeks after booster 1. Patients also undergo collection of blood samples throughout the trial.",
+          "interventionNames": [
+            "Drug: Recombinant Granulocyte-Macrophage Colony-Stimulating Factor",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+          "description": "Given ID",
+          "armGroupLabels": [
+            "Arm A (STEMVAC, GM-CSF)"
+          ],
+          "otherNames": [
+            "CD105/Yb-1/SOX2/CDH3/MDM2 Plasmid Vaccine",
+            "STEMVAC",
+            "STEMVAC Th1 Polyepitope Plasmid-based Vaccine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Recombinant Granulocyte-Macrophage Colony-Stimulating Factor",
+          "description": "Given ID",
+          "armGroupLabels": [
+            "Arm A (STEMVAC, GM-CSF)",
+            "Arm B (GM-CSF)"
+          ],
+          "otherNames": [
+            "Colony-Stimulating Factor, Granulocyte-Macrophage",
+            "CSF 39300",
+            "CSF 39300/GM-CSF",
+            "CSF-GM (Hoechst)",
+            "GM CSF",
+            "GM-CSF",
+            "GM-CSF (Schering)",
+            "GMCSF",
+            "Recombinanr Colony-Stimulating Factor 2",
+            "Recombinant Colony-Stimulating Factor 2"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood samples",
+          "armGroupLabels": [
+            "Arm A (STEMVAC, GM-CSF)",
+            "Arm B (GM-CSF)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Invasive breast cancer free survival (IBCFS)",
+          "description": "Kaplan-Meier curves will be generated with median estimation and 95% confidence interval, and log-rank tests will be conducted to compare the survival difference between groups. Will calculate the 3-year IBCFS rate with a 95% confidence interval from Kaplan-Meier methods using Greenwood standard errors.",
+          "timeFrame": "Time from randomization to local or distant recurrence or death, assessed up to 3 years"
+        },
+        {
+          "measure": "Dynamics and characteristics of circulating tumor deoxyribonucleic acid (ctDNA)",
+          "description": "Through serial ctDNA evaluation, each sample will be assessed for ctDNA detectability and, if detectable, total ctDNA mass (continuous variable, as reported by the assay platform) will be calculated. ctDNA detectability and quantitative ctDNA measures will be summarized descriptively by timepoint and study arm, and changes over time will be evaluated using methods appropriate to the final endpoint definition, data distribution, and repeated-measures structure of the data. Associations with IBCFS will also be explored. Copy number variants (including aneuploidy, chromosome-level gains, losses, and amplifications, as defined by the final assay methodology) will also be tracked and tabulated, and changes over time will be evaluated descriptively in both study arms.",
+          "timeFrame": "Up to 3 weeks after last vaccination"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* At least 18 years of age\n* Eastern Cooperative Oncology Group (ECOG) performance status score of ≤ 2\n* Triple-negative breast cancer as determined by the treating oncologist\n* Completed standard of care neoadjuvant chemotherapy in the opinion of their treating oncologist\n* Patients whose tumors progress on neoadjuvant therapy may be enrolled\n* No clinical evidence of local or distant recurrence\n* Plan to receive standard of care adjuvant directed therapy\n* Completed standard of care locoregional treatment, including definitive breast and lymph node surgery followed by standard radiation therapy, if recommended\n* Residual cancer burden (RCB) index 2 or 3 as calculated per routine anatomic pathology clinical standards\n* Absolute neutrophil count (ANC) ≥ 800/μL (within 30 days of first study vaccine administration)\n* Hemoglobin (Hgb) ≥ 8 g/dL (within 30 days of first study vaccine administration)\n* Platelets ≥ 75,000/ μL (within 30 days of first study vaccine administration)\n* Total bilirubin ≤ 1.5 x institutional upper limit of normal (ULN), except patients with Gilbert's syndrome, in whom total bilirubin must be \\< 3.0 mg/dL (within 30 days of first study vaccine administration)\n* Aspartate aminotransferase (AST)/alanine aminotransferase (ALT) ≤ 1.5 x institutional ULN (within 30 days of first study vaccine administration)\n* Creatinine ≤ 1.5 x ULN mg/dL or creatinine clearance \\> 60 mL/min (within 30 days of first study vaccine administration)\n* At least 28 days post systemic steroids prior to enrollment, unless used as part of prophylaxis to prevent intravenous (IV) contrast reactions.\n\n  * Topical, ocular, intra-articular, intranasal, inhalational corticosteroids (with minimal systemic absorption) are allowed\n* Must have recovered from major infections and/or surgical procedures; and in the opinion of the investigator, not have any significant active concurrent medical illnesses or condition precluding protocol treatment\n* Patients of child-bearing potential must agree to use dual methods of contraception and have a negative urine pregnancy test at screening, and male patients must use an effective barrier method of contraception if sexually active with a person of child-bearing potential. Acceptable methods of contraception are abstinence, condoms with contraceptive foam, oral, implantable or injectable contraceptives, contraceptive patch, intrauterine device, diaphragm with spermicidal gel, or a sexual partner who is surgically sterilized or post-menopausal\n\nExclusion Criteria:\n\n* Toxicities related to prior exposure to immune checkpoint inhibitors for which immune checkpoint inhibitors cannot be safely continued as determined by study investigator\n* Germline BRCA1 or BRCA2 mutations with adjuvant olaparib planned within the study period\n\n  * NOTE: If olaparib is not planned, then these patients are eligible\n* Any known cardiac conditions:\n\n  * Symptomatic restrictive cardiomyopathy\n  * Dilated cardiomyopathy\n  * Unstable angina within 4 months prior to enrollment\n  * New York Heart Association functional class III-IV heart failure on active treatment\n  * Symptomatic pericardial effusion\n* Autoimmune disease requiring active systemic treatment\n* Known hypersensitivity reaction to the GM-CSF adjuvant; any known contra-indication to GM-CSF\n* Pregnant or breast feeding\n* Known history of human immunodeficiency virus (HIV) infection, hepatitis B (e.g., hepatitis B virus surface antigen \\[HBsAg\\] reactive), or hepatitis C (e.g., hepatitis C virus \\[HCV\\] ribonucleic acid \\[RNA\\] is detected)\n* Major surgery within the 4 weeks prior to initiation of first study vaccine\n* Enrollment in any other clinical protocol or investigational trial that involves concurrent administration of experimental therapy and/or therapeutic devices, or investigational drug. Patients who completed prior clinical trials (such as neoadjuvant treatment, surgery or radiation trials) and are on long term follow up are permitted",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D064726",
+          "term": "Triple Negative Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

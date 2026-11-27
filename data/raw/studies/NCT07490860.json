@@ -1,0 +1,204 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07490860",
+      "briefTitle": "A Restorative Justice-Based Lung Cancer Screening Decision-Making Support Intervention Tailored for Black Individuals to Increase Lung Cancer Screening Among Black Community Members, RESTORE Trial",
+      "officialTitle": "Integrating Restorative Practices to Enhance Shared Decision-Making and Uptake of Lung Cancer Screening in Black Community Members (RESTORE)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-03-10",
+      "studyFirstSubmitQcDate": "2026-03-18",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "AstraZeneca",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "Go2 Foundation",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial develops and studies whether a restorative justice-based lung cancer screening (LCS) decision-making support intervention tailored for Black individuals increases LCS among Black community members. Lung cancer remains the leading cause of cancer deaths among Black men and women. LCS with yearly low-dose chest computed tomography (CT) is recommended for people with current or recent tobacco use (within 15 years) who are aged 50-80 with at least a 20 pack-year smoking history. LCS lowers lung cancer death by 20%; however, data shows that LCS completion remains low among minority groups in the United States. The restorative justice-based LCS decision-making support intervention in this trial has been specifically tailored to meet the needs of Black individuals. It is designed to reduce racial unfairness by promoting trust, shared understanding, and empowerment in clinical decision making while addressing the social and historical circumstances of health inequalities. This may be an effective way to increase LCS among Black community members.",
+      "detailedDescription": "OUTLINE:\n\nParticipants attend an in-person restorative justice-based LCS decision-making support session over 2-3 hours on study.\n\nAfter completion of study intervention, participants may be followed up at 90 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "SCREENING",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 45,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Screening [Lung cancer screening (LCS) decision-making support session]",
+          "type": "EXPERIMENTAL",
+          "description": "Participants attend an in-person restorative justice-based LCS decision-making support session over 2-3 hours on study.",
+          "interventionNames": [
+            "Other: Educational Intervention",
+            "Other: Survey Administration",
+            "Other: Interview",
+            "Other: Electronic Health Record Review"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Attend LCS decision-making support session",
+          "armGroupLabels": [
+            "Screening [Lung cancer screening (LCS) decision-making support session]"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening [Lung cancer screening (LCS) decision-making support session]"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Interview",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening [Lung cancer screening (LCS) decision-making support session]"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Screening [Lung cancer screening (LCS) decision-making support session]"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Intervention acceptability",
+          "description": "Assessed using the Acceptability of Intervention Measure (AIM). The AIM will be summarized and presented as a range of scores from 1 (low acceptability/appropriateness) to 5 (high acceptability/appropriateness).",
+          "timeFrame": "At post-intervention (Day 1)"
+        },
+        {
+          "measure": "Lung cancer screening knowledge",
+          "description": "Will be assessed using the Lung Cancer Screening Knowledge 7 question score. Pre- and post-intervention responses will be compared via Chochran-Mantel-Haenszel and Friedman tests.",
+          "timeFrame": "At pre- and post-intervention (both on Day 1)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Identify as Black or African American\n* Between ages 50-77\n* Self-reported 20-pack year smoking history\n* Ongoing commercial tobacco use within the past 15 years\n* Proficiency in the English language\n\nExclusion Criteria:\n\n* Has a documented chest CT within the past one year\n* Personal history of lung cancer or symptoms associated with lung cancer",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "50 Years",
+      "maximumAge": "77 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

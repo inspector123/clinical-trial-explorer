@@ -1,0 +1,622 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07405164",
+      "briefTitle": "Extension Study for Participants in Studies That Include Belzutifan (MK-6482-043/LITESPARK-043)",
+      "officialTitle": "A Multicenter, Open-label, Phase 3 Extension Study to Evaluate the Long-term Efficacy and Safety in Participants Who Are Currently on Treatment in a Belzutifan Study (LITESPARK-043)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-03-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2034-04-22",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2034-04-22",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-02-05",
+      "studyFirstSubmitQcDate": "2026-02-05",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Merck Sharp & Dohme LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Researchers are looking for new ways to treat advanced solid tumors and von Hippel-Lindau (VHL)-related tumors:\n\n* Advanced means the cancer has spread to other parts of the body (metastatic) or cannot be removed with surgery\n* Solid tumors are cancers mostly in body organs and tissues, not in the blood or other body liquids\n* VHL-related tumors are tumors caused by VHL disease. VHL disease is passed down from parents to children and people with VHL disease have a higher chance of getting certain types of cancer\n\nResearchers want to learn about the long-term effects of a trial medicine called belzutifan. Belzutifan, also called MK-6482, is designed to block a protein that helps tumors grow and survive. This is an extension trial, which means only people who were in certain other belzutifan trials (called parent trials) may be able to join. The goal of this trial is to learn how long people live after they start taking belzutifan."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Von Hippel-Lindau Disease",
+        "Malignant Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 450,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort A: Belzutifan Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants on active treatment assigned to belzutifan monotherapy in a parent study are transitioned to this extension study. Participants will continue the same dose and frequency of intervention as they were receiving in the parent study at the time of the transition. Treatment will continue until progressive disease (PD), unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "interventionNames": [
+            "Drug: Belzutifan"
+          ]
+        },
+        {
+          "label": "Cohort B: Belzutifan Combination Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants on active treatment assigned to a belzutifan combination therapy in a parent study are transitioned to this extension study. Participants will continue the same dose and frequency of intervention as they were receiving in the parent study at the time of the transition. Treatment will continue until PD, unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "interventionNames": [
+            "Drug: Belzutifan",
+            "Drug: Nivolumab",
+            "Drug: Lenvatinib",
+            "Drug: Cabozantinib"
+          ]
+        },
+        {
+          "label": "Cohort C: Non-Belzutifan Therapy",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants on active treatment assigned to a non-belzutifan therapy in a parent study are transitioned to this extension study. Participants will continue the same dose and frequency of intervention as they were receiving in the parent study at the time of the transition. Treatment will continue until PD, unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "interventionNames": [
+            "Drug: Lenvatinib",
+            "Drug: Cabozantinib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Belzutifan",
+          "description": "Belzutifan is administered orally at 120 mg once daily (qd) OR 200 mg qd until progressive disease (PD), unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "armGroupLabels": [
+            "Cohort A: Belzutifan Monotherapy",
+            "Cohort B: Belzutifan Combination Therapy"
+          ],
+          "otherNames": [
+            "MK-6482, PT2977, WELIREG"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Nivolumab",
+          "description": "Nivolumab is administered intravenously at 480 mg until PD, unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "armGroupLabels": [
+            "Cohort B: Belzutifan Combination Therapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Lenvatinib",
+          "description": "Lenvatinib is administered orally at 20 mg qd until PD, unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "armGroupLabels": [
+            "Cohort B: Belzutifan Combination Therapy",
+            "Cohort C: Non-Belzutifan Therapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cabozantinib",
+          "description": "Cabozantinib is administered orally at 60 mg qd until PD, unacceptable toxicity, withdrawal of consent, death, investigator decision, or study termination.",
+          "armGroupLabels": [
+            "Cohort B: Belzutifan Combination Therapy",
+            "Cohort C: Non-Belzutifan Therapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Cohort A and Cohort B: Overall Survival (OS)",
+          "description": "Overall survival is defined as the time from randomization or the first dose of any study intervention in the parent study to death due to any cause.",
+          "timeFrame": "Up to approximately 7 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nThe main inclusion criteria include but are not limited to the following:\n\n* Participants with advanced solid tumors or von Hippel-Lindau-related neoplasms who are participating in belzutifan-containing studies and on active treatment in a belzutifan parent study.\n\nExclusion Criteria:\n\nThe main exclusion criteria include but are not limited to the following:\n\n* Has an on-going serious adverse event in the parent study, unless no longer hospitalized and considered clinically stable.\n* Is currently on a dose interruption due to an Adverse Event (AE) in the parent study; once treatment has been resumed in the parent study, the participant is eligible to enroll.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Beth Israel Deaconess Medical Center ( Site 0107)",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute ( Site 0105)",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Center ( Site 0108)",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Hospital of the University of Pennsylvania Perelman Center for Advanced Medicine ( Site 0100)",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center ( Site 0101)",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners ( Site 7000)",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "START San Antonio ( Site 0104)",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center ( Site 0106)",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "St George Hospital-Oncology Clinical Research Unit ( Site 2701)",
+          "status": "RECRUITING",
+          "city": "Kogarah",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Westmead Hospital ( Site 2703)",
+          "status": "RECRUITING",
+          "city": "Sydney",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Frankston Hospital-Oncology and Haematology ( Site 2705)",
+          "status": "RECRUITING",
+          "city": "Frankston",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "One Clinical Research ( Site 2704)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "UZ Leuven ( Site 0900)",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "state": "Vlaams-Brabant",
+          "country": "Belgium"
+        },
+        {
+          "facility": "BP - A Beneficencia Portuguesa de São Paulo ( Site 0200)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Jewish General Hospital ( Site 0001)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "James Lind Centro de Investigacion del Cancer ( Site 0304)",
+          "status": "RECRUITING",
+          "city": "Temuco",
+          "state": "Araucania",
+          "country": "Chile"
+        },
+        {
+          "facility": "CIDO SpA ( Site 0305)",
+          "status": "RECRUITING",
+          "city": "Temuco",
+          "state": "Araucania",
+          "country": "Chile"
+        },
+        {
+          "facility": "IC La Serena Research ( Site 0306)",
+          "status": "RECRUITING",
+          "city": "La Serena",
+          "state": "Coquimbo Region",
+          "country": "Chile"
+        },
+        {
+          "facility": "Fundación Arturo López Pérez ( Site 0300)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Oncovida ( Site 0303)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "Bradfordhill ( Site 0301)",
+          "status": "RECRUITING",
+          "city": "Santiago",
+          "state": "Region M. de Santiago",
+          "country": "Chile"
+        },
+        {
+          "facility": "ONCOCENTRO APYS ( Site 0302)",
+          "status": "RECRUITING",
+          "city": "Viña del Mar",
+          "state": "Valparaiso",
+          "country": "Chile"
+        },
+        {
+          "facility": "Fakultni nemocnice Olomouc-Onkologicka klinika ( Site 1000)",
+          "status": "RECRUITING",
+          "city": "Olomouc",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Herlev and Gentofte Hospital ( Site 1200)",
+          "status": "RECRUITING",
+          "city": "Herlev",
+          "state": "Capital Region",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Tampereen yliopistollinen sairaala ( Site 1305)",
+          "status": "RECRUITING",
+          "city": "Tampere",
+          "state": "Pirkanmaa",
+          "country": "Finland"
+        },
+        {
+          "facility": "Hôpitaux Universitaires de Strasbourg ( Site 1702)",
+          "status": "RECRUITING",
+          "city": "Strasbourg",
+          "state": "Bas-Rhin",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Claudius Regaud ( Site 1703)",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "state": "Haute-Garonne",
+          "country": "France"
+        },
+        {
+          "facility": "Gustave Roussy ( Site 1701)",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "state": "Val-de-Marne",
+          "country": "France"
+        },
+        {
+          "facility": "Országos Onkológiai Intézet-Urogenitális Tumorok és Klinikai Farmakológiai Osztály ( Site 1501)",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Rambam Health Care Campus ( Site 1600)",
+          "status": "RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Hadassah Medical Center ( Site 1604)",
+          "status": "RECRUITING",
+          "city": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "Rabin Medical Center ( Site 1602)",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sheba Medical center ( Site 1601)",
+          "status": "RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "Sourasky Medical Center ( Site 1603)",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Toranomon Hospital ( Site 3100)",
+          "status": "RECRUITING",
+          "city": "Minato",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyushu University Hospital ( Site 3101)",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tokushima University Hospital ( Site 3102)",
+          "status": "RECRUITING",
+          "city": "Tokushima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Maastricht Universitair Medisch Centrum - MUMC ( Site 1900)",
+          "status": "RECRUITING",
+          "city": "Maastricht",
+          "state": "Limburg",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Nederlands Kanker Instituut Antoni van Leeuwenhoek (NKI AVL) ( Site 1901)",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "state": "North Holland",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Isala, locatie Zwolle ( Site 1902)",
+          "status": "RECRUITING",
+          "city": "Zwolle",
+          "state": "Overijssel",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Auckland City Hospital ( Site 3000)",
+          "status": "RECRUITING",
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        {
+          "facility": "Centrum Onkologii im. Prof. Franciszka Lukaszczyka ( Site 2000)",
+          "status": "RECRUITING",
+          "city": "Bydgoszcz",
+          "state": "Kuyavian-Pomeranian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie ( Site 2002)",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "state": "Masovian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Ivanovo Regional Oncology Dispensary ( Site 2102)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ivanovo",
+          "state": "Ivanovo Oblast",
+          "country": "Russia"
+        },
+        {
+          "facility": "N.N. Blokhin NMRCO ( Site 2101)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Moscow",
+          "state": "Moscow",
+          "country": "Russia"
+        },
+        {
+          "facility": "Russian Scientific Center of Radiology and Surgical Technologies ( Site 2100)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Saint Petersburg",
+          "state": "Sankt-Peterburg",
+          "country": "Russia"
+        },
+        {
+          "facility": "Samsung Medical Center ( Site 2902)",
+          "status": "RECRUITING",
+          "city": "Gangnam",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System ( Site 2901)",
+          "status": "RECRUITING",
+          "city": "Seodaemun-gu",
+          "state": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center ( Site 2900)",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron ( Site 2300)",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre ( Site 2301)",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital ( Site 2800)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "ME І.І. Mechnykov Dnipro Regional Clinical Hospital ( Site 2601)",
+          "status": "RECRUITING",
+          "city": "Dnipropetrovsk",
+          "state": "Dnipropetrovsk Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "CNCE Precarpathian Clinical Oncologic Center ( Site 2600)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ivano-Frankivsk",
+          "state": "Ivano-Frankivsk Oblast",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "The Beatson West of Scotland Cancer Centre ( Site 2505)",
+          "status": "RECRUITING",
+          "city": "Glasgow",
+          "state": "Glasgow City",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Bartholomew's Hospital ( Site 2500)",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "London, City of",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "ROYAL MARSDEN HOSPITAL (CHELSEA) ( Site 2502)",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "London, City of",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Imperial College Healthcare NHS Trust, Charing Cross Hospital ( Site 2504)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "London",
+          "state": "London, City of",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust ( Site 2501)",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006623",
+          "term": "von Hippel-Lindau Disease"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020752",
+          "term": "Neurocutaneous Syndromes"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D000798",
+          "term": "Angiomatosis"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D000072661",
+          "term": "Ciliopathies"
+        },
+        {
+          "id": "D000015",
+          "term": "Abnormalities, Multiple"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

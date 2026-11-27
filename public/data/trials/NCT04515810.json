@@ -1,0 +1,279 @@
+{
+  "id": "NCT04515810",
+  "title": "Mobile Health Application (PACT) to Improve Engagement in Advance Care Planning",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "NA",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Locally Advanced Malignant Solid Neoplasm",
+    "Metastatic Malignant Solid Neoplasm",
+    "Recurrent Hematologic Malignancy",
+    "Refractory Hematologic Malignancy"
+  ],
+  "conditionGroups": [
+    "several-or-unspecified-cancers"
+  ],
+  "meshTerms": [
+    "Neoplasm Metastasis",
+    "Hematologic Neoplasms",
+    "Death",
+    "Neoplasms"
+  ],
+  "keywords": [
+    "Advance Care Planning",
+    "Advance Directives",
+    "End-of-Life",
+    "Cancer"
+  ],
+  "interventionNames": [
+    "Internet-Based Intervention",
+    "Best Practice",
+    "Telephone-Based Intervention",
+    "Questionnaire Administration",
+    "Post-intervention qualitative feedback interview"
+  ],
+  "summaryExcerpt": "This clinical trial tests a new mobile health application (app) called Planning Advance Care Together (PACT) to help people with cancer talk about and plan for advance care planning (the care they would want if they were unable to…",
+  "leadSponsor": {
+    "id": "fred-hutchinson-cancer-center",
+    "name": "Fred Hutchinson Cancer Center",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 400,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": true,
+  "siteCount": 4,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-08-17",
+  "statusVerified": "2026-08",
+  "notes": [],
+  "officialTitle": "Planning Advance Care Together (PACT) to Improve Engagement in Advance Care Planning",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT04515810",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This clinical trial tests a new mobile health application (app) called Planning Advance Care Together (PACT) to help people with cancer talk about and plan for advance care planning (the care they would want if they were unable to communicate) with their loved ones and doctors. The development of the PACT mobile app may help future patients incorporate their social network (typically, but not exclusively, family) into the advance care planning process.",
+  "detailedDescription": "OUTLINE: Patients and support persons are randomized to 1 of 2 arms.\n\nARM I: Participants use PACT mHealth app for up to 4 weeks and receive one check-in call on study.\n\nARM II: Participants engage in standard care with no modifications for up to 4 weeks.\n\nAfter completion of study intervention, participants are followed up at 3 and 6 months.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* PATIENT: Diagnosis of poor prognosis advanced cancer defined as locally advanced or metastatic solid cancer and/or disease progression following at least first line systemic therapy and/or relapsed or refractory hematologic cancer.\n* PATIENT: Have internet access through a computer or a mobile device; the principal investigator (PI) will ensure that those who have access to a computer or mobile device have access to a computer or mobile device with internet access to ensure they can complete study procedures.\n* PATIENT: The ability to provide informed consent.\n* PATIENT: Identification of a loved support person if one is available; patients who are unable to identify a support person willing to participate with them will be allowed to continue in the study on their own.\n* PATIENT: 18 years of age or older.\n* SUPPORT PERSON: The person (family member or friend) whom the patient indicates being a support person.\n* SUPPORT PERSON: English speaking.\n* SUPPORT PERSON: 18 years of age or older and able to provide informed consent.\n* PROVIDER: Current clinical practice and/or research with advanced cancer patients.\n* PROVIDER: A history of 3+ years working with advanced cancer patients.\n* PROVIDER: 18 years of age or older. Providers across disciplines (e.g., social work, oncology) will be enrolled.\n\nExclusion Criteria:\n\n* PATIENT: Not fluent in English.\n* PATIENT: Severely cognitively impaired (as measured by Short Portable Mental Status Questionnaire scores of \\>= 6) to be delivered by trained study research staff during screening.\n* PATIENT: Too ill or weak to complete the interviews (as judged by the interviewer).\n* PATIENT: Currently receiving hospice at the time of enrollment.\n* PATIENT: Children and young adults under age 18.",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "masking": "DOUBLE",
+    "maskedParties": [
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+    ],
+    "primaryPurpose": "HEALTH_SERVICES_RESEARCH"
+  },
+  "arms": [
+    {
+      "label": "Arm I (PACT)",
+      "type": "EXPERIMENTAL",
+      "description": "Participants use PACT mHealth app for up to 4 weeks and receive one check-in call on study."
+    },
+    {
+      "label": "Arm II (standard care)",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "Participants engage in standard care with no modifications for up to 4 weeks."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Internet-Based Intervention",
+      "type": "OTHER",
+      "description": "Use smartphone application",
+      "otherNames": [],
+      "armLabels": [
+        "Arm I (PACT)"
+      ]
+    },
+    {
+      "name": "Best Practice",
+      "type": "OTHER",
+      "description": "Engage in standard care",
+      "otherNames": [
+        "standard of care",
+        "standard therapy"
+      ],
+      "armLabels": [
+        "Arm II (standard care)"
+      ]
+    },
+    {
+      "name": "Telephone-Based Intervention",
+      "type": "OTHER",
+      "description": "Receive check-in call",
+      "otherNames": [],
+      "armLabels": [
+        "Arm I (PACT)"
+      ]
+    },
+    {
+      "name": "Questionnaire Administration",
+      "type": "OTHER",
+      "description": "Ancillary studies",
+      "otherNames": [],
+      "armLabels": [
+        "Arm I (PACT)",
+        "Arm II (standard care)"
+      ]
+    },
+    {
+      "name": "Post-intervention qualitative feedback interview",
+      "type": "OTHER",
+      "description": "Post-intervention qualitative feedback interview (with a subset of patients and support persons)",
+      "otherNames": [],
+      "armLabels": [
+        "Arm I (PACT)"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Feasibility: Accrual rates [Patients]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Feasibility: Accrual rates [Support persons]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Feasibility: Rates of intervention completion [Patients]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Feasibility: Rates of intervention completion [Support persons]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Acceptability of the PACT application: Acceptability E-Scale [Patients]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Acceptability of the PACT application: Acceptability E-Scale [Support persons]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Usability of the PACT application: System Usability Scale (SUS) [Patients]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "Usability of the PACT application: System Usability Scale (SUS) [Support persons]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "User satisfaction [Patients]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "User satisfaction [Support persons]",
+      "timeFrame": "At 3 months post-randomization"
+    },
+    {
+      "measure": "User engagement as measured by number of views [Patients]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "User engagement as measured by number of views [Support persons]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "User engagement as measured by time spent on app [Patients]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "User engagement as measured by time spent on app [Support persons]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "Change in level of engagement in advance care planning [Patients]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "Change in level of engagement in advance care planning [Patients]",
+      "timeFrame": "Baseline to 6 months post-intervention"
+    },
+    {
+      "measure": "Change in level of engagement in advance care planning [Support persons]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "Change in level of engagement in advance care planning [Support persons]",
+      "timeFrame": "Baseline to 6 months post-intervention"
+    },
+    {
+      "measure": "Change in documentation of advance care planning conversations [Patients]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "Change in documentation of advance care planning conversations [Patients]",
+      "timeFrame": "Baseline to 6 months post-intervention"
+    },
+    {
+      "measure": "Change in documentation of advance care planning conversations [Support persons]",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "Change in documentation of advance care planning conversations [Support persons]",
+      "timeFrame": "Baseline to 6 months post-intervention"
+    },
+    {
+      "measure": "Change in completion of advance directives",
+      "timeFrame": "Baseline to 3 months post-intervention"
+    },
+    {
+      "measure": "Change in completion of advance directives",
+      "timeFrame": "Baseline to 6 months post-intervention"
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "national-cancer-institute-nci",
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+    }
+  ],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutch/University of Washington Cancer Consortium",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 4
+    }
+  ],
+  "startDate": {
+    "value": "2025-02-18",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2027-05-31",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2027-08-31",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2020-08-17",
+  "hasResults": false
+}

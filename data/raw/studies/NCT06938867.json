@@ -1,0 +1,265 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06938867",
+      "briefTitle": "Phase 1b/2a Randomized Double-blind Study to Investigate Safety Tolerability PK PD Preliminary Efficacy of Oral Administration of SNIPR001 in Patients With Hematologic Malignancy Scheduled for Allogeneic Hematopoietic Stem-Cell Transplant Receiving FQ Prophylaxis & Harboring FQR Ecoli Pre-Transplant",
+      "officialTitle": "A Phase 1b/2a, Randomized, Double-blind Study to Investigate Safety, Tolerability, PK, PD, and Preliminary Efficacy of Oral Administration of SNIPR001 in Patients With Hematologic Malignancy Scheduled for Allogeneic Hematopoietic Stem-Cell Transplantation Receiving Fluoroquinolone Prophylaxis and Harboring Fluoroquinolone-Resistant Escherichia Coli Pre-Transplant"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2024-12-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-10",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-04-04",
+      "studyFirstSubmitQcDate": "2025-04-21",
+      "studyFirstPostDateStruct": {
+        "date": "2025-04-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "SNIPR Biome Aps.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "U.S. Health and Human Services and Biomedical Advanced Research and Development Authority",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "The European Commission's DG Health Emergency Preparedness and Response Authority (DG HERA) and KfW Development Bank",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Italy's Ministry of Economy and Finance",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "CARB-X (Combating Antibiotic-Resistant Bacteria Biopharmaceutical Accelerator)",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Wellcome Trust",
+          "class": "OTHER"
+        },
+        {
+          "name": "Novo Nordisk Foundation",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase 1b/2a study in allogenic hematopoietic stem cell transplant patients to investigate the safety, PK, PD and preliminary efficacy of multiple oral administrations of SNIPR001 when given concomitantly with SoC levofloxacin. The study consists of two parts. Part 1 will include 24 randomized and dosed patients. Part 2 will be added with amendment 3 and will include 42 randomized and dosed patients. Thus, approximately 66 patients will be randomized 1:1 to oral dosing of SNIPR001 or matching placebo, to be taken concomitantly with SoC levofloxacin prophylaxis. Subjects will be followed until 100 days post allo-HSCT transplant.",
+      "detailedDescription": "Patients scheduled for allo-HSCT will be pre-screened for the presence (in the gut) of FQR E. coli cultured from a perianal swab. Part 1 has been completed and Part 2 has been initiated."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "E Coli Infections",
+        "Allogenic Transplant Patients"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 66,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "SNIPR001 Active",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "33 patients on SNIPR001 (BID for up to 30 days)",
+          "interventionNames": [
+            "Biological: SNIPR001 consists of genetically modified bacteriophages specifically targeting Escherichia coli"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "33 patients on Placebo (BID for up to 30 days)",
+          "interventionNames": [
+            "Other: Placebo 10 mL"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "SNIPR001 consists of genetically modified bacteriophages specifically targeting Escherichia coli",
+          "description": "SNIPR001 is a live biotherapeutic product",
+          "armGroupLabels": [
+            "SNIPR001 Active"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo 10 mL",
+          "description": "Placebo 10 mL matching to SNIPR001 will be administered.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To assess the safety and tolerability of SNIPR001 in all patients who receive SNIPR001 or placebo in combination with standard of care (SoC) levofloxacin prophylaxis",
+          "description": "1. Incidence and severity of adverse events (AEs), treatment-emergent adverse events (TEAEs), and serious adverse events (SAEs), based on National Cancer Institute Common Terminology Criteria for Adverse Events Version 5 (NCI CTCAE v5.0). AEs involving graft versus host disease (GvHD) will be graded according to the International Bone Marrow Registry Severity Index.\n2. Time to neutrophil recovery (defined as the 1st day of ANC ≥0.5x109/L for 3 consecutive days)\n3. Incidence of non-relapse mortality (NRM)\n4. Incidence of all-cause mortality\n5. Incidence of primary graft failure and secondary graft failure\n6. Incidence of acute graft versus host disease (aGvHD)\n7. Incidence of Clostridioides difficile (C. difficile) diarrhea\n8. Median number of days from transplant to onset of neutropenic fever",
+          "timeFrame": "Day 30 and 100 for endpoints 1-7 and 1-2 weeks for endpoint 8"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female ≥18 years of age at the time of consent.\n2. Patient is able and willing to provide written informed consent prior to any study-related procedure.\n3. Confirmed diagnosis of any hematologic malignancy.\n4. Planned to undergo an allogeneic hematopoietic stem cell transplant.\n5. Patient is scheduled to receive fluoroquinolone (levofloxacin) prophylaxis.\n6. Colonized with Fluoroquinolone resistant E. coli (patients will be pre-screened for the presence of at least 1 Fluoroquinolone resistant E. coli colony \\[cultured from a perianal swab\\] performed at the local hospital lab, qualitative assessment +/-).\n7. Female patients must be of non-childbearing potential (surgically sterile or menopausal for at least 1 year) or agree to use a highly effective contraception method, per local standard, while receiving treatment with SNIPR001 and for 28 days after the last dose of SNIPR001. Male patients must utilize highly effective contraceptive precautions for the duration of SNIPR001 dosing and for 28 days after the last dose of SNIPR001.\n8. Female patients of childbearing potential must have a negative serum pregnancy test at Screening and a negative serum or urine test on Day -2 prior to SNIPR001 dosing.\n9. Are willing to comply with all scheduled visits, laboratory tests, and other study procedures, including drinking the study medications, in the opinion of the Investigator.\n\nExclusion Criteria:\n\n1. Use of any treatment (approved or investigational product) considered to interact with the study drug, or which might impact the outcome of the study within 14 days (or 5 half-lives of the approved or investigational product, whichever is greater) prior to the first administration of study drug, as judged by the Investigator.\n2. Use or planned use of any antibiotics with intrinsic activity against E. coli in the gut (e.g., beta-lactam antibiotics) between Pre-Screening and until the end of the SNIPR001/placebo treatment period, with the exception of TMP-SMX and levofloxacin.\n3. Have known hypersensitivity or allergy to any component of SNIPR001, levofloxacin and/or Alka-Seltzer treatment.\n4. Unwilling or unable to comply with the requirements of this Protocol, including providing stool samples.\n5. Female patients who are pregnant or lactating.\n6. Have abnormal liver enzymes (alanine aminotransferase \\[ALT\\] or aspartate aminotransferase \\[AST\\] \\>2 × upper limit of normal \\[ULN\\] or total bilirubin \\>1.5 × ULN).\n7. Have hepatic disease associated with impaired liver function.\n8. Have a history of Achilles tendinopathy or tendon rupture.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins University",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Cornell Medicine",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004927",
+          "term": "Escherichia coli Infections"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004756",
+          "term": "Enterobacteriaceae Infections"
+        },
+        {
+          "id": "D016905",
+          "term": "Gram-Negative Bacterial Infections"
+        },
+        {
+          "id": "D001424",
+          "term": "Bacterial Infections"
+        },
+        {
+          "id": "D001423",
+          "term": "Bacterial Infections and Mycoses"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

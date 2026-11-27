@@ -1,0 +1,367 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06179303",
+      "briefTitle": "Functional Imaging in Prediction of Response to Abemaciclib for Advanced Hormone Receptor-Positive, HER2-Negative Breast Cancer",
+      "officialTitle": "A Phase II Trial to Evaluate Functional Imaging in Prediction of Response to Abemaciclib for Advanced Hormone Receptor-Positive, HER2-Negative Breast Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-07-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-03-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-06-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-12-08",
+      "studyFirstSubmitQcDate": "2023-12-11",
+      "studyFirstPostDateStruct": {
+        "date": "2023-12-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Breast Cancer Research Foundation",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests the accuracy of functional imaging (FFNP)-positron emission tomography (PET)/computed tomography (CT) to predict response to abemaciclib plus endocrine therapy. Abemaciclib is a drug used to treat certain types of hormone receptor positive (HR+), HER2 negative breast cancer. Abemaciclib blocks certain proteins, which may help keep tumor cells from growing. Endocrine therapy adds, blocks, or removes hormones that can cause cancer to grow. FFNP PET imaging is a form of x-ray that uses FFNP as an imaging agent that may provide more precise information about the location of tumors that \"light up\" with FFNP than a PET scan alone can provide.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive FFNP intravenously (IV) and undergo PET/CT imaging at baseline. Patients then receive estradiol orally every 8 hours (Q8H) over a 24-hour period, followed again by FFNP IV and PET/CT imaging. Patients then receive abemaciclib orally (PO) twice daily (BID) on days 1-28 of each cycle. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity. Patients also receive endocrine therapy (ET) of the treating physician choice. Patients also receive FDG IV and undergo PET/CT imaging at baseline, with additional diagnostic imaging for tumor assessment every 3 cycles, and undergo blood sample collection throughout the study.\n\nAfter study completion of study, patients are followed every 3 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anatomic Stage III Breast Cancer AJCC v8",
+        "Anatomic Stage IV Breast Cancer AJCC v8",
+        "Locally Advanced Unresectable HER2-Negative Breast Carcinoma",
+        "Locally Advanced Unresectable Hormone Receptor-Positive Breast Carcinoma",
+        "Metastatic HER2-Negative Breast Carcinoma",
+        "Metastatic Hormone Receptor-Positive Breast Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive FFNP IV and undergo PET/CT imaging at baseline. Patients then receive estradiol orally Q8H over a 24-hour period, followed again by FFNP IV and PET/CT imaging. Patients then receive abemaciclib PO BID on days 1-28 of each cycle. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity. Patients also receive ET of the treating physician choice. Patients also receive FDG IV and undergo PET/CT imaging at baseline, with additional diagnostic imaging for tumor assessment every 3 cycles, and undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Drug: Abemaciclib",
+            "Drug: Anastrozole",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Procedure: Diagnostic Imaging Testing",
+            "Drug: Exemestane",
+            "Other: Fludeoxyglucose F-18",
+            "Drug: Fluorine F 18 Fluoro Furanyl Norprogesterone",
+            "Drug: Fulvestrant",
+            "Biological: Gonadotropin-releasing Hormone Analog",
+            "Drug: Letrozole",
+            "Procedure: Positron Emission Tomography",
+            "Drug: Tamoxifen",
+            "Drug: Therapeutic Estradiol"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Abemaciclib",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "LY-2835219",
+            "LY2835219",
+            "Verzenio"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Anastrozole",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "Anastrazole",
+            "Arimidex",
+            "ICI D1033",
+            "ICI-D1033",
+            "ZD-1033"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Diagnostic Imaging Testing",
+          "description": "Undergo clinical imaging for tumor assessment",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "Diagnostic Imaging",
+            "Medical Imaging"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Exemestane",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "Aromasin",
+            "FCE-24304"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Fludeoxyglucose F-18",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "18FDG",
+            "FDG",
+            "Fludeoxyglucose (18F)",
+            "fludeoxyglucose F 18",
+            "Fludeoxyglucose F18",
+            "Fluorine-18 2-Fluoro-2-deoxy-D-Glucose",
+            "Fluorodeoxyglucose F18"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fluorine F 18 Fluoro Furanyl Norprogesterone",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "[18F]FFNP"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fulvestrant",
+          "description": "Given IM injection",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "Faslodex",
+            "Faslodex(ICI 182,780)",
+            "ICI 182,780",
+            "ICI 182780",
+            "ZD9238"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Gonadotropin-releasing Hormone Analog",
+          "description": "Given GnRH analog",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "GnRH Agonist",
+            "GnRH Analog",
+            "Gonadotropin-Releasing Hormone Agonist",
+            "Gonadotropin-Releasing Hormone Analogue",
+            "LH-RH agonist",
+            "LH-RH Analogs",
+            "LHRH Agonist",
+            "luteinizing hormone-releasing hormone agonist",
+            "Luteinizing Hormone-Releasing Hormone Analog"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Letrozole",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "CGS 20267",
+            "Femara",
+            "Fempro"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "proton magnetic resonance spectroscopic imaging",
+            "PT"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tamoxifen",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "TMX"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Therapeutic Estradiol",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (FFNP-PET/CT, estradiol, abemaciclib, ET)"
+          ],
+          "otherNames": [
+            "17 Beta-Estradiol",
+            "Aquadiol",
+            "Climara",
+            "Dimenformon",
+            "Diogyn",
+            "Diogynets",
+            "Estrace",
+            "ESTRADIOL",
+            "Estraldine",
+            "Oestradiol",
+            "Ovocylin",
+            "Progynon",
+            "Vagifem"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response to abemaciclib + endocrine therapy",
+          "description": "Non-responding: progression within 24 weeks by Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 or death due to disease within 24 weeks or stable disease but lasting less than 24 weeks. Responding: defined as complete response (CR), partial response (PR) or stable disease lasting \\>= 24 weeks. Quantitative deltaFFNP will be summarized by descriptive statistics (mean, median, standard deviation \\[SD\\], etc.) and tested against 0 by Wilcoxon signed rank test or paired t-test as appropriate, overall and by response. The dichotomized deltaFFNP will be summarized by count and percentages, overall and by response.",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Men or women with metastatic or locally advanced unresectable breast cancer\n* Histologically confirmed ER+ / HER2-negative, breast cancer who is a candidate for endocrine therapy with pathology from the primary tumor or metastatic/recurrent site. Based on American Society of Clinical Oncology/College of American Pathologists (ASCO CAP) Guidelines: ER+: \\>= 1% of tumor cell nuclei to be immunoreactive. HER2-negative: HER2 of 0, 1+ by immunohistochemistry (IHC) or negative by fluorescence in situ hybridization (FISH).\n\n  * In the case of bone biopsy which could yield false negative ER or PR status in patients with historically HR+ disease, a patient may be eligible if the treating physician and the study chair both agree that the patient is a candidate for further endocrine therapy (ET) based treatment.\n  * Note that baseline PR status by IHC does not influence results of deltaFFNP-PET imaging.\n* If premenopausal, the patient has to be treated with GnRH agonist for at least 6 weeks prior to FFNP-PET.\n* Disease must be present in at least one non-liver site and measurable by Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 criteria and be 1.5 cm or greater in longest dimension OR disease can be non-measurable but must be 1.5 cm in longest dimension on functional imaging (fluorodeoxyglucose \\[FDG\\]-PET/computed tomography \\[CT\\] preferred).\n* No limits to prior lines of endocrine therapy in the metastatic setting including synergistic targeted therapy such as CDK4/6 inhibitors (other than Abemaciclib), PI3K inhibitor, mTOR inhibitor, etc. One line of prior cytotoxic chemotherapy in the metastatic setting is allowed. Washout from prior systemic anti-cancer therapy of at least 2 weeks from chemotherapy or radiation, 2 weeks or 5 half lives (whichever is longer) from oral selective estrogen receptor degrader (SERD), 8 weeks from oral selective estrogen receptor modulator (SERM), and 16 weeks from intramuscular SERD (Fulvestrant) is required. Recovery of adverse events from the last therapy to grade 1 except alopecia. Patients may continue luteinizing hormone-releasing hormone (LHRH) agonist to remain post-menopausal without a need for washout\n* Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2\n* At least 18 years of age\n* Absolute neutrophil count \\>= 1,500/uL\n* Platelets \\>= 100,000/uL\n* Hemoglobin \\>= 9g/dL\n* Total bilirubin =\\< 1.5 x institutional upper limit of normal (ULN).\n\n  * In case of known Gilbert's syndrome, \\< 2 x ULN is allowed\n* Aspartate aminotransferase (AST) serum glutamic oxaloacetic transaminase (SGOT) /alanine aminotransferase (ALT) serum glutamic pyruvic transaminase (SGPT) =\\< 2.5x institutional ULN, or =\\< 5 x ULN for subjects with documented metastatic disease to the liver\n* eGFR (estimated glomerular filtration rate) ≥ 30 mL/min\n* Women of childbearing potential must agree to use adequate contraception (barrier method of birth control, abstinence) prior to study entry and for the duration of study participation\n* Ability to understand and willingness to sign an institutional review board (IRB)-approved written informed consent document (or that of legally authorizes representative, if applicable)\n* Consent to access archival tumor specimens for clinical sequencing data of tumor tissue and blood\n\nExclusion Criteria:\n\n* Prior abemaciclib in the metastatic setting or within 2 years of completion of adjuvant abemaciclib\n* Hepatic-only metastatic disease\n* A history of other malignancy with the exception of malignancies for which all treatment was completed at least 2 years before registration and the patient has no evidence of disease\n* Currently receiving any other investigational agents\n* Untreated/unstable brain metastases. Patients with treated/stable brain metastases, defines as patients who have received prior therapy for their brain metastases and whose central nervous system (CNS) disease is radiographically stable at study entry, are eligible\n* A history of allergic reactions attributed to compounds of similar chemical or biologic composition to FFNP, abemaciclib, or other agents used in the study\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, or cardiac arrhythmia\n* Pregnant and/or breastfeeding women of childbearing potential must have a negative pregnancy test within 14 days of study entry. Male participants and female participants of childbearing potential must utilize adequate contraceptive methods throughout study treatment and for at least 30 days after the last dose of study medications\n* Patients with human immunodeficiency virus (HIV) are eligible unless their CD4+ T-cell counts are \\< 350 cells/mcL or they have a history of acquired immunodeficiency syndrome (AIDS)-defining opportunistic infection within the 12 months prior to registration. Concurrent treatment with effective antiretroviral therapy (ART) according to Department of Health and Human Services (DHHS) treatment guidelines is recommended",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Siteman Cancer Center at Washington University",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

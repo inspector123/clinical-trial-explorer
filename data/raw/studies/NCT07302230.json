@@ -1,0 +1,291 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07302230",
+      "briefTitle": "Home-Based Physical Activity Program With Digital App Versus Health Education Group for Improving Physical Activity Among Patients With Non-muscle Invasive Bladder Cancer, The EMPOWER Trial",
+      "officialTitle": "The EMPOWER Trial: Evaluating a Home-Based Physical Activity Program (PAP) With the ExerciseRx™ Digital Platform vs. Health Education Group (HEG) in People With Non-Muscle Invasive Bladder Cancer",
+      "acronym": "EMPOWER"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-03-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-08-23",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-09-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-12-11",
+      "studyFirstSubmitQcDate": "2025-12-11",
+      "studyFirstPostDateStruct": {
+        "date": "2025-12-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Andy Hill CARE Fund",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial compares how well a home-based personalized physical activity program (PAP) that is delivered by a digital application (app) (the ExerciseRx app) works compared to health education in improving physical activity for patients with bladder cancer that has not reached the muscle wall of the bladder (non-muscle invasive). For people who are not physically active, previous studies have shown that increasing step counts can reduce incidence of death, reduce frailty, and reduce healthcare costs. The ExerciseRx app tracks adherence to home exercise, adapts step count goals based on the patient's progress, and provides encouraging feedback and motivation from the healthcare team. Additional features include activity summaries, progress towards current goal, nudges, helpful facts about the benefits of activity, and ideas for how to incorporate daily movement. A home-based PAP using the ExerciseRx app may work better in increasing physical activity among patients with non-muscle invasive bladder cancer compared to a health education only group.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 groups.\n\nGROUP I (Health Education Group, HEG): Patients receive recommendations from their physicians and an educational pamphlet describing physical activity goals in line with National Comprehensive Cancer Network (NCCN) Survivorship for Healthy Living Guidelines. They receive a FitBit® to wear continuously throughout the study, with the ExerciseRx app locked to the baseline home screen.\n\nGROUP II (PAP INTERVENTION): Patients complete home exercise sessions given via the ExerciseRx app over 20-30 minutes 4 times per week for 12 weeks and receive personalized daily step count goals that gradually increase over the study period. Patients also receive a FitBit® to wear continuously throughout the study, are given access to features of the ExerciseRx app (step count goals, home exercise videos), and receive an educational pamphlet as in Group I.\n\nAfter completion of the study intervention, patients are followed up at 4 weeks."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Localized Non-Muscle Invasive Bladder Urothelial Carcinoma",
+        "Stage 0a Bladder Cancer AJCC v8",
+        "Stage 0is Bladder Cancer AJCC v8",
+        "Stage I Bladder Cancer AJCC v8"
+      ],
+      "keywords": [
+        "Urinary Bladder"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Study statistician will be blinded to group assignment",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group I: Health Education Group (HEG)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive recommendations from their physicians to continue their usual physical activity as tolerated, receive a FitBit® to wear continuously throughout the study, with the ExerciseRx app locked to the baseline home screen, and receive an educational pamphlet describing physical activity goals in line with NCCN Survivorship for Healthy Living Guidelines.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: Internet-Based Intervention",
+            "Other: Health Telemonitoring",
+            "Other: Educational Intervention",
+            "Other: Questionnaire Administration",
+            "Other: Interview",
+            "Other: Electronic Health Record Review"
+          ]
+        },
+        {
+          "label": "Group II: Physical Activity Program (PAP) intervention",
+          "type": "EXPERIMENTAL",
+          "description": "Patients complete home exercise sessions given via the ExerciseRx app over 20-30 minutes 4 times per week for 12 weeks and receive daily step count goals. Patients also receive a FitBit® to wear continuously throughout the study, and are given access to view their step counts via the ExerciseRx app, and receive an educational pamphlet as in Group I.",
+          "interventionNames": [
+            "Other: Internet-Based Intervention",
+            "Other: Exercise Intervention",
+            "Other: Health Telemonitoring",
+            "Other: Educational Intervention",
+            "Other: Questionnaire Administration",
+            "Other: Interview",
+            "Other: Electronic Health Record Review"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Internet-Based Intervention",
+          "description": "Given access to the ExerciseRx app",
+          "armGroupLabels": [
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Given instruction to continue physical activity as usual",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)"
+          ],
+          "otherNames": [
+            "standard of care"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Internet-Based Intervention",
+          "description": "Given access to the ExerciseRx app locked to the baseline home screen",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Exercise Intervention",
+          "description": "Complete home exercise sessions",
+          "armGroupLabels": [
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Health Telemonitoring",
+          "description": "Given a FitBit® to wear continuously",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)",
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Given NCCN Survivorship for Healthy Living Guidelines pamphlet",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)",
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)",
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Interview",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)",
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Group I: Health Education Group (HEG)",
+            "Group II: Physical Activity Program (PAP) intervention"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in mean daily step count",
+          "description": "Average daily step count (per 24-hour day) will be assessed by the Fitbit tracker. Summary statistics (mean and standard deviations; counts and percentages) will be used to describe and compare baseline characteristics between the two treatment arms. Will use a linear mixed effects model with average daily step count as the outcome, with fixed effects for time (T1, T2, and T3), treatment assignment, and the week-treatment interaction, and a random intercept for each participant. A significant interaction between T2 and treatment assignment will indicate the change in step count from baseline to T2 differs between the two treatment arms and will be used to evaluate the co-primary outcomes of step-count improvement at the end of treatment using a two-sided significance level of 0.05. The minimum amount of time that participants need to have worn the Fitbit for their step data to be valid for use in analysis is one week (7 days) post baseline period.",
+          "timeFrame": "Baseline (1 week prior to trial initiation) and timepoint 2 (12 weeks)"
+        },
+        {
+          "measure": "Qualitative experience",
+          "description": "Will be assessed by Zoom interviews (usability interview) with a subset of volunteer participants from the physical activity program (PAP) arm. Will analyze the semi-structured interview data using a process of reflexive thematic analysis, drawing on our reflexivity as designers, health informatics researchers, and clinical researchers to interpret data and construct themes using affinity analysis to identify ways in which ExerciseRx can be improved to meet the needs of patients with bladder cancer. Similarly, will apply the Discover Design Built Test framework from the University of Washington ALACRITY Center to adapt the ExerciseRx provider dashboard for healthcare providers caring for patients with bladder cancer.",
+          "timeFrame": "Week 16"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults (age \\>= 18 years)\n* Prior diagnosis of non-muscle invasive bladder cancer (NMIBC), currently on surveillance or receiving maintenance intravesical therapy (including intravesical chemotherapy, immunotherapy)\n* Classified as insufficiently active on the Physical Activity as a Vital Sign (PAVS) assessment\n* Has an Android or Apple Smartphone/Tablet\n* Ambulatory\n* English-speaking\n* Willing and able to participate in study activities and sign the informed consent form\n\nExclusion Criteria:\n\n* Severe cognitive or memory impairment/dementia precluding ability to follow instructions or participate in survey assessments\n* Inability to read or understand English\n* Lack of access or lack of sufficient facility to use an Android or iOS smart device with the minimum criteria to run the ExerciseRx app\n* Not receiving treatment at University of Washington (UW)\n* Orthopedic, neurologic, or other problems that prevent safe ambulation and protocol adherence. Information on prior falls and other recent orthopedic or neurologic problems will be used to make judgment about protocol eligibility\n* Inability/Unwillingness to participate in a personalized exercise program\n* Current diagnosis with muscle-invasive or metastatic bladder cancer\n* Uncontrolled or concurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Lack of access or lack of sufficient facility to use an Android or iOS smart device with the minimum criteria for using the ExerciseRx app\n* Participation in a clinical trial that does not permit enrollment in the EMPOWER trial",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

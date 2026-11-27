@@ -1,0 +1,994 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04710576",
+      "briefTitle": "A Study of Axatilimab at 3 Different Doses in Participants With Chronic Graft Versus Host Disease (cGVHD)",
+      "officialTitle": "AGAVE-201, A Phase 2, Open-label, Randomized, Multicenter Study to Evaluate the Efficacy, Safety and Tolerability of Axatilimab at 3 Different Doses in Patients With Recurrent or Refractory Active Chronic Graft Versus Host Disease Who Have Received at Least 2 Lines of Systemic Therapy",
+      "acronym": "AGAVE-201"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-05",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2021-03-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-04-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-01-05",
+      "studyFirstSubmitQcDate": "2021-01-12",
+      "studyFirstPostDateStruct": {
+        "date": "2021-01-14",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-09-13",
+      "resultsFirstSubmitQcDate": "2024-09-13",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-10-10",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2024-06-13",
+      "dispFirstPostDateStruct": {
+        "date": "2024-06-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Syndax Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase 2 study to evaluate the efficacy, safety, and tolerability of axatilimab at 3 different dose levels in participants with recurrent or refractory active chronic graft versus host disease (cGVHD) who have received at least 2 prior lines of systemic therapy.",
+      "detailedDescription": "AGAVE-201 is a Phase 2, open-label, randomized, multicenter study to evaluate the efficacy, safety, and tolerability of axatilimab in participants with recurrent or refractory active cGVHD after failure of at least 2 prior lines of systemic therapy due to progression of disease, intolerability, or toxicity.\n\nParticipants will be randomized to receive 1 of 3 different axatilimab treatment regimens in 28-day treatment cycles for up to 2 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Graft-versus-host-disease"
+      ],
+      "keywords": [
+        "cGVHD",
+        "AGAVE-201",
+        "GVHD",
+        "graft versus host disease",
+        "graft-versus-host-disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 296,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Axatilimab Dose Cohort 1",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be administered axatilimab 0.3 milligrams (mg)/kilogram (kg) intravenously (IV) every 2 weeks for up to 2 years.",
+          "interventionNames": [
+            "Drug: Axatilimab"
+          ]
+        },
+        {
+          "label": "Axatilimab Dose Cohort 2",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be administered axatilimab 1 mg/kg IV every 2 weeks for up to 2 years.",
+          "interventionNames": [
+            "Drug: Axatilimab"
+          ]
+        },
+        {
+          "label": "Axatilimab Dose Cohort 3",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be administered axatilimab 3 mg/kg IV every 4 weeks for up to 2 years.",
+          "interventionNames": [
+            "Drug: Axatilimab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Axatilimab",
+          "description": "Axatilimab is a high-affinity antibody targeting the colony stimulating factor 1 receptor (CSF-1R). CSF-1R signaling has been demonstrated in nonclinical studies to be the key regulatory pathway involved in the expansion and infiltration of donor-derived macrophages that mediate the disease processes involved in cGVHD.",
+          "armGroupLabels": [
+            "Axatilimab Dose Cohort 1",
+            "Axatilimab Dose Cohort 2",
+            "Axatilimab Dose Cohort 3"
+          ],
+          "otherNames": [
+            "Niktimvo",
+            "SNDX-6352"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Response Rate (ORR) in the First 6 Cycles as Defined by the 2014 NIH Consensus Development Project on Criteria for Clinical Trials in Chronic Graft-Versus-Host Disease (cGVHD)",
+          "description": "The ORR was defined as the percentage of participants with objective response (complete response \\[CR\\] or partial response \\[PR\\]). CR was defined as resolution of all manifestations in each organ or site, and PR was defined as improvement in at least 1 organ or site without progression in any other organ or site.",
+          "timeFrame": "First 6 cycles (up to Cycle 7 Day 1; each cycle = 4 weeks)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Participants must be 2 years of age or older, at the time of signing the informed consent.\n2. Participants who are allogeneic hematopoietic stem cell transplantation (HSCT) recipients with active cGVHD requiring systemic immune suppression. Active cGVHD is defined as the presence of signs and symptoms of cGVHD per 2014 NIH Consensus Development Project on Criteria for Clinical trials in cGVHD.\n3. Participants with refractory or recurrent active cGVHD despite at least 2 lines of systemic therapy.\n\n   * Refractory disease defined as meeting any of the following criteria:\n\n     * The development of 1 or more new sites of disease while being treated for cGVHD.\n     * Progression of existing sites of disease despite at least 1 month of standard or investigation therapy for cGVHD.\n     * Participants who have not achieved a response within 3 months on their prior therapy for cGVHD and for whom the treating physician believes a new systemic therapy is required.\n   * Recurrent cGVHD is active, symptomatic disease (after an initial response to prior therapy) as defined, based on the NIH 2014 consensus criteria, by organ-specific or global assessment or for which the physician believes that a new line of systemic therapy is required.\n4. Participants may have persistent, active acute and cGVHD manifestations (overlap syndrome), as defined by 2014 NIH Consensus Development Project on Criteria for Clinical trials in cGVHD.\n5. Karnofsky Performance Scale of ≥60 (if aged 16 years or older); Lansky Performance Score of ≥60 (if aged \\<16 years)\n6. Adequate organ and bone marrow functions evaluated during the 14 days prior to randomization.\n7. Creatinine clearance (CrCl) ≥30 milliliter/minute based on the Cockcroft-Gault formula in adult participants and Schwartz formula in pediatric participants.\n8. Contraceptive use by men or women should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies.\n9. Concomitant use a of systemic corticosteroid is allowed but not required. Topical and inhaled corticosteroid agents are allowed. If a participant is taking corticosteroids at study randomization, they must be on a stable dose of corticosteroids for at least 2 weeks prior to Cycle 1 Day 1.\n10. Concomitant use of CNI or mammalian target of repamycin (mTOR) inhibitors (sirolimus or everolimus) is allowed but not required.\n11. Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and protocol. A parent/guardian should provide consent for pediatric participants unable to provide consent themselves; in addition, where applicable pediatric participants should sign their own assent form.\n\nExclusion Criteria:\n\nParticipants are excluded from the study if any of the following criteria apply:\n\n1. Has acute GVHD without manifestations of cGVHD.\n2. Any evidence (histologic, cytogenetic, molecular, hematologic, or mixed) of relapse of the underlying cancer or post-transplant lymphoproliferative disease at the time of screening.\n3. History of acute or chronic pancreatitis.\n4. History of myositis.\n5. History or other evidence of severe illness, uncontrolled infection or any other conditions that would make the participant, in the opinion of the Investigator, unsuitable for the study.\n6. Participants with acquired immune deficiency syndrome (AIDS).\n7. Hepatitis B (defined as hepatitis B virus \\[HBV\\] surface antigen positive and HBV core antibody positive, with positive HBV deoxyribonucleic acid \\[DNA\\], or HBV positive core antibody alone with positive HBV DNA. Hepatitis C (defined as positive hepatitis C \\[HCV\\] antibody with positive HCV ribonucleic acid \\[RNA\\]).\n8. Diagnosed with another malignancy (other than malignancy for which transplant was performed) within 3 years of randomization, unless previously treated with curative intent and approved by Sponsor's Medical Monitor (for example, completely resected basal cell or squamous cell carcinoma of the skin, resected in situ cervical malignancy, resected breast ductal carcinoma in situ, or low-risk prostate cancer after curative resection).\n9. Female participant who is pregnant or breastfeeding.\n10. Previous exposure to CSF1-R targeted therapies.\n11. Taking agents for treatment of cGVHD other than corticosteroids or either a CNI or mTOR inhibitor is prohibited.\n12. For approved or commonly used agents, other than corticosteroids, CNI and mTOR inhibitor, a washout of 2 weeks or 5 half-lives, whichever is shorter, is required at study enrollment.\n13. Receiving another investigational treatment within 28 days of randomization.\n14. Participants should not be participating in any other interventional study. Pediatric participants are encouraged to also participate in the ongoing developmental studies of the Pediatric cGVHD Symptom Scale (PCSS).",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "2 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham - Children's of Alabama",
+          "status": "COMPLETED",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Alabama at Birmingham",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Southern California Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Los Angeles (UCLA) - Medical Center",
+          "status": "COMPLETED",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's National Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Florida (UF)",
+          "status": "COMPLETED",
+          "city": "Gainesville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Jacksonville",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth Orlando",
+          "status": "COMPLETED",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northside Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Chicago Medical Center (UCMC)",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University Health Melvin and Bren Simon Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Franciscan Health Indianapolis",
+          "status": "COMPLETED",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Tulane University Medical Center",
+          "status": "COMPLETED",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Kimmel Cancer Center",
+          "status": "COMPLETED",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Massachusetts Memorial Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Barbara Ann Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Hospital",
+          "status": "COMPLETED",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota",
+          "status": "COMPLETED",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Rochester",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Medical College of Cornell University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Stony Brook University Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Stony Brook",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Wake Forest",
+          "status": "COMPLETED",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cincinnati Children's Hospital Medical Center",
+          "status": "COMPLETED",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "COMPLETED",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "The Cleveland Clinic Foundation",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Lyndhurst",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma - Health Sciences Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center - Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Healthcare",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Utah",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia Medical Center",
+          "status": "COMPLETED",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin - Carbone Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert Hospital and the Medical College of Wisconsin",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "The Royal Children's Hospital",
+          "status": "COMPLETED",
+          "city": "Parkville",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Westmead Hospital",
+          "status": "COMPLETED",
+          "city": "Westmead",
+          "country": "Australia"
+        },
+        {
+          "facility": "Universitaire Ziekenhuizen Leuven",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "AZ Delta",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Roeselare",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Vancouver Coastal Health Authority",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Princess Margaret Hospital",
+          "status": "COMPLETED",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "McGill University Health Center - Research Institute",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHU Sainte-Justine",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHU de Grenoble",
+          "status": "COMPLETED",
+          "city": "La Tronche",
+          "state": "Auvergne-Rhône-Alpes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de cancérologie Strasbourg Europe (ICANS)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Strasbourg",
+          "state": "Grand Est",
+          "country": "France"
+        },
+        {
+          "facility": "IUCT-Oncopole",
+          "status": "COMPLETED",
+          "city": "Toulouse",
+          "state": "Haure-Garrone",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Amiens Picardie - Hopital Sud",
+          "status": "COMPLETED",
+          "city": "Amiens",
+          "state": "Hauts-de-France",
+          "country": "France"
+        },
+        {
+          "facility": "CHRU de Lille - Hopital Claude Huriez",
+          "status": "COMPLETED",
+          "city": "Lille",
+          "state": "Hauts-de-France",
+          "country": "France"
+        },
+        {
+          "facility": "CHRU de Nancy - Hôpitaux de Brabois",
+          "status": "COMPLETED",
+          "city": "Nancy",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Nantes - Hôtel-Dieu",
+          "status": "COMPLETED",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Saint Louis",
+          "status": "COMPLETED",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Pitie Salpetriere",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Bordeaux - Hopital Haut-Leveque - Centre François Magendie",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Pessac",
+          "country": "France"
+        },
+        {
+          "facility": "HCL Centre Hospitalier Lyon Sud",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Pierre-Bénite",
+          "country": "France"
+        },
+        {
+          "facility": "Universitaetsklinikum Carl Gustav Carus Dresden",
+          "status": "COMPLETED",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Jena",
+          "status": "COMPLETED",
+          "city": "Jena",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Leipzig",
+          "status": "COMPLETED",
+          "city": "Leipzig",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsmedizin der Johannes Gutenberg - Universitaet Mainz",
+          "status": "COMPLETED",
+          "city": "Mainz",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Muenster",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Münster",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitatsklinikum Regensburg",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Regensburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "General Hospital of Thessaloniki G. Papanikolaou - Hematology Department, BMT Unit",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Eksochi",
+          "state": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "University Hospital of West Attica - Attikon - Hematology Division",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Athens",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital of Patras",
+          "status": "COMPLETED",
+          "city": "Pátrai",
+          "country": "Greece"
+        },
+        {
+          "facility": "Rambam Health Care Campus",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Hadassah Medical Center Ein Karem",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "Chaim Sheba Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "Tel Aviv Sourasky Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "ASST degli Spedali Civili di Brescia",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Brescia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Ca Granda Ospedale Maggiore Policlinico di Milano",
+          "status": "COMPLETED",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Ospedale San Raffaele",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST di Monza-Ospedale San Gerardo",
+          "status": "COMPLETED",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Monza e Brianza per il Bambino e la sua Mamma",
+          "status": "COMPLETED",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Policlinico San Matteo",
+          "status": "COMPLETED",
+          "city": "Pavia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Policlinico San Matteo",
+          "status": "COMPLETED",
+          "city": "Pavia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinica Universitario A. Gemelli IRCCS - Universita Cattolica del Sacro Cuore",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "AOU Citta della Salute e della Scienza di Torino - Ospedale Regina Margherita",
+          "status": "COMPLETED",
+          "city": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Citta della Salute e della Scienza di Torino - Ospedale le Molinette",
+          "status": "COMPLETED",
+          "city": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie - Panstwowy Instytut Badawczy, Oddzial w Gliwicach - Klinika Transplantacji Szpiku i Onkohematologii",
+          "status": "COMPLETED",
+          "city": "Gliwice",
+          "country": "Poland"
+        },
+        {
+          "facility": "Instituto Portugues de Oncologia de Lisboa Francisco Gentil, E.P.E. (IPO-Lisboa)",
+          "status": "COMPLETED",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Instituto Portugues de Oncologia do Porto Francisco Gentil, EPE",
+          "status": "COMPLETED",
+          "city": "Porto",
+          "country": "Portugal"
+        },
+        {
+          "facility": "National University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "KK Women's and Children hospital",
+          "status": "COMPLETED",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Singapore General Hospital",
+          "status": "COMPLETED",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Pusan National University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Busan",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Korea University Anam Hospital",
+          "status": "COMPLETED",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital",
+          "status": "COMPLETED",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitario Virgen del Rocio",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seville",
+          "state": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Vall d'Hebron",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinic Barcelona",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Donostia",
+          "status": "COMPLETED",
+          "city": "Donostia / San Sebastian",
+          "country": "Spain"
+        },
+        {
+          "facility": "Complejo Hospitalario Universitario de Granada - Hospital Universitario Virgen de las Nieves",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Granada",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Maranon",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "status": "COMPLETED",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "COMPLETED",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Puerta de Hierro",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Majadahonda",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Salamanca",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Marquis de Valdecilla",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Santander",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "status": "COMPLETED",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari i Politecnic La Fe",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Kaohsiung Medical University Chung-Ho Memorial Hospital",
+          "status": "COMPLETED",
+          "city": "Kaohsiung City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "China Medical University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Bristol Royal Hospital for Children",
+          "status": "COMPLETED",
+          "city": "Bristol",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital of Wales",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Cardiff",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Queen Elizabeth University Hospital",
+          "status": "COMPLETED",
+          "city": "Glasgow",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Hammersmith Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "King's College Hospital NHS Foundation Trust",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Marsden Foundation Trust",
+          "status": "COMPLETED",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        },
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

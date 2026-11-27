@@ -1,0 +1,110 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07731880",
+      "briefTitle": "Influencing Next-Generation Oncologic Outcomes Through Rapid Integration of Functional Precision Medicine (NOORI): A Feasibility Study of SmartMatch in Rare Gynecologic Cancers",
+      "officialTitle": "Influencing Next-Generation Oncologic Outcomes Through Rapid Integration of Functional Precision Medicine (NOORI): A Feasibility Study of SmartMatch in Rare Gynecologic Cancers"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-07-23",
+      "studyFirstSubmitQcDate": "2026-07-23",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is being done to determine how easy it is to use standard of care (SOC) surgical resections or biopsy for SmartMatch analysis to determine treatment options in advanced gynecological malignancies.",
+      "detailedDescription": "OUTLINE: This is an observational study.\n\nPatients undergo tissue sample collection obtained from standard of care surgical resection or biopsy for SmartMatch laboratory analysis and have their medical records reviewed on study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Malignant Female Reproductive System Neoplasm",
+        "Metastatic Malignant Female Reproductive System Neoplasm",
+        "Unresectable Malignant Female Reproductive System Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Observational - SmartMatch laboratory analysis",
+          "description": "Patients undergo tissue sample collection obtained from standard of care surgical resection or biopsy for SmartMatch laboratory analysis and have their medical records reviewed on study."
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of participants for whom SmartMatch generates at least one actionable treatment recommendation that is presented at the PMTB within 4 weeks (≤ 28 days) of fresh tissue acquisition",
+          "description": "An actionable recommendation is defined as:\n\n1. FDA-approved therapy for any indication or available clinical trial;\n2. Predicted to have activity by SmartMatch functional precision medicine (FPM) and/or genomics;\n3. Endorsed by PMTB as clinically reasonable.",
+          "timeFrame": "From enrollment up to 36 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Histologically confirmed rare gynecologic malignancy, including but not limited to those listed\n* Metastatic or unresectable disease, OR disease for which additional systemic therapy is indicated\n* Fresh tumor tissue available from a SOC surgical procedure or biopsy that in the judgment of the treating team will yield adequate viable tumor for SmartMatch analysis\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-2\n* Adequate organ function to receive systemic therapy as determined by the treating oncologist (protocol does not specify thresholds because therapy is not mandated)\n* Ability to understand and willingness to sign informed consent\n* Willingness to allow data abstraction from the electronic health record for study endpoints\n\nExclusion Criteria:\n\n* Lack of tumor tissue suitable for SmartMatch analysis\n* Purely borderline tumors or benign ovarian/uterine neoplasms\n* Any condition that, in the opinion of the treating oncologist or PI, would interfere with receiving systemic therapy\n* Inability to provide informed consent or comply with study procedures",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with metastatic or unresectable rare gynecologic cancers who are undergoing SOC procedures that yield fresh tumor tissue suitable for SmartMatch functional precision medicine profiling",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

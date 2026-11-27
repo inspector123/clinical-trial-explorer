@@ -1,0 +1,211 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07615764",
+      "briefTitle": "An Educational Intervention (Lung Toolkit) for Improving Knowledge About Lung Cancer and Screening Among American Indian and Alaskan Native Cigarette Smokers, Lung PATHS Trial",
+      "officialTitle": "Lung Health Promotion for AI/AN People Through Human Center Design (Lung PATHS) - Aim 3 Intervention"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-05-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-05-11",
+      "studyFirstSubmitQcDate": "2026-05-28",
+      "studyFirstPostDateStruct": {
+        "date": "2026-05-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Bristol-Myers Squibb",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial evaluates the acceptability and effectiveness of an educational intervention (Lung Toolkit) for improving knowledge about lung cancer and lung cancer screening among American Indian/Alaskan Native (AI/AN) cigarette smokers. The Lung Toolkit is an educational intervention, including a website and a physical artifact pouch, specifically tailored to the needs of AI/AN individuals. The website includes evidence-based resources about lung health and lung cancer screening, facts about commercial tobacco and traditional tobacco, national and local smoking cessation and screening resources, and community-building resources such as stories from AI/AN community members about their experiences with lung cancer screening and smoking cessation. The physical artifact pouch links to the website with a quick response code and contains ceremonial herbs and motivational messaging around smoking cessation and lung cancer screening. The Lung Toolkit intervention may be effective for improving knowledge about lung cancer screening and commercial tobacco cessation in AI/AN populations.",
+      "detailedDescription": "OUTLINE:\n\nParticipants receive the Lung Toolkit materials, including a link to the lung health toolkit website and a physical artifact pouch, and then receive a guided review of the Lung Toolkit materials over 60 minutes. Following the guided review, participants use the Lung Toolkit materials for 30 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Prevention (Lung Toolkit)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive the Lung Toolkit materials, including a link to the lung health toolkit website and a physical artifact pouch, and then receive a guided review of the Lung Toolkit materials over 60 minutes. Following the guided review, participants use the Lung Toolkit materials for 30 days.",
+          "interventionNames": [
+            "Other: Educational Intervention",
+            "Other: Interview",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Receive Lung Toolkit materials",
+          "armGroupLabels": [
+            "Prevention (Lung Toolkit)"
+          ],
+          "otherNames": [
+            "Education for Intervention",
+            "Intervention by Education",
+            "Intervention through Education",
+            "Intervention, Educational"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Receive guided review of Lung Toolkit materials",
+          "armGroupLabels": [
+            "Prevention (Lung Toolkit)"
+          ],
+          "otherNames": [
+            "Education for Intervention",
+            "Intervention by Education",
+            "Intervention through Education",
+            "Intervention, Educational"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Interview",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Prevention (Lung Toolkit)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Prevention (Lung Toolkit)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Acceptability of intervention",
+          "description": "Acceptability will be evaluated using the Acceptability of Intervention (AIM) assessment score and semi-structured interviews. AIM results will be summarized and presented as a range of score from 1 to 5.",
+          "timeFrame": "At post-guided review assessment (day 15) and post-intervention (day 45)"
+        },
+        {
+          "measure": "Lung cancer screening knowledge",
+          "description": "Will be evaluated using a validated measure for assessing lung cancer screening knowledge (Lung Cancer Screening Knowledge Score \\[LKS\\]-7). Pre- and post-intervention LKS responses will be compared via Cochran-Mantel-Haenszel and Friedman tests.",
+          "timeFrame": "From baseline to day 45"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Between ages 50-80\n* Self-identify as AI/AN\n* Self-reported 10 pack-year smoking history (commercial tobacco i.e. cigarettes)\n* Ability to understand and indicate informed consent\n\nExclusion Criteria:\n\n* Not between ages 50-80\n* Having less than a 10 pack-year history of smoking commercial tobacco\n* Inability to communicate in written and verbal English\n* Having any cognitive impairment that compromises the ability to provide informed consent",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "50 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

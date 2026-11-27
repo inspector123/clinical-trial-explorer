@@ -1,0 +1,1322 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07013474",
+      "briefTitle": "A Study to Learn About the Study Medicine Ibuzatrelvir in Adults With COVID-19 Who Are Severely Immunocompromised",
+      "officialTitle": "AN INTERVENTIONAL EFFICACY AND SAFETY, PHASE 3, RANDOMIZED, DOUBLE-BLIND, 3-ARM STUDY TO INVESTIGATE IBUZATRELVIR IN ADULTS WITH SYMPTOMATIC COVID-19 WHO ARE SEVERELY IMMUNOCOMPROMISED"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-09-28",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-02-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-05-05",
+      "studyFirstSubmitQcDate": "2025-06-04",
+      "studyFirstPostDateStruct": {
+        "date": "2025-06-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Pfizer",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase 3, randomized, actively controlled, double-blinded, double-dummy, superiority study to evaluate the efficacy and safety of ibuzatrelvir alone and in combination with remdesivir IV compared to remdesivir IV alone for the treatment of symptomatic COVID-19 in severely immunocompromised adult participants who are non-hospitalized or are hospitalized at baseline with mild-to-moderate COVID-19.",
+      "detailedDescription": "The purpose of this clinical trial is to learn about a study medicine called Ibuzatrelvir for the possible treatment of COVID-19 in immunocompromised patients. Immunocompromised patients with COVID-19 have more difficulty fighting infections and are at risk for persistent infections and progression to severe illness. This patient population may benefit from extended antiviral treatment durations, or a combination of antiviral therapies. This study will evaluate the efficacy and safety of ibuzatrelvir with and without remdesivir compared with remdesivir alone for the treatment of symptomatic COVID-19 in adult participants who are severely immunocompromised.\n\nThe study is seeking adult male and female participants who:\n\n* Have a confirmed COVID-19 infection\n* Are severely immunocompromised due to blood cancers, organ transplant, certain medications or therapies\n* Have experienced the onset of signs or symptoms of COVID-19 within the past 5 days and are currently experiencing at least one of them.\n\nAll of the participants in this study will receive active treatment for COVID-19, and will be randomized to one of three treatment arms. One-third will received remdesivir, one-third will receive ibuzatrelvir, and one third will receive both remdesivir and ibuzatrelvir. Ibuzatrelvir will be taken by mouth twice daily, and remdesivir is given as an IV infusion daily. Placebos that look like the study medicines but do not have any medication will be given to make the 3 treatment arms appear to be the same. The study will compare the experiences of people receiving ibuzatrelvir with and without remdesivir to those of the people who only received remdesivir for COVID-19. This will help decide if ibuzatrelvir is safe and effective.\n\nParticipants will attend about 10 study visits over 24 weeks. During this time, they will have:\n\n* visits at the study clinic\n* blood work\n* swabs of the nose that are collected in the clinic and also by participants at home\n* questionnaires"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "COVID-19 Infection"
+      ],
+      "keywords": [
+        "COVID-19 infection",
+        "pneumonia",
+        "respiratory tract infections",
+        "coronavirus infection",
+        "RNA virus infection",
+        "lung disease",
+        "pneumonia, viral",
+        "infections",
+        "virus",
+        "viral protease inhibitor",
+        "protease inhibitor",
+        "enzyme inhibitor",
+        "severe immunocompromise",
+        "anti-viral agents",
+        "anti-infectives",
+        "ibuzatrelvir",
+        "remdesivir",
+        "COVID-19"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "maskingDescription": "This is a double-blind study, with required dedicated unblinded staff for dose preparation for remdesivir and placebo for remdesivir.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 300,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Ibuzatrelvir + Remdesivir",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive ibuzatrelvir orally twice a day + IV remdesivir",
+          "interventionNames": [
+            "Drug: ibuzatrelvir",
+            "Drug: remdesivir"
+          ]
+        },
+        {
+          "label": "Ibuzatrelvir",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive ibuzatrelvir orally twice a day + IV placebo for remdesivir",
+          "interventionNames": [
+            "Drug: ibuzatrelvir",
+            "Drug: placebo for remdesivir"
+          ]
+        },
+        {
+          "label": "Remdesivir",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive placebo for ibuzatrelvir orally twice a day + IV remdesivir",
+          "interventionNames": [
+            "Drug: remdesivir",
+            "Drug: placebo for ibuzatrelvir"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ibuzatrelvir",
+          "description": "tablet",
+          "armGroupLabels": [
+            "Ibuzatrelvir",
+            "Ibuzatrelvir + Remdesivir"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "remdesivir",
+          "description": "injection, for intravenous use",
+          "armGroupLabels": [
+            "Ibuzatrelvir + Remdesivir",
+            "Remdesivir"
+          ],
+          "otherNames": [
+            "veklury"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo for ibuzatrelvir",
+          "description": "tablet",
+          "armGroupLabels": [
+            "Remdesivir"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo for remdesivir",
+          "description": "injection, for intravenous use",
+          "armGroupLabels": [
+            "Ibuzatrelvir"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The difference in the proportion of patients meeting the primary composite endpoint, between ibuzatrelvir and remdesivir vs remdesivir groups in symptomatic adult participants with COVID-19 who are severely immunocompromised",
+          "description": "The difference in the proportion of participants with the composite endpoint of a) Progression to severe COVID-19 or all-cause mortality by Day 38, or b) Evidence of recurrent or persistent SARS-CoV-2 infection",
+          "timeFrame": "38 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. 18 years of age or older at screening who are non-hospitalized or hospitalized with mild to moderate COVID-19\n2. Confirmed SARS-CoV-2 infection as determined by RAT (or other locally approved test) collected within 2 days prior to randomization. Initial onset of symptoms attributable to COVID-19 within 5 days prior to the day of randomization and at least 1 of the specified symptoms attributable to COVID-19 present on the day of randomization.\n3. Severely immunocompromised due to:\n\n   * Solid organ or islet cell transplant recipient who is receiving immunosuppressive therapy;\n   * Active hematologic malignancy (eg, chronic lymphocytic leukemia, non-Hodgkin lymphoma, multiple myeloma, acute leukemia);\n   * Receipt of CAR-T-cell therapy or HCT either within 2 years of transplantation or who are receiving immunosuppressive therapy;\n   * Currently receiving or recently received B-cell depleting therapies (eg, rituximab), where the immunosuppressive effect is still ongoing.\n\nExclusion Criteria:\n\n1. Severe or critical COVID-19, or current need for supplemental oxygen.\n2. Receiving dialysis or have current kidney failure (ie, eGFR consistently \\<15 mL/min)\n3. Active liver disease\n4. History of hypersensitivity or other contraindication to any of the components of the study interventions, as determined by the investigator\n5. Suspected or confirmed concurrent active systemic infection other than COVID-19 that may interfere with the evaluation of response to the study intervention.\n6. Life expectancy less than 30 days at study entry due to an underlying condition, in the judgement of the investigator.\n7. Any medical or psychiatric condition including recent (within the past year) or active suicidal ideation/behavior or laboratory abnormality that may increase the risk of study participation or, in the investigator's judgment, make the participant inappropriate for the study.\n8. Has received any other antiviral for the treatment of the current COVID-19 infection\n9. Current use of any prohibited concomitant medication(s) or unwillingness or inability to use a required concomitant medication(s).\n10. Current or previous administration of an investigational product (drug or vaccine) within 30 days (or as determined by local requirement) or 5 half lives preceding the first dose of study intervention used in this study (whichever is longer). Authorized or products with conditional approval are not considered investigational.\n11. Prior participation in this trial or any clinical trial of ibuzatrelvir.\n12. Females who are pregnant, breastfeeding, or who are planning to become pregnant within the timeframe of the study.\n13. Investigator site staff directly involved in the conduct of the study and their family members, site staff otherwise supervised by the investigator, and sponsor and sponsor delegate employees directly involved in the conduct of the study and their family members.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Hope Clinical Research, Inc.",
+          "status": "RECRUITING",
+          "city": "Canoga Park",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Amicis Research Center - Granada Hills",
+          "status": "RECRUITING",
+          "city": "Granada Hills",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Jacobs Medical Center at UC San Diego Health",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Davis CTSC Clinical Research Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Davis Health",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Medical Center - Hillcrest",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Diego Health",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCHealth Anschutz Inpatient Pavilion - Anschutz Medical Campus",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Anschutz Medical Campus",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Clinical and Translational Research Center",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Hospital",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "BRP- Hialeah Hospital",
+          "status": "RECRUITING",
+          "city": "Hialeah",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "D&H Cancer Research Center LLC",
+          "status": "RECRUITING",
+          "city": "Margate",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Kendall South Medical Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Velocity Clinical Research, Savannah",
+          "status": "RECRUITING",
+          "city": "Savannah",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Humphreys Diabetes Center",
+          "status": "RECRUITING",
+          "city": "Boise",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Luke's Idaho Elks Children's Pavilion",
+          "status": "RECRUITING",
+          "city": "Boise",
+          "state": "Idaho",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University Feinberg School of Medicine",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Hospital",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Jadestone Clinical Research",
+          "status": "RECRUITING",
+          "city": "Silver Spring",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Brigham and Women's Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Clinical Trials Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Clinical Trials Hub",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Massachusetts Chan Medical School",
+          "status": "RECRUITING",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Hospital",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Holy Name Medical Center",
+          "status": "RECRUITING",
+          "city": "Teaneck",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Vaccine and Trials Unit",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Vaccine and Trials Unit",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University - Main Hospital and Clinics",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati College of Medicine (UC Holmes)",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "TRC",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Division of Infectious Disease Clinic",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Presbyterian IDS",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Presbyterian Shadyside",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Shadyside IDS",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Shadyside",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina Infectious Disease Clinic",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina Investigational Drug Services (IDS)",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina Investigational Drug Services Pharmacy",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina Research Nexus Clinic",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina Translational Research Nexus Clinic and Laboratory",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "West Tennessee Research Institute",
+          "status": "RECRUITING",
+          "city": "Jackson",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Zenos Clinical Research",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor Scott & White Health - Center for Advanced Heart and Lung Disease",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor Scott & White Research Institute - Clinical Trials Office",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor University Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Cockrell Center for Advanced Therapeutics",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Houston Methodist - Transplant Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Houston Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hermann Hospital",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Scurlock CCAT clinic",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas Health Science Center at Houston",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Physicians",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Seattle Rheumatology Associates",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Ambulatory Infusion Center- First Hill",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Cancer Institute Treatment Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Medical Center- Innovative Therapeutics & Research Unit",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Organ Transplant and Liver Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson South Lake Union Clinic",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Medical Center - First Hill Campus",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Hospital Italiano de La Plata",
+          "status": "RECRUITING",
+          "city": "La Plata",
+          "state": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Hospital Italiano de Buenos Aires",
+          "status": "RECRUITING",
+          "city": "ABB",
+          "state": "Buenos Aires F.D.",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Instituto Médico Río Cuarto",
+          "status": "RECRUITING",
+          "city": "Río Cuarto",
+          "state": "Córdoba Province",
+          "country": "Argentina"
+        },
+        {
+          "facility": "Sanatorio Sagrado Corazón",
+          "status": "RECRUITING",
+          "city": "Buenos Aires",
+          "country": "Argentina"
+        },
+        {
+          "facility": "UZ Brussel",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "state": "Brussels Capital",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Université Libre de Bruxelles - Hôpital Erasme",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "state": "Bruxelles-capitale, Région de",
+          "country": "Belgium"
+        },
+        {
+          "facility": "AZ Sint-Jan Brugge-Oostende AV",
+          "status": "RECRUITING",
+          "city": "Bruges",
+          "state": "West-vlaanderen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Jules Bordet Institute",
+          "status": "RECRUITING",
+          "city": "Anderlecht",
+          "country": "Belgium"
+        },
+        {
+          "facility": "School of Medicine Federal University of Minas Gerais",
+          "status": "RECRUITING",
+          "city": "Belo Horizonte",
+          "state": "Minas Gerais",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital Nossa Senhora das Graças",
+          "status": "RECRUITING",
+          "city": "Curitiba",
+          "state": "Paraná",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Centro Médico São Francisco",
+          "status": "RECRUITING",
+          "city": "Curitiba",
+          "state": "Paraná",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital de Clinicas de Porto Alegre",
+          "status": "RECRUITING",
+          "city": "Bairro Santa Cecília",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital e Maternidade Celso Pierro",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Campinas",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "CECIP - Centro de Estudos do Interior Paulista",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Jaú",
+          "state": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Instituto Nacional de Infectologia Evandro Chagas",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rio de Janeiro",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Icesp - Instituto Do Câncer Do Estado de São Paulo",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "state": "Capital Region",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Aarhus Universitetshospital, Skejby",
+          "status": "RECRUITING",
+          "city": "Aarhus",
+          "state": "Central Jutland",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Odense Universitetshospital",
+          "status": "RECRUITING",
+          "city": "Odense",
+          "state": "Region Syddanmark",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Aalborg Universitetshospital, Syd",
+          "status": "RECRUITING",
+          "city": "Gistrup",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Hopital Claude Huriez - CHU de Lille",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "state": "NORD",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire Dijon Bourgogne - Hôpital François Mitterrand",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint Antoine",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Bichat - Claude-Bernard",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint-Louis",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "state": "Île-de-France Region",
+          "country": "France"
+        },
+        {
+          "facility": "TUM Klinikum",
+          "status": "RECRUITING",
+          "city": "München",
+          "state": "Bavaria",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsklinikum Koeln",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "UKE Hamburg",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsmedizin Rostock",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rostock",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Mutterhaus der Borromaerinnen gGmbH",
+          "status": "RECRUITING",
+          "city": "Trier",
+          "country": "Germany"
+        },
+        {
+          "facility": "Kliniken Villingen-Schwenningen",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Villingen-Schwenningen",
+          "country": "Germany"
+        },
+        {
+          "facility": "HELIOS Klinikum Wuppertal",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Wuppertal",
+          "country": "Germany"
+        },
+        {
+          "facility": "University General Hospital of Alexandroupoli",
+          "status": "RECRUITING",
+          "city": "Alexandroupoli",
+          "state": "Anatolikí Makedonía KAI Thráki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Evangelismos General Hospital of Athens",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attikí",
+          "country": "Greece"
+        },
+        {
+          "facility": "Alexandra General Hospital of Athens",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attikí",
+          "country": "Greece"
+        },
+        {
+          "facility": "General Hospital of Athens \"Laiko\"",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "state": "Attikí",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital \"ATTIKON\" - General Hospital of West Attica \"H AGIA VARVARA\"",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chaïdári",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital of Heraklion",
+          "status": "RECRUITING",
+          "city": "Irakleio",
+          "country": "Greece"
+        },
+        {
+          "facility": "Ippokrateio General Hospital of Thessaloniki",
+          "status": "RECRUITING",
+          "city": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Fujita Health University Hospital",
+          "status": "RECRUITING",
+          "city": "Toyoake",
+          "state": "Aichi-ken",
+          "country": "Japan"
+        },
+        {
+          "facility": "International University of Health and Welfare Narita Hospital",
+          "status": "RECRUITING",
+          "city": "Narita",
+          "state": "Chiba",
+          "country": "Japan"
+        },
+        {
+          "facility": "Aso Iizuka Hospital",
+          "status": "RECRUITING",
+          "city": "Iizuka",
+          "state": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Rinku General Medical Center",
+          "status": "RECRUITING",
+          "city": "Izumisano",
+          "state": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tokyo Medical University Hachioji Medical Center",
+          "status": "RECRUITING",
+          "city": "Hachiōji",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Center for Global Health and Medicine",
+          "status": "RECRUITING",
+          "city": "Shinjuku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tachikawa Hospital",
+          "status": "RECRUITING",
+          "city": "Tachikawa",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Hospital Organization Kyushu Medical Center",
+          "status": "RECRUITING",
+          "city": "Fukuoka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Nagasaki University Hospital",
+          "status": "RECRUITING",
+          "city": "Nagasaki",
+          "country": "Japan"
+        },
+        {
+          "facility": "Saga University Hospital",
+          "status": "RECRUITING",
+          "city": "Saga",
+          "country": "Japan"
+        },
+        {
+          "facility": "Fundación Santos y de la Garza Evia I.B.P",
+          "status": "NOT_YET_RECRUITING",
+          "city": "San Pedro Garza García",
+          "state": "Nuevo León",
+          "country": "Mexico"
+        },
+        {
+          "facility": "FAICIC S. de R.L. de C.V.",
+          "status": "RECRUITING",
+          "city": "Veracruz",
+          "state": "Veracruz Ignacio de LA Llave",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran",
+          "status": "RECRUITING",
+          "city": "Mexico City",
+          "country": "Mexico"
+        },
+        {
+          "facility": "Radboudumc",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nijmegen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Erasmus MC",
+          "status": "RECRUITING",
+          "city": "Rotterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "BRCR Global Puerto Rico",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ponce",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "BRCR Global Puerto Rico",
+          "status": "NOT_YET_RECRUITING",
+          "city": "San Juan",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Fakultna nemocnica s poliklinikou F.D.Roosevelta Banska Bystrica",
+          "status": "RECRUITING",
+          "city": "Banská Bystrica",
+          "state": "Banská Bystrica Region",
+          "country": "Slovakia"
+        },
+        {
+          "facility": "Narodny ustav detskych chorob",
+          "status": "RECRUITING",
+          "city": "Bratislava",
+          "state": "Bratislava Region",
+          "country": "Slovakia"
+        },
+        {
+          "facility": "Fakultna nemocnica Trnava",
+          "status": "RECRUITING",
+          "city": "Trnava",
+          "state": "Trnava Region",
+          "country": "Slovakia"
+        },
+        {
+          "facility": "Narodny onkologicky ustav",
+          "status": "RECRUITING",
+          "city": "Bratislava",
+          "country": "Slovakia"
+        },
+        {
+          "facility": "Nemocnica s poliklinikou Stefana Kukuru Michalovce, a.s.",
+          "status": "RECRUITING",
+          "city": "Michalovce",
+          "country": "Slovakia"
+        },
+        {
+          "facility": "Gachon University Gil Medical Center",
+          "status": "RECRUITING",
+          "city": "Namdong-gu",
+          "state": "Incheon-gwangyeoksi [incheon]",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Chonnam National University Hospital",
+          "status": "RECRUITING",
+          "city": "Gwangju",
+          "state": "Kwangju-kwangyǒkshi",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University of Korea, Eunpyeong St. Mary's Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul-teukbyeolsi [seoul]",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "state": "Seoul-teukbyeolsi [seoul]",
+          "country": "South Korea"
+        },
+        {
+          "facility": "CHUAC-Complejo Hospitalario Universitario A Coruña",
+          "status": "RECRUITING",
+          "city": "A Coruña",
+          "state": "A Coruña [LA Coruña]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Reina Sofia",
+          "status": "RECRUITING",
+          "city": "Córdoba",
+          "state": "Andalusia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Germans Trias i Pujol",
+          "status": "RECRUITING",
+          "city": "Badalona",
+          "state": "Barcelona [barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Parc de Salut Mar - Hospital del Mar",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona [barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona [barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital de la Santa Creu i Sant Pau",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Catalunya [cataluña]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid, Comunidad de",
+          "country": "Spain"
+        },
+        {
+          "facility": "CHUVI- Hospital Alvaro Cunqueiro",
+          "status": "RECRUITING",
+          "city": "Vigo",
+          "state": "Pontevedra [pontevedra]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Dr. Balmis",
+          "status": "RECRUITING",
+          "city": "Alicante",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen de Valme",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Skånes Universitetssjukhus Malmö",
+          "status": "RECRUITING",
+          "city": "Malmö",
+          "state": "Skåne LÄN [se-12]",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Karolinska Universitetssjukhuset Huddinge",
+          "status": "RECRUITING",
+          "city": "Huddinge",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Far Eastern Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "New Taipei City",
+          "state": "NEW Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Kaohsiung Medical University Chung-Ho Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Kaohsiung City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taichung Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "status": "RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Acibadem Universitesi Atakent Hastanesi",
+          "status": "RECRUITING",
+          "city": "Istanbul",
+          "state": "İ̇stanbul",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Hacettepe Universite Hastaneleri",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Ibni Sina Hospital",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Gaziantep Universitesi Sahinbey Arastirma ve Uygulama Hastanesi",
+          "status": "RECRUITING",
+          "city": "Gaziantep",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Kocaeli Üniversitesi",
+          "status": "RECRUITING",
+          "city": "Kocaeli",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Sakarya Training and Research Hospital",
+          "status": "RECRUITING",
+          "city": "Sakarya",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Karadeniz Technical University",
+          "status": "RECRUITING",
+          "city": "Trabzon",
+          "country": "Turkey (Türkiye)"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

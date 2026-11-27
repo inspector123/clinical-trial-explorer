@@ -1,0 +1,1637 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06513962",
+      "briefTitle": "Triptorelin for the Prevention of Ovarian Damage in Adolescents and Young Adults With Cancer",
+      "officialTitle": "Triptorelin and Protection of Ovarian Reserve in Adolescents and Young Adults With Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-10-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-10-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-03",
+      "studyFirstSubmitQcDate": "2024-07-16",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-31",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Children's Oncology Group",
+        "class": "NETWORK"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase III trial compares the effect of giving triptorelin vs no triptorelin in preventing ovarian damage in adolescents and young adults (AYAs) with cancer receiving chemotherapy with alkylating agents. Alkylating agents are part of standard chemotherapy, but may cause damage to the ovaries. If the ovaries are not working well or completely shut down, then it will be difficult or impossible to get pregnant in the future. Triptorelin works by blocking certain hormones and causing the ovaries to slow down or pause normal activity. The triptorelin used in this study stays active in the body for 24 weeks or about 6 months after a dose is given. After triptorelin is cleared from the body, the ovaries resume normal activities. Adding triptorelin before the start of chemotherapy treatment may reduce the chances of damage to the ovaries.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. Determine the feasibility of conducting a cross network, multi-site, randomized clinical trial of triptorelin among newly diagnosed adolescent and young adult (AYA) female cancer patients age \\< 40 years (exclusive of breast cancer).\n\nII. Measure ovarian reserve via anti-Mullerian hormone (AMH) at 2-years post completion of alkylating agent-containing chemotherapy among randomized patients.\n\nSECONDARY OBJECTIVES:\n\nI. Collect information on the longitudinal trajectory of change in AMH and other ovarian hormone levels from cancer diagnosis to 2 years post cancer treatment completion among randomized patients.\n\nII. Determine the feasibility of measuring estrogen deprivation symptoms (i.e., hot flashes, sexual dysfunction) menstrual pattern, and quality of life among randomized patients.\n\nEXPLORATORY OBJECTIVE:\n\nI. Establish a unique cohort of female AYA patients treated with alkylating agent chemotherapy and randomized to receive or not receive triptorelin, that can be followed long-term to study reproductive health concerns and outcomes as well as genetic risk factors for premature menopause.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM A: Patients receive triptorelin intramuscularly (IM) up to 14 days prior to or within 7 days after the start of standard chemotherapy. For patients whose chemotherapy exceeds 24 weeks, a second dose of triptorelin may be given 24 weeks after the first dose at the treating physician's discretion. Patients also undergo blood sample collection throughout the study.\n\nARM B: Patients receive standard chemotherapy. Patients also undergo blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up at 1 and 2 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic and Lymphatic System Neoplasm",
+        "Malignant Solid Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A (triptorelin)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive triptorelin IM up to 14 days prior to or within 7 days after the start of standard chemotherapy. For patients whose chemotherapy exceeds 24 weeks, a second dose of triptorelin may be given 24 weeks after the first dose at the treating physician's discretion. Patients also undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Survey Administration",
+            "Drug: Triptorelin Pamoate"
+          ]
+        },
+        {
+          "label": "Arm B (usual care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive standard chemotherapy. Patients also undergo blood sample collection throughout the study.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Procedure: Biospecimen Collection",
+            "Other: Electronic Health Record Review",
+            "Other: Survey Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Receive standard chemotherapy",
+          "armGroupLabels": [
+            "Arm B (usual care)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm A (triptorelin)",
+            "Arm B (usual care)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Electronic Health Record Review",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A (triptorelin)",
+            "Arm B (usual care)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm A (triptorelin)",
+            "Arm B (usual care)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Triptorelin Pamoate",
+          "description": "Given IM",
+          "armGroupLabels": [
+            "Arm A (triptorelin)"
+          ],
+          "otherNames": [
+            "Decapeptyl",
+            "Diphereline",
+            "Pamorelin",
+            "Trelstar",
+            "Triptorelin Embonate"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of enrollments of newly diagnosed AYA female cancer patients age < 40 years",
+          "description": "Number of enrollments by the end of the DOD funded grant period, and ideally prior to Year 4 to enable greater duration of follow-up time.",
+          "timeFrame": "Up to 2 years post-chemotherapy"
+        },
+        {
+          "measure": "Accrual rates of newly diagnosed AYA female cancer patients age < 40 years",
+          "description": "Accrual rates of newly diagnosed AYA female cancer patients age \\< 40 years. Over the second half of the funding period, demonstrate a positive trajectory in accrual rates that provides data to inform future funding proposals that would seek to complete the overall larger study within a typical 5-year funding period.",
+          "timeFrame": "Up to 2 years post-chemotherapy"
+        },
+        {
+          "measure": "Anti-mullerian hormone (AMH) levels",
+          "description": "Feasibility of measuring AMH at two years post completion of alkylating agent-containing chemotherapy among randomized patients.",
+          "timeFrame": "At 2 years post-chemotherapy"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* \\< 40 years of age at the time of enrollment\n* Patient must be a post-menarchal female and report that their initial menstrual period occurred \\> 6 months prior to enrollment. (Current menstrual status is not part of the inclusion criteria.)\n* Newly diagnosed with first cancer, exclusive of breast cancer.\n\n  * Note: Apart from breast carcinoma, other tumor types originating in the breast are permitted (e.g., sarcoma, lymphoma).\n* Planned treatment must include one or more of the following alkylating agents delivered with curative intent: cyclophosphamide, ifosfamide, procarbazine, chlorambucil, carmustine (BCNU), lomustine (CCNU), melphalan, thiotepa, busulfan, nitrogen mustard, or dacarbazine (DTIC).\n* Expected cumulative cyclophosphamide equivalent dose (CED):\n\n  * For patients \\< 20 years of age at enrollment, the expected alkylator dose must be ≥ 4 g/m\\^2 cumulative CED calculated according to the equation and specified drugs listed. Dacarbazine is not an eligible drug in this age group.\n  * For patients ≥ 20 years of age and \\< 35 years old at enrollment, any planned alkylator dose is permitted. Eligible patients must receive at least one of the alkylators listed below that contribute to CED. Dacarbazine is not an eligible drug in this age group.\n  * For patients ≥ 35 years of age at enrollment, any planned alkylator dose is permitted. Eligible patients must receive at least one of the alkylators listed that contribute to CED and/or dacarbazine, which IS an eligible drug in this age group.\n\nNote that CED includes all administration routes: intravenous (IV), oral (PO), IM.\n\n* The planned total duration of therapy with eligible alkylators is expected to be completed within one year after enrollment. Note: treatment plans with prolonged maintenance periods extending beyond one year are permitted so long as those maintenance treatments are not expected to contain eligible alkylators.\n* All patients and/or their parents or legal guardians must sign a written informed consent.\n* All institutional, Food and Drug Administration (FDA), and National Cancer Institute (NCI) requirements for human studies must be met.\n\nExclusion Criteria:\n\n* Any planned radiation to the pelvis; or cranial radiation ≥ 30 gray (Gy) to the hypothalamus, inclusive of any total body irradiation (TBI).\n* Planned bilateral oophorectomy. Note: A participant's desire to pursue alternative fertility preservation procedures (i.e., embryo, oocyte, or ovarian tissue cryopreservation) will be allowed (and in fact encouraged).\n* Congenital syndromes associated with infertility and decreased ovarian reserve at baseline. For example: Turner's Syndrome, Fragile X premutation carriers, Down syndrome, etc.\n* Pre-existing seizure disorder, congenital long QT syndrome, pseudotumor cerebri; history of pulmonary embolism, venous thrombosis, or myocardial infarction. Note: Contact study chairs if questions arise about other pre-existing conditions.\n* Receipt of long acting (depot) GnRH agonists within 6 months before enrollment. In contrast, subcutaneous GnRH agonist used for oocyte retrieval is not an exclusion; oral and other hormonal contraceptive use is also not an exclusion. Note: Please see protocol for the concomitant therapy restrictions for patients during the study treatment period. See protocol for information about oral and other hormonal contractive use during the study treatment period.\n* Receipt of systemic chemotherapy (except for steroids and intrathecal chemotherapy) more than 7 days prior to study enrollment.\n* Any prior radiation to the pelvis; or cranial radiation ≥ 30 Gy to the hypothalamus, inclusive of any total body irradiation (TBI).\n* Patients who are pregnant are not eligible. A pregnancy test is required for female patients of childbearing potential.\n* Lactating females who plan to breastfeed their infants for the duration of triptorelin therapy (24 weeks per dose).\n* Sexually active patients of reproductive potential who have not agreed to use an effective contraceptive method for the duration of triptorelin therapy (24 weeks per dose).",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "maximumAge": "39 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Children's Hospital of Alabama",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Alabama at Birmingham Cancer Center",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "USA Health Strada Patient Care Center",
+          "status": "RECRUITING",
+          "city": "Mobile",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Phoenix Childrens Hospital",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Banner University Medical Center - Tucson",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Fort Smith",
+          "status": "RECRUITING",
+          "city": "Fort Smith",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Arkansas Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "CARTI Cancer Center",
+          "status": "RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Loma Linda University Medical Center",
+          "status": "RECRUITING",
+          "city": "Loma Linda",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Mattel Children's Hospital UCLA",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente-Oakland",
+          "status": "RECRUITING",
+          "city": "Oakland",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Orange County",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sutter Medical Center Sacramento",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Medical Center - Hillcrest",
+          "status": "SUSPENDED",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rady Children's Hospital - San Diego",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Hospital for Children-Presbyterian Saint Luke's Medical Center",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Connecticut Children's Medical Center",
+          "status": "RECRUITING",
+          "city": "Hartford",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Beebe Medical Center",
+          "status": "RECRUITING",
+          "city": "Lewes",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Beebe South Coastal Health Campus",
+          "status": "RECRUITING",
+          "city": "Millville",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Helen F Graham Cancer Center",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants PA",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care Health System-Christiana Hospital",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Beebe Health Campus",
+          "status": "RECRUITING",
+          "city": "Rehoboth Beach",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care Health System-Wilmington Hospital",
+          "status": "RECRUITING",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Alfred I duPont Hospital for Children",
+          "status": "RECRUITING",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's National Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Golisano Children's Hospital of Southwest Florida",
+          "status": "RECRUITING",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "UF Health Cancer Institute - Gainesville",
+          "status": "RECRUITING",
+          "city": "Gainesville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Regional Hospital/Joe DiMaggio Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Hollywood",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Nemours Children's Clinic-Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami Miller School of Medicine-Sylvester Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Nicklaus Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth Orlando",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Nemours Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Nemours Children's Clinic - Pensacola",
+          "status": "RECRUITING",
+          "city": "Pensacola",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Tampa General Hospital",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Joseph's Hospital/Children's Hospital-Tampa",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Mary's Medical Center",
+          "status": "RECRUITING",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Healthcare of Atlanta - Arthur M Blank Hospital",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Kapiolani Medical Center for Women and Children",
+          "status": "RECRUITING",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "country": "United States"
+        },
+        {
+          "facility": "OSF Saint Anthony's Health Center",
+          "status": "RECRUITING",
+          "city": "Alton",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Rush-Copley Medical Center",
+          "status": "SUSPENDED",
+          "city": "Aurora",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Mary's Hospital",
+          "status": "SUSPENDED",
+          "city": "Centralia",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Lurie Children's Hospital-Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle at The Riverfront",
+          "status": "SUSPENDED",
+          "city": "Danville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Kishwaukee",
+          "status": "RECRUITING",
+          "city": "DeKalb",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Effingham",
+          "status": "SUSPENDED",
+          "city": "Effingham",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Delnor",
+          "status": "RECRUITING",
+          "city": "Geneva",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Glenview Outpatient Center",
+          "status": "RECRUITING",
+          "city": "Glenview",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Grayslake Outpatient Center",
+          "status": "RECRUITING",
+          "city": "Grayslake",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Lake Forest Hospital",
+          "status": "RECRUITING",
+          "city": "Lake Forest",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Physician Group-Mattoon/Charleston",
+          "status": "SUSPENDED",
+          "city": "Mattoon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "SSM Health Good Samaritan",
+          "status": "RECRUITING",
+          "city": "Mount Vernon",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle BroMenn Medical Center",
+          "status": "RECRUITING",
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Institute Normal",
+          "status": "RECRUITING",
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Children's Hospital-Oak Lawn",
+          "status": "RECRUITING",
+          "city": "Oak Lawn",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Orland Park",
+          "status": "RECRUITING",
+          "city": "Orland Park",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Advocate Children's Hospital-Park Ridge",
+          "status": "RECRUITING",
+          "city": "Park Ridge",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Hospital East",
+          "status": "RECRUITING",
+          "city": "Shiloh",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint John's Hospital",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Southern Illinois University School of Medicine",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "SUSPENDED",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Cancer Center Warrenville",
+          "status": "RECRUITING",
+          "city": "Warrenville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Rush-Copley Healthcare Center",
+          "status": "SUSPENDED",
+          "city": "Yorkville",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University/Melvin and Bren Simon Cancer Center",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Riley Hospital for Children",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Ankeny Clinic",
+          "status": "RECRUITING",
+          "city": "Ankeny",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Anthony Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Carroll",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Cancer Center-West Lakes",
+          "status": "RECRUITING",
+          "city": "Clive",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - West Des Moines Clinic",
+          "status": "RECRUITING",
+          "city": "Clive",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Greater Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Creston",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Blank Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Iowa Methodist Medical Center",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Des Moines Clinic",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Broadlawns Medical Center",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Medical Center - Des Moines",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Laurel Clinic",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Healthcare Mission Cancer and Blood - Fort Dodge",
+          "status": "RECRUITING",
+          "city": "Fort Dodge",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa/Holden Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Healthcare Mission Cancer and Blood - Pella",
+          "status": "RECRUITING",
+          "city": "Pella",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "UI Health Care Mission Cancer and Blood - Waukee Clinic",
+          "status": "RECRUITING",
+          "city": "Waukee",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Medical Center-West Lakes",
+          "status": "RECRUITING",
+          "city": "West Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "The Iowa Clinic PC",
+          "status": "RECRUITING",
+          "city": "West Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Care Cancer Center - Garden City",
+          "status": "RECRUITING",
+          "city": "Garden City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Care Cancer Center - Great Bend",
+          "status": "RECRUITING",
+          "city": "Great Bend",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Norton Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital New Orleans",
+          "status": "RECRUITING",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Ochsner Medical Center Jefferson",
+          "status": "RECRUITING",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Maine Children's Cancer Program",
+          "status": "RECRUITING",
+          "city": "Scarborough",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "MaineHealth Maine Medical Center- Scarborough",
+          "status": "RECRUITING",
+          "city": "Scarborough",
+          "state": "Maine",
+          "country": "United States"
+        },
+        {
+          "facility": "Walter Reed National Military Medical Center",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care - Union Hospital",
+          "status": "RECRUITING",
+          "city": "Elkton",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "C S Mott Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Rogel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Bronson Battle Creek",
+          "status": "RECRUITING",
+          "city": "Battle Creek",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Grand Rapids Hospitals - Butterworth Hospital",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Grand Rapids Hospitals - Helen DeVos Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Grand Rapids Hospital",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Bronson Methodist Hospital",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "West Michigan Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Beacon Kalamazoo Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Beacon Kalamazoo",
+          "status": "RECRUITING",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Trinity Health Muskegon Hospital",
+          "status": "RECRUITING",
+          "city": "Muskegon",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Niles Hospital",
+          "status": "RECRUITING",
+          "city": "Niles",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer and Hematology Centers of Western Michigan - Norton Shores",
+          "status": "SUSPENDED",
+          "city": "Norton Shores",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Reed City Hospital",
+          "status": "RECRUITING",
+          "city": "Reed City",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Marie Yeager Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Corewell Health Lakeland Hospitals - Saint Joseph Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Munson Medical Center",
+          "status": "RECRUITING",
+          "city": "Traverse City",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Health - West",
+          "status": "RECRUITING",
+          "city": "Wyoming",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospitals and Clinics of Minnesota - Minneapolis",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota/Masonic Cancer Center",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Mississippi Medical Center",
+          "status": "RECRUITING",
+          "city": "Jackson",
+          "state": "Mississippi",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Oncology and Hematology - Clayton-Clarkson",
+          "status": "RECRUITING",
+          "city": "Ballwin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Central Care Cancer Center - Bolivar",
+          "status": "RECRUITING",
+          "city": "Bolivar",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Cox Cancer Center Branson",
+          "status": "RECRUITING",
+          "city": "Branson",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Cancer Center - Cape Girardeau",
+          "status": "RECRUITING",
+          "city": "Cape Girardeau",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Saint Peters Hospital",
+          "status": "RECRUITING",
+          "city": "City of Saint Peters",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at West County Hospital",
+          "status": "RECRUITING",
+          "city": "Creve Coeur",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Freeman Health System",
+          "status": "RECRUITING",
+          "city": "Joplin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Joplin",
+          "status": "RECRUITING",
+          "city": "Joplin",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Mercy Hospitals and Clinics",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Lake Regional Hospital",
+          "status": "RECRUITING",
+          "city": "Osage Beach",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Clinic-Rolla-Cancer and Hematology",
+          "status": "RECRUITING",
+          "city": "Rolla",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Phelps Health Delbert Day Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Rolla",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Heartland Regional Medical Center",
+          "status": "RECRUITING",
+          "city": "Saint Joseph",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Springfield",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "CoxHealth South Hospital",
+          "status": "RECRUITING",
+          "city": "Springfield",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Infusion Center - Chippewa",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital South",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center-South County",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Siteman Cancer Center at Christian Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Saint Louis",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Washington",
+          "status": "RECRUITING",
+          "city": "Washington",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital and Medical Center of Omaha",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Presbyterian Hospital",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "University of New Mexico Cancer Center",
+          "status": "RECRUITING",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States"
+        },
+        {
+          "facility": "Albany Medical Center",
+          "status": "RECRUITING",
+          "city": "Albany",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYP/Columbia University Medical Center/Herbert Irving Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "NYP/Weill Cornell Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Stony Brook University Medical Center",
+          "status": "RECRUITING",
+          "city": "Stony Brook",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center - Moses Campus",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "UNC Lineberger Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Wake Forest University Health Sciences",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Bismarck Medical Center",
+          "status": "RECRUITING",
+          "city": "Bismarck",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Broadway Medical Center",
+          "status": "RECRUITING",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital Medical Center of Akron",
+          "status": "RECRUITING",
+          "city": "Akron",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Foundation",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Nationwide Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Dayton Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Dayton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Mercy Hospital Oklahoma City",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Christiana Care Health System-Concord Health Center",
+          "status": "RECRUITING",
+          "city": "Chadds Ford",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn State Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Philadelphia",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Christopher's Hospital for Children",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Pittsburgh of UPMC",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Rhode Island Hospital",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Prisma Health Richland Hospital",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford USD Medical Center - Sioux Falls",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Jude Children's Research Hospital",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The Children's Hospital at TriStar Centennial",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University/Ingram Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical City Dallas Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Parkland Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "El Paso Children's Hospital",
+          "status": "RECRUITING",
+          "city": "El Paso",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Cook Children's Medical Center",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor College of Medicine/Dan L Duncan Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Massey Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Carilion Children's",
+          "status": "RECRUITING",
+          "city": "Roanoke",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Seattle Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Medical Center - Montlake",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Sacred Heart Medical Center and Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Spokane",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Madigan Army Medical Center",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center Green Bay",
+          "status": "RECRUITING",
+          "city": "Green Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center at Saint Mary's",
+          "status": "RECRUITING",
+          "city": "Green Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - Eastpark Medical Center",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Carbone Cancer Center - University Hospital",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Aurora Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center at Oconto Falls",
+          "status": "RECRUITING",
+          "city": "Oconto Falls",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center at Sheboygan",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Sheboygan Physicians Group",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Vincent Hospital Cancer Center at Sturgeon Bay",
+          "status": "RECRUITING",
+          "city": "Sturgeon Bay",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "CancerCare Manitoba",
+          "status": "RECRUITING",
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Montreal Children's Hospital of the MUHC",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire Sainte-Justine",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Sherbrooke-Fleurimont",
+          "status": "RECRUITING",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHU de Quebec-Centre Hospitalier de l'Universite Laval (CHUL)",
+          "status": "RECRUITING",
+          "city": "Québec",
+          "country": "Canada"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

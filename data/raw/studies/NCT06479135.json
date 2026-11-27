@@ -1,0 +1,1559 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06479135",
+      "briefTitle": "Study of Navtemadlin add-on to Ruxolitinib in JAK Inhibitor-Naïve Patients With Myelofibrosis Who Have a Suboptimal Response to Ruxolitinib",
+      "officialTitle": "A Phase 3, Randomized, Double-blind, Add-on Study Evaluating the Safety and Efficacy of Navtemadlin Plus Ruxolitinib vs Placebo Plus Ruxolitinib in JAK Inhibitor-Naïve Patients With Myelofibrosis Who Have a Suboptimal Response to Ruxolitinib",
+      "acronym": "POIESIS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-06-21",
+      "studyFirstSubmitQcDate": "2024-06-26",
+      "studyFirstPostDateStruct": {
+        "date": "2024-06-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Kartos Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial is evaluating whether addition of navtemadlin to ruxolitinib treatment will provide more clinical benefit than ruxolitinib alone for patients with Myelofibrosis who have a suboptimal response to ruxolitinib treatment alone.\n\nSubjects will start by receiving ruxolitinib alone in the run-in period. Those who demostrate a suboptimal response from ruxolitinib alone will then be randomized 2:1 to receive navtemadlin or navtemadlin placebo as add-on treatment to their ongoing ruxolitinib. Randomized means that subjects will be assigned to a group by chance, like a flip of a coin. The study is blinded, meaning the subjects, doctors, central endpoint assessors and sponsor will not know which add on treatment (navtemadlin or navtemadlin placebo) the subject is receiving."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Myelofibrosis",
+        "Post-PV MF",
+        "Post-ET Myelofibrosis",
+        "Primary Myelofibrosis",
+        "MF"
+      ],
+      "keywords": [
+        "Navtemadlin",
+        "KRT-232",
+        "Ruxolitinib",
+        "POIESIS",
+        "TP53",
+        "Suboptimal response",
+        "Sub-optimal response"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "maskingDescription": "Placebo-controlled",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 600,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm 1",
+          "type": "EXPERIMENTAL",
+          "description": "Navtemadlin administered orally once daily on Days 1-7, off treatment on Days 8-28, in 28-day treatment cycles. Ruxolitinib administered orally twice a day.",
+          "interventionNames": [
+            "Drug: Navtemadlin",
+            "Drug: Ruxolitinib"
+          ]
+        },
+        {
+          "label": "Arm 2",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Navtemadlin placebo administered orally once daily on Days 1-7, off treatment on Days 8-28, in 28-day treatment cycles. Ruxolitinib administered orally twice a day.",
+          "interventionNames": [
+            "Drug: Navtemadlin placebo",
+            "Drug: Ruxolitinib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Navtemadlin",
+          "description": "Navtemadlin is an investigational MDM2 inhibitor",
+          "armGroupLabels": [
+            "Arm 1"
+          ],
+          "otherNames": [
+            "KRT-232"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Navtemadlin placebo",
+          "description": "Navtemadlin placebo",
+          "armGroupLabels": [
+            "Arm 2"
+          ],
+          "otherNames": [
+            "KRT-232"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib",
+          "description": "Ruxolitinib is a janus kinase 1/2 inhibitor",
+          "armGroupLabels": [
+            "Arm 1",
+            "Arm 2"
+          ],
+          "otherNames": [
+            "Jakafi",
+            "Jakavi"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To compare spleen volume reduction (SVR35) between Arm 1 and Arm 2",
+          "description": "The proportion of subjects in each arm with SVR35 by MRI/CT scan (central review) 24 weeks after start of the randomized period",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "To compare total symptom score reduction (TSS50) between Arm 1 and Arm 2",
+          "description": "The proportion of subjects in each arm with a TSS50 by the Myelofibrosis Symptom Assessment Form (MFSAF) v4.0 24 weeks after start of the randomized period",
+          "timeFrame": "24 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria for Ruxolitinib Alone Period:\n\n* Confirmed diagnosis of PMF, post-PV MF, or post-ET MF, as assessed by the treating physician according to the World Health Organization (WHO) criteria\n* High, Intermediate-1, Intermediate-2 risk category International Prognosis System Score (IPSS)\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 2\n* JAK-inhibitor treatment naive\n\nExclusion Criteria for Ruxolitinib Alone Period:\n\n* Prior Splenectomy\n* Splenic irradiation within 3 months prior to the first dose\n* Prior BCL-XL, BET, MDM2, PI3K, PIM, or XPO1 inhibitors therapy or p53-directed therapy\n* Eligible for Bone Marrow Transplant\n* Peripheral blood or bone marrow blast count ≥ 10 percent\n\nInclusion Criteria for Randomized Period:\n\n* PMF, post-PV MF, or post-ET MF that is TP53WT as assessed by central testing\n* ECOG performance status of 0 to 2\n* Treatment with a stable dose of ruxolitinib\n* Suboptimal response to run-in ruxolitinib treatment\n\nExclusion Criteria for Randomized Period:\n\n* Elevated white blood cell count that doubles (or more) during ruxolitinib treatment and exceeds 50 × 10\\^9/L\n* Peripheral blood or bone marrow blast count ≥ 10 percent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "UAB Hospital",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Banner MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Phoenix",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Hematology/Oncology Clinic - Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Scripps Health, Prebys Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center",
+          "status": "RECRUITING",
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers - Aurora",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants, PA",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "MedStar Georgetown University Hospital, Lombardi Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "AdventHealth Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mission Cancer + Blood",
+          "status": "RECRUITING",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Cancer Center - Westwood",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Norton Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Mary Bird Perkins Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Sidney Kimmel Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "The Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Hospital",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer Institute - Brigitte Harris Cancer Pavilion",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Hematology - Oncology, P.C.",
+          "status": "RECRUITING",
+          "city": "Lincoln",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Mohtaseb Cancer Center and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Henderson",
+          "state": "Nevada",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Brookdale University Hospital and Medical Center",
+          "status": "RECRUITING",
+          "city": "Brooklyn",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cayuga Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ithaca",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health, R.J. Zuckerberg Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "ICAHN School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Einstein Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina (MUSC)",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Levine Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Regional Medical Oncology Center",
+          "status": "RECRUITING",
+          "city": "Wilson",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Wake Forest Baptist",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Gabrail Cancer Center",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Cancer Center at Fairview Hospital",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Independence Family Health Center - Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Independence",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Hillcrest Hospital - Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Mayfield Heights",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Willamette Valley Cancer Institute and Research Center",
+          "status": "RECRUITING",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Abramson Cancer Center of the University of Pennsylvania",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "West Penn Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology",
+          "status": "RECRUITING",
+          "city": "Chattanooga",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "UT - SouthWestern",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "U.T. MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas Health Science Center at San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Utah, Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "VCU Medical Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Oncology Associates - Virginia Beach",
+          "status": "RECRUITING",
+          "city": "Virginia Beach",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Medical Specialties, PLLC - Tacoma",
+          "status": "RECRUITING",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Sheboygan Cancer & Blood Specialists",
+          "status": "RECRUITING",
+          "city": "Sheboygan",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Royal Hobart Hospital (RHH)",
+          "status": "RECRUITING",
+          "city": "Hobart",
+          "state": "Tasmania",
+          "country": "Australia"
+        },
+        {
+          "facility": "Sir Charles Gairdner Hospital",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal Adelaide Hospital",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Medical Center Clayton",
+          "status": "RECRUITING",
+          "city": "Clayton",
+          "country": "Australia"
+        },
+        {
+          "facility": "Townsville University Hospital",
+          "status": "RECRUITING",
+          "city": "Douglas",
+          "country": "Australia"
+        },
+        {
+          "facility": "Gosford Hospital",
+          "status": "RECRUITING",
+          "city": "Gosford",
+          "country": "Australia"
+        },
+        {
+          "facility": "St George Hospital",
+          "status": "RECRUITING",
+          "city": "Kogarah",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Royal Melbourne Hospital - Peter MacCallum Cancer Center",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Alfred Hospital",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal Perth Hospital",
+          "status": "RECRUITING",
+          "city": "Perth",
+          "country": "Australia"
+        },
+        {
+          "facility": "Calvary Mater Newcastle Hospital",
+          "status": "RECRUITING",
+          "city": "Waratah",
+          "country": "Australia"
+        },
+        {
+          "facility": "University Hospital Graz, Department of Internal Medicine",
+          "status": "RECRUITING",
+          "city": "Graz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Medical University Innsbruck, Department of Internal Medicine V (Hematology and Oncology)",
+          "status": "RECRUITING",
+          "city": "Innsbruck",
+          "country": "Austria"
+        },
+        {
+          "facility": "Regional Hospital Hochsteiermark - Leoben, Department of Internal Medicine, Department of Hematology and Oncology",
+          "status": "RECRUITING",
+          "city": "Leoben",
+          "country": "Austria"
+        },
+        {
+          "facility": "Ordensklinikum Linz GmbH Elisabethinen Hospital, Department of Internal Medicine I - Hemato-Oncology",
+          "status": "RECRUITING",
+          "city": "Linz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Kepler University Hospital GmbH, Med Campus 3, University Clinic for Hematology and Internal Oncology",
+          "status": "RECRUITING",
+          "city": "Linz",
+          "country": "Austria"
+        },
+        {
+          "facility": "Medical University Vienna",
+          "status": "RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Hospital Ottakring, Department of Internal Medicine I",
+          "status": "RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Antwerp Hospital Network (ZNA) Cadix",
+          "status": "RECRUITING",
+          "city": "Antwerp",
+          "country": "Belgium"
+        },
+        {
+          "facility": "University Hospitals Leuven, Campus Gasthuisberg",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "University Hospital Center Sart-Tilman",
+          "status": "RECRUITING",
+          "city": "Liège",
+          "country": "Belgium"
+        },
+        {
+          "facility": "General Hospital Delta",
+          "status": "RECRUITING",
+          "city": "Roeselare",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UCL Mont-Godinne University Hospitals",
+          "status": "RECRUITING",
+          "city": "Yvoir",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Clinical Hospital Centre Rijeka",
+          "status": "RECRUITING",
+          "city": "Rijeka",
+          "country": "Croatia"
+        },
+        {
+          "facility": "University Hospital of Split",
+          "status": "RECRUITING",
+          "city": "Split",
+          "country": "Croatia"
+        },
+        {
+          "facility": "General Hospital of Sibenik-Knin County",
+          "status": "RECRUITING",
+          "city": "Šibenik",
+          "country": "Croatia"
+        },
+        {
+          "facility": "Clinical Hospital Dubrava",
+          "status": "RECRUITING",
+          "city": "Zagreb",
+          "country": "Croatia"
+        },
+        {
+          "facility": "Clinical Hospital Merkur",
+          "status": "RECRUITING",
+          "city": "Zagreb",
+          "country": "Croatia"
+        },
+        {
+          "facility": "Solmed Clinic",
+          "status": "RECRUITING",
+          "city": "Zagreb",
+          "country": "Croatia"
+        },
+        {
+          "facility": "University Hospital Centre Zagreb",
+          "status": "RECRUITING",
+          "city": "Zagreb",
+          "country": "Croatia"
+        },
+        {
+          "facility": "University Hospital Brno, Clinic of Internal Medicine - Hematology and Oncology",
+          "status": "RECRUITING",
+          "city": "Brno",
+          "country": "Czechia"
+        },
+        {
+          "facility": "University Hospital Hradec Kralove",
+          "status": "RECRUITING",
+          "city": "Hradec Králové",
+          "country": "Czechia"
+        },
+        {
+          "facility": "University Hospital Ostrava",
+          "status": "RECRUITING",
+          "city": "Ostrava",
+          "country": "Czechia"
+        },
+        {
+          "facility": "University Hospital Kralovske Vinohrady",
+          "status": "RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Institute of Hematology and Blood Transfusion",
+          "status": "RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Saint-Louis Hospital, Department of Adult Hematology",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "state": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Amiens Picardie University Hospital - South",
+          "status": "RECRUITING",
+          "city": "Amiens",
+          "country": "France"
+        },
+        {
+          "facility": "Angers University Hospital Center",
+          "status": "RECRUITING",
+          "city": "Angers",
+          "country": "France"
+        },
+        {
+          "facility": "Lille Regional University Hospital Center",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France"
+        },
+        {
+          "facility": "South Lyon Hospital Center",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Leon Berard Center",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Nantes University Hospital Center - Hotel Dieu Hospital",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Archet 1 and 2 hospital",
+          "status": "RECRUITING",
+          "city": "Nice",
+          "country": "France"
+        },
+        {
+          "facility": "Nimes University Hospital Center, Department of Clinical Hematology and Medical Oncology",
+          "status": "RECRUITING",
+          "city": "Nîmes",
+          "country": "France"
+        },
+        {
+          "facility": "Bordeaux University Hospital",
+          "status": "RECRUITING",
+          "city": "Pessac",
+          "country": "France"
+        },
+        {
+          "facility": "University Hospital Center of Poitiers",
+          "status": "RECRUITING",
+          "city": "Poitiers",
+          "country": "France"
+        },
+        {
+          "facility": "Strasbourg Europe Institut of Cancerology",
+          "status": "RECRUITING",
+          "city": "Strasbourg",
+          "country": "France"
+        },
+        {
+          "facility": "University Hospital of Toulouse, IUCT-Oncopole",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Tours Regional University Hospital Center",
+          "status": "RECRUITING",
+          "city": "Tours",
+          "country": "France"
+        },
+        {
+          "facility": "JSC Vian",
+          "status": "RECRUITING",
+          "city": "Kutaisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "JSC German Hospital",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "LEPL The First University Clinic of Tbilisi State Medical University",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "Tbilisi State Medical University and Ingorokva High Medical Technology University Clinic LLC",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "JSC K. Eristavi National Center of Experimental and Clinical Surgery",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "Caucasus Medical Centre LLC",
+          "status": "RECRUITING",
+          "city": "Tbilisi",
+          "country": "Georgia"
+        },
+        {
+          "facility": "Marien Hospital Duesseldorf GmbH",
+          "status": "RECRUITING",
+          "city": "Düsseldorf",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Freiburg",
+          "status": "RECRUITING",
+          "city": "Freiburg im Breisgau",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Halle (Saale)",
+          "status": "RECRUITING",
+          "city": "Halle",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Hamburg-Eppendorf",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Hannover Medical School",
+          "status": "RECRUITING",
+          "city": "Hanover",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Heidelberg",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Jena",
+          "status": "RECRUITING",
+          "city": "Jena",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Schleswig-Holstein",
+          "status": "RECRUITING",
+          "city": "Kiel",
+          "country": "Germany"
+        },
+        {
+          "facility": "MVZ Mitte Am Johannisplatz",
+          "status": "RECRUITING",
+          "city": "Leipzig",
+          "country": "Germany"
+        },
+        {
+          "facility": "Hospital Rechts der Isar",
+          "status": "RECRUITING",
+          "city": "Munich",
+          "country": "Germany"
+        },
+        {
+          "facility": "Staufer Schwaebisch Gmuend Hospital",
+          "status": "RECRUITING",
+          "city": "Mutlangen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Hospital Nuernberg, Campus North",
+          "status": "RECRUITING",
+          "city": "Nuremberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Robert-Bosch-Hospital",
+          "status": "RECRUITING",
+          "city": "Stuttgart",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Ulm",
+          "status": "RECRUITING",
+          "city": "Ulm",
+          "country": "Germany"
+        },
+        {
+          "facility": "General Hospital of Athens Laikon",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital \"Attikon\"",
+          "status": "RECRUITING",
+          "city": "Athens",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital of Ioannina",
+          "status": "RECRUITING",
+          "city": "Ioannina",
+          "country": "Greece"
+        },
+        {
+          "facility": "University General Hospital of Patras",
+          "status": "RECRUITING",
+          "city": "Pátrai",
+          "country": "Greece"
+        },
+        {
+          "facility": "General Hospital of Thessaloniki \"G. Papanikolaou\"",
+          "status": "RECRUITING",
+          "city": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Semmelweis University",
+          "status": "RECRUITING",
+          "city": "Budapest",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Szabolcs-Szatmar-Bereg County Teaching Hospital",
+          "status": "RECRUITING",
+          "city": "Nyíregyháza",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Tolna County Hospital",
+          "status": "RECRUITING",
+          "city": "Szekszárd",
+          "country": "Hungary"
+        },
+        {
+          "facility": "Fejer County St. Gyorgy University Teaching Hospital",
+          "status": "RECRUITING",
+          "city": "Székesfehérvár",
+          "country": "Hungary"
+        },
+        {
+          "facility": "National Hospital SS. Antonio e Biagio e Cesare Arrigo",
+          "status": "RECRUITING",
+          "city": "Alessandria",
+          "country": "Italy"
+        },
+        {
+          "facility": "Marche University Hospital",
+          "status": "RECRUITING",
+          "city": "Ancona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Polyclinic S. Orsola-Malpighi",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST Spedali Civili Brescia",
+          "status": "RECRUITING",
+          "city": "Brescia",
+          "country": "Italy"
+        },
+        {
+          "facility": "University Hospital \"G.Rodolico - San Marco\"",
+          "status": "RECRUITING",
+          "city": "Catania",
+          "country": "Italy"
+        },
+        {
+          "facility": "Careggi University Hospital",
+          "status": "RECRUITING",
+          "city": "Florence",
+          "country": "Italy"
+        },
+        {
+          "facility": "Institute of Romagna for Cancer Research \" Dino Amadori\" - IRCCS IRST",
+          "status": "RECRUITING",
+          "city": "Forlì",
+          "country": "Italy"
+        },
+        {
+          "facility": "Maggiore Polyclinic Hospital, Foundation IRCCS Ca' Granda",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "European Institute of Oncology (IEO), IRCCS",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "University Hospital \"Maggiore della Carita\" of Novara",
+          "status": "RECRUITING",
+          "city": "Novara",
+          "country": "Italy"
+        },
+        {
+          "facility": "University Hospital San Luigi Gonzaga",
+          "status": "RECRUITING",
+          "city": "Orbassano",
+          "country": "Italy"
+        },
+        {
+          "facility": "University Polyclinic Hospital \"Paolo Giaccone\" Palermo",
+          "status": "RECRUITING",
+          "city": "Palermo",
+          "country": "Italy"
+        },
+        {
+          "facility": "Polyclinic San Matteo, IRCCS",
+          "status": "RECRUITING",
+          "city": "Pavia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Local Health Company of Pesaro and Urbino",
+          "status": "RECRUITING",
+          "city": "Pesaro",
+          "country": "Italy"
+        },
+        {
+          "facility": "Hospital Arcispedale S. Maria Nuova of Reggio Emilia",
+          "status": "RECRUITING",
+          "city": "Reggio Emilia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Hospital S. Eugenio- Rome 2 ASL",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "City of Health and Science of Turin",
+          "status": "RECRUITING",
+          "city": "Turin",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST Sette Laghi Hospital",
+          "status": "RECRUITING",
+          "city": "Varese",
+          "country": "Italy"
+        },
+        {
+          "facility": "\"InterHem\" General Partnership",
+          "status": "RECRUITING",
+          "city": "Bialystok",
+          "country": "Poland"
+        },
+        {
+          "facility": "University Teaching Centre, Hematology and Transplantology Clinic",
+          "status": "RECRUITING",
+          "city": "Gdansk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Independent Public Healthcare Facility University Hospital in Krakow",
+          "status": "RECRUITING",
+          "city": "Krakow",
+          "country": "Poland"
+        },
+        {
+          "facility": "Nicolaus Copernicus Provincial Multispecialty Oncology and Traumatology Center",
+          "status": "RECRUITING",
+          "city": "Lodz",
+          "country": "Poland"
+        },
+        {
+          "facility": "Jedrzej Sniadecki Specialist Hospital in Nowy Sacz",
+          "status": "RECRUITING",
+          "city": "Nowy Sącz",
+          "country": "Poland"
+        },
+        {
+          "facility": "Oncology Center of Warmia and Mazury in Olsztyn",
+          "status": "RECRUITING",
+          "city": "Olsztyn",
+          "country": "Poland"
+        },
+        {
+          "facility": "AIDPORT",
+          "status": "RECRUITING",
+          "city": "Poznan",
+          "country": "Poland"
+        },
+        {
+          "facility": "Dom Lekarski Medical Center Outlet Park",
+          "status": "RECRUITING",
+          "city": "Szczecin",
+          "country": "Poland"
+        },
+        {
+          "facility": "Janusz Korczak Provincial Specialist Hospital",
+          "status": "RECRUITING",
+          "city": "Słupsk",
+          "country": "Poland"
+        },
+        {
+          "facility": "Clinical Best Solutions LLC, Limited Partnership",
+          "status": "RECRUITING",
+          "city": "Warsaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Dr Alfred Sokolowski Specialty Hospital",
+          "status": "RECRUITING",
+          "city": "Wałbrzych",
+          "country": "Poland"
+        },
+        {
+          "facility": "Jan Mikulicz-Radecki Teaching Hospital in Wroclaw",
+          "status": "RECRUITING",
+          "city": "Wroclaw",
+          "country": "Poland"
+        },
+        {
+          "facility": "Hospital Center of Baixo Vouga -Aveiro Unit - Hospital Infante D. Pedro",
+          "status": "RECRUITING",
+          "city": "Aveiro",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Braga Hospital",
+          "status": "RECRUITING",
+          "city": "Braga",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Central Hospital of Western Lisbon",
+          "status": "RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Centro Hospitalar Lisboa Norte (CHLN) EPE - Hospital de Santa Maria",
+          "status": "RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Vila Nova de Gaia Central Hospital",
+          "status": "RECRUITING",
+          "city": "Vila Nova de Gaia",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Onco Card Srl",
+          "status": "RECRUITING",
+          "city": "Brasov",
+          "country": "Romania"
+        },
+        {
+          "facility": "Colentina Clinical Hospital, Department of Hematology",
+          "status": "RECRUITING",
+          "city": "Bucharest",
+          "country": "Romania"
+        },
+        {
+          "facility": "\"Prof. Dr. Ion Chiricuta\" Institute of Oncology, Hematology Department",
+          "status": "RECRUITING",
+          "city": "Cluj-Napoca",
+          "country": "Romania"
+        },
+        {
+          "facility": "Bihor County Emergency Clinical Hospital, Department of Hematology",
+          "status": "RECRUITING",
+          "city": "Oradea",
+          "country": "Romania"
+        },
+        {
+          "facility": "Targu Mures County Emergency Clinical Hospital, Internal Medicine Department I, Hematology Unit",
+          "status": "RECRUITING",
+          "city": "Târgu Mureş",
+          "country": "Romania"
+        },
+        {
+          "facility": "University Clinical Center of Serbia",
+          "status": "RECRUITING",
+          "city": "Belgrade",
+          "country": "Serbia"
+        },
+        {
+          "facility": "Clinical Hospital Center Bezanijska Kosa",
+          "status": "RECRUITING",
+          "city": "Belgrade",
+          "country": "Serbia"
+        },
+        {
+          "facility": "University Clinical Center Kragujevac",
+          "status": "RECRUITING",
+          "city": "Kragujevac",
+          "country": "Serbia"
+        },
+        {
+          "facility": "Clinical Center of Vojvodina",
+          "status": "RECRUITING",
+          "city": "Novi Sad",
+          "country": "Serbia"
+        },
+        {
+          "facility": "Inje University Busan Paik Hospital",
+          "status": "RECRUITING",
+          "city": "Busan",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Pusan National University Hospital",
+          "status": "RECRUITING",
+          "city": "Busan",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Kyungpook National University Hospital",
+          "status": "RECRUITING",
+          "city": "Daegu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Keimyung University - Dongsan Medical Center",
+          "status": "RECRUITING",
+          "city": "Daegu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Soon Chun Hyang University Hospital Seoul",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University of Korea, Seoul St. Mary's Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "University Hospital Germans Trias i Pujol",
+          "status": "RECRUITING",
+          "city": "Badalona",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Hospital Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Catalan Institute of Oncology, Hospital Duran i Reynals",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Caceres Hospital Complex - San Pedro de Alcantara General Hospital",
+          "status": "WITHDRAWN",
+          "city": "Cáceres",
+          "country": "Spain"
+        },
+        {
+          "facility": "Gran Canaria Dr Negrin University Hospital",
+          "status": "RECRUITING",
+          "city": "Las Palmas de Gran Canaria",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Hospital 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Hospital Ramon y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Hospital Virgen de la Victoria",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Clinical Hospital of Salamanca",
+          "status": "RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "University Clinical Hospital of Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "University and Polytechnic Hospital La Fe",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Quironsalud Zaragoza Hospital",
+          "status": "RECRUITING",
+          "city": "Zaragoza",
+          "country": "Spain"
+        },
+        {
+          "facility": "Birmingham Heartlands Hospital",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Lincoln County Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Pilgrim Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Addenbrooke's Hospital",
+          "status": "RECRUITING",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University Hospital of Wales",
+          "status": "RECRUITING",
+          "city": "Cardiff",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Western General Hospital, Lothian Health Board",
+          "status": "RECRUITING",
+          "city": "Edinburgh",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Gloucestershire Royal Hospital",
+          "status": "RECRUITING",
+          "city": "Gloucester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Harrogate District Hospital",
+          "status": "RECRUITING",
+          "city": "Harrogate",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leicester Royal Infirmary",
+          "status": "RECRUITING",
+          "city": "Leicester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Clatterbridge Cancer Center NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "Liverpool",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Guy's Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Genesis Care, Oxford",
+          "status": "RECRUITING",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Genesis Care, Windsor",
+          "status": "RECRUITING",
+          "city": "Windsor",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D055728",
+          "term": "Primary Myelofibrosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

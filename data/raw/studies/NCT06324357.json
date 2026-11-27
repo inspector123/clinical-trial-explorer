@@ -1,0 +1,1120 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06324357",
+      "briefTitle": "Beamion BCGC-1: A Study to Find a Suitable Dose of Zongertinib Used Alone and in Combination With Other Treatments to Test Whether it Helps People With Different Types of HER2+ Cancer That Has Spread",
+      "officialTitle": "Beamion BCGC-1: A Phase Ib Dose Escalation and Phase II Dose Optimization, Randomized, Open-label, Multicenter Trial of Oral Zongertinib (BI 1810631) Alone or in Combination With Other Agents for the Treatment of Patients With Advanced HER2+ Metastatic Breast Cancer (mBC), Metastatic Gastric, Gastroesophageal Junction, or Esophageal Adenocarcinoma (mGEAC), or Metastatic Colorectal Cancer (mCRC)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-01-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-01-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-03-15",
+      "studyFirstSubmitQcDate": "2024-03-15",
+      "studyFirstPostDateStruct": {
+        "date": "2024-03-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is open to adults aged 18 years and older with different types of HER2+ cancer that has spread and cannot be removed by surgery. People can take part in this study if their tumours show HER2 aberrations and previous treatment was not successful. The purpose of this study is to find a suitable dose of zongertinib that people with different types of HER2+ cancer that has spread can tolerate best when taken alone or together with trastuzumab deruxtecan (T-DXd), with trastuzumab emtansine (T-DM1), with trastuzumab with or without capecitabine, with zanidatamab with or without docetaxel, or with mFOLFOX6 (with or without trastuzumab). Another purpose is to check whether zongertinib alone and in combination with other treatments can make tumours shrink. Zongertinib inhibits HER2. HER2 causes cancer cells to grow.\n\nIn this study, participants receive treatment in cycles. Study participants are treated with zongertinib alone or in combination with other treatments. This study has 2 parts. In Part 1, participants in different groups receive increasing doses of zongertinib. In Part 2, participants are put into different groups by chance. Each group receives a different dose of zongertinib. Every participant has an equal chance of being in each group.\n\nDuring the study, the participants visit the study site regularly. In this study, researchers want to find the highest dose of zongertinib that participants can tolerate when taken alone or together with other treatments. To find this out, researchers look at certain severe health problems that a number of participants have. The doctors regularly check the size of the tumour with imaging methods (CT/MRI) during the study. The doctors also regularly check participants' health and take note of any unwanted effects."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Breast Cancer",
+        "Metastatic Gastric Adenocarcinoma",
+        "Gastroesophageal Junction Adenocarcinoma",
+        "Esophageal Adenocarcinoma",
+        "Colorectal Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 910,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase Ib - Cohort A: zongertinib + Trastuzumab emtansine",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab emtansine"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort B: zongertinib + Trastuzumab deruxtecan",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab deruxtecan"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort C: zongertinib + Trastuzumab deruxtecan",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab deruxtecan"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort D: zongertinib + Trastuzumab emtansine",
+          "type": "EXPERIMENTAL",
+          "description": "Dose optimization (Phase II).",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab emtansine"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort E: zongertinib + Trastuzumab deruxtecan",
+          "type": "EXPERIMENTAL",
+          "description": "Dose optimization (Phase II).",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab deruxtecan"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort F: zongertinib + Trastuzumab deruxtecan",
+          "type": "EXPERIMENTAL",
+          "description": "Dose optimization (Phase II).",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab deruxtecan"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort G: zongertinib + trastuzumab + capecitabine",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab",
+            "Drug: Capecitabine"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort K: zongertinib + trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort H: zongertinib + trastuzumab + capecitabine",
+          "type": "EXPERIMENTAL",
+          "description": "Dose optimization (Phase II).",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab",
+            "Drug: Capecitabine"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort I: zongertinib",
+          "type": "EXPERIMENTAL",
+          "description": "Dose optimization (Phase II).",
+          "interventionNames": [
+            "Drug: Zongertinib"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort J: zongertinib + trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "Dose optimization (Phase II).",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort I-ext: zongertinib",
+          "type": "EXPERIMENTAL",
+          "description": "Extension Phase II",
+          "interventionNames": [
+            "Drug: Zongertinib"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort J-ext: zongertinib + trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "Extension Phase II",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort M: zongertinib + mFOLFOX6",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: mFOLFOX6"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort N: zongertinib + trastuzumab + mFOLFOX6",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab",
+            "Drug: mFOLFOX6"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort O: zongertinib + zanidatamab",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase Ib) - is not conducted in China or South Korea",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: zanidatamab"
+          ]
+        },
+        {
+          "label": "Phase Ib - Cohort P: zongertinib + zanidatamab + docetaxel",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation (Phase 1b) - is not conducted in China or South Korea",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: zanidatamab",
+            "Drug: Docetaxel"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort L: zongertinib + trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "Dose justification (Phase II)",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab"
+          ]
+        },
+        {
+          "label": "Phase II - Cohort L-ext: zongertinib + trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "Extension Phase II",
+          "interventionNames": [
+            "Drug: Zongertinib",
+            "Drug: Trastuzumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Zongertinib",
+          "description": "Zongertinib",
+          "armGroupLabels": [
+            "Phase II - Cohort D: zongertinib + Trastuzumab emtansine",
+            "Phase II - Cohort E: zongertinib + Trastuzumab deruxtecan",
+            "Phase II - Cohort F: zongertinib + Trastuzumab deruxtecan",
+            "Phase II - Cohort H: zongertinib + trastuzumab + capecitabine",
+            "Phase II - Cohort I-ext: zongertinib",
+            "Phase II - Cohort I: zongertinib",
+            "Phase II - Cohort J-ext: zongertinib + trastuzumab",
+            "Phase II - Cohort J: zongertinib + trastuzumab",
+            "Phase II - Cohort L-ext: zongertinib + trastuzumab",
+            "Phase II - Cohort L: zongertinib + trastuzumab",
+            "Phase Ib - Cohort A: zongertinib + Trastuzumab emtansine",
+            "Phase Ib - Cohort B: zongertinib + Trastuzumab deruxtecan",
+            "Phase Ib - Cohort C: zongertinib + Trastuzumab deruxtecan",
+            "Phase Ib - Cohort G: zongertinib + trastuzumab + capecitabine",
+            "Phase Ib - Cohort K: zongertinib + trastuzumab",
+            "Phase Ib - Cohort M: zongertinib + mFOLFOX6",
+            "Phase Ib - Cohort N: zongertinib + trastuzumab + mFOLFOX6",
+            "Phase Ib - Cohort O: zongertinib + zanidatamab",
+            "Phase Ib - Cohort P: zongertinib + zanidatamab + docetaxel"
+          ],
+          "otherNames": [
+            "BI 1810631, Hernexeos®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab deruxtecan",
+          "description": "Trastuzumab deruxtecan",
+          "armGroupLabels": [
+            "Phase II - Cohort E: zongertinib + Trastuzumab deruxtecan",
+            "Phase II - Cohort F: zongertinib + Trastuzumab deruxtecan",
+            "Phase Ib - Cohort B: zongertinib + Trastuzumab deruxtecan",
+            "Phase Ib - Cohort C: zongertinib + Trastuzumab deruxtecan"
+          ],
+          "otherNames": [
+            "T-DXd; Enhertu®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab emtansine",
+          "description": "Trastuzumab emtansine",
+          "armGroupLabels": [
+            "Phase II - Cohort D: zongertinib + Trastuzumab emtansine",
+            "Phase Ib - Cohort A: zongertinib + Trastuzumab emtansine"
+          ],
+          "otherNames": [
+            "T-DM1; Kadcyla®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab",
+          "description": "Trastuzumab",
+          "armGroupLabels": [
+            "Phase II - Cohort H: zongertinib + trastuzumab + capecitabine",
+            "Phase II - Cohort J-ext: zongertinib + trastuzumab",
+            "Phase II - Cohort J: zongertinib + trastuzumab",
+            "Phase II - Cohort L-ext: zongertinib + trastuzumab",
+            "Phase II - Cohort L: zongertinib + trastuzumab",
+            "Phase Ib - Cohort G: zongertinib + trastuzumab + capecitabine",
+            "Phase Ib - Cohort K: zongertinib + trastuzumab",
+            "Phase Ib - Cohort N: zongertinib + trastuzumab + mFOLFOX6"
+          ],
+          "otherNames": [
+            "Herceptin®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Capecitabine",
+          "description": "Capecitabine",
+          "armGroupLabels": [
+            "Phase II - Cohort H: zongertinib + trastuzumab + capecitabine",
+            "Phase Ib - Cohort G: zongertinib + trastuzumab + capecitabine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "mFOLFOX6",
+          "description": "mFOLFOX6 (oxaliplatin, calcium folinate, 5-fluorouracil)",
+          "armGroupLabels": [
+            "Phase Ib - Cohort M: zongertinib + mFOLFOX6",
+            "Phase Ib - Cohort N: zongertinib + trastuzumab + mFOLFOX6"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "zanidatamab",
+          "description": "zanidatamab",
+          "armGroupLabels": [
+            "Phase Ib - Cohort O: zongertinib + zanidatamab",
+            "Phase Ib - Cohort P: zongertinib + zanidatamab + docetaxel"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Docetaxel",
+          "description": "Docetaxel",
+          "armGroupLabels": [
+            "Phase Ib - Cohort P: zongertinib + zanidatamab + docetaxel"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose escalation (Phase Ib): Occurrence of dose-limiting toxicities (DLTs) in the maximum tolerated dose (MTD) evaluation period",
+          "description": "The MTD evaluation period is defined as the first 21 days of the first treatment cycle for Cohorts A, B, C, G, K, O and P. The MTD evaluation period is defined as the first 28 days after the first administration of any trial medication for Cohorts M and N.",
+          "timeFrame": "up to 21 days"
+        },
+        {
+          "measure": "Dose optimization and justification (Phase II): Objective response (OR)",
+          "description": "Objective response (OR) is defined as the best overall response of confirmed complete response (CR) or confirmed partial response (PR) according to RECIST 1.1 from the date of treatment start until the earliest date of disease progression, death, or last evaluable tumor assessment before start of subsequent anti-cancer therapy, or treatment discontinuation as assessed by investigator review.",
+          "timeFrame": "up to 50 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Patients ≥18 years of age or over the legal age of consent in countries where that is greater than 18 years at the time of signature of the informed consent form (ICF)\n* Cohorts A to K and Cohort O and P: Documented Human epidermal growth factor receptor 2 overexpressing and/or amplified (HER2+), metastatic breast cancer (mBC) or metastatic gastric adenocarcinoma, gastroesophageal junction adenocarcinoma, or esophageal adenocarcinoma (mGEAC).\n* Cohorts L (L-ext), M, and N (metastatic colorectal cancer (mCRC)): Documented Human epidermal growth factor receptor 2 (HER2) overexpression/amplification\n* For (Phase II): Patient must provide tumor tissue\n* History of prior treatment lines in palliative setting: For cohorts A, B, C, D, E, F, G, H, I, I-ext, J, J-ext, K, O and P documented investigator assessed progression\n* Presence of at least one measurable lesion according to RECIST 1.1\n* Eastern Cooperative Oncology Group (ECOG) score of 0 or 1\n* Adequate organ function based on laboratory values Further inclusion criteria apply.\n\nExclusion criteria:\n\n* Mean resting corrected QT interval (QT interval corrected for heart rate by Fridericia´s formula (QTcF)) \\>470 msec.\n* Any factors that increase the risk of QT interval corrected for heart rate (QTc) prolongation or risk of arrhythmic events such as heart failure, hypokalemia, congenital long QT syndrome, personal or family history of long QT syndrome or unexplained sudden death under 40 years-of-age.\n* Ejection fraction \\<50% or the lower limit of normal of the institutional standard within 28 days prior to randomization\n* History of (non-infectious) interstitial lung disease (ILD)/pneumonitis that required steroids, current ILD/pneumonitis, or where suspected ILD/pneumonitis cannot be ruled out by imaging at screening Further exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "The Oncology Institute of Hope and Innovation",
+          "status": "RECRUITING",
+          "city": "Cerritos",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Ellison Medical Institute",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Valkyrie Clinical Trials",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Irvine",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Sharp Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University School of Medicine",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Helios CR Inc",
+          "status": "RECRUITING",
+          "city": "Lakeland",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "H. Lee Moffitt Cancer Center and Research Institute",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Orchard Healthcare Research Inc.- Skokie",
+          "status": "RECRUITING",
+          "city": "Skokie",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Community Health Network",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa Hospitals and Clinics",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan-Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "New York Cancer & Blood Specialists",
+          "status": "RECRUITING",
+          "city": "Shirley",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn State Milton S. Hershey Medical Center",
+          "status": "RECRUITING",
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Avera Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Cancer Center - Memphis",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology, Pllc",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The Methodist Hospital Research Institute",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Inova Schar Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists, PC",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Cliniques Universitaires Saint-Luc",
+          "status": "RECRUITING",
+          "city": "Brussels",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Universitair Ziekenhuis Antwerpen",
+          "status": "RECRUITING",
+          "city": "Edegem",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Leuven",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Hôpital Vivalia De Libramont",
+          "status": "RECRUITING",
+          "city": "Libramont-Chevigny",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Liège",
+          "status": "TERMINATED",
+          "city": "Liège",
+          "country": "Belgium"
+        },
+        {
+          "facility": "CHU UCL Namur",
+          "status": "RECRUITING",
+          "city": "Namur",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Jilin Province Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Changchun",
+          "country": "China"
+        },
+        {
+          "facility": "The First Hospital of Jilin University",
+          "status": "RECRUITING",
+          "city": "Changchun",
+          "country": "China"
+        },
+        {
+          "facility": "Sir Run Run Shaw Hospital, Zhejiang University, School of Medicine",
+          "status": "RECRUITING",
+          "city": "Hangzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Harbin Medical University Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Harbin",
+          "country": "China"
+        },
+        {
+          "facility": "Jiangsu Province Hospital",
+          "status": "RECRUITING",
+          "city": "Nanjing",
+          "country": "China"
+        },
+        {
+          "facility": "Fudan University Shanghai Cancer Center",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Tianjin Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Tianjin",
+          "country": "China"
+        },
+        {
+          "facility": "Henan Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Zhengzhou",
+          "country": "China"
+        },
+        {
+          "facility": "INS Bergonie",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "CTR François Baclesse",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "country": "France"
+        },
+        {
+          "facility": "CTR Leon Berard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "INS Paoli-Calmettes",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "CTR Antoine Lacassagne",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nice",
+          "country": "France"
+        },
+        {
+          "facility": "HOP Tenon",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "CTR Eugène Marquis",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de Cancérologie de l'Ouest",
+          "status": "RECRUITING",
+          "city": "Saint-Herblain",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de Cancérologie de Strasbourg",
+          "status": "RECRUITING",
+          "city": "Strasbourg",
+          "country": "France"
+        },
+        {
+          "facility": "INS Claudius Regaud IUCT-Oncopole",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Universitätsklinikum Carl Gustav Carus Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Erlangen",
+          "status": "RECRUITING",
+          "city": "Erlangen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Evang. Kliniken Essen-Mitte gGmbh",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Asklepios Kliniken GmbH & Co. KGaA",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Mannheim GmbH",
+          "status": "RECRUITING",
+          "city": "Mannheim",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Ulm",
+          "status": "RECRUITING",
+          "city": "Ulm",
+          "country": "Germany"
+        },
+        {
+          "facility": "Azienda Ospedaliero Universitaria delle Marche",
+          "status": "RECRUITING",
+          "city": "Ancona",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Di Candiolo",
+          "status": "RECRUITING",
+          "city": "Candiolo (TO)",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Scientifico Romagnolo",
+          "status": "RECRUITING",
+          "city": "Meldola (FC)",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale San Raffaele S.r.l.",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Humanitas Istituto Clinico Catanese S.p.A.",
+          "status": "RECRUITING",
+          "city": "Misterbianco (CT)",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale IRCCS Tumori Fondazione Pascale",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Clinico Humanitas",
+          "status": "RECRUITING",
+          "city": "Rozzano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Aichi Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Aichi, Nagoya",
+          "country": "Japan"
+        },
+        {
+          "facility": "Tokai University Hospital",
+          "status": "RECRUITING",
+          "city": "Isehara",
+          "country": "Japan"
+        },
+        {
+          "facility": "Hakuaikai Sagara Hospital",
+          "status": "RECRUITING",
+          "city": "Kagoshima",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kanagawa Cancer Center",
+          "status": "RECRUITING",
+          "city": "Kanagawa, Yokohama",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "status": "RECRUITING",
+          "city": "Kashiwa-shi",
+          "country": "Japan"
+        },
+        {
+          "facility": "Kyoto University Hospital",
+          "status": "RECRUITING",
+          "city": "Kyoto",
+          "country": "Japan"
+        },
+        {
+          "facility": "Osaka International Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        {
+          "facility": "Japanese Foundation for Cancer Research",
+          "status": "RECRUITING",
+          "city": "Tokyo, Koto-ku",
+          "country": "Japan"
+        },
+        {
+          "facility": "CHA Bundang Medical Center",
+          "status": "RECRUITING",
+          "city": "Seongnam-si",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital",
+          "status": "RECRUITING",
+          "city": "Seongnam-si",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Korea University Anam Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "The Catholic University of Korea, Seoul St.Mary's Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Complejo Hospitalario Universitario A Coruña",
+          "status": "RECRUITING",
+          "city": "A Coruña",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital del Mar",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clínic de Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Duran i Reynals",
+          "status": "RECRUITING",
+          "city": "L'Hospitalet de Llobregat",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañón",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clínica Universidad de Navarra - Madrid",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Fundación Jiménez Díaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clínico San Carlos",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "CIO Clara Campal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen De La Macarena",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Instituto Valenciano de Oncología",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Velindre Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Cardiff",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St James's University Hospital",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Bartholomew's Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Free Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden Hospital, Chelsea",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Christie",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Freeman Hospital",
+          "status": "RECRUITING",
+          "city": "Newcastle upon Tyne",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Nottingham University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nottingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Royal Marsden Hospital, Sutton",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "C562730",
+          "term": "Adenocarcinoma Of Esophagus"
+        },
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

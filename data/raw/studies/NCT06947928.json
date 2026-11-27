@@ -1,0 +1,401 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06947928",
+      "briefTitle": "Placebo-Controlled Trial of IFx-Hu2.0 Followed By Pembrolizumab In Checkpoint Inhibitor Naïve Participants With Advanced Or Metastatic Merkel Cell Carcinoma",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial of IFx-Hu2.0 as an Adjunctive Therapy to Pembrolizumab in Checkpoint-Inhibitor Naïve Participants With Advanced or Metastatic Merkel Cell Carcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-04",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true,
+        "nctId": "NCT04853602",
+        "statusForNctId": "AVAILABLE"
+      },
+      "startDateStruct": {
+        "date": "2025-12-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-12-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-04-14",
+      "studyFirstSubmitQcDate": "2025-04-24",
+      "studyFirstPostDateStruct": {
+        "date": "2025-04-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-04-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "TuHURA Biosciences, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This Phase 2/3, multicenter, randomized, double-blind, placebo-controlled trial will evaluate the Objective Response Rate (ORR) of IFx-Hu2.0 as an adjunctive therapy to pembrolizumab in adult participants (≥18 years) with advanced or metastatic Merkel Cell Carcinoma. A total of 118 participants will be randomized to receive either IFx-Hu2.0 or placebo via intralesional injection in a single lesion, followed by pembrolizumab."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Or Metastatic Merkel Cell Carcinoma"
+      ],
+      "keywords": [
+        "Merkel Cell Carcinoma",
+        "Advanced",
+        "Metastatic",
+        "MCC",
+        "pembrolizumab",
+        "Innate Immune Agonist",
+        "Skin Cancer",
+        "X-Mark",
+        "X Mark",
+        "Rare Skin Cancers"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 118,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment Arm",
+          "type": "EXPERIMENTAL",
+          "description": "Participants randomized to the treatment arm will receive IFx-Hu2.0 (0.1 mg) via intralesional injection in a single lesion once per week for 3 consecutive weeks. Pembrolizumab (200 mg) will be administered intravenously (IV) on Day 1, followed by administration every 3 weeks during the first year of treatment. In the second year, the pembrolizumab dose will be 400 mg every 6 weeks. Pembrolizumab treatment will continue until progressive disease (PD), unacceptable immune-related toxicities, or for a maximum duration of 2 years.",
+          "interventionNames": [
+            "Drug: IFx-Hu2.0",
+            "Drug: Pembrolizumab"
+          ]
+        },
+        {
+          "label": "Control Arm",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Participants randomized to the control arm will receive placebo (0.9% Sodium Chloride Injection, USP) via intralesional injection in a single lesion once per week for 3 consecutive weeks. Pembrolizumab (200 mg) will be administered IV on Day 1, followed by administration every 3 weeks during the first year of treatment. In the second year, the dose will be 400 mg every 6 weeks. Pembrolizumab treatment will continue until PD, unacceptable immune-related toxicities, or for a maximum duration of 2 years.",
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Pembrolizumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IFx-Hu2.0",
+          "description": "Therapeutic Classification:\n\n• Innate immune agonist\n\nRoute of Administration:\n\n• Intralesional",
+          "armGroupLabels": [
+            "Treatment Arm"
+          ],
+          "otherNames": [
+            "pAc/emm55"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Route of Administration:\n\n• Intralesional",
+          "armGroupLabels": [
+            "Control Arm"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab",
+          "description": "Therapeutic Classification:\n\n• Immunotherapy (Immune checkpoint inhibitor)\n\nRoute of administration:\n\n• Intravenous (IV) infusion",
+          "armGroupLabels": [
+            "Control Arm",
+            "Treatment Arm"
+          ],
+          "otherNames": [
+            "KEYTRUDA"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Objective response rate (ORR)",
+          "description": "ORR defined as the proportion of participants who achieve a complete response (CR) or partial response (PR) at 12 weeks and confirmed on a second response assessment at least 28 days after the initial response assessment, in the treatment arm based on BICR assessment according to RECIST v1.1. Confirmed response persisting at the time of response assessment, at approximately 24 weeks will constitute the data utilized for the endpoint analysis.",
+          "timeFrame": "12 weeks post-treatment initiation and confirmed on a second response assessment at least 28 days after the initial response assessment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. At least 18 years of age.\n2. Life expectancy equal to or greater than six months.\n3. Eastern Cooperative Oncology Group (ECOG) Performance Status \\< 2.\n4. Must be recurrent and/or unresectable Stage III or Stage IV American Joint Committee on Cancer (AJCC) (8th edition) and have histologically confirmed Merkel cell carcinoma\n\n   1. Must have at least one injectable lesion equal to or greater than 3 mm.\n   2. Must have measurable disease as defined by RECIST v1.1.\n5. Participants should be CPI naïve i.e., no prior therapy with CPI including but not limited to Pembrolizumab, avelumab, ipilimumab, nivolumab.\n6. Tumor tissue from an archival core biopsy or resected site of disease must be provided for biomarker analyses. If archival tissue is not available, then a new biopsy should be performed.\n7. Adequate hematological, hepatic, and renal function according to laboratory ranges and medical criteria defined within the study protocol.\n\nExclusion Criteria:\n\n1. Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with protocol requirements.\n2. Participants with known active brain metastases with the exception of treated brain metastases that have imaging proving stability at least 4 weeks prior to the start of study treatment, no new metastases, and not requiring steroids.\n3. Participants with recurrent resectable MCC\n4. Participants with prior systemic chemotherapy\n5. Pregnant or breastfeeding females and females desiring to become pregnant or breastfeed within the timeframe of this study.\n6. Active, known, or suspected autoimmune disease. Potential Participants with type I diabetes mellitus, residual hypothyroidism due to autoimmune thyroiditis only requiring hormone replacement, skin disorders (such as vitiligo, psoriasis, or alopecia) not requiring systemic treatment are permitted to enroll. Low-grade autoimmune toxicity is NOT an exclusion under this criterion.\n7. A condition requiring systemic treatment with either corticosteroids (\\> 10 mg daily prednisone equivalent) or other immunosuppressive medications within 14 days of randomization. Inhaled or topical steroids are permitted in the absence of active autoimmune disease.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Francisco - Helen Diller Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Health Care - Skin Cancer Program",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Hospital - Anschutz Cancer Pavilion",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Atlantic Health System",
+          "status": "RECRUITING",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "East Carolina University",
+          "status": "RECRUITING",
+          "city": "Greenville",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Inova Schar Cancer",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth University",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "West Virginia University",
+          "status": "RECRUITING",
+          "city": "Morgantown",
+          "state": "West Virginia",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015266",
+          "term": "Carcinoma, Merkel Cell"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D027601",
+          "term": "Polyomavirus Infections"
+        },
+        {
+          "id": "D004266",
+          "term": "DNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014412",
+          "term": "Tumor Virus Infections"
+        },
+        {
+          "id": "D018278",
+          "term": "Carcinoma, Neuroendocrine"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

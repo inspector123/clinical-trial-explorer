@@ -1,0 +1,207 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07141407",
+      "briefTitle": "Telephone-Based Coaching Sessions (TAC) to Improve Advance Care Planning Participation in Advanced Cancer Patients and Their Support Person",
+      "officialTitle": "Community-Engaged Pilot Testing of Talking About Cancer (TAC) to Improve Engagement in Advance Care Planning"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-04-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-01-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-19",
+      "studyFirstSubmitQcDate": "2025-08-19",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies whether telephone-based coaching sessions, Talking About Cancer (TAC), work to improve engagement in advance care planning (ACP) in patients with cancer that may have spread from where it first started to nearby tissue, lymph nodes, or distant parts of the body (advanced) and their support person. Participation in ACP, which includes having end of life (EOL) care conversations and completing advance directives (e.g., living will, health care proxy, do not resuscitate order), improves quality EOL care. Despite this, less than half of patients with advanced cancer have EOL care conversations or complete advance directives. TAC coaching sessions are delivered by a social worker over the phone. They are designed to help patients and their support person communicate about ACP, manage the distress these conversations can cause, and participate in the process of ACP with a clear action plan of having goals-of-care conversations and completing advance directives. This may be an effective way to improve ACP participation in advanced cancer patients and their support person.",
+      "detailedDescription": "OUTLINE: Participants are randomized to 1 of 2 arms.\n\nARM I: Participants attend Talking About Cancer (TAC) telephone-based coaching sessions (2 sessions) designed to support participants in communicating about advance care planning (ACP), managing distress around ACP conversations, engaging in the process of ACP, and completing advance directives over 45-60 minutes each once a week (QW) for 2 weeks.\n\nARM II: Participants receive an ACP brochure/handout on study.\n\nAfter completion of study intervention, participants are followed up at 6- and 12-weeks post-randomization."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Malignant Solid Neoplasm",
+        "Hematopoietic and Lymphatic System Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "The study project coordinator will oversee randomization and the research coordinator conducting assessments will remain blind to the condition to which the participant is assigned.",
+          "whoMasked": [
+            "CARE_PROVIDER"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (TAC sessions)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants attend Talking About Cancer (TAC) telephone-based coaching sessions (2 sessions) designed to support participants in communicating about advance care planning (ACP), managing distress around ACP conversations, engaging in the process of ACP, and completing advance directives over 45-60 minutes each once a week (QW) for 2 weeks.",
+          "interventionNames": [
+            "Other: Supportive Care",
+            "Behavioral: Telephone-Based Intervention",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Arm II (enhanced usual care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants receive an ACP brochure/handout on study.",
+          "interventionNames": [
+            "Other: Survey Administration",
+            "Other: Educational Intervention"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Supportive Care",
+          "description": "Attend TAC telephone-based coaching sessions",
+          "armGroupLabels": [
+            "Arm I (TAC sessions)"
+          ],
+          "otherNames": [
+            "Supportive Therapy",
+            "Symptom Management",
+            "Therapy, Supportive"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Telephone-Based Intervention",
+          "description": "Attend TAC telephone-based coaching sessions",
+          "armGroupLabels": [
+            "Arm I (TAC sessions)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (TAC sessions)",
+            "Arm II (enhanced usual care)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Educational Intervention",
+          "description": "Receive an ACP brochure/handout",
+          "armGroupLabels": [
+            "Arm II (enhanced usual care)"
+          ],
+          "otherNames": [
+            "Education for Intervention",
+            "Intervention by Education",
+            "Intervention through Education",
+            "Intervention, Educational"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Enrollment rate (Feasibility)",
+          "description": "Feasibility will be examined using enrollment rates. Feasibility cutoffs will be based on prior research and include the following: ≥ 50% of eligible participants will enroll in the study. Low rates of enrollment, including missing data, will indicate low feasibility.",
+          "timeFrame": "At 6-weeks post-randomization"
+        },
+        {
+          "measure": "Intervention session completion rate (Feasibility)",
+          "description": "Feasibility will be examined using enrollment and intervention completion rates as outcomes. Feasibility cutoffs will be based on prior research and include the following: ≥ 75% of Talking About Cancer sessions will be delivered with fidelity.",
+          "timeFrame": "At 6-weeks post-randomization"
+        },
+        {
+          "measure": "Acceptability of Intervention Measure (AIM) score (Acceptability)",
+          "description": "To analyze intervention acceptability, will examine the median score for the AIM measure, with a median of \\>= 4 indicating acceptability (on a 5-point Likert scale where 4=Agree and 5=Completely agree and higher scores indicate higher levels of acceptability).",
+          "timeFrame": "At 6-weeks post-randomization"
+        },
+        {
+          "measure": "Completion rate of study assessments (Feasibility of collecting primary and secondary outcomes)",
+          "description": "Feasibility of the study collection procedures will be examined using study-related assessment completion rates and includes the following: ≥ 50% of enrolled patients will adhere to and complete assigned intervention components and study-related assessments.",
+          "timeFrame": "At baseline, 6-weeks post- randomization, and 12-weeks post-randomization"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* PATIENT: Current diagnosis of stage III or IV cancer\n* PATIENT: Able to provide informed consent\n* PATIENT: Fluent in English or Spanish\n* PATIENT: Have access to a telephone, computer, or mobile device\n* CAREGIVER (SUPPORT PERSON): Person patient indicates provides support\n* CAREGIVER (SUPPORT PERSON): English or Spanish speaking\n* CAREGIVER (SUPPORT PERSON): 18 years of age or older\n* CAREGIVER (SUPPORT PERSON): Able to provide informed consent\n\nExclusion Criteria:\n\n* PATIENT: Too ill or weak to complete the interviews (as judged by the interviewer)\n* PATIENT: Receiving hospice at the time of enrollment\n* PATIENT: Younger than age 18",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Providence Regional Cancer Partnership",
+          "status": "RECRUITING",
+          "city": "Everett",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Skagit Regional Health Cancer Care Center",
+          "status": "RECRUITING",
+          "city": "Mount Vernon",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

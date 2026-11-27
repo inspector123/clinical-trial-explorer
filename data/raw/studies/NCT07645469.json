@@ -1,0 +1,336 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07645469",
+      "briefTitle": "FH-WT1-E50 TCR T Cells With Azacitidine for the Treatment of Minimal Residual Disease Positive Acute Myeloid Leukemia",
+      "officialTitle": "Phase I Study of Autologous CD4+ and CD8+ T Cells That Have Been Transduced to Express a WT1-Specific T Cell Receptor for Treatment of MRD-Positive AML"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-07-19",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-07-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-06-09",
+      "studyFirstSubmitQcDate": "2026-06-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I trial tests the safety, side effects and best dose of FH-WT1-E50 TCR T cells with azacitidine for the treatment of minimal residual disease (MRD) positive acute myeloid leukemia (AML). T cells are infection fighting blood cells that can kill tumor cells. The T cells given in this study will come from the patient and will have a new gene put in them that makes them able to recognize WT1, a protein on the surface of cancer cells. These WT1-specific T cells may help the body's immune system identify and kill WT1 cancer cells. Azacitidine is in a class of medications called antimetabolites. It works by stopping or slowing the growth of cancer cells. Giving FH-WT1-E50 TCR T Cells with azacitidine may be safe and/or effective for the treatment of MRD positive AML.",
+      "detailedDescription": "OUTLINE:\n\nPatients undergo leukapheresis. 4 weeks later patients receive azacitidine intravenously (IV). At least 4 weeks after the first azacitidine infusion, patients receive azacitidine IV followed by Autologous HLA-A\\*02:01-restricted CD4+/CD8+ Anti-WT1 TCR/CD8ab-expressing T-cells (FHWT1-E50 TCR T) IV. If additional cells are available patients may receive a second infusion of azacitidine IV followed by FH-WT1-E50 TCR T cells IV, starting at 28 days, up to 1 year. Treatment is given in the absence of disease progression or unacceptable toxicity. Patients undergo multigated acquisition (MUGA) scan/echocardiography and chest x-ray during screening and bone marrow biopsy and aspiration and blood sample collection throughout the study. Patients may undergo lumbar puncture on study and computed tomography (CT) scan and/or positron emission tomography (PET) scan throughout the study.\n\nAfter completion of study treatment, patients are followed up at day 1, 3, 7, 14, 21, 28, 56, 84, 168, 252 and 336 then every 6 months for years 1-5 the yearly until year 15."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (FH-WT1-E50 TCR T cells, azacitidine)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo leukapheresis. 4 weeks later patients receive azacitidine IV. At least 4 weeks after the first azacitidine infusion, patients receive azacitidine IV followed by FH-WT1-E50 TCR T cells IV. If additional cells are available patients may receive a second infusion of azacitidine IV followed by FH-WT1-E50 TCR T cells IV, starting at 28 days, up to 1 year. Treatment is given in the absence of disease progression or unacceptable toxicity. Patients undergo MUGA scan/echocardiography and chest x-ray during screening and bone marrow biopsy and aspiration and blood sample collection throughout the study. Patients may undergo lumbar puncture on study and CT scan and/or PET scan throughout the study.",
+          "interventionNames": [
+            "Drug: Autologous HLA-A*02:01-restricted CD4+/CD8+ Anti-WT1 TCR/CD8ab-expressing T-cells",
+            "Drug: Azacitidine",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Procedure: Chest Radiography",
+            "Procedure: Computed Tomography",
+            "Procedure: Echocardiography Test",
+            "Procedure: Lumbar Puncture",
+            "Procedure: Multigated Acquisition Scan",
+            "Procedure: Positron Emission Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Autologous HLA-A*02:01-restricted CD4+/CD8+ Anti-WT1 TCR/CD8ab-expressing T-cells",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "Autologous HLA-A*02:01-restricted WT1-E50 TCR-CD8ab CD4+/CD8+ T Cells",
+            "Autologous WT1-specific HLA-A*02:01-restricted TCR/CD8ab CD4-/CD8-positive T-cells",
+            "FH-WT1-E50 TCR T"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Azacitidine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "5 AZC",
+            "5-AC",
+            "5-Azacitidine",
+            "5-Azacytidine",
+            "5-AZC",
+            "Azacytidine",
+            "Azacytidine, 5-",
+            "Ladakamycin",
+            "Mylosar",
+            "U-18496",
+            "Vidaza"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Biopsy",
+          "description": "Undergo bone marrow biopsy",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "Biopsy of Bone Marrow",
+            "Biopsy, Bone Marrow"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Chest Radiography",
+          "description": "Undergo chest x-ray",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "Chest X-ray"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT scan",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Echocardiography Test",
+          "description": "Undergo echocardiography",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "EC",
+            "Echocardiography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Lumbar Puncture",
+          "description": "Undergo lumbar puncture",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "LP",
+            "Spinal Tap"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Multigated Acquisition Scan",
+          "description": "Given MUGA scan",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "Blood Pool Scan",
+            "Equilibrium Radionuclide Angiography",
+            "Gated Blood Pool Imaging",
+            "Gated Heart Pool Scan",
+            "MUGA",
+            "MUGA Scan",
+            "Multi-Gated Acquisition Scan",
+            "Radionuclide Ventriculogram Scan",
+            "Radionuclide Ventriculography",
+            "RNV Scan",
+            "RNVG",
+            "SYMA Scanning",
+            "Synchronized Multigated Acquisition Scanning"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET scan",
+          "armGroupLabels": [
+            "Treatment (FH-WT1-E50 TCR T cells, azacitidine)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of treatment related grade 3 or higher adverse events",
+          "timeFrame": "From first infusion up to 1 year"
+        },
+        {
+          "measure": "Incidence of dose limiting toxicity",
+          "timeFrame": "From first T cell infusion, up to 28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria for Leukapheresis:\n\n* LEUKAPHERESIS: Age 18 years or older at the time of enrollment\n* LEUKAPHERESIS: Confirmed diagnosis of AML that is not M3 subtype (acute promyelocytic leukemia \\[APL\\])\n* LEUKAPHERESIS: Human leukocyte antigen (HLA) type HLA-A\\*02:01 confirmed through HLA typing\n* LEUKAPHERESIS: Tissue confirmation of WT1 expression by immunohistochemistry. Confirmation of diagnosis must be or have been performed by internal pathology review of archival biopsy material or other pathologic material at Fred Hutch/University of Washington Medical Center (UWMC)\n* LEUKAPHERESIS: Capable of understanding and willing to provide informed consent\n* LEUKAPHERESIS: Fertile male and female participants must be willing to use an effective contraceptive method before, during, and for at least 4 months after the last FH-WT1-E50 TCR T infusion\n* LEUKAPHERESIS: Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1, or 2 or Karnofsky Performance Status (KPS) ≥ 60%\n* LEUKAPHERESIS: No immediate plan for allogeneic stem cell transplantation: patients must not have a planned allogeneic hematopoietic stem cell transplant (HCT) within 8 weeks of leukapheresis. Patients may still be considered for HCT in the future but must not have a scheduled transplant at the time of enrollment due to factors including, but not limited to, donor availability, performance status, comorbidities, or patient preference. Patients who subsequently become candidates for HCT (e.g., donor identified or improvement in performance status) may proceed to transplant at the discretion of the treating physician without a mandated waiting period related to study participation\n* LEUKAPHERESIS: Creatinine clearance ≥ 30 ml/min by Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) or 24-hour urine clearance\n* LEUKAPHERESIS: Total bilirubin \\< 3.0 mg/dL. Participants with suspected Gilbert syndrome may be included if total bilirubin (tBili) \\> 3mg/dL but no other evidence of hepatic dysfunction\n* LEUKAPHERESIS: Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \\< 5 x upper limit of normal (ULN)\n* LEUKAPHERESIS: Participants 60 years of age or older are required to have left ventricular ejection fraction (LVEF) evaluation performed within 60 days prior to enrollment. LVEF may be established with echocardiogram or MUGA scan, and left ejection fraction must be ≥ 35%. Cardiac evaluation for other participants is at the discretion of the treating physician\n\nInclusion Criteria at Start of Treatment:\n\n* START OF TREATMENT: Presence of Measurable Residual Disease (MRD) after induction therapy at the time of screening. Patients must have achieved a morphologic remission (marrow that is at least 10% cellular with \\< 5% blasts on morphologic review) with detectable MRD, regardless of incomplete recovery of neutrophil counts/less than 1,000/mm3 (CRi) or platelet counts less than 100,000/mm3 (CRp). Eligible remission-induction regimens include, but are not limited to, conventional induction chemotherapy (e.g., 7+3 or similar anthracycline/cytarabine-based regimens) and hypomethylating agent-based combinations (e.g., azacitidine/venetoclax).\n\n  * MRD definition:\n\n    * MRD by flow cytometry: defined by any abnormal myeloid blasts identified by flow cytometric analysis. In addition, for patients with NPM1-mutated disease, we will incorporate a clinically validated quantitative NPM1 MRD assay performed at Fred Hutch. For patients with FLT3-ITD-mutated disease, MRD assessment will include a clinically validated FLT3-ITD assay performed at Invivoscribe.\n* START OF TREATMENT: Participants must be willing to undergo serial tumor biopsies and/or aspirates for research purposes if safe and feasible at baseline (prior to first T cell infusion), 2-3 weeks after the first T cell infusion, and approximately 2 weeks +/- 1 week after the second infusion (if applicable) (these windows may vary due to manufacturing or clinical reasons). Should there be no marrow tissue that is accessible, participants will still be considered for participation, at the discretion of the investigator. Similarly, should an investigator determine that a marrow assessment cannot be performed safely for clinical reasons, those may be cancelled or rescheduled. Participants must be at least two weeks or five half lives (for small molecules) from last systemic treatment: At least 2 weeks must have passed since any: immunotherapy (for example, T cell infusions, immunomodulatory agents, interleukins, vaccines), or chemotherapy cancer treatment. At least five half-lives must have passed from treatment with small molecules or other investigational agents\n* START OF TREATMENT: ECOG performance status of 0, 1, or 2 or Karnofsky Performance Status (KPS) ≥ 60%\n* START OF TREATMENT: Creatinine clearance ≥ 30 ml/min by CKD-EPI or 24-hour urine clearance\n* START OF TREATMENT: Total bilirubin \\< 3.0 mg/dL. Participants with suspected Gilbert syndrome may be included if tBili \\> 3mg/dL but no other evidence of hepatic dysfunction.\n* START OF TREATMENT: Participants 60 years of age or older are required to have left ventricular ejection fraction (LVEF) evaluation performed within 60 days prior to enrollment. LVEF may be established with echocardiogram or MUGA scan, and left ejection fraction must be ≥ 35%. Cardiac evaluation for other participants is at the discretion of the treating physician\n* START OF TREATMENT: Participants with a history of chronic obstructive pulmonary disease (COPD), emphysema, or greater than 30 pack year smoking history should undergo pulmonary function tests (PFTs) and meet the following criteria:\n\n  * Forced expiratory volume in 1 second (FEV1) ≥ 50% of predicted and carbon monoxide diffusing capacity (DLCO) (corrected) ≥ 40% of predicted will be eligible\n\nExclusion Criteria for Leukapheresis:\n\n* LEUKAPHERESIS: Prior solid organ transplant or allogeneic hematopoietic stem cell transplant. Kidney transplant participants will be considered on a case-by-case basis requiring discussion with principal investigator (PI). If the participant has had a kidney transplant, participant must have dialysis access, dialysis plan, supportive nephrologist, willingness to stop transplant immunosuppression, and express understanding that rejection is possible outcome. Dialysis or costs related to transplant kidney will not be supported by the study. Participants having had any other solid organ transplants will be excluded, as will those with any history of allogeneic hematopoietic stem cell transplant\n\nExclusion Criteria at Start of Treatment:\n\n* START OF TREATMENT: Evidence of TET2, ASXL1 or DNMT3a mutations as sole evidence of MRD\n* START OF TREATMENT: Pregnancy, breastfeeding, or expecting to conceive or father children for the duration of the trial through 4 months after last T cell infusion. Participants of childbearing potential must have a negative serum pregnancy test within the 2 weeks (14 days) preceding T cell infusion. Childbearing potential is defined as women who have not been surgically sterilized and who are not post-menopausal (free of menses for at least 1 year)\n* START OF TREATMENT: Active autoimmune disease: Participants with active autoimmune disease requiring immunosuppressive therapy are excluded. Case-by-case exemptions are possible with approval by PI\n* START OF TREATMENT: Unable to generate FH-WT1-E50 TCR T cells for infusions. However, if a lower than planned number of cells is available, the participant will have the option to receive the generated WT1-specific T cells\n* START OF TREATMENT: Corticosteroid therapy at a systemic dose equivalent of \\> 0.5 mg/kg of prednisone-equivalent per day. The following treatments are permitted: intranasal, inhaled, topical, or local steroid applications; systemic corticosteroids at physiologic doses equivalent to no more than 10 mg/day prednisone; steroids as premedication for contrast dye allergy\n* START OF TREATMENT: Concurrent use of other investigational anti-cancer agents\n* START OF TREATMENT: Active uncontrolled infection: HIV positive participants on highly active antiretroviral therapy (HAART) with a CD4 count \\> 500 cells/mm3 are considered controlled, as are individuals with a history of hepatitis C who have successfully completed antiviral therapy with an undetectable viral load, and those with hepatitis B who have, per standard practice, hepatitis well-controlled on medication\n* START OF TREATMENT: Uncontrolled concurrent illness: Participants may not have uncontrolled or concurrent illness including, but not limited to, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* START OF TREATMENT: Known allergic reactions to any of the components of study treatments\n* START OF TREATMENT: Other medical, social, or psychiatric factors that interfere with medical appropriateness and/or ability to comply with study, as determined by the PI",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

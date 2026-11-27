@@ -1,0 +1,217 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03737955",
+      "briefTitle": "Fractionated Gemtuzumab Ozogamicin in Treating Measurable Residual Disease in Patients With Acute Myeloid Leukemia",
+      "officialTitle": "A Phase 2 Trial of Fractionated Gemtuzumab Ozogamicin to Eradicate Measurable Residual Disease in Acute Myeloid Leukemia Patients (GO for MRD)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-11-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2018-11-02",
+      "studyFirstSubmitQcDate": "2018-11-08",
+      "studyFirstPostDateStruct": {
+        "date": "2018-11-13",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2024-02-29",
+      "dispFirstPostDateStruct": {
+        "date": "2024-03-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Pfizer",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies the how well fractionated gemtuzumab ozogamicin works in treating measurable residual disease in patients with acute myeloid leukemia. Gemtuzumab ozogamicin is a monoclonal antibody, called gemtuzumab, linked to a chemotherapy drug, called ozogamicin. Gemtuzumab is a form of targeted therapy because it attaches to specific molecules (receptors) on the surface of cancer cells, known as CD33 receptors, and delivers a chemotherapy known as calicheamicin to kill them.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive gemtuzumab ozogamicin intravenously (IV) on days 1, 4, 7. Treatment continues for 35 days in the absence of disease progression or unacceptable toxicity. Responders and non-responders, without significant adverse events during the first course, may receive a second course of gemtuzumab ozogamicin within 60 days after course 1. Additionally, patients also undergo bone marrow aspiration and blood sample collection throughout the trial.\n\nAfter completion of study treatment, patients are followed up for 6 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia"
+      ],
+      "keywords": [
+        "Myeloid and Monocytic Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 36,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (gemtuzumab ozogamicin)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive gemtuzumab ozogamicin IV on days 1, 4, 7. Treatment continues for 35 days in the absence of disease progression or unacceptable toxicity. Responders and non-responders, without significant adverse events during the first course, may receive a second course of gemtuzumab ozogamicin within 60 days after course 1. Additionally, patients also undergo bone marrow aspiration and blood sample collection throughout the trial.",
+          "interventionNames": [
+            "Drug: Gemtuzumab Ozogamicin",
+            "Other: Quality-of-Life Assessment",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Gemtuzumab Ozogamicin",
+          "description": "Receive IV",
+          "armGroupLabels": [
+            "Treatment (gemtuzumab ozogamicin)"
+          ],
+          "otherNames": [
+            "CDP-771",
+            "Calicheamicin-Conjugated Humanized Anti-CD33 Monoclonal Antibody",
+            "Mylotarg"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Quality-of-Life Assessment",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (gemtuzumab ozogamicin)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Treatment (gemtuzumab ozogamicin)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (gemtuzumab ozogamicin)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Clinical response rate",
+          "description": "Measured by clearance of measurable residual disease (MRD) with bone marrow evaluation after one or two cycles of therapy and compare responses (rate of eradication of MRD) based on CD33 single nucleotide polymorphism rs12459419 genotype.",
+          "timeFrame": "Up to 70 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Prior diagnosis AML based on 2016 World Health Organization criteria. Acute promyelocytic leukemia (APL) and biphenotypic AML are not eligible\n* Patients must have MRD-level disease only and otherwise meet criteria for complete response (CR) or complete remission with incomplete hematologic recovery (CRi) per the 2017 European Leukemia Net response criteria (\\< 5% blasts in the marrow without a requirement for peripheral blood count recovery). MRD must be measurable by multiparameter flow cytometry (MPFC) and/or polymerase chain reaction (PCR)-based molecular markers and/or karyotypic markers (e.g., classical cytogenetics or fluorescence in situ hybridization). MRD status will be centrally confirmed by the UW/FHCRC clinical laboratory in order to standardize response assessment following administration of study therapy.\n* Patients must have received at least 1 cycle of standard induction chemotherapy prior to enrollment on the study. However, adult patients (\\>= 18 years of age) are eligible for participation at any time point in treatment (after induction, during or after consolidation, pre-transplant, or post-transplant).\n* Age \\>= 18 years of age\n* Eastern Cooperative Oncology Group (ECOG) performance status =\\< 3\n* Patient's AML blasts must have CD33 expression.\n* For adults (\\>= 18 years of age): Serum creatinine =\\< 2.0 mg/dL.\n* For adults (\\>= 18 years of age): Total bilirubin =\\< 2 x institutional upper limit of normal for age (unless known history of Gilbert's disease).\n* For adults (\\>= 18 years of age): Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \\< 2.5 x institutional upper limit of normal for age (unless thought to be related to resolving infectious complications).\n* Ability of patient to provide written informed consent.\n* Females of childbearing potential must have a negative pregnancy test prior to receiving GO.\n* Patients who re-enroll must have achieved an MRD-negative CR during their prior enrollment\n\nExclusion Criteria:\n\n* Subjects who have had chemotherapy or radiation therapy within 14 days prior to entering the study.\n* Subjects may not be receiving other investigational agents.\n* Uncontrolled or concurrent illness including, but not limited to, uncontrolled infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutchinson Cancer Center/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D007948",
+          "term": "Leukemia, Monocytic, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

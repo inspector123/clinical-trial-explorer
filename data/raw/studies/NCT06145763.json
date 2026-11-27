@@ -1,0 +1,188 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06145763",
+      "briefTitle": "A Digital Smoking Cessation Intervention for Helping American Indians and Alaska Natives Quit Smoking, IndigeQuit Trial",
+      "officialTitle": "Digital Smoking Cessation Intervention for Nationally-Recruited American Indians and Alaska Natives: A Full-Scale Randomized Controlled Trial (IndigeQuit)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-11-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-11-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-11-17",
+      "studyFirstSubmitQcDate": "2023-11-17",
+      "studyFirstPostDateStruct": {
+        "date": "2023-11-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial compares a new smoking cessation smartphone application (app) (IndigeQuit) to an existing smarphone app (National Cancer Institute \\[NCI\\] QuitGuide) for helping American Indians and Alaska Natives (AI/ANs) quit smoking. Compared to other racial/ethnic groups, AIANs have 6 times higher rates of developing smoking-related cancers, including lung cancer. Commercial cigarette smoking accounts for half of all deaths among AIANs nationwide. AIANs' often lack of access to smoking cessation interventions, which may be due to inequities in the healthcare system, lack of health insurance, living in rural areas, systemic racism, and historical trauma. There is also a lack of effective smoking cessation interventions for AIANs. Smartphone apps have the potential to deliver a low-cost smoking cessation intervention with wide reach to AIANs. Apps require no in-person delivery and no provider training, do not require integration into complex hospital systems, can be freely accessed on an app store, and are available at any time and any place. IndigeQuit is a behavioral intervention designed to help adults stop smoking by teaching skills for coping with smoking urges, staying motivated, and preventing relapse. The IndigeQuit app intervention may be more effective than the currently available NCI QuitGuide app at helping AIANs quit smoking.",
+      "detailedDescription": "OUTLINE: Participants are randomized to 1 of 2 arms.\n\nARM I: Participants use the IndigeQuit app, which includes setting up a personalized quit plan, participating in eight levels of the content, receiving on-demand help in coping with smoking urges, and tracking their daily smoking behaviors for at least 45 days on study.\n\nARM II: Participants use the NCI QuitGuide app for at least 45 days on study.\n\nAfter completion of study intervention, patients are followed up at 3, 6, and 12-months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cigarette Smoking-Related Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "maskingDescription": "Random assignments will be concealed from participants and research staff throughout the trial.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 776,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (IndigeQuit app)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants use the IndigeQuit app, which includes setting up a personalized quit plan, participating in eight levels of the content, receiving on-demand help in coping with smoking urges, and tracking their daily smoking behaviors for at least 45 days on study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Behavioral: Smoking Cessation Intervention",
+            "Other: Survey Administration"
+          ]
+        },
+        {
+          "label": "Arm II (NCI QuitGuide app)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants use the NCI QuitGuide app for at least 45 days on study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Behavioral: Smoking Cessation Intervention",
+            "Other: Survey Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (IndigeQuit app)",
+            "Arm II (NCI QuitGuide app)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Smoking Cessation Intervention",
+          "description": "Use IndigeQuit smartphone app",
+          "armGroupLabels": [
+            "Arm I (IndigeQuit app)"
+          ],
+          "otherNames": [
+            "Smoking and Tobacco Use Cessation Interventions"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Smoking Cessation Intervention",
+          "description": "Use NCI QuitGuide smartphone app",
+          "armGroupLabels": [
+            "Arm II (NCI QuitGuide app)"
+          ],
+          "otherNames": [
+            "Smoking and Tobacco Use Cessation Interventions"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Survey Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (IndigeQuit app)",
+            "Arm II (NCI QuitGuide app)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "30-day point prevalence abstinence (PPA)",
+          "description": "Will be assessed based on self-report with biochemical verification of salivary cotinine. For each comparison of treatment arms on cessation outcomes, will use a logistic regression model.",
+          "timeFrame": "At 12 months post randomization"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Self-identify as American Indian or Alaska Native, either alone or in combination with other races\n* Age 18 and older\n* Has smoked daily for the past year\n* Interest in quitting smoking within the next 30 days\n* Willing to be randomly assigned to either app\n* Have daily access to their own Android or iPhone\n* Able to download a smartphone app\n* Be willing and able to read English\n* Not currently or within past 30 days using other smoking cessation behavioral interventions or smoking cessation pharmacotherapies\n* Have never participated in our prior research\n* Have no other household or family member participating\n* Being willing to complete the 3, 6, and 12-month follow-up assessments\n* Providing email, phone number(s), and mailing address\n* Living off United States (US) AI/AN tribal reservations or living on five Northern Plains tribal reservations from whom we would obtain approvals to recruit\n\nExclusion Criteria:\n\n* Currently (i.e., within past 30 days) using other smoking cessation behavioral interventions\n* Has participated in our prior research trials\n* Has used the National Cancer Institute's (NCI's) QuitGuide app\n* Not willing to complete a follow-up survey at 3, 6, and 12 months post-randomization\n* Not providing email, phone number(s), and mailing address",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

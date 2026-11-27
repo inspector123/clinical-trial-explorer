@@ -1,0 +1,271 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05905328",
+      "briefTitle": "Study of CTO1681 for the Prevention and Treatment of CRS in Patients Receiving CAR T-Cell Therapy",
+      "officialTitle": "Phase 1B/2A Study of CTO1681 for the Prevention and Treatment of Cytokine Release Syndrome in Patients Receiving Chimeric Antigen Receptor T-Cell Therapy"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-12-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-04-28",
+      "studyFirstSubmitQcDate": "2023-06-06",
+      "studyFirstPostDateStruct": {
+        "date": "2023-06-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-31",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "CytoAgents, Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an interventional study to evaluate the use of CTO1681 in preventing or reducing CAR T-cell-induced toxicities like cytokine release syndrome (CRS). This study will enroll adult patients with lymphoma or multiple myeloma who are scheduled to receive CAR T-cell therapy.\n\nThe first phase of the study is open label with dose escalation. Participants will start taking CTO1681 either the day before starting lymphodepleting chemotherapy or just prior to receiving their CAR T-cell therapy, depending on their cohort assignment. In both cases participants will continue to take the study drug three times daily until 13 days after their CAR T-cell infusion.",
+      "detailedDescription": "The first phase of the study will be an open-label, dose escalation, safety assessment in a group of patients, and will also collect data to investigate the potential benefit of CTO1681, initiated prior to CAR T-cell therapy, in preventing or reducing certain toxicities or side effects associated with CAR T-cell therapy, such as cytokine release syndrome (CRS). This study will enroll adult patients with lymphoma or multiple myeloma who are scheduled to receive commercially available, protocol specified CAR T-cell therapy.\n\nParticipants who are assigned to cohorts not receiving run-in dosing will start taking CTO1681 the day prior to receiving their CAR T-cell therapy and continue to take the study drug three times daily until 13 days after the CAR T-cell infusion (total of 15 days). Participants assigned to cohorts the do receive run-in dosing will start taking CTO1681 the day before starting lymphodepleting chemotherapy and continue to take the study drug three times daily until 13 days after the CAR T-cell infusion (approximately 20 days total).\n\nParticipants will provide blood samples at specified points throughout the study. In addition, urine samples, ECGs, scans, and other medical evaluations will be performed that are associated with the CAR T-cell therapy and/or necessary to verify study eligibility. Participants will be monitored for safety and efficacy from the start of dosing until 41 days after CAR T-cell infusion, and then will have follow-up to continue to monitor for safety and monitor for tumor response for up to 6 months for phase 1."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cytokine Release Syndrome"
+      ],
+      "keywords": [
+        "Cytokine release syndrome",
+        "Cytokine storm",
+        "Hypercytokinemia",
+        "Immunotoxicity",
+        "CAR T-cell therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "The Phase 1b portion of the study is an open-label, dose-escalating, safety and pharmacokinetic (PK) study of multiple ascending doses of CTO1681 in patients with Lymphoma or Multiple Myeloma who receive commercially available, protocol specified CAR T-cell therapy.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 54,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "CTO1681 30 μg Total Daily Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive 10 μg CTO1681 orally 3 times daily (total daily dose of 30 μg) for 15 days.",
+          "interventionNames": [
+            "Drug: CTO1681 10 µg"
+          ]
+        },
+        {
+          "label": "CTO1681 60 μg Total Daily Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive 20 μg CTO1681 orally 3 times daily (total daily dose of 60 μg) for 15 days.",
+          "interventionNames": [
+            "Drug: CTO1681 20 μg"
+          ]
+        },
+        {
+          "label": "CTO1681 90 μg Total Daily Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive 30 μg CTO1681 orally 3 times daily (total daily dose of 90 μg) for 15 days.",
+          "interventionNames": [
+            "Drug: CTO1681 30 μg"
+          ]
+        },
+        {
+          "label": "CTO1681 30 µg Run-in Daily Dose / 60 µg Treatment Daily Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive 10 µg CTO1681 orally 3 times daily (total daily dose of 30 µg) during the run-in period and then 20 µg CTO1681 orally 3 times daily (total daily dose of 60 µg) during the treatment period. The total dosing duration is up to 21 days.",
+          "interventionNames": [
+            "Drug: CTO1681 10 µg Run-in / 20 µg Treatment"
+          ]
+        },
+        {
+          "label": "CTO1681 60 µg Run-in Daily Dose / 90 µg Treatment Daily Dose",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive 20 µg CTO1681 orally 3 times daily (total daily dose of 60 µg) during the run-in period and then 30 µg CTO1681 orally 3 times daily (total daily dose of 90 µg) during the treatment period. The total dosing duration is up to 21 days.",
+          "interventionNames": [
+            "Drug: CTO1681 20 µg Run-in / 30 µg Treatment"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CTO1681 10 µg",
+          "description": "Administered 3 times daily for 15 days (initial cohort).",
+          "armGroupLabels": [
+            "CTO1681 30 μg Total Daily Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "CTO1681 20 μg",
+          "description": "Administered 3 times daily for 15 days (successive cohort).",
+          "armGroupLabels": [
+            "CTO1681 60 μg Total Daily Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "CTO1681 30 μg",
+          "description": "Administered 3 times daily for 15 days (successive cohort).",
+          "armGroupLabels": [
+            "CTO1681 90 μg Total Daily Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "CTO1681 10 µg Run-in / 20 µg Treatment",
+          "description": "Administered 3 times daily for up to 21 days (successive cohort).",
+          "armGroupLabels": [
+            "CTO1681 30 µg Run-in Daily Dose / 60 µg Treatment Daily Dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "CTO1681 20 µg Run-in / 30 µg Treatment",
+          "description": "Administered three times daily for up to 21 days (successive cohort).",
+          "armGroupLabels": [
+            "CTO1681 60 µg Run-in Daily Dose / 90 µg Treatment Daily Dose"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of adverse events (AEs)",
+          "description": "AEs graded by CTCAE v5.0",
+          "timeFrame": "6 months following start of treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age 18 years or older.\n2. Undergone leukapheresis and is scheduled to receive protocol-specified CAR T-cell therapy (axicabtagene ciloleucel, lisocabtagene maraleucel, idecabtagene vicleucel, or ciltacabtagene autoleucel) for relapsed or refractory lymphoma or multiple myeloma. All patients must have relapsed or refractory disease to at least one prior line of systemic therapy. Prior CAR T-cell therapy is allowable with approval from the Sponsor and Medical Monitor.\n3. Met all inclusion criteria for CAR T-cell therapy per institutional guidelines.\n4. Adequate organ function defined as:\n\n   1. Estimated Creatinine Clearance per Cockroft Gault formula ≥ 60 mL/min.\n   2. Serum alanine aminotransferase/aspartate aminotransferase ≤ 2.5 × ULN.\n   3. Total bilirubin ≤ 1.5 × ULN.\n   4. Left ventricular ejection fraction ≥ 40% on echocardiogram or multigated acquisition and no clinically significant pericardial effusion.\n   5. Platelets ≥ 50,000/mm3.\n   6. Absolute neutrophil count \\> 1000/μL.\n   7. Absolute lymphocyte count \\> 100/μL.\n5. Disease specification must match the indication described in the product label of the planned CAR T-cell product.\n6. Eastern Cooperative Oncology Group performance status 0 to 1.\n7. Female participants of childbearing potential and all male participants must agree to use Investigator-approved methods of birth control while on study drug and for 30 days thereafter.\n8. Patients who are willing to provide written informed consent before the predose procedures, or patients who have a legal representative capable of providing informed consent on their behalf.\n\nExclusion Criteria:\n\n1. Any cytotoxic chemotherapy within 14 days prior to leukapheresis.\n2. Clinically significant malabsorption syndromes and swallowing difficulties which are inadequately controlled with medication (eg, odynophagia, dysphagia, gastroesophageal reflux disease) as per Investigator assessment.\n3. Grade 2 or greater electrolyte imbalance, per CTCAE v5.0:\n\n   1. Potassium \\< 3.0 or \\> 5.5 mmol/L\n   2. Sodium \\< 130 or \\> 150 mmol/L\n   3. Calcium \\< 8.0 or \\> 11.5 mg/dL\n   4. Magnesium \\< 0.5 or \\> 1.23 mmol/L\n4. Clinically significant ECG abnormality at Screening or Baseline (Day -1), including but not limited to, a confirmed QTcF value \\> 470 msec. Patients to be excluded included those with QTcF readings that are borderline or difficult to interpret because of a condition such as bundle branch block, or in those where the end of the T wave is difficult to measure. This also includes any Grade 2 or greater conduction block disorder, atrial, or ventricular arrythmia. A patient with an ECG abnormality may be enrolled only after approval by the Medical Monitor and Sponsor.\n5. Active central nervous system (CNS) lymphoma (history of CNS involvement may be allowable only after approval by the Medical Monitor and Sponsor).\n6. Any clinically significant (ie, active) cardiovascular disease, including cerebral vascular accident/stroke (\\< 6 months before enrollment), myocardial infarction (\\< 6 months before enrollment) or unstable angina, and congestive heart failure ≥ New York Heart Association Classification Class III.\n7. Uncontrolled thromboembolic events or recent severe hemorrhage within the last 6 months.\n8. Known history of any bleeding disorder.\n9. Requirement for ongoing therapeutic doses of anticoagulant therapy, antiplatelet or fibrinolytic agents (low molecular weight heparin prophylaxis is allowed).\n10. Baseline systolic blood pressure \\<100 mmHg.\n11. History of autoimmune disease/ graft versus host disease requiring immunosuppressive therapy within the last 2 years. However, physiologic steroids may be given at a dose of 5 mg or less (prednisone equivalent).\n12. Patients who, in the opinion of the Investigator, would be unlikely to comply with study procedures or are otherwise unsuitable for enrollment.\n13. Planned prophylactic treatment for CRS or ICANS with corticosteroids or any immunomodulatory or anticytokine therapies (including but not limited to tocilizumab and anakinra).",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California, Irvine - Chao Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgia Cancer Center at Augusta University",
+          "status": "RECRUITING",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000080424",
+          "term": "Cytokine Release Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018746",
+          "term": "Systemic Inflammatory Response Syndrome"
+        },
+        {
+          "id": "D007249",
+          "term": "Inflammation"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012769",
+          "term": "Shock"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

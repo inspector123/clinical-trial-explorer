@@ -1,0 +1,283 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05242965",
+      "briefTitle": "A Multiple Antigen Vaccine (STEMVAC) for the Treatment of Patients With Stage IV Non-Small Cell Lung Cancer",
+      "officialTitle": "A Phase II Randomized Study of Safety and Efficacy of a Multiple Antigen Vaccine (STEMVAC) in Non-Small-Cell Lung Cancer Patients"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-03-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-11-21",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-11-21",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-01-18",
+      "studyFirstSubmitQcDate": "2022-02-07",
+      "studyFirstPostDateStruct": {
+        "date": "2022-02-16",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-12-30",
+      "resultsFirstSubmitQcDate": "2026-03-14",
+      "resultsFirstPostDateStruct": {
+        "date": "2026-04-03",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2025-08-12",
+      "dispFirstPostDateStruct": {
+        "date": "2026-04-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "United States Department of Defense",
+          "class": "FED"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests whether CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope plasmid DNA vaccine (STEMVAC) works to shrink tumors in patients with stage IV non-small cell lung cancer. STEMVAC targets specific immunogenic proteins that help lung cancer cells to grow. STEMVAC is made up of deoxyribonucleic acid (DNA), which is a natural substance in every living organism. DNA acts like a blueprint that tells all the cells in your body how to function. The DNA used in this study contains instructions for your body to produce parts of the 5 proteins the investigators identified (CDH3, CD105, YB-1, MDM2 and SOX2). STEMVAC is given with granulocyte-macrophage colony stimulating factor (GM-CSF) which is being used as an adjuvant to help create a stronger immune response. Giving STEMVAC with GM-CSF to patients while on maintenance therapy for non-small cell lung cancer (NSCLC) may help activate certain immune cells to recognize and kill lung cancer cells.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I: Patients receive STEMVAC intradermally (ID) and sargramostim ID on day 14 of the 21-day maintenance therapy cycle for a series of 3 vaccine doses and a booster vaccine 9 weeks after the third vaccine dose. Patients also undergo computed tomography (CT) and biopsy during screening and on the trial, as well as blood sample collection on trial and during follow-up.\n\nARM II: Patients receive sargramostim ID on day 14 of the 21-day maintenance therapy cycle for a series of 3 vaccine doses and a booster vaccine 9 weeks after the third vaccine dose. Patients also undergo CT and biopsy during screening and on the trial, as well as blood sample collection on trial and during follow-up.\n\nAfter completion of study treatment, patients are followed up twice yearly for up to 5 years.\n\nThis study previously closed to accrual in 2025. The study reopened at the University of Nebraska in 2026."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Non-Small Cell Carcinoma",
+        "Stage IV Lung Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (STEMVAC, sargramostim)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive STEMVAC ID and sargramostim ID on day 14 (+3 days) of the 21-day maintenance therapy cycle for a series of 3 vaccine doses and a booster vaccine 9 weeks after the third vaccine dose. Patients also undergo CT and biopsy during screening and on the trial, as well as blood sample collection on trial and during follow-up.",
+          "interventionNames": [
+            "Biological: CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+            "Biological: Sargramostim",
+            "Procedure: Computed Tomography",
+            "Procedure: Biopsy",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Arm II (sargramostim)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive sargramostim ID on day 14 (+3 days) of the 21-day maintenance therapy cycle for a series of 3 vaccine doses and a booster vaccine 9 weeks after the third vaccine dose. Patients also undergo CT and biopsy during screening and on the trial, as well as blood sample collection on trial and during follow-up.",
+          "interventionNames": [
+            "Biological: Sargramostim",
+            "Procedure: Computed Tomography",
+            "Procedure: Biopsy",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CD105/Yb-1/SOX2/CDH3/MDM2-polyepitope Plasmid DNA Vaccine",
+          "description": "Given ID",
+          "armGroupLabels": [
+            "Arm I (STEMVAC, sargramostim)"
+          ],
+          "otherNames": [
+            "CD105/Yb-1/SOX2/CDH3/MDM2 Plasmid Vaccine",
+            "STEMVAC",
+            "STEMVAC Th1 Polyepitope Plasmid-based Vaccine"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Sargramostim",
+          "description": "Given ID",
+          "armGroupLabels": [
+            "Arm I (STEMVAC, sargramostim)",
+            "Arm II (sargramostim)"
+          ],
+          "otherNames": [
+            "23-L-Leucinecolony-Stimulating Factor 2",
+            "DRG-0012",
+            "Leukine",
+            "Prokine",
+            "rhu GM-CFS",
+            "Sagramostim",
+            "Sargramostatin"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT",
+          "armGroupLabels": [
+            "Arm I (STEMVAC, sargramostim)",
+            "Arm II (sargramostim)"
+          ],
+          "otherNames": [
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "CT Scan"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy",
+          "description": "Undergo biopsy",
+          "armGroupLabels": [
+            "Arm I (STEMVAC, sargramostim)",
+            "Arm II (sargramostim)"
+          ],
+          "otherNames": [
+            "Bx"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Arm I (STEMVAC, sargramostim)",
+            "Arm II (sargramostim)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "CD8 is Reported as a Fraction of CD3+ Tumor Infiltrating Lymphocytes (TIL) in 4 High-power Field (HPF)",
+          "description": "Immunohistochemical (IHC) staining for CD8+ CD3+ will be performed on the biopsies collected pre-treatment and post 3rd vaccine administration.",
+          "timeFrame": "Baseline and after the third vaccine (at approximately 12 weeks)"
+        },
+        {
+          "measure": "Number of Participants With Recorded Adverse Event(s)",
+          "description": "Will be evaluated using the modified National Cancer Institute (NCI) toxicity criteria. Toxicity evaluation will be based on Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+          "timeFrame": "Up to 20 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically-confirmed diagnosis of stage IV non-squamous or squamous NSCLC.\n* Have measurable disease based on Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 within one month of first vaccine. Target lesions situated in a previously irradiated area are considered measurable if progression has been demonstrated in such lesions.\n* Have completed 3-4 cycles of chemoimmunotherapy, without evidence of progressive disease. Pembrolizumab has to be included in at least 3 of these cycles.\n* Have not received more than 2 cycles of maintenance pembrolizumab and/or pemetrexed and be a candidate for continuation of this therapy.\n* At least 1 site of disease that could be biopsied during treatment. This site should not be a site that is used to determine measurable disease for efficacy purposes. Lesions that will be biopsied should not be on a previously irradiated area unless progression has been demonstrated in such lesions.\n* Patients must be at least 28 days post systemic steroids prior to enrollment, unless this is a steroid administered concurrently with chemotherapy or used as part of prophylaxis to prevent intravenous (IV) contrast reactions.\n* Patients must have Eastern Cooperative Oncology Group (ECOG) Performance Status Score of 0 or 1.\n* Patients must have recovered from major infections and/or surgical procedures, and in the opinion of a principle investigator (PI)/co-PI/study physician/physician extender, not have any significant active concurrent medical illnesses precluding protocol treatment.\n* Willing to undergo up to two serial biopsies while on study.\n* Estimated life expectancy of more than 6 months.\n* White blood cells (WBC) \\>= 3000/mm\\^3 (within 60 days of first vaccination).\n* Lymphocyte count \\>= 800/mm\\^3 (within 60 days of first vaccination).\n* Platelet count \\>= 75,000/mm\\^3 (within 60 days of first vaccination).\n* Hemoglobin (Hgb) \\>= 9 g/dl (within 60 days of first vaccination).\n* Serum creatinine =\\< 1.2 mg/dl or creatinine clearance \\> 50 ml/min (within 60 days of first vaccination).\n* Total bilirubin =\\< 1.5 mg/dl (within 60 days of first vaccination).\n* Aspartate aminotransferase/serum glutamic oxaloacetic transaminase (AST/SGOT) =\\< 2 times upper limit of normal (ULN) or SGOT =\\< 5 times upper limit of normal (ULN) in the presence of liver metastasis (within 60 days of first vaccination).\n* If female of childbearing potential has a negative urine or serum pregnancy test within 72 hours prior to receiving the first dose of study medication.\n* All patients who are having sex that can lead to pregnancy must agree to contraception for the duration of study.\n* Patients must be at least 18 years of age.\n\nExclusion Criteria:\n\n* Patients with any of the following cardiac conditions:\n\n  * Symptomatic restrictive cardiomyopathy\n  * Unstable angina within 4 months prior to enrollment\n  * New York Heart Association functional class III-IV heart failure on active treatment\n  * Symptomatic pericardial effusion\n* Patients with central nervous system (CNS) metastasis that have not been treated. Patients with previously treated brain metastases may participate provided they are clinically stable for at least 4 weeks and, have no evidence of new or enlarging brain metastases and also are off steroids for 2 weeks prior to dosing with study medication.\n* Patients with any contraindication to receiving recombinant human granulocyte-macrophage colony stimulating factor (rhuGM-CSF) based products.\n* Patients with any clinically significant autoimmune disease that requires active treatment with immunosuppressants. Replacement therapy (e.g., thyroxine, insulin) is not considered a form of systemic treatment. Administration of systemic steroids (i.e., for allergic reactions, computed tomography (CT) scans, or the management of immune related adverse events \\[irAEs\\]) is allowed.\n* Has a known history of another prior invasive malignancy within 2 years, except subjects with early stage cancer that has undergone potentially curative therapy with no evidence of that disease recurrence for 2 years since initiation of that therapy.\n* Patients who are simultaneously enrolled in any other treatment study.\n* Patients who are pregnant or breastfeeding.\n* Patients with genetic driver alterations (e.g EGFR, ALK, ROS1, BRAF, MET ex 14, RET) for which targeted treatment exist and are Food and Drug Association (FDA) approved, except if the subject is not eligible or has progressed through those therapies.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

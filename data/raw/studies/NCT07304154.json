@@ -1,0 +1,362 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07304154",
+      "briefTitle": "Study of KITE-363 in Participants With Autoimmune Neurologic Diseases That Did Not Respond to Usual Treatment",
+      "officialTitle": "A Phase 1, Open-label, Multiregional, Multicenter, Basket Study Evaluating the Safety and Efficacy of KITE-363, an Autologous Anti-CD19/CD20 CAR T-cell Therapy in Participants With Relapsed/Refractory Autoimmune Neurologic Diseases",
+      "acronym": "HERMOSA-2"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-04-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2031-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-12-12",
+      "studyFirstSubmitQcDate": "2025-12-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-12-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Kite, A Gilead Company",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will have two Phases: Phase 1a and Phase 1b. The goals of this clinical study are to learn more about the study drug KITE-363, by evaluating its safety, tolerability and efficacy in participants with relapsed/refractory autoimmune neurologic diseases.\n\nThe primary objectives of this study are:\n\n* To evaluate the safety and tolerability of KITE-363 in participants with autoimmune neurologic diseases\n* To determine the recommended dose for Phase 1b\n* To evaluate the safety and preliminary efficacy of KITE-363 in participants with autoimmune neurologic diseases"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Inflammatory Demyelinating Polyneuropathy",
+        "Myasthenia Gravis",
+        "Multiple Sclerosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 57,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1a: KITE-363 (Dose Escalation) With Lymphodepleting Chemotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with relapsing forms of multiple sclerosis (RMS), progressive forms of multiple sclerosis (PMS), myasthenia gravis (MG), and/or chronic inflammatory demyelinating polyneuropathy (CIDP) will receive lymphodepleting chemotherapy with cyclophosphamide and fludarabine followed by infusion of KITE-363 chimeric antigen receptor (CAR) transduced autologous T cells at a single dose level, with different participants receiving sequential dose-escalation levels to find the Phase 1b recommended dose.",
+          "interventionNames": [
+            "Biological: KITE-363",
+            "Drug: Fludarabine",
+            "Drug: Cyclophosphamide"
+          ]
+        },
+        {
+          "label": "Phase 1a: KITE-363 (Dose Escalation) Without Lymphodepleting Chemotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with RMS, PMS, MG, and/or CIDP will receive infusion of KITE-363 CAR transduced autologous T cells at a single dose level, with different participants receiving sequential dose-escalation levels to find the Phase 1b recommended dose.",
+          "interventionNames": [
+            "Biological: KITE-363"
+          ]
+        },
+        {
+          "label": "Phase 1b: KITE-363 (Dose Expansion)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants with RMS, PMS, MG, and/or CIDP will receive lymphodepleting chemotherapy with cyclophosphamide and fludarabine followed Phase 1a recommended dose of KITE-363 CAR T cells.",
+          "interventionNames": [
+            "Biological: KITE-363",
+            "Drug: Fludarabine",
+            "Drug: Cyclophosphamide"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "KITE-363",
+          "description": "A single infusion of CAR-transduced autologous T cells administered as intravenous infusion.",
+          "armGroupLabels": [
+            "Phase 1a: KITE-363 (Dose Escalation) With Lymphodepleting Chemotherapy",
+            "Phase 1a: KITE-363 (Dose Escalation) Without Lymphodepleting Chemotherapy",
+            "Phase 1b: KITE-363 (Dose Expansion)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Administered intravenously",
+          "armGroupLabels": [
+            "Phase 1a: KITE-363 (Dose Escalation) With Lymphodepleting Chemotherapy",
+            "Phase 1b: KITE-363 (Dose Expansion)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Administered intravenously",
+          "armGroupLabels": [
+            "Phase 1a: KITE-363 (Dose Escalation) With Lymphodepleting Chemotherapy",
+            "Phase 1b: KITE-363 (Dose Expansion)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 1a: Percentage of Participants Experiencing Treatment-emergent Adverse Event (TEAEs)",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Phase 1a: Percentage of Participants Experiencing Dose-limiting Toxicities (DLTs) After the Infusion of KITE-363",
+          "timeFrame": "Up to 28 days"
+        },
+        {
+          "measure": "Phase 1b: (All Cohorts) Percentage of Participants Experiencing TEAEs",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Phase 1b: Relapsing Forms of MS (RRMS) and Active Secondary-progressive Multiple Sclerosis (aSPMS): Number of New T1 Gadolinium Enhancing (GadE+) Lesions on Magnetic Resonance Imaging (MRI) at Week 12",
+          "description": "This will be reported in participants with relapsing forms of Multiple Sclerosis MS (RRMS) and (aSPMS).",
+          "timeFrame": "Week 12"
+        },
+        {
+          "measure": "Phase 1b: Relapsing Forms of MS (RRMS and aSPMS): Number of New and/or Enlarging T2 Lesions on MRI at Week 12",
+          "timeFrame": "Week 12"
+        },
+        {
+          "measure": "Phase 1b: Progressive Forms of MS (PPMS) and Non-active Secondary-progressive Multiple Sclerosis (naSPMS): Time to Onset of Confirmed Disability Progression Over 12 Weeks (CDP-12)",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Phase 1b: Myasthenia Gravis (MG): Proportion of Participants of MG Activities of Daily Living (MG-ADL) Responders",
+          "description": "The MG-ADL is a scale to measure the functional impact of MG on daily activities. The total score ranges from 0 to 24, with higher scores indicating greater disability and disease burden.",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Phase 1b: CIDP: Proportion of Participants with a ≥ 2 Points Improvement from Baseline in aINCAT Score at Week 24, in the Absence of CIDP Rescue Therapy or Initiation of New Maintenance Immunomodulatory Therapy",
+          "description": "Clinical improvement will be analyzed using adjusted inflammatory neuropathy cause and treatment (aINCAT) scale. The INCAT score is a clinician administered tool used to assess functional disability in participants with chronic inflammatory demyelinating polyneuropathy (CIDP). The total scores range from 0 to 10, higher scores indicating greater disability and lower score would indicate clinical improvement.",
+          "timeFrame": "Up to 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Age 18 through 65 for relapsing forms of MS, 18 through 75 for progressive forms of MS, above 18 years of age for MG and CIDP.\n* Reproductive status-related eligibility and contraception requirements:\n\n  * Individuals must agree to use protocol-specified method(s) of contraception where applicable\n\nInclusion Criteria for multiple sclerosis (MS):\n\nMS (Relapsing and progressive forms):\n\n* Diagnosed with MS according to the 2017 revision of the McDonald diagnostic criteria\n\nRelapsing forms of MS (relapsing-remitting multiple sclerosis (RRMS), active secondary-progressive multiple sclerosis (aSPMS)):\n\n* Inadequate response to previous therapies is defined as evidence of breakthrough disease activity within 12 months prior to screening while on high efficacy disease-modifying therapy (DMT) OR Inadequate response to previous therapies defined as intolerance to ≥ 2 DMTs due to side effects prohibiting the chronic use of the DMT.\n* Expanded Disability Status Scale (EDSS) 0 to 6.0\n\nProgressive forms of MS (primary-progressive multiple sclerosis (PPMS) and non-active secondary-progressive multiple sclerosis (naSPMS)):\n\n* Inadequate response to previous therapies is defined as evidence of disease progression within 12 months prior to screening despite standard of care therapy for naSPMS or despite ocrelizumab, where available, for PPMS\n* Absence of clinical relapses for at least 24 months\n* No evidence of Gadolinium enhancing (GadE+) on magnetic resonance imaging (MRI) brain at screening or baseline\n* EDSS of 3 to 6.5 who are ambulatory\n\nInclusion Criteria for myasthenia gravis (MG):\n\n* Documentation of autoantibodies against acetylcholine receptor (AChR), muscle-specific kinase (MuSK), or low-density lipoprotein receptor-related protein 4 (LRP4)\n* Diagnosis of MG with generalized weakness meeting criteria as defined by the Myasthenia Gravis Foundation of American (MGFA) classification of II- IV at screening\n* Myasthenia Gravis Activities of Daily Living (MG-ADL) score ≥ 6 (\\> 50% of the total score due to non-ocular symptoms)\n* Quantitative Myasthenia Gravis (QMG) score ≥ 10\n* Inadequate response to previous therapies while taking at least 2 classes of immunosuppressants (ie, steroids, azathioprine (AZA), mycophenolate mofetil (MMF), intravenous immunoglobulin (IVIg), biologics (eg, rituximab, anti-FcRN class, and anti-complement class))\n* Thymectomy allowed if completed ≥ 12 months prior to screening\n\nInclusion Criteria for chronic inflammatory demyelinating polyneuropathy (CIDP):\n\n* Probable or definite CIDP as defined by the 2010 European Federation of Neurological Societies/Peripheral Nerve Society (EFNS/PNS) criteria, relapsing or progressive forms. Individuals with confirmed IgG4 paranodal antibodies (eg, NF155, CNTN1, Caspr1) are eligible if they meet EFNS/PNS 2010 criteria\n\n  * For the Phase 1b CIDP cohort, diagnosis will be confirmed by independent adjudication once the adjudication committee is established and operational\n* CIDP Disease Activity Status (CDAS) score ≥ 3 at screening and confirmed at the final pre treatment assessment prior to infusion\n* Inflammatory neuropathy cause and treatment (INCAT) score ≥ 3 at screening and confirmed at one of more protocol-defined baseline assessments during the Extended Screening Period with Observational Run-in; individuals must also continue to meet clinical eligibility criteria at the final pre-treatment assessment prior to infusion\n* Inadequate response to previous therapies despite adequate trial of standard of care therapy (≥ 8-12 weeks at standard dosing with stable regimen of either steroids, IVIg, SCIg, plasmapheresis exchange (PLEX), rituximab or anti-FcRN) and either failure, intolerance, or contraindication to at least one additional standard therapy (ie, steroids, IVIg, subcutaneous immunoglobulin (SCIg), plasmapheresis exchange (PLEX), rituximab, or anti FcRN), unless medically inappropriate OR Unable to tolerate standard of care resulting in discontinuation due to side effects, with ongoing disease activity\n* Except for nodal/paranodal CIDP, historical documentation of objective improvement in the past 24 months while on IVIg, SCIg, PLEX, or anti-FcRN OR Historical documentation of objective disease worsening in the past 24 months when IVIg, SCIg, PLEX, or anti-FcRN has been reduced or interrupted\n\nKey Exclusion Criteria:\n\n* History or presence of central nervous system (CNS) or peripheral nervous system disorders before enrollment that may impact cognition, strength, or cause weakness\n* History of autologous or allogeneic stem cell transplant and/or organ transplant\n* History of hemophagocytic lymphohistiocytosis (HLH) or macrophage activation syndrome (MAS)\n\nExclusion Criteria for MS:\n\n* Cohort 1 or 2; inability to complete 9-hole Peg Test (9-HPT) in \\< 240 seconds and Timed 25 foot Walk (T25FW) \\< 150 seconds\n* History of hypersensitivity to parenteral administration of gadolinium-based contrast agents\n* Any renal condition that would preclude the administration of gadolinium (for the relapsing forms of MS and progressive forms of MS)\n* Any contraindication to lumbar puncture (LP) (for the relapsing forms of MS and progressive forms of MS)\n\nExclusion Criteria for MG:\n\n* Current myasthenic crisis not effectively controlled within 2 weeks before enrollment\n* Thymectomy performed within 12 months of baseline\n\nExclusion Criteria for CIDP:\n\n* Pure sensory CIDP and focal CIDP\n* Polyneuropathy of other causes\n\nNote: Other protocol defined Inclusion/Exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Hoag Memorial Hospital Presbyterian",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Neuroscience Health Center",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Irving Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "LDS Hospital - Intermountain Health",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Concord Repatriation General Hospital",
+          "status": "RECRUITING",
+          "city": "Sydney",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Corner Hawkesbury Road and Darcy Road",
+          "status": "RECRUITING",
+          "city": "Westmead",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Centre Intégré Universitaire de Sante et Services Sociaux de L'Est de I'lle de Montreal / installation Hopital Maisonneuve-Rosemont",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "country": "Canada"
+        },
+        {
+          "facility": "Jewish General Hospital",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Ottawa Hospital - General Campus",
+          "status": "RECRUITING",
+          "city": "Ottawa",
+          "country": "Canada"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020277",
+          "term": "Polyradiculoneuropathy, Chronic Inflammatory Demyelinating"
+        },
+        {
+          "id": "D009157",
+          "term": "Myasthenia Gravis"
+        },
+        {
+          "id": "D009103",
+          "term": "Multiple Sclerosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011129",
+          "term": "Polyradiculoneuropathy"
+        },
+        {
+          "id": "D020274",
+          "term": "Autoimmune Diseases of the Nervous System"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D003711",
+          "term": "Demyelinating Diseases"
+        },
+        {
+          "id": "D011115",
+          "term": "Polyneuropathies"
+        },
+        {
+          "id": "D010523",
+          "term": "Peripheral Nervous System Diseases"
+        },
+        {
+          "id": "D009468",
+          "term": "Neuromuscular Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D020361",
+          "term": "Paraneoplastic Syndromes, Nervous System"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010257",
+          "term": "Paraneoplastic Syndromes"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        },
+        {
+          "id": "D020511",
+          "term": "Neuromuscular Junction Diseases"
+        },
+        {
+          "id": "D020278",
+          "term": "Demyelinating Autoimmune Diseases, CNS"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

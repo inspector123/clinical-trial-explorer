@@ -1,0 +1,391 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06697184",
+      "briefTitle": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
+      "officialTitle": "A Phase 1/2 Open-label Study to Investigate the Safety of Sonrotoclax Ramp-up Schedule(s) in Adult Patients With Hematological Malignancies."
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-01-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-11-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-11-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-11-18",
+      "studyFirstSubmitQcDate": "2024-11-18",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "BeOne Medicines",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to establish the safety of novel dosing and ramp-up schedules for sonrotoclax in participants with hematological malignancies.",
+      "detailedDescription": "This study will test the safety of novel sonrotoclax dosing with gradual increases of sonrotoclax dose over specified periods until the intended target daily dose is reached. The focus will be on tumor lysis syndrome (TLS) and related toxicity signals.\n\nSonrotoclax is a drug that works by blocking a protein called B-cell lymphoma-2 (BCL-2). When sonrotoclax blocks BCL-2 it slows down or stops the growth of tumor cells and helps them die. This can lead to improvements in patients with certain malignant diseases including chronic lymphocytic leukemia (CLL) and mantle cell lymphoma (MCL). The start of treatment with BCL-2 inhibitor requires a gradual ramp-up over the first weeks to avoid potential consequences of initial tumor cell breakage and the release of cell content in the bloodstream. Several ramp-up schedules have already been explored, and this study aims to optimize the dosing ramp-up schedule that may be beneficial to patients and caregivers. Zanubrutinib is a commercialized product that works by blocking a protein called Bruton's tyrosine kinase (BTK) and controlling the activity and survival of malignant B cells. Zanubrutinib has received approval in over 65 countries/regions worldwide for the treatment of adult participants with B-cell malignancies, including CLL and MCL.\n\nThis study will take place at multiple centers worldwide. The overall time to participate in this study is approximately 17 months for treatment-naïve (TN) CLL participants or approximately 32 months for relapsed/refractory (R/R) MCL participants."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Lymphocytic Leukemia",
+        "CLL",
+        "Mantle Cell Lymphoma",
+        "MCL"
+      ],
+      "keywords": [
+        "CLL previously untreated",
+        "Hematological Malignancies"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 258,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arms: 1A,1B and 2A: Zanubrutinib + Sonrotoclax for TN CLL",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive zanubrutinib alone, followed by a combination with sonrotoclax initiated with a ramp-up according to each schedule defined in the protocol. The total treatment duration is of 15 cycles of 28 days (including the phase of sonrotoclax dose ramp-up)",
+          "interventionNames": [
+            "Drug: Sonrotoclax",
+            "Drug: Zanubrutinib"
+          ]
+        },
+        {
+          "label": "Arms: 1C and 2B: Zanubrutinib + Sonrotoclax for R/R MCL",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive zanubrutinib alone, followed by a combination with sonrotoclax initiated with a ramp-up according to each schedule defined in the protocol, for a total of 27 cycles of 28 days (including the phase of sonrotoclax ramp-up), then will continue on zanubrutinib alone until progression of their disease or other treatment discontinuation criteria.",
+          "interventionNames": [
+            "Drug: Sonrotoclax",
+            "Drug: Zanubrutinib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sonrotoclax",
+          "description": "Administered orally",
+          "armGroupLabels": [
+            "Arms: 1A,1B and 2A: Zanubrutinib + Sonrotoclax for TN CLL",
+            "Arms: 1C and 2B: Zanubrutinib + Sonrotoclax for R/R MCL"
+          ],
+          "otherNames": [
+            "BGB-11417"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Zanubrutinib",
+          "description": "Administered orally",
+          "armGroupLabels": [
+            "Arms: 1A,1B and 2A: Zanubrutinib + Sonrotoclax for TN CLL",
+            "Arms: 1C and 2B: Zanubrutinib + Sonrotoclax for R/R MCL"
+          ],
+          "otherNames": [
+            "BGB-3111"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants who Experience Tumor Lysis Syndrome (TLS)",
+          "description": "TLS will be defined by Howard criteria during the schedule-limiting toxicity (SLT) evaluation window",
+          "timeFrame": "Up to approximately 4 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Stable Eastern Cooperative Oncology Group (ECOG) Performance Status ≤ 2.\n2. Adequate organ function and no very recent transfusion or blood growth factor\n3. Participants of childbearing potential must be willing to use a highly effective method of birth control and refrain from egg donation for the duration of the study and for ≥ 7 days after the last dose of sonrotoclax or 1 month after the last dose of zanubrutinib, whichever is later.\n\n   Only for participants with Chronic Lymphocytic Leukemia (CLL):\n4. Confirmed diagnosis of CLL, based on Hallek et al 2018, and requiring treatment due to certain features of their disease\n5. At least 1 measurable lesion based on computed tomography (CT)/magnetic resonance imaging (MRI) and no history of prolymphocytic leukemia or Richter's transformation.\n\n   Only for participants with Mantle cell lymphoma (MCL):\n6. Historically confirmed diagnosis of MCL based on the World Health Organization 2022 classification of Haematolymphoid Tumors (WHO-HEAM5) or based on International Consensus Classification (ICC).\n7. Relapsed or refractory to the last line of therapy and have received at least 1 prior line of systemic therapy. Note: A line of therapy is considered ≥ 2 consecutive cycles of a systemic anticancer regimen. Patients with prior BTKi therapy should not have progressed during treatment or relapsed within 12 months after BTKi discontinuation.\n8. Measurable disease defined as ≥ 1 nodal lesion that is \\> 1.5 cm in longest diameter, or ≥ 1 extranodal lesion that is \\> 1 cm in longest diameter.\n\nExclusion Criteria:\n\n1. Participants unable to comply with the requirements of the protocol\n2. Serologic status reflecting active viral hepatitis B virus (HBV) or hepatitis C virus (HCV) infection\n3. Positive HIV serology (HIVAb) status unless certain conditions are met.\n4. Participants with any major surgical procedure ≤ 28 days before first dose of study treatment\n5. Prior systemic treatment for the CLL\n6. Uncontrolled autoimmune hemolytic anemia or immune thrombocytopenia requiring treatment\n7. Prior exposure to a BCL-2 inhibitor\n\nNOTE: Other protocol defined Inclusion/Exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Fort Wayne Medical Oncology and Hematology",
+          "status": "RECRUITING",
+          "city": "Fort Wayne",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Kansas Cancer Center",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Blacktown Cancer and Haematology Centre",
+          "status": "RECRUITING",
+          "city": "Blacktown",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Genesiscare St Andrews",
+          "status": "RECRUITING",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Cabrini Hospital Malvern",
+          "status": "RECRUITING",
+          "city": "Malvern",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Alfred Hospital",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Rockingham Hospital",
+          "status": "RECRUITING",
+          "city": "Cooloongup",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Linear Clinical Research",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Hcfmusp Pesquisa Clinica Do Servico de Hematologia E Terapia Celular",
+          "status": "RECRUITING",
+          "city": "São Paulo",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Hospital Santa Rita de Cassia Afecc",
+          "status": "RECRUITING",
+          "city": "Vitória",
+          "country": "Brazil"
+        },
+        {
+          "facility": "Peking University Third Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Nanfang Hospital, Southern Medical University",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Soochow University",
+          "status": "RECRUITING",
+          "city": "Suzhou",
+          "state": "Jiangsu",
+          "country": "China"
+        },
+        {
+          "facility": "Chu Dijon",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "country": "France"
+        },
+        {
+          "facility": "Chu Montpellier Hopital Saint Eloi",
+          "status": "RECRUITING",
+          "city": "Montpellier",
+          "country": "France"
+        },
+        {
+          "facility": "Iuct Oncopole",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Queen Elizabeth Hospital",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Jamess University Hospital",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        },
+        {
+          "id": "D020522",
+          "term": "Lymphoma, Mantle-Cell"
+        },
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

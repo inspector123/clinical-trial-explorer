@@ -1,0 +1,519 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07217171",
+      "briefTitle": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics (PK) of EVOLVE104 in Participants With Advanced Urothelial and Squamous Cell Carcinomas",
+      "officialTitle": "A Phase 1 Dose-Escalation and Expansion Study Evaluating the Safety, Efficacy, and Pharmacokinetics of EVOLVE104 in Subjects With Advanced Urothelial and Squamous Cell Carcinomas"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-11-13",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-01-29",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-01-29",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-10-10",
+      "studyFirstSubmitQcDate": "2025-10-13",
+      "studyFirstPostDateStruct": {
+        "date": "2025-10-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "EvolveImmune United, Inc",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this study is to evaluate the safety and effectiveness of EVOLVE104 in participants with advanced urothelial and squamous cell carcinomas who have previously taken standard treatment options, have declined or have been ineligible for treatment with these medications. Participants with advanced or metastatic cancer who meet all eligibility criteria may be eligible to participate in the study.",
+      "detailedDescription": "This is a dose-escalation and expansion First in Human phase 1a/1b study evaluating safety, tolerability, and pharmacokinetics (PK) of EVOLVE104 in participants with advanced, relapsed or refractory solid tumors, including bladder, lung, esophageal, tongue, cutaneous and anogenital squamous cell carcinomas. This study consists of Phase 1a dose-escalation stage followed by a Phase 1b dose expansion stage featuring 2 expansion cohorts that may be opened, at the Sponsor's discretion, depending on the safety, efficacy, and other observations from Phase 1a.\n\nThis study is anticipated to enroll approximately 160 participants: up to 80 participants in Phase 1a, and up to 80 participants in Phase 1b.\n\nParticipants will be treated until they meet treatment discontinuation criteria, including disease progression, adverse events (AEs), subject decision, investigator decision, withdrawal of consent, death. The expected duration of treatment in this study is approximately 10 months based on the anticipated progression rates for the represented malignancies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bladder Cancer",
+        "Squamous Cell Carcinoma of the Lung",
+        "Esophageal Squamous Cell Carcinoma",
+        "Tongue Squamous Cell Carcinoma",
+        "Cutaneous Squamous Cell Cancer",
+        "Penile Squamous Cell Carcinoma",
+        "Anal Squamous Cell Carcinoma",
+        "Vulvar Squamous Cell Carcinoma",
+        "Cervical Squamous Cell Carcinoma",
+        "Vaginal Squamous Cell Carcinoma",
+        "Urethral Squamous Cell Carcinoma"
+      ],
+      "keywords": [
+        "bladder",
+        "lung",
+        "esophagus",
+        "tongue",
+        "penile",
+        "anal",
+        "vulvar",
+        "cervical",
+        "vaginal"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Phase 1a of the study includes up to 10 participant groups given escalating dose levels of EVOLVE104 until the maximum tolerated dose(s) are reached. A Safety Review Committee will convene to review safety data from each cohort prior to dosing the next highest dose level.\n\nPhase 1b of the study will enroll two expansion cohorts, participants in each cohort will receive one of the selected doses from Phase 1a that may be opened at the Sponsors discretion depending on the outcome of Phase 1a. One or more doses or dose regimens of EVOLVE104 may be recommended.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 160,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Phase 1a Cohort 1; dose level 1",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 2; dose level 2",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 3; dose level 3",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 4; dose level 4",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 5; dose level 5",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 6; dose level 6",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 7; dose level 7",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 8; dose level 8",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 9; dose level 9",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1a Cohort 10; dose level 10",
+          "type": "EXPERIMENTAL",
+          "description": "Active Study Drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1b Cohort 1; dose level TBD",
+          "type": "EXPERIMENTAL",
+          "description": "Active study drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        },
+        {
+          "label": "Phase 1b Cohort 2; dose level TBD",
+          "type": "EXPERIMENTAL",
+          "description": "Active study drug",
+          "interventionNames": [
+            "Drug: EVOLVE104"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EVOLVE104",
+          "description": "EVOLVE104 is provided as a solution for injection via IV infusion",
+          "armGroupLabels": [
+            "Phase 1a Cohort 10; dose level 10",
+            "Phase 1a Cohort 1; dose level 1",
+            "Phase 1a Cohort 2; dose level 2",
+            "Phase 1a Cohort 3; dose level 3",
+            "Phase 1a Cohort 4; dose level 4",
+            "Phase 1a Cohort 5; dose level 5",
+            "Phase 1a Cohort 6; dose level 6",
+            "Phase 1a Cohort 7; dose level 7",
+            "Phase 1a Cohort 8; dose level 8",
+            "Phase 1a Cohort 9; dose level 9"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "EVOLVE104",
+          "description": "Dose levels for Phase 1b will be determined based on the outcome of Phase 1a",
+          "armGroupLabels": [
+            "Phase 1b Cohort 1; dose level TBD",
+            "Phase 1b Cohort 2; dose level TBD"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence and Severity of Treatment Emergent Adverse Events (TEAEs)",
+          "description": "TEAEs will be assessed during routine study visits and compared to Baseline to continuously evaluate safety and tolerability",
+          "timeFrame": "Baseline, through study completion, an average of 10 months."
+        },
+        {
+          "measure": "Number of patients with Dose Limiting Toxicities (DLTs)",
+          "description": "Protocol-defined potential DLTs will be assessed by the Safety Review Committee at routine intervals.",
+          "timeFrame": "Baseline, through study completion, an average of 10 months."
+        },
+        {
+          "measure": "To determine the maximum tolerated dose (MTD) and/or recommended dose(s) for expansion (RDEs) for EVOLVE104",
+          "description": "Safety evaluations will occur consistently for each subject and across patients to assess MTD or RDE. Evaluations include analysis of TEAEs as well as ongoing assessments of laboratories, ECGs and physical examinations.",
+          "timeFrame": "Baseline, through study completion, an average of 10 months."
+        },
+        {
+          "measure": "To determine the recommended phase 2 dose (RP2D) of EVOLVE104",
+          "description": "Selection of the RP2D will be based on the aggregate safety, efficacy, PK, and PD observations for the entire study",
+          "timeFrame": "Safety evaluations will be done as described above. PK and PD to be done each cycle (28 days) at pre-dose and post dose starting Day 1 at various time points, dependent upon treatment regimen assigned, through study completion, an average of 10 months."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\nParticipants must have locally advanced or metastatic cancer with one of the following tumor types: bladder cancer, squamous cell carcinoma of the lung, esophagus, skin, or an anogenital squamous cell carcinoma.\n\n1. Participant must have documented disease progression during or post treatment with standard of care, dependent upon tumor type.\n2. The cancer must be measurable by CT scan or MRI.\n3. Eastern Cooperative Oncology Group (ECOG) performance status score ≤1.\n4. Anticipated life expectancy of at least 3 months.\n5. Adequate organ function, as indicated by standard blood tests.\n6. Able to provide a fresh or archival tumor biopsy.\n7. Male and female participants must agree to use contraception during the study and for 120 days after the last dose of study drug, except for women who are post-menopausal or surgically sterile.\n\nKey Exclusion Criteria:\n\n1. The participant is a candidate for treatment with a targeted agent known to provide a benefit.\n2. Persistent significant toxicities from prior anticancer therapy.\n3. Brain metastases unless previously treated and stable.\n4. Prior severe or life-threatening immunologic reactions to previous therapies.\n5. Significant medical conditions, including but not limited to:\n\n   * History of clinically significant cardiac disease\n   * Severe esophageal disease such as esophageal rupture or severe erosive esophagitis.\n   * Active inflammatory corneal or conjunctival inflammation, erosion, or ulcerations.\n   * History of cirrhosis or significant portal hypertension.\n   * Uncontrolled or significant infection.\n   * History of certain other cancers in the past 3 years.\n   * History of arterial thrombosis, stroke and transient ischemic attack within 6 months.\n   * Active or uncontrolled HIV, HBV or HCV infection.\n   * Autoimmune or other condition requiring chronic systemic immunosuppression.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC/Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Medical center Parnassus",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "The Winship Cancer Institute Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "START Midwest",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Irving Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center - Duke Cancer Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania, Abramson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University, Sidney Kimmel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "SCRI",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt-Ingram Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        },
+        {
+          "id": "D000077277",
+          "term": "Esophageal Squamous Cell Carcinoma"
+        },
+        {
+          "id": "D001005",
+          "term": "Anus Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D018307",
+          "term": "Neoplasms, Squamous Cell"
+        },
+        {
+          "id": "D004938",
+          "term": "Esophageal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D004935",
+          "term": "Esophageal Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D012004",
+          "term": "Rectal Neoplasms"
+        },
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D001004",
+          "term": "Anus Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

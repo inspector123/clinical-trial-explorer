@@ -1,0 +1,699 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07648264",
+      "briefTitle": "Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies",
+      "officialTitle": "A Phase 3, Prospective, Open-label, Multicenter, Single-arm Study to Investigate the Efficacy, Safety, and Pharmacokinetics of IgPro20 in Subjects With Secondary Immune Deficiency Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-09-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-09-27",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-09-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-06-10",
+      "studyFirstSubmitQcDate": "2026-06-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "CSL Behring",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a prospective, multicenter, open-label, single-arm study to assess the efficacy, safety, and pharmacokinetics (PK) of IgPro20 in adults with hematologic malignancies treated with B-cell targeting Chimeric antigen receptor T-cell (CAR T-cell) and T-cell redirecting therapies (such as T-cell engager bispecific antibody \\[TCE BsAb\\] therapy). The primary objective is to demonstrate that true annualized rate of serious bacterial infection (SBIs) is less than (\\<) 1.0.\n\nThis study includes two cohorts:\n\n1. Loading Cohort: Participants with serum immunoglobulin G (IgG) \\< 500 milligrams per deciliter (mg/dL) at Screening, with or without ongoing immunoglobulin replacement therapy (IgRT) during Screening, who must have received five doses of IgPro20 during the Initial Treatment Period.\n2. Maintenance-only Cohort: Participants with serum IgG greater than or equal to (≥) 500 mg/dL and ongoing IgRT at Screening, who must have received one dose of IgPro20 during the Initial Treatment Period."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Secondary Immune Deficiency"
+      ],
+      "keywords": [
+        "Hematologic Malignancies",
+        "B-cell acute lymphoblastic leukemia (B-ALL)",
+        "Multiple myeloma (MM)",
+        "Chronic lymphocytic leukemia (CLL)",
+        "Small lymphocytic lymphoma (SLL)",
+        "Non-Hodgkin lymphomas (NHL)",
+        "T-cell engager bispecific antibody (TCE BsAb) therapy",
+        "Hypogammaglobulinemia",
+        "Lowered serum immunoglobulin levels"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "This is single group open-label study.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "This is open-label study."
+        }
+      },
+      "enrollmentInfo": {
+        "count": 63,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "IgPro20",
+          "type": "EXPERIMENTAL",
+          "description": "In the loading cohort, participants will receive a loading dose of IgPro20 subcutaneously (SC) once daily for five consecutive days during the first week (Initial Treatment Period), followed by SC infusion weekly dosing for a total treatment duration of 52 weeks.\n\nIn the maintenance-only cohort, participants will receive weekly doses of IgPro20 SC infusion for a total treatment duration of 52 weeks.",
+          "interventionNames": [
+            "Biological: IgPro20"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "IgPro20",
+          "description": "IgPro20 infusion administered SC.",
+          "armGroupLabels": [
+            "IgPro20"
+          ],
+          "otherNames": [
+            "Immune Globulin Subcutaneous (Human) 20% Liquid"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Serious Bacterial Infections (SBIs) per Participant",
+          "description": "The SBIs includes: bacteremia / sepsis, bacterial meningitis, osteomyelitis / septic arthritis, bacterial pneumonia, and visceral abscess.",
+          "timeFrame": "Up to Month 12"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants greater than or equal to (≥) 18 years of age at the time of providing written informed consent.\n* Confirmed diagnosis of B-cell hematologic malignancy (ie, Multiple myeloma \\[MM\\], Chronic lymphocytic leukemia \\[CLL\\], Non-Hodgkin lymphoma \\[NHL\\], or BALL) according to applicable diagnostic criteria.\n* Participants treated with Chimeric antigen receptor T-cell (CAR T-cell) therapy or TCE BsAb and are:\n\n  1. At least 2 months after receipt of an approved CAR T-cell therapy for the B-cell hematologic malignancy at the time of Screening, or\n  2. At least 1 month after initiation of an approved TCE BsAb therapy for the B-cell hematologic malignancy at the time of Screening and expected to continue with the therapy.\n* Documented partial or complete response to CAR T-cell or TCE BsAb therapy based on applicable response criteria at the time of Screening:\n\n  1. CLL based on International Workshop on Chronic Lymphocytic Leukemia response criteria\n  2. MM based on International Myeloma Working Group response criteria\n  3. NHL based on Lugano Classification criteria\n  4. B-ALL based on National Comprehensive Cancer Network guidelines\n* IgG level (excluding paraprotein, if relevant) at Screening:\n\nIf participant has ongoing IgRT (intravenous immunoglobulin \\[IVIG\\] or subcutaneous immunoglobulin \\[SCIG\\]) for SID during Screening, then any IgG level at Screening is acceptable for enrollment. Participants with IgG less than (\\<) 500 milligrams per deciliter (mg/dL) are assigned to the Loading Cohort, participants with IgG ≥ 500 mg/dL are assigned to the Maintenance-only Cohort.\n\n* IgG level (excluding paraprotein, if relevant) at Screening:\n\nIf participant does not have ongoing IgRT (IVIG for \\> 8 weeks or SCIG for \\> 2 weeks) for SID during Screening and are not expected to receive IgRT during Screening, then IgG \\< 500 mg/dL is required for enrollment (participant is assigned to the Loading Cohort)\n\nExclusion Criteria:\n\n* Documented history of diseases for which IgRT may be indicated: primary immune deficiency, chronic inflammatory demyelinating polyneuropathy, Guillain-Barré syndrome, immune thrombocytopenia, Kawasaki disease, Lambert-Eaton myasthenic syndrome, multifocal motor neuropathy, myasthenia gravis, stiff person syndrome, solid organ transplant, and rejection prior to Screening.\n* History of thromboembolic event (TEE) within 6 months before Screening.\n* Eastern Cooperative Oncology Group performance status \\> 1.\n* Presence of any systemic active infection at Screening.\n* Participants on any prohibited therapies, including anti-infective treatments.\n* Absolute neutrophil count \\< 1 × 10\\*9/L (Common Terminology Criteria for Adverse Events \\[CTCAE\\] Grade 3 or worse), unless proven to be due to the underlying disease and raised above the limit by granulocyte colony-stimulating factor.\n* Concurrent participation in other interventional clinical studies. Note: a participant may be enrolled if their participation in the other study will not jeopardize their safety and / or the scientific validity of this study (eg, an observational study, a long-term safety follow-up of an interventional study, diagnostic device studies, phase 4 studies with medicines used within their approved indication); the investigator may consult with the medical monitor.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "UC Irvine",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "CBCI, Colorado Blood Cancer Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "SSAK Partners",
+          "status": "RECRUITING",
+          "city": "Coral Springs",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Jacksonville",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University Health Arnett, Inc.",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lafayette",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins Asthma & Allergy Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "American Oncology Partners, PA dba The Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Hackensack Meridian Health",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Carol G Simon Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "David H. Koch Center for Cancer Care",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Montefiore Medical Center PRIME",
+          "status": "NOT_YET_RECRUITING",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn State Hershey Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Universitair ziekenhuis Antwerpen UZA",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Edegem",
+          "state": "Antwerp",
+          "country": "Belgium"
+        },
+        {
+          "facility": "AZ Delta",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Roeselare",
+          "state": "West-Vlaanderen",
+          "country": "Belgium"
+        },
+        {
+          "facility": "UZ Gent",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ghent",
+          "country": "Belgium"
+        },
+        {
+          "facility": "CHU de Liège",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Liège",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Horizon Health Network",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Fredericton",
+          "state": "New Brunswick",
+          "country": "Canada"
+        },
+        {
+          "facility": "McGill University Health Research Institute",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada"
+        },
+        {
+          "facility": "FH Ostrova",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ostrova",
+          "state": "CZE",
+          "country": "Czechia"
+        },
+        {
+          "facility": "FH Hradec Kralove",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Hradec Králové",
+          "state": "Hradec Králové Region",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Fakultni nemocnice Kralovske Vinohrady",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "UHKT Praha",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Prague",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Department of Medicine, Vejle Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Vejle",
+          "state": "South Region Denmark",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "TERMINATED",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Zealand University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Roskilde",
+          "country": "Denmark"
+        },
+        {
+          "facility": "CHU Rennes - Hopital Pontchaillou",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "state": "ILE ET Vilaine",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Nantes-Hotel Dieu",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nantes",
+          "state": "Loire Atlantique",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Angers - Hôpital Hôtel Dieu",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Angers",
+          "state": "Maine Et Loire",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Départemental Les Oudairies",
+          "status": "NOT_YET_RECRUITING",
+          "city": "La Roche-sur-Yon",
+          "state": "Vendée",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Henri Becquerel",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rouen",
+          "country": "France"
+        },
+        {
+          "facility": "Universitaetsklinikum Giessen und Marburg GmbH Standort Giessen",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Giessen",
+          "state": "Hesse",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitaetsmedizin der Johannes Gutenberg-Universitaet Mainz",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Mainz",
+          "state": "Rhineland-Palatinate",
+          "country": "Germany"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario A. gemelli, IRCCS",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rome",
+          "state": "Lazio",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia (Presidio Montichiari)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Brescia",
+          "state": "Lombardy",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale di Circolo Fondazione Macchi",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Varese",
+          "state": "Lombardy",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione del Piemonte per l'Oncologia IRCCS Candiolo",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Candiolo",
+          "state": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliero Universitaria Policlinico \"Gaspare Rodolico - San Marco\" (Presidio G. Rodolico)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Catania",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Careggi",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Florence",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS CA' Granda Ospedale Maggiore Policlinico",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale San Raffaele",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "MICS Centrum Medyczne Torun",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Torun",
+          "state": "Kuyavian-Pomeranian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Pratia MCM Krakow",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Krakow",
+          "state": "Małopolska",
+          "country": "Poland"
+        },
+        {
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie-Panstwowy Instytut Badawczy",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Gliwice",
+          "state": "Sielesia",
+          "country": "Poland"
+        },
+        {
+          "facility": "Pratia Onkologia Katowice",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Katowice",
+          "state": "Silesian Voivodeship",
+          "country": "Poland"
+        },
+        {
+          "facility": "Aidport sp z o.o.",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Skorzewo (Poznan)",
+          "state": "Wielkopolska",
+          "country": "Poland"
+        },
+        {
+          "facility": "Hospital Universitario del Vinalopó",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Elche",
+          "state": "Alicante",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Clinic de Barcelona",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona/Catalonia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Germans Trias i Pujol",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Badalona",
+          "state": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Marques de Valdecilla",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Santander",
+          "state": "Cantabria",
+          "country": "Spain"
+        },
+        {
+          "facility": "Vall d'Hebron Institut d'Oncologia",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "state": "Catalonia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Pratia ES HLA Hospital Universitario Moncloa",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hammersmith Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "London",
+          "state": "Greater London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leicester Royal Infirmary",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Leicester",
+          "state": "Leicestershire",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "St Bartholomew's Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        },
+        {
+          "id": "D002051",
+          "term": "Burkitt Lymphoma"
+        },
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        },
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        },
+        {
+          "id": "D000361",
+          "term": "Agammaglobulinemia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D020031",
+          "term": "Epstein-Barr Virus Infections"
+        },
+        {
+          "id": "D006566",
+          "term": "Herpesviridae Infections"
+        },
+        {
+          "id": "D004266",
+          "term": "DNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014412",
+          "term": "Tumor Virus Infections"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D007153",
+          "term": "Immunologic Deficiency Syndromes"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,187 @@
+{
+  "id": "NCT07052630",
+  "title": "Patient Navigation and the Planning Advance Care Together Website to Improve Goals of Care Conversations in Hematopoietic Cell Transplant Survivors, IMPACT-HCT Trial",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "NA",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Hematopoietic and Lymphatic System Neoplasm"
+  ],
+  "conditionGroups": [
+    "several-or-unspecified-cancers"
+  ],
+  "meshTerms": [],
+  "keywords": [],
+  "interventionNames": [
+    "Internet-Based Intervention",
+    "Patient Navigation",
+    "Best Practice",
+    "Survey Administration"
+  ],
+  "summaryExcerpt": "This clinical trial evaluates the impact of patient navigation and the Planning Advance Care Together (PACT) website, either alone or in combination with one another, on advanced care planning (ACP) in patients with blood cancers who…",
+  "leadSponsor": {
+    "id": "fred-hutchinson-cancer-center",
+    "name": "Fred Hutchinson Cancer Center",
+    "class": "OTHER"
+  },
+  "enrollment": {
+    "count": 40,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 1,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-10-21",
+  "statusVerified": "2026-10",
+  "notes": [],
+  "officialTitle": "Improving Goals of Care Conversations With Hematopoietic Cell Transplant Survivors (IMPACT - HCT)",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT07052630",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "text",
+  "briefSummary": "This clinical trial evaluates the impact of patient navigation and the Planning Advance Care Together (PACT) website, either alone or in combination with one another, on advanced care planning (ACP) in patients with blood cancers who received a hematopoietic cell transplant (HCT). Engagement in ACP, including having goals of care conversations, improves quality of care at the end of life and supporting this should be included in all cancer survivorship care. Patient navigation is a healthcare service that is designed to guide a patient through the healthcare system and reduce barriers to timely screening follow-up, diagnosis, treatment, and supportive care. PACT is a web-based tool that provides information about ACP, assistance with documents for advanced directives, a supportive network and a forum for discussions about ACP. Patients who engage in ACP are more likely to have higher quality of life at the end of life, receive the care they want, die where they prefer, utilize hospice effectively, and are less likely to receive futile, aggressive care at the end of life. For HCT survivors at ongoing risk of death and other disease-related complications, having a plan in place for care they want is critical. Patient navigation and/or the PACT website may improve ACP, including completion of advance care directives and goals of care conversations, in patients with blood cancers who received an HCT.",
+  "detailedDescription": "OUTLINE: Patients are randomized to 1 of 4 conditions.\n\nCONDITION 1 (PACT + PATIENT NAVIGATION): Patients interact with the PACT website over 4 weeks and receive a navigation session over 45-60 minutes with a trained health coach to review ACP.\n\nCONDITION 2 (PATIENT NAVIGATION ONLY): Patients receive a navigation session over 45-60 minutes with a trained health coach to review ACP.\n\nCONDITION 3 (PACT ONLY): Patients interact with the PACT website over 4 weeks.\n\nCONDITION 4 (NO PACT/NO PATIENT NAVIGATION): Patients receive standard/usual care for 4 weeks on study.\n\nAfter completion of study intervention, patients are followed up at 4 and 12 weeks.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Received a transplant for a hematologic malignancy\n* Current age 18 years of age or older\n* Currently 1 to 5 years after HCT\n* Ability to speak and read English\n* Has not completed all advance directives and/or had a goals of care (GOC) conversation with their physician\n* Access to the internet (via computer, tablet, or mobile device)\n\nExclusion Criteria:\n\n* Unable to provide informed consent\n* Uncontrolled psychiatric conditions (confirmed through electronic health record \\[EHR\\] by study staff)",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "FACTORIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "SUPPORTIVE_CARE"
+  },
+  "arms": [
+    {
+      "label": "Condition 1 (PACT, patient navigation)",
+      "type": "EXPERIMENTAL",
+      "description": "Patients interact with the PACT website over 4 weeks and receive a navigation session over 45-60 minutes with a trained health coach to review ACP."
+    },
+    {
+      "label": "Condition 2 (patient navigation)",
+      "type": "EXPERIMENTAL",
+      "description": "Patients receive a navigation session over 45-60 minutes with a trained health coach to review ACP."
+    },
+    {
+      "label": "Condition 3 (PACT)",
+      "type": "EXPERIMENTAL",
+      "description": "Patients interact with the PACT website over 4 weeks."
+    },
+    {
+      "label": "Condition 4 (standard/usual care)",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "Patients receive standard/usual care for 4 weeks on study."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Internet-Based Intervention",
+      "type": "OTHER",
+      "description": "Interact with PACT website",
+      "otherNames": [],
+      "armLabels": [
+        "Condition 1 (PACT, patient navigation)",
+        "Condition 3 (PACT)"
+      ]
+    },
+    {
+      "name": "Patient Navigation",
+      "type": "BEHAVIORAL",
+      "description": "Receive a patient navigation session",
+      "otherNames": [
+        "Patient Navigator Program"
+      ],
+      "armLabels": [
+        "Condition 1 (PACT, patient navigation)",
+        "Condition 2 (patient navigation)"
+      ]
+    },
+    {
+      "name": "Best Practice",
+      "type": "OTHER",
+      "description": "Receive standard/usual care",
+      "otherNames": [
+        "standard of care",
+        "standard therapy"
+      ],
+      "armLabels": [
+        "Condition 4 (standard/usual care)"
+      ]
+    },
+    {
+      "name": "Survey Administration",
+      "type": "OTHER",
+      "description": "Ancillary studies",
+      "otherNames": [],
+      "armLabels": [
+        "Condition 1 (PACT, patient navigation)",
+        "Condition 2 (patient navigation)",
+        "Condition 3 (PACT)",
+        "Condition 4 (standard/usual care)"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Feasibility (Rate of enrollment)",
+      "timeFrame": "At baseline"
+    },
+    {
+      "measure": "Feasibility (Rate of completion of intervention components)",
+      "timeFrame": "At 12 weeks post intervention"
+    },
+    {
+      "measure": "Feasibility (Rate of completion of study assessments)",
+      "timeFrame": "At baseline, and at 4 and 12 weeks post intervention"
+    },
+    {
+      "measure": "Acceptability of intervention",
+      "timeFrame": "At 4 weeks post intervention"
+    },
+    {
+      "measure": "Completion of advance directives",
+      "timeFrame": "At baseline, and at 4 and 12 weeks post intervention"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutch/University of Washington Cancer Consortium",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 1
+    }
+  ],
+  "startDate": {
+    "value": "2025-10-21",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2027-02-28",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2027-03-31",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-07-04",
+  "hasResults": false
+}

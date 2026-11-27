@@ -1,0 +1,230 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04098445",
+      "briefTitle": "TRANSPIRE: Lung Injury in a Longitudinal Cohort of Pediatric HSCT Patients",
+      "officialTitle": "TRANSPIRE: Lung Injury in a Longitudinal Cohort of Pediatric HSCT Patients"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-09-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2033-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2033-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-09-19",
+      "studyFirstSubmitQcDate": "2019-09-20",
+      "studyFirstPostDateStruct": {
+        "date": "2019-09-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Children's Hospital Medical Center, Cincinnati",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Hematopoietic stem cell transplant (HSCT) is an effective but toxic therapy and pulmonary morbidity affects as many as 25% of children receiving transplant. Early pulmonary injury includes diffuse alveolar hemorrhage (DAH), thrombotic microangiopathy (TMA) interstitial pneumonitis (IPS) and infection, while later, bronchiolitis obliterans is a complication of chronic GVHD associated with severe morbidity and mortality. Improved diagnosis and treatment of pulmonary complications are urgently needed as survival after HSCT improves, and as HSCT is increasingly used for non-malignant disorders such as sickle cell disease. Currently, there are large and important gaps in the investigator's knowledge regarding incidence, etiology and optimal treatment of pulmonary complications. Moreover, young children unable to perform spirometry are often diagnosed late, and strategies for monitoring therapeutic response are limited.\n\nThis is a prospective multi-institutional cohort study in pediatric patients undergoing allogeneic hematopoietic stem cell transplantation (alloHSCT). Assembly of a large prospective uniformly screened cohort of children receiving HSCT, together with collection of biological samples, will be an effective strategy to identify mechanisms of lung injury, test novel diagnostic strategies for earlier diagnosis, and novel treatments to reduce morbidity and mortality from lung injury after transplant."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic Stem Cell Transplant (HSCT)",
+        "Diffuse Alveolar Hemorrhage",
+        "Thrombotic Microangiopathies",
+        "Interstitial Pneumonitis",
+        "Bronchiolitis Obliterans"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 2000,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Pediatric and young adult HSCT recipients",
+          "description": "Prospective multi-institutional cohort study in pediatric patients undergoing allogeneic (alloHSCT) or autologous hematopoietic stem cell transplantation (autoHSCT)."
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of Lung Injury after HSCT",
+          "description": "Participants will be assessed for lung injury at 24 months after HSCT",
+          "timeFrame": "24 months after HSCT"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects ≤ 24 years of age undergoing allogeneic or autologous HSCT.\n\nExclusion Criteria:\n\n* Subjects over 24 years of age.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "maximumAge": "24 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ],
+      "studyPopulation": "The study participants will include eligible patients undergoing allogeneic or autologous HSCT at participating institutions.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute/Boston Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Cincinnati Children's Hospital Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Philadelphia",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Baylor College of Medicine/Texas Children'S Hospital",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Seattle Children'S Hospital",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D057049",
+          "term": "Thrombotic Microangiopathies"
+        },
+        {
+          "id": "D017563",
+          "term": "Lung Diseases, Interstitial"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013921",
+          "term": "Thrombocytopenia"
+        },
+        {
+          "id": "D001791",
+          "term": "Blood Platelet Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D000095542",
+          "term": "Cytopenia"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,308 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07406633",
+      "briefTitle": "KQB198 in Combination With Imatinib in Participants With Advanced/Metastatic GIST in 1st Line Setting (SynerGIST-1st Line)",
+      "officialTitle": "A Phase 2, Multicenter, Study Evaluating the Efficacy, Safety, Tolerability, Pharmacokinetics of KQB198 in Combination With Imatinib in Participants With Advanced/Metastatic GI Stromal Tumor in 1st Line Setting"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-06-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-10",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-01-23",
+      "studyFirstSubmitQcDate": "2026-02-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Kumquat Biosciences Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will test an experimental drug called KQB198 in combination with imatinib. The goal is to determine if this combination is safe and tolerable and assess how effective the combination is at treating GIST. Imatinib has been approved by the FDA for the treatment of different types of cancer including GIST."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "GIST - Gastrointestinal Stromal Tumor",
+        "GIST",
+        "GIST Metastatic Cancer",
+        "Gastro Intestinal Stromal Tumour",
+        "Gastrointestinal Tumors"
+      ],
+      "keywords": [
+        "KQB198",
+        "imatinib",
+        "gleevec",
+        "gist",
+        "gastrointestinal stromal tumor",
+        "gastro intestinal stromal tumor",
+        "gist first line",
+        "gist 1st line",
+        "KQB198-103",
+        "SynerGIST",
+        "SynerGIST-1",
+        "SynerGIST-1st",
+        "SynerGIST-1st Line"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 46,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "KQB198 in Combination with Imatinib",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: KQB198",
+            "Drug: Imatinib (Gleevec)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "KQB198",
+          "description": "Oral KQB198",
+          "armGroupLabels": [
+            "KQB198 in Combination with Imatinib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Imatinib (Gleevec)",
+          "description": "Oral Imatinib",
+          "armGroupLabels": [
+            "KQB198 in Combination with Imatinib"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Objective response rate (ORR)",
+          "description": "Evaluate efficacy of study treatment, as measured by Objective Response Rate (ORR) using Response Evaluation Criteria in Gastrointestinal Stromal Tumors (GIST). Objective response is the proportion of subjects that experience confirmed complete response (CR) or partial response (PR) based on RECIST v1.1 during the time period from 1st dose of study treatment until last dose.",
+          "timeFrame": "30 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\nAll Participants:\n\n* Unresectable or metastatic disease\n* Tissue confirmation of GIST\n* Valid results from local testing of blood or tumor tissue documenting the presence of a KIT mutation (must not have exon 9 mutation) or PDGFRA mutation (must not have PDGFRA D842V).\n* Measurable disease per RECIST v1.1.\n* Patients must be in 1st line of treatment for advanced or metastatic disease. Prior imatinib is allowed in adjuvant or neoadjuvant setting, as long as imatinib was stopped over 1 year ago.\n* Adequate organ function and performance status\n\nExclusion Criteria\n\nParticipants are excluded from the study if any of the following criteria apply:\n\n* Unable to swallow or GI condition that prevents absorption.\n* Other active malignancies within the last 2 years.\n* History of hypersensitivity to any component of KQB198 or imatinib.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Jacksonville",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa Health Care",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Hospitals",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health/R.J. Zuckerberg Cancer Center",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina at Chapel Hill",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UT MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D046152",
+          "term": "Gastrointestinal Stromal Tumors"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009372",
+          "term": "Neoplasms, Connective Tissue"
+        },
+        {
+          "id": "D018204",
+          "term": "Neoplasms, Connective and Soft Tissue"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

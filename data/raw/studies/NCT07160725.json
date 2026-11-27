@@ -1,0 +1,366 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07160725",
+      "briefTitle": "A Phase 1/2a, First-in-human, Study of BMS-986517 in Participants With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1/2a, First-in-human, Open-label Study of BMS-986517 as Monotherapy or Combination Therapy in Adult Participants With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-10-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-08-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-29",
+      "studyFirstSubmitQcDate": "2025-08-29",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Bristol-Myers Squibb",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "A phase 1/2a, open-label, first-in-human study mainly aimed to evaluate the safety and tolerability of BMS-986517 in participants with solid tumors"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumours"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 580,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part 1A Monotherapy Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517"
+          ]
+        },
+        {
+          "label": "Part 1B Combination Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517",
+            "Drug: Pumitamig"
+          ]
+        },
+        {
+          "label": "Part 1C: Monotherapy PD Sub-study",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517"
+          ]
+        },
+        {
+          "label": "Part 2A: Monotherapy Dose Expansion Cohort A",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517"
+          ]
+        },
+        {
+          "label": "Part 2A: Monotherapy Dose Expansion Cohort B",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517"
+          ]
+        },
+        {
+          "label": "Part 2A: Monotherapy Dose Expansion Cohort C",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517"
+          ]
+        },
+        {
+          "label": "Part 2B: Combination Dose Expansion Cohort A",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517",
+            "Drug: Pumitamig"
+          ]
+        },
+        {
+          "label": "Part 2B: Combination Dose Expansion Cohort B",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BMS-986517",
+            "Drug: Pumitamig"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BMS-986517",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 1A Monotherapy Dose Escalation",
+            "Part 1B Combination Dose Escalation",
+            "Part 1C: Monotherapy PD Sub-study",
+            "Part 2A: Monotherapy Dose Expansion Cohort A",
+            "Part 2A: Monotherapy Dose Expansion Cohort B",
+            "Part 2A: Monotherapy Dose Expansion Cohort C",
+            "Part 2B: Combination Dose Expansion Cohort A",
+            "Part 2B: Combination Dose Expansion Cohort B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pumitamig",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Part 1B Combination Dose Escalation",
+            "Part 2B: Combination Dose Expansion Cohort A",
+            "Part 2B: Combination Dose Expansion Cohort B"
+          ],
+          "otherNames": [
+            "BMS-986545",
+            "BNT327",
+            "PMS002"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants with Adverse Events (AE)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Number of Participants with Serious Adverse Events (SAE)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Number of Participants with AEs meeting protocol-defined Dose-limiting Toxicities (DLTs) criteria",
+          "description": "For part 1 only",
+          "timeFrame": "Up to Day 21"
+        },
+        {
+          "measure": "Number of Participants with AEs Leading to Discontinuation",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Number of Participants with AEs Leading to Deaths",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* Participants must have an ECOG performance status of 0 to 1.\n* Participants must have measurable disease by RECIST v1.1 (radiologically measured by the Investigator).\n* Participants must have documented histologically or cytologically confirmed advanced, unresectable/metastatic solid tumors, including NSCLC, HNSCC, TNBC, and HR+/HER2- breast cancer.\n\nExclusion Criteria\n\n* Participants are eligible if CNS metastases have been treated and do not require immediate treatment or have been treated and have neurologically returned to baseline (except for residual signs or symptoms related to the CNS treatment). Participants with leptomeningeal metastases (carcinomatous meningitis) or spinal cord compression are excluded.\n* Participants must not have concurrent malignancy (present during Screening) requiring treatment or history of prior malignancy active within 2 years prior to treatment assignment.\n* Participants must not have history of serious recurrent infections.\n* Participants must not have impaired cardiac function or history of severe heart disease.\n* For participants in Part 1B and 2B: Active autoimmune disease or requirement for systemic immunosuppressive therapy.\n* For participants in Part 1B and 2B: History of interstitial lung disease (ILD) or pneumonitis requiring systemic steroids, or current/suspected ILD/pneumonitis.\n* For participants in Part 1B and 2B: Significant risk of hemorrhage, including tumor invasion of major vessels or recent clinically significant bleeding.\n* Other protocol-defined Inclusion/Exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Local Institution - 0033",
+          "status": "WITHDRAWN",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC/Norris Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Irvine (UCI) Health - UC Irvine Medical Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0040",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Plymouth",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "START - Dallas Fort Worth",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "START San Antonio",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "START Mountain Region",
+          "status": "RECRUITING",
+          "city": "West Valley City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0034",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Local Institution - 0103",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Tianjin",
+          "state": "Tianjin Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Herlev and Gentofte Hospital",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "state": "Capital Region",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Odense Universitetshospital",
+          "status": "RECRUITING",
+          "city": "Odense",
+          "state": "Region Syddanmark",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Copenhagen University Hospital Rigshospitalet",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Local Institution - 0049",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Villejuif",
+          "state": "Val-De-Marne",
+          "country": "France"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "status": "RECRUITING",
+          "city": "Chuo-ku",
+          "state": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Local Institution - 0026",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Málaga",
+          "state": "Andalusia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Local Institution - 0022",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Badalona",
+          "state": "Barcelona [Barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Local Institution - 0024",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "state": "Barcelona [Barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "state": "Navarre",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundación Jiménez Díaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Local Institution - 0023",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

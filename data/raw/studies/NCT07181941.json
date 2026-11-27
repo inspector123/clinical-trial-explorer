@@ -1,0 +1,341 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07181941",
+      "briefTitle": "Response-Based Dose Reduction of Linvoseltamab in the Treatment of Relapsed, Refractory, or Triple-Class Relapsed/Refractory Multiple Myeloma",
+      "officialTitle": "Pharmacodynamically Monitored Linvoseltamab Dosing De-Escalation in Relapsed Multiple Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-03-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-06-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-06-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-09-12",
+      "studyFirstSubmitQcDate": "2025-09-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Regeneron Pharmaceuticals",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I/II trial evaluates the safety and feasibility of early, response-based dose reduction of linvoseltamab in the treatment of patients multiple myeloma that has come back after a period of improvement (relapsed), that does not respond to treatment (refractory), or that is resistant to three classes of therapeutic agents, including proteasome inhibitors, immunomodulatory agents, and monoclonal antibodies (triple-class relapsed/refractory). Linvoseltamab is a bispecific antibody. Upon administration, linvoseltamab binds to the BCMA protein on cancer cells and the CD3 protein on T cells (a type of immune cell). This generates an immune response that stimulates the T cells to kill the cancer cells. Optimal dosing schedules of linvoseltamab have not yet been determined. Reducing the dosage of linvoseltamab may reduce treatment-related side effects while maintaining long-term disease outcomes.",
+      "detailedDescription": "OUTLINE:\n\nSTEP-UP DOSING: Patients receive linvoseltamab intravenously (IV) over 30-240 minutes once a week (QW) in weeks 1-14 and then once every 2 weeks (Q2W) thereafter in the absence of disease progression or unacceptable toxicity. Patients are evaluated for disease response starting at week 3 and continuing every 4 weeks. Patients without very good partial response (VGPR) or better continue receiving linvoseltamab IV over 30-240 minutes Q2W in the absence of disease progression or unacceptable toxicity. Patients who achieve VGPR or better after a minimum of 14 weeks of therapy and at least 10 full doses are then assigned to 1 of 3 dose de-escalation cohorts. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo computed tomography (CT) or positron emission tomography (PET)/CT throughout the trial if indicated.\n\nCOHORT 1: Patients receive linvoseltamab IV over 30-240 minutes once every 4 weeks (Q4W) in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.\n\nCOHORT 2: Patients receive linvoseltamab IV over 30-240 minutes once every 8 weeks (Q8W) in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.\n\nCOHORT 3: Patients receive linvoseltamab IV over 30-240 minutes once every 12 weeks (Q12W) in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.\n\nAfter completion of study treatment, patients are followed up for 3 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Multiple Myeloma",
+        "Refractory Multiple Myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Step-up dosing (linvoseltamab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive linvoseltamab IV over 30-240 minutes QW in weeks 1-14 and then Q2W thereafter in the absence of disease progression or unacceptable toxicity. Patients are evaluated for disease response starting at week 3 and continuing every 4 weeks. Patients without VGPR or better continue receiving linvoseltamab IV over 30-240 minutes Q2W in the absence of disease progression or unacceptable toxicity. Patients who do achieve VGPR or better after a minimum of 14 weeks of therapy are then assigned to 1 of 3 dose de-escalation cohorts. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.",
+          "interventionNames": [
+            "Biological: Linvoseltamab",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Procedure: Computed Tomography",
+            "Procedure: Positron Emission Tomography",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Cohort 1 (Q4W linvoseltamab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive linvoseltamab IV over 30-240 minutes Q4W in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.",
+          "interventionNames": [
+            "Biological: Linvoseltamab",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Procedure: Computed Tomography",
+            "Procedure: Positron Emission Tomography",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Cohort 2 (Q8W linvoseltamab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive linvoseltamab IV over 30-240 minutes Q8W in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.",
+          "interventionNames": [
+            "Biological: Linvoseltamab",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Procedure: Computed Tomography",
+            "Procedure: Positron Emission Tomography",
+            "Procedure: Biospecimen Collection"
+          ]
+        },
+        {
+          "label": "Cohort 3 (Q12W linvoseltamab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive linvoseltamab IV over 30-240 minutes Q12W in the absence of disease progression or unacceptable toxicity. Patients undergo bone marrow aspiration and biopsy and collection of blood samples throughout the trial. Patients may undergo CT or PET/CT throughout the trial if indicated.",
+          "interventionNames": [
+            "Biological: Linvoseltamab",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Procedure: Computed Tomography",
+            "Procedure: Positron Emission Tomography",
+            "Procedure: Biospecimen Collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Linvoseltamab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Cohort 1 (Q4W linvoseltamab)",
+            "Cohort 2 (Q8W linvoseltamab)",
+            "Cohort 3 (Q12W linvoseltamab)",
+            "Step-up dosing (linvoseltamab)"
+          ],
+          "otherNames": [
+            "Anti-BCMA x Anti-CD3 Bispecific Antibody REGN5458",
+            "Anti-BCMA/CD3 Bispecific Antibody REGN5458",
+            "BCMA x CD3 Bispecific Antibody REGN5458",
+            "Linvoseltamab-gcpt",
+            "Lynozyfic",
+            "REGN 5458",
+            "REGN-5458",
+            "REGN5458"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Cohort 1 (Q4W linvoseltamab)",
+            "Cohort 2 (Q8W linvoseltamab)",
+            "Cohort 3 (Q12W linvoseltamab)",
+            "Step-up dosing (linvoseltamab)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Biopsy",
+          "description": "Undergo bone marrow biopsy",
+          "armGroupLabels": [
+            "Cohort 1 (Q4W linvoseltamab)",
+            "Cohort 2 (Q8W linvoseltamab)",
+            "Cohort 3 (Q12W linvoseltamab)",
+            "Step-up dosing (linvoseltamab)"
+          ],
+          "otherNames": [
+            "Biopsy of Bone Marrow",
+            "Biopsy, Bone Marrow"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT or PET/CT",
+          "armGroupLabels": [
+            "Cohort 1 (Q4W linvoseltamab)",
+            "Cohort 2 (Q8W linvoseltamab)",
+            "Cohort 3 (Q12W linvoseltamab)",
+            "Step-up dosing (linvoseltamab)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Cohort 1 (Q4W linvoseltamab)",
+            "Cohort 2 (Q8W linvoseltamab)",
+            "Cohort 3 (Q12W linvoseltamab)",
+            "Step-up dosing (linvoseltamab)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood samples",
+          "armGroupLabels": [
+            "Cohort 1 (Q4W linvoseltamab)",
+            "Cohort 2 (Q8W linvoseltamab)",
+            "Cohort 3 (Q12W linvoseltamab)",
+            "Step-up dosing (linvoseltamab)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of subjects who experience early disease progression",
+          "timeFrame": "Within 3 months of initiation of dosing de-escalation"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years. Myeloma is not seen in the younger age group and safety of B-cell maturation antigen (BCMA) T-cell engagers (TCE) in this group is not known\n* Ability to understand and willingness to sign a written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of potential study participants\n* Confirmed diagnosis of active multiple myeloma (MM) by International Myeloma Working Group (IMWG) diagnostic criteria\n* Patients must have myeloma that is measurable and response evaluable according to 2016 IMWG response criteria. Measurable disease is defined as one of the following, documented ≤ 14 days prior to registration:\n\n  * Serum M protein ≥ 1 g/dl\n  * Urine M protein ≥ 200 mg/24h\n  * Free light chain (FLC) assay with involved FLC ≥ 10 mg/dl and abnormal FLC ratio\n  * A patient with immunoglobulin A (IgA) MM without measurable M protein may be enrolled if quantitative (quant) IgA level ≥ 400 mg/dl and can be followed longitudinally\n  * Plasmacytoma target lesion defined as measurable based on at least 1 soft tissue lesion ≥ 2 cm in long axis on CT or PET/CT, if not previously irradiated\n  * Skin lesions ≥ 2 cm in long axis as measured with a ruler\n* Patients with relapsed or refractory myeloma who have received at least 4 prior lines of therapy including proteasome inhibitor (PI), immunomodulatory imide drug (IMiD), and anti-CD38 monoclonal antibody\n* Eastern Cooperative Oncology Group (ECOG) performance status ≤ 1\n* Adequate organ function (based on testing ≤14 days prior to registration):\n\n  * Adequate hematologic function before dosing as measured by:\n\n    * Platelet count ≥50 x 10⁹/L. A patient may not have received a platelet transfusion ≤7 days in order to meet this platelet eligibility requirement\n    * Absolute neutrophil count (ANC) ≥1.0 x 10⁹/L. A patient may not have received granulocyte colony stimulating factor (G-CSF) ≤2 days in order to meet this absolute neutrophil count eligibility requirement\n    * Hemoglobin ≥8.0 g/dL\n  * Adequate renal and hepatic function, defined as:\n\n    * Total bilirubin ≤1.5 x ULN\n    * Transaminase (alanine aminotransferase \\[ALT\\], aspartate aminotransferase \\[AST\\]) ≤2.5 x ULN\n    * Alkaline phosphatase ≤2.5 x ULN\n\n      * Patients with Gilbert syndrome do not need to meet this total bilirubin requirement provided that the total bilirubin is unchanged from the baseline value\n    * Serum creatinine clearance by Cockcroft-Gault ≥30 mL/min. A patient with a creatinine clearance by Cockcroft-Gault who does not meet eligibility criteria may be considered for enrollment per principal investigator discretion if a measured creatinine clearance (based on 24-hour urine collection or other reliable method) is ≥30 mL/min\n* Prior treatment with BCMA-targeted antibody-drug conjugates (ADCs) is allowable if all adverse events (AEs) attributable to these therapies have resolved to grade 1 or lower\n* Willing and able to comply with clinic visits and study-related procedures and provide informed consent signed by study patient\n\nExclusion Criteria:\n\n* Diagnosis of known plasma cell leukemia, known primary systemic light-chain amyloidosis (excluding myeloma-associated amyloidosis), known Waldenström macroglobulinemia (lymphoplasmacytic lymphoma), or known POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, monoclonal protein, and skin changes)\n* Patients with known MM brain lesions or meningeal involvement\n* History of known neurodegenerative condition, central nervous system (CNS) movement disorder, or patients with a history of seizure within 12 months prior to study enrollment\n* Continuous systemic corticosteroid treatment with more than 10 mg per day of prednisone or anti-inflammatory equivalent within 72 hours of start of study drug\n* Live or live attenuated vaccines with replicating potential within 28 days prior to first study drug administration\n* Previous treatment with chimeric antigen receptor (CAR) T therapy or any gene therapy products\n* Any infection requiring hospitalization or treatment with intravenous (IV) anti-infectives within 2 weeks of first administration of study drug\n* Uncontrolled infection with human immunodeficiency virus (HIV), hepatitis B (HBV), or hepatitis C (HCV)\n* Known allergy or hypersensitivity to components of linvoseltamab (REGN5458)\n* Women of childbearing potential (WOCBP) with a positive serum beta-human chorionic gonadotropin (beta-hCG) pregnancy test are ineligible for this study\n\n  * WOCBP are defined as women who are fertile following menarche until becoming postmenopausal, unless permanently sterile. Post-menopausal state is defined as no menses for 12 months without an alternate medical cause\n* Participants who are receiving other investigational agents\n* Women of childbearing potential (WCOBP) and men who are unwilling to practice highly effective contraception prior to the initial dose/start of the first treatment, during the study, and for at least 6 months after the last dose\n* Uncontrolled or concurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Another malignancy in the past 5 years, except for non-melanoma skin cancer that has undergone potentially curative therapy or in situ cancer, or any other tumor that has been deemed to be effectively treated with definitive local control and with curative intent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

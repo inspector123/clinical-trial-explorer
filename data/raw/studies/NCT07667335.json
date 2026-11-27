@@ -1,0 +1,347 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07667335",
+      "briefTitle": "Enfortumab Vedotin, Pembrolizumab and Quemliclustat for the Treatment of Unresectable Locally Advanced and Metastatic Urothelial Cancer",
+      "officialTitle": "A Phase Ib/II Study to Evaluate the Safety and Efficacy of Enfortumab Vedotin Plus Pembrolizumab in Combination With Quemliclustat in Unresectable Locally Advanced and Metastatic Urothelial Carcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-07-16",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-07-16",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-06-18",
+      "studyFirstSubmitQcDate": "2026-06-18",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Bench to Bedside (B2B)",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Arcus Biosciences, Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase Ib/II trial tests the safety, side effects, and best dose of quemliclustat in combination with enfortumab vedotin and pembrolizumab, and to see how well the combination works for the treatment of bladder, renal pelvis, or ureter urothelial cancer that cannot be removed by surgery (unresectable), that has spread to nearby tissue or lymph nodes (locally advanced) or that has spread from where it first started (primary site) to other places in the body (metastatic). Enfortumab vedotin is a monoclonal antibody, enfortumab, linked to an anticancer drug called vedotin. It works by helping the immune system to slow or stop the growth of cancer cells. Enfortumab attaches to a protein called nectin-4 on cancer cells in a targeted way and delivers vedotin to kill them. It is a type of antibody-drug conjugate. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Quemliclustat may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. Giving quemliclustat in combination with enfortumab vedotin and pembrolizumab and may be safe, tolerable and/or effective in treating patients with unresectable locally advanced and metastatic urothelial cancer.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive quemliclustat intravenously (IV) on day 1, enfortumab vedotin IV on days 1 and 8 and pembrolizumab IV on day 1 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients may undergo tumor biopsy during screening and optionally undergo throughout the study. Patients also undergo computed tomography (CT)/magnetic resonance imaging (MRI) and blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up within 30 days and then every 12 weeks for 3 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Locally Advanced Bladder Urothelial Carcinoma",
+        "Locally Advanced Renal Pelvis Urothelial Carcinoma",
+        "Locally Advanced Ureter Urothelial Carcinoma",
+        "Metastatic Bladder Giant Cell Urothelial Carcinoma",
+        "Metastatic Renal Pelvis Urothelial Carcinoma",
+        "Metastatic Ureter Urothelial Carcinoma",
+        "Stage IIIB Bladder Cancer AJCC v8",
+        "Stage IV Bladder Cancer AJCC v8",
+        "Stage IV Renal Pelvis Cancer AJCC v8",
+        "Stage IV Ureter Cancer AJCC v8",
+        "Unresectable Bladder Urothelial Carcinoma",
+        "Unresectable Renal Pelvis Urothelial Carcinoma",
+        "Unresectable Ureter Urothelial Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive quemliclustat IV on day 1, enfortumab vedotin IV on days 1 and 8 and pembrolizumab IV on day 1 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients may undergo tumor biopsy during screening and optionally undergo throughout the study. Patients also undergo CT/MRI and blood sample collection throughout the study.",
+          "interventionNames": [
+            "Drug: Quemliclustat",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Drug: Enfortumab Vedotin",
+            "Procedure: Magnetic Resonance Imaging",
+            "Biological: Pembrolizumab",
+            "Procedure: Biopsy Procedure"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Quemliclustat",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "AB 680",
+            "AB-680",
+            "AB680",
+            "CD73 Inhibitor AB680"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo CT scan",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Enfortumab Vedotin",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "AGS 22ME",
+            "AGS-22M6E",
+            "Anti-Nectin 4 ADC ASG-22CE",
+            "Anti-nectin-4 Monoclonal Antibody-Drug Conjugate AGS-22M6E",
+            "ASG 22CE",
+            "ASG-22CE",
+            "ASG22CE",
+            "Enfortumab Vedotin-ejfv",
+            "Padcev"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Pembrolizumab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "BCD-201",
+            "GME 751",
+            "GME751",
+            "Keytruda",
+            "Lambrolizumab",
+            "MK 3475",
+            "MK-3475",
+            "MK3475",
+            "Pembrolizumab Biosimilar BCD-201",
+            "Pembrolizumab Biosimilar GME751",
+            "Pembrolizumab Biosimilar QL2107",
+            "Pembrolizumab Biosimilar RPH-075",
+            "Pembrolizumab Biosimilar SB27",
+            "QL2107",
+            "RPH 075",
+            "RPH-075",
+            "RPH075",
+            "SB 27",
+            "SB-27",
+            "SB27",
+            "SCH 900475",
+            "SCH-900475",
+            "SCH900475"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy Procedure",
+          "description": "Undergo tumor biopsy",
+          "armGroupLabels": [
+            "Treatment (enfortumab vedotin, pembrolizumab, quemliclustat)"
+          ],
+          "otherNames": [
+            "Bx",
+            "BIOPSY_TYPE"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of treatment related adverse events (Phase Ib)",
+          "description": "As measured by Common Terminology Criteria for Adverse Events version (v) 6.",
+          "timeFrame": "From baseline, up to 21 days after last dose of investigational product"
+        },
+        {
+          "measure": "Overall response rate (ORR) (Phase II)",
+          "description": "Assessed by Response Evaluation Criteria in Solid Tumors (RECIST) v 1.1. Will calculate the count and percentage with a 95% confidence interval (CI).",
+          "timeFrame": "From baseline, up to disease progression or unacceptable side effects, up to 3 years after completion of study treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants must be at least 18 years of age on the day of signing informed consent. Participant provides written informed consent for trial\n* Participants must have previously untreated locally advanced or metastatic bladder cancer including bladder cancer \\[stage IIIB: T1-T4N2-3M0, stage IVa: T4bAnyNM0 or AnyTAnyNM1a, and stage IVB: AnyTAnyNM1b clinical stage per American Joint Commission on Cancer (AJCC)\\] or renal pelvis or ureter cancer \\[stage IV: T4Nx-0M0, AnyTN1-2M0, AnyTAnyNM1 clinical stage per AJCC\\]. Lymph node with ≥ 15 mm short axis or biopsy-positive for carcinoma will be considered pathologically enlarged and measurable\n* Participants must have either conventional urothelial carcinoma or urothelial carcinoma variants. A review of pathology by a local expert genitourinary (GU) pathologist is required to confirm the diagnosis. Any component (%) of non-conventional urothelial noted on tumor specimen is allowed for only histologic subtypes listed below in up to 20% of participants enrolled in this study.\n\n  * Urothelial carcinoma with squamous differentiation\n  * Urothelial carcinoma with glandular differentiation\n  * Urothelial carcinoma with trophoblastic differentiation\n  * Nested urothelial carcinoma\n  * Tubular and microcystic urothelial carcinoma\n  * Micropapillary urothelial carcinoma\n  * Lymphoepithelioma-like urothelial carcinoma\n  * Plasmacytoid urothelial carcinoma\n  * Sarcomatoid urothelial carcinoma\n  * Giant cell urothelial carcinoma\n  * Lipid-rich urothelial carcinoma\n  * Clear cell (glycogen rich) urothelial carcinoma\n  * Poorly differentiated urothelial carcinoma\n  * Squamous cell neoplasms including pure squamous cell carcinomas, verrucous carcinomas and squamous cell papilloma\n* Measurable disease by RECIST v 1.1\n* Participants must have an Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0-2\n* Available baseline fresh biopsy tissue sample obtained in the protocol RG1712006 or RG1125031 though clinically indicated procedures or participants must be willing to undergo a baseline research biopsy when safe and feasible\n* Participant must have an estimated life expectancy of at least 3 months\n* Hemoglobin ≥ 9 g/dl\n* Absolute neutrophil count: ≥ 1500/ µL\n* White blood cell count: ≥ 3000/µL\n* Absolute lymphocyte count: ≥ 1000/µL\n* Platelet count: ≥ 100.000/µL (without transfusion support)\n* Serum aspartate aminotransferase (AST) and alanine aminotransferase (ALT): ≤ 2.5 x upper limit of normal (ULN)\n* Total bilirubin: ≤ 1.5 mg/dl except for patients with Gilbert's syndrome who must have a total bilirubin ≤ 3 mg/dl\n* Creatinine clearance: ≥ 30 ml/min/1.73m\\^2 by the method of Chronic Kidney Disease Epidemiology Collaboration (CKI-EPI) or ≥ 30 ml/min by the method of 24 hour (h) clearance of creatinine calculation\n* International Normalized Ratio (INR): \\< 1.5\n\nExclusion Criteria:\n\n* Participants who are receiving any other investigational agents or concurrent anticancer treatment. Participants must have adequate treatment washout period before treatment, defined as: Major surgery (≥ 4 weeks), palliative radiation therapy (≥ 1 weeks from completion of treatment if they have recovered from the acute toxic effect of radiotherapy), prior adjuvant immunotherapy (≥ 4 weeks)\n* Participants whose tumors have any % neuroendocrine or small cell histology, glandular neoplasms, urachal carcinomas, tumor of mullerian type, mesenchymal tumors or urothelial tract hematopoietic and lymphoid tumors\n* Participants considered to be medically unfit for EV-P regimen as per Investigator discretion\n* Participants with concurrent use of systemic steroids (within 10 days of enrollment), except for physiologic doses of systemic steroid replacement or local (topical, nasal, intraarticular or inhaled) steroid use\n* Participants who have experienced disease progression following neoadjuvant or adjuvant systemic therapy within 12 months prior to enrollment will not be eligible\n* Patients with Fridericia's corrected QT interval (QTcF) interval at screening of \\> 480 milliseconds.\n\n  * Note: For any QTcF \\> 480 milliseconds on initial electrocardiogram (ECG), a follow-up ECG will be performed to confirm QTcF interval prolongation and exclude the patient from this study\n* Participants with active systemic autoimmune disease (e.g., lupus erythematosus, rheumatoid arthritis, Addison's disease, autoimmune disease associated with lymphoma, inflammatory bowel disease). Participants with autoimmune endocrine disorders controlled by medical management (e.g. thyroid disorders, type 1 diabetes, or adrenal insufficiency) will not be excluded\n* Participants who are known to be serologically positive for human immunodeficiency virus (HIV) and a CD4 count \\< 350 cells/microliter\n* Participants with known active hepatitis (i.e. Hepatitis B or C). Prior hepatitis (Hep) C infection is allowed as long as polymerase chain reaction (PCR) test is negative\n* Participants with clinically inactive brain metastases may be included. Participants with treated brain metastases that are no longer symptomatic and who require no treatment with corticosteroids or anticonvulsants may be included in the study if they have recovered from the acute toxic effect of radiotherapy. A minimum of 2 weeks must have elapsed between the end of whole-brain radiation therapy and study treatment\n* Participants with new or progressive brain metastases (less or equal of 1 cm of larger diameter) are eligible if the treating physician determines that immediate central nervous system (CNS) specific treatment is not required and is unlikely to be required for at least 4 weeks (or scheduled assessment after the first cycle of treatment), and a risk-benefit analysis (discussion) by the participant and the investigator favors participation in the clinical trial. Patients with leptomeningeal disease will be excluded\n* History or current evidence of any condition, therapy, or laboratory abnormality that might confound the results, interfere with the participant's participation for the full duration of the trial, or is not in the best interest of the participant to participate, in the opinion of the treating investigator\n* Participants with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy of assessment of the investigational regimen are eligible for this trial\n* Woman of childbearing potential with positive serum pregnancy test within 72 hours prior to enrollment. Active lactation is an exclusion criterion",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        },
+        {
+          "id": "D014516",
+          "term": "Ureteral Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D014515",
+          "term": "Ureteral Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

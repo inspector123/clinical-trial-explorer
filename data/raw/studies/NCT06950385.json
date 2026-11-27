@@ -1,0 +1,441 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06950385",
+      "briefTitle": "Phase 3 Trial of eRapa in Patients With Familial Adenomatous Polyposis",
+      "officialTitle": "A Phase 3, Multi-Site, Prospective, Randomized, Double-Blind, Placebo-Controlled Trial of eRapa to Improve Clinical Outcomes in Patients With Familial Adenomatous Polyposis",
+      "acronym": "SERENTA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-04-10",
+      "studyFirstSubmitQcDate": "2025-04-24",
+      "studyFirstPostDateStruct": {
+        "date": "2025-04-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Rapamycin Holdings Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Biodexa Pharmaceuticals",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The main goal of this clinical trial is to learn if the drug eRapa works to slow down the progression of disease in patients diagnosed with Familial Adenomatous Polyposis (FAP). Researchers will compare eRapa to Placebo. The questions to be answered by this trial are:\n\n* Does taking eRapa help to slow down the progression of the disease in patients with FAP?\n* Is eRapa a safe treatment for patients diagnosed with FAP?\n* What is the effect of eRapa on the number of polyps found in GI tract of patients diagnosed with FAP?\n* How does treatment with eRapa affect a patient's quality of life?\n\nParticipants will:\n\n* Take eRapa or placebo once per day every other week until disease progresses (gets worse), stops taking part in the trial or dies.\n* Visit the clinic once every 3 months for check ups and tests.\n* Have an endoscopy at the start of the trial and then every 6 months to check on whether the disease is getting better or worse.",
+      "detailedDescription": "This is a Phase 3, multi-site, prospective, randomized, double-blind, placebo-controlled trial of eRapa administered to patients with FAP who are at high risk of disease progression. 168 patients with FAP will be enrolled in the trial and randomized 2:1 to receive 0.5 mg eRapa or matching placebo orally, once a day (QD) every other week. There is no minimum treatment duration as this is an event-driven trial; however, the intervention period will continue until disease progression, participant withdrawal from treatment, or until the overall trial endpoint is reached. Participant eligibility is restricted to patients under active surveillance for genetic or clinically diagnosed FAP and who have an intact colon; who are postcolectomy/subtotal colectomy and have documented residual polyps in the rectum/sigmoid or who are post-proctocolectomy with ileal-pouch anal anastomosis and documented polyps in the pouch. Eligible participants will undergo a baseline endoscopy and subsequent endoscopic procedures performed every 6 months to monitor for disease progression.\n\nRandomized patients will be stratified based on the following disease characteristics:\n\n* Intact colon versus post-surgical resection with retained rectum/sigmoid or pouch, and\n* Duodenal polyposis (current Spigelman stage score ≤2 versus Spigelman stage score ≥3) For the purposes of this trial, high-risk for disease progression is defined as meeting one of the following:\n* Patients who have intact colons and have \\>100 polyps but ≤500 polyps\n* Patients who have retained rectum/sigmoid or ileal-pouch-anal anastomosis and have ≥10 polyps that are ≥3 mm in diameter, or\n* Patients who have a history of duodenal polyposis Spigelman stage score of 3 or 4 with at least 1 duodenal polyp that has been removed within 18 months of screening.\n\nTrial assessments should be conducted as per the Schedule of Activities with a visit occurring about once every 3 months.\n\nAssessment of Spigelman stage will not require a biopsy unless the lesion has an abnormal appearance and/or is ≥10 mm."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Familial Adenomatous Polyposis (FAP)"
+      ],
+      "keywords": [
+        "FAP",
+        "Polyposis",
+        "Polyps",
+        "ileal pouch"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 168,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "eRapa",
+          "type": "EXPERIMENTAL",
+          "description": "0.5 mg eRapa once a day (QD) every other week",
+          "interventionNames": [
+            "Drug: eRapa (encapsulated rapamycin)"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo once a day (QD) every other week",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "eRapa (encapsulated rapamycin)",
+          "description": "0.5 mg capsules for oral use; white opaque capsule filled with off-white powder; Trial intervention will be provided in 28-count round high-density polyethylene bottles with a polypropylene child-resistant screw cap and foil induction seal.",
+          "armGroupLabels": [
+            "eRapa"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Capsules in 28-count round high-density polyethylene bottles with a polypropylene child-resistant screw cap and foil induction seal.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival (PFS) in high-risk patients with FAP treated with eRapa versus placebo.",
+          "description": "* Death from any cause\n* Cancer/high-grade dysplasia\n* Major FAP-related surgery (e.g., colectomy, proctectomy, total proctocolectomy with ileal pouch anal anastomosis \\[IPAA\\], pouch resection, ileostomy, duodenectomy, or surgical ampullectomy)\n* Advancement of Spigelman stage (not related solely to increase in polyp number)\n* Meets criteria for surgery (consistent with United States \\[US\\] and European Union \\[EU\\] practice guidelines) (Yang, Gurudu et al. 2020, Zaffaroni, Mannucci et al.2024)\n* Retained rectum/sigmoid or pouch (≥10 polyps ≥3 mm in size at baseline)\n* Duodenum (Stage 3/4 and at least 1 polyp ≥10 mm removed in last 18 months)",
+          "timeFrame": "3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Participant must be ≥18 years of age inclusive.\n2. Participant must have documented FAP, confirmed by adenomatous polyposis coli genotype mutation testing.\n3. Participant must have at least 1 of the following high-risk features: \\>100 polyps but ≤500 polyps in the colon, or ≥10 polyps in the retained rectum/sigmoid or ileal pouch (≥3 mm in size), or Spigelman stage 3 or 4 with at least 1 polyp ≥10 mm to be removed at baseline or on endoscopy performed within 18 months of screening.\n4. Contraceptive use by participants or participant partners until at at least 12 weeks after stopping study treatment.\n5. Agree not to donate gametes for the purpose of reproduction until at at least 12 weeks after stopping study treatment.\n6. Willing to undergo endoscopic evaluation.\n\nExclusion Criteria:\n\n1. Participant has unresected or incompletely resected high-grade dysplasia or cancer within the duodenum, colon, rectum, or ileal pouch at screening endoscopy.\n2. Participant has any polyps ≥8 mm in the duodenum, colon, rectum, or ileal pouch remaining after screening endoscopy (polyps ≥8 mm are to be resected during screening endoscopy).\n3. Participant has had surgery within 6 weeks of the trial.\n4. Participant has active malignancy or history of malignancy diagnosed within 24 months of first dose of trial intervention.\n5. Participant has a history of, or currently has, an acquired or primary (congenital) immunodeficiency.\n6. Participant has active and clinically significant tuberculosis (positive Quantiferon Gold test), bacterial, fungal, or viral infection, including human immunodeficiency virus (HIV).\n7. Participant has any medical or social condition that, in the opinion of the Investigator, might increase participant risk if enrolled, prevent participant compliance to trial procedures, or present an unacceptable confound to safety or clinical trial data.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Arcadia",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Digestive & Liver Center of Florida",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Florida",
+          "status": "RECRUITING",
+          "city": "Weston",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Medical Center",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins University",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Department of Surgery, Section of Colon Rectal and Surgery",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Geisinger Medical Center",
+          "status": "RECRUITING",
+          "city": "Danville",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Benaroya Research Institute at Virginia Mason",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington - Fred Hutchinson",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Copenhagen University Hospital",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Universitätsklinikum Bonn",
+          "status": "RECRUITING",
+          "city": "Bonn",
+          "country": "Germany"
+        },
+        {
+          "facility": "IRCCS Ospedale San Raffaele",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Nazionale dei Tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Amsterdam UMC",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Radboud University Medical Center",
+          "status": "RECRUITING",
+          "city": "Nijmegen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Hospital Oncologico - Puerto Rico Medical Center",
+          "status": "RECRUITING",
+          "city": "Rio Piedras",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Hospital Clínic de Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Comarcal de Inca",
+          "status": "RECRUITING",
+          "city": "Inca",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañón",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital La Fe de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011125",
+          "term": "Adenomatous Polyposis Coli"
+        },
+        {
+          "id": "D011127",
+          "term": "Polyps"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018256",
+          "term": "Adenomatous Polyps"
+        },
+        {
+          "id": "D000236",
+          "term": "Adenoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009386",
+          "term": "Neoplastic Syndromes, Hereditary"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D044483",
+          "term": "Intestinal Polyposis"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D020763",
+          "term": "Pathological Conditions, Anatomical"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

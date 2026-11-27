@@ -1,0 +1,289 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06609928",
+      "briefTitle": "FH-FOLR1 Chimeric Antigen Receptor T Cell Therapy for Treating Pediatric Patients With Relapsed or Refractory Acute Myeloid Leukemia",
+      "officialTitle": "A Phase 1 Study of FOLR1 CAR T for Pediatric Patients With FOLR1/CBFA2T3::GLIS2+ Relapsed or Refractory AML"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-10-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2042-10-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-09-20",
+      "studyFirstSubmitQcDate": "2024-09-20",
+      "studyFirstPostDateStruct": {
+        "date": "2024-09-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Kuni Foundation",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I trial tests the safety, side effects, and best dose of FH-FOLR1 chimeric antigen receptor (CAR) T cells in treating pediatric patients with FOLR1+ acute myeloid leukemia (AML) that has come back after a period of improvement (recurrent) or has not responded to previous treatment (refractory). CAR T-cell therapy is a type of treatment in which a patient's T cells (a type of immune system cell) are changed in the laboratory so they will attack cancer cells. T cells are taken from a patient's blood. Then the gene for a special receptor that binds to a FOLR1 on the patient's cancer cells is added to the T cells in the laboratory. The special receptor is called a chimeric antigen receptor. Large numbers of the CAR T cells are grown in the laboratory and given to the patient by infusion for treatment of certain cancers. Chemotherapy drugs, such as fludarabine and cyclophosphamide, are given to a patient before the manufactured FH-FOLR1 CAR T cells are infused back into the patient to assist in the CAR T cell activity in the patient. The trial is evaluating if giving FH-FOLR1 CAR T cell therapy is safe and tolerable for pediatric patients with recurrent or refractory AML.",
+      "detailedDescription": "OUTLINE: This is a dose-escalation study of FH-FOLR1 CAR T.\n\nPatients undergo apheresis to obtain T cells for product manufacturing, receive lymphodepleting chemotherapy with fludarabine intravenously (IV) on days -4 to -1, cyclophosphamide IV on days -4 and -3 and receive FH-FOLR1 CAR T IV on day 0. Patients undergo echocardiography (ECHO) at screening, undergo collection of cerebrospinal fluid (CSF), blood samples and bone marrow aspiration/biopsy throughout the study, and may undergo imaging (such as positron emission tomography (PET) scan).\n\nAfter completion of study treatment, patients are followed up for 15 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Childhood Acute Myeloid Leukemia",
+        "Refractory Childhood Acute Myeloid Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (FH-FOLR1 CAR T)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo apheresis to obtain T cells for product manufacturing. Patients receive lymphodepleting chemotherapy with fludarabine IV on days -4 to -1 and cyclophosphamide IV on days -4 and -3. Patients receive FH-FOLR1 CAR T IV on day 0. Patients undergo ECHO at screening, undergo collection of CSF and blood samples and bone marrow aspiration/biopsy throughout the study, and may undergo PET scan on study and during follow up.",
+          "interventionNames": [
+            "Biological: FOLR1 CAR T-cells",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Drug: Cyclophosphamide",
+            "Procedure: Echocardiography Test",
+            "Drug: Fludarabine",
+            "Procedure: Pheresis",
+            "Procedure: Positron Emission Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "FOLR1 CAR T-cells",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "Anti-FOLR1 CAR-T Cells",
+            "FH-FOLR1 CAR T Cells"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo CSF and blood sample collection",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Biopsy",
+          "description": "Undergo bone marrow biopsy",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "Biopsy of Bone Marrow",
+            "Biopsy, Bone Marrow"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "(-)-Cyclophosphamide",
+            "2H-1,3,2-Oxazaphosphorine, 2-[bis(2-chloroethyl)amino]tetrahydro-, 2-oxide, monohydrate",
+            "Asta B 518",
+            "B 518",
+            "B-518",
+            "B518",
+            "Carloxan",
+            "Ciclofosfamida",
+            "Ciclofosfamide",
+            "Cicloxal",
+            "Clafen",
+            "Claphene",
+            "CP monohydrate",
+            "CTX",
+            "CYCLO-cell",
+            "Cycloblastin",
+            "Cycloblastine",
+            "Cyclophospham",
+            "Cyclophosphamid monohydrate",
+            "Cyclophosphamide Monohydrate",
+            "Cyclophosphamidum",
+            "Cyclophosphan",
+            "Cyclophosphane",
+            "Cyclophosphanum",
+            "Cyclostin",
+            "Cyclostine",
+            "Cytophosphan",
+            "Cytophosphane",
+            "Cytoxan",
+            "Fosfaseron",
+            "Genoxal",
+            "Genuxal",
+            "Ledoxina",
+            "Mitoxan",
+            "Neosar",
+            "Revimmune",
+            "Syklofosfamid",
+            "WR 138719",
+            "WR- 138719",
+            "WR-138719",
+            "WR138719"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Echocardiography Test",
+          "description": "Undergo ECHO",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "EC",
+            "Echocardiography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "Fluradosa"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Pheresis",
+          "description": "Undergo apheresis",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "Apheresed",
+            "Apheresis",
+            "Blood Component Removal",
+            "Collection, Apheresis/Leukapheresis",
+            "Hemapheresis"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET",
+          "armGroupLabels": [
+            "Treatment (FH-FOLR1 CAR T)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "proton magnetic resonance spectroscopic imaging",
+            "PT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of adverse events",
+          "description": "Will be summarized in terms of type, severity, date of onset, and attribution using the Common Terminology for Adverse Events version 5.",
+          "timeFrame": "Up to 15 years"
+        },
+        {
+          "measure": "Rate of manufacturing anti-FOLR1 chimeric antigen receptor (CAR) T-cells (FH-FOLR1 CAR T) product",
+          "description": "Feasibility will be determined by the rate of manufacturing a FH-FOLR1 CAR T cell product from apheresis product.",
+          "timeFrame": "Up to 28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject age ≤ 6 years.\n* Weight ≥ 7 kilograms.\n* AML that expresses FOLR1 by flow cytometry as assessed by Hematologics, Inc.\n\nLaboratory and meets one of the below definitions:\n\n* For subjects who have previously received an allogeneic hematopoietic cell transplantation (HCT), any evidence of AML re-emergence post HCT detectable by flow cytometry.\n* First relapse of AML ≤ 6 months from initial diagnosis.\n* First relapse of AML \\> 6 months from initial diagnosis with minimal residual disease (MRD) ≥ 0.05% by flow cytometry after at least one re-induction attempt (one cycle of therapy).\n* Second or greater relapse of AML.\n* Refractory AML, defined as ≥ 0.1% leukemic cells determined by flow cytometry or \\> 1% on biopsy after 2 cycles of chemotherapy.\n\n  * Able to tolerate apheresis.\n  * Life expectancy ≥ 8 weeks.\n  * Has an appropriate stem cell donor source identified.\n  * Lansky performance status score of ≥ 50. Subjects who are unable to walk because of paralysis, but who are up in a wheelchair, will be considered ambulatory for purposes of assessing performance status.\n  * The subject must discontinue all anticancer agents and radiotherapy and, in the opinion of the investigator, have fully recovered from significant acute toxic effects of all prior chemotherapy, immunotherapy, and radiotherapy:\n* Chemotherapy and biologic agents: All chemotherapy and biologic therapy not specifically mentioned below must be discontinued ≥ 14 days prior to enrollment, with the exception of intrathecal chemotherapy for which there is not a required washout period.\n* Steroid use: All corticosteroid therapy (unless physiologic replacement dosing) must be discontinued ≥ 7 days prior to enrollment, unless being used to treat graft-versus-host disease (GVHD) (if being used to treat GVHD see requirements).\n* Tyrosine kinase inhibitor (TKI) use: All TKIs must be discontinued ≥ 3 days prior to enrollment.\n* Hydroxyurea: must be discontinued ≥ 1 day prior to enrollment.\n* FOLR1 targeting therapy must be discontinued within 30 days prior to enrollment.\n\n  * Gene modified cellular therapy:\n* Must be at least 30 days from most recent gene modified cell therapy infusion and document no evidence of modified cells in the peripheral blood OR\n* Must be at least 60 days from most recent gene modified cell therapy.\n\n  * Serum creatinine ≤ 1.5 x the upper limit of normal (ULN) based on the following:\n* Age 1 to \\< 2 years: maximum serum creatinine 0.6 mg/dL for male and 0.6 mg/dL for female.\n* Age 2 to \\< 6 years: maximum serum creatinine 0.8 mg/dL for male and 0.8 mg/dL for female.\n* Age 6 to \\< 10 years: maximum serum creatinine 1 mg/dL for male and 1 mg/dL for female.\n\n  * Total bilirubin ≤ 3 times ULN for age OR conjugated bilirubin ≤ 2 mg/dL.\n  * Alanine aminotransferase (ALT)(serum glutamic-pyruvic transaminase \\[SGPT\\]) ≤ 5 times ULN.\n  * Shortening fraction ≥ 28% OR ejection fraction (EF) ≥ 50% as measured by echocardiogram.\n  * Oxygen saturation ≥ 92% on room air without supplemental oxygen or mechanical ventilation.\n  * Absolute lymphocyte count (ALC) ≥ 100 cells/uL.\n  * Virology testing negative within 3 months prior to enrollment, to include:\n* HIV antigen \\& antibody.\n* Hepatitis B surface antigen.\n* Hepatitis C antibody OR if positive, hepatitis C polymerase chain reaction (PCR) is negative.\n\n  * Subject and/or legally authorized representative has signed the informed consent form for this study.\n\nExclusion Criteria:\n\n* Active malignancy other than acute myeloid leukemia.\n* History of symptomatic non-AML central nervous system (CNS) disease or ongoing symptomatic CNS disease requiring medical intervention, including paresis, aphasia, cerebrovascular ischemia/hemorrhage, severe brain injury, dementia, cerebellar disease, organic brain syndrome, psychosis, coordination or movement disorder (subjects with non-febrile seizure disorder controlled on anti-epileptic medication and without seizure activity within 1 month are eligible).\n* CNS AML involvement that is symptomatic and in the opinion of the investigator, cannot be controlled during the interval between enrollment and T cell infusion.\n* If history of allogeneic stem cell transplant: active GVHD or receiving immunosuppressive therapy for treatment or prevention of GVHD within 4 weeks prior to enrollment.\n* If history of allogeneic stem cell transplant and patient has received donor lymphocyte infusion (DLI) the subject is \\< 8 weeks from DLI infusion.\n* Presence of active severe infection, defined as:\n\n  * Positive blood culture within 48 hours of enrollment, OR\n  * Fever above 38.2 degrees Celsius (C), AND clinical signs of infection within 48 hours of enrollment.\n* Primary immunodeficiency syndrome.\n* Subject has received prior virotherapy.\n* Subject and/or legally authorized representative unwilling to provide consent/assent for participation in the 15-year follow-up period, required if FH-FOLR1 CAR T cell therapy is administered.\n* Presence of any condition that, in the opinion of the investigator, would prohibit the subject from undergoing treatment under this protocol.\n* Considered by the investigator to be unable to tolerate a lymphodepleting regimen.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "maximumAge": "6 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington/Seattle Children's Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

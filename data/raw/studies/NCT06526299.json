@@ -1,0 +1,328 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06526299",
+      "briefTitle": "Low PSMA SUV Boost (LPS-Boost): Intensified 177Lu-PSMA-617 Treatment for Patients With Metastatic Castrate-Resistant Prostate Cancer With Low PSMA Expressing Disease",
+      "officialTitle": "A Phase 2 Study of Biomarker-Modulated PSMA Theranostics"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-04-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-07-19",
+      "studyFirstSubmitQcDate": "2024-07-25",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Novartis",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "Society of Nuclear Medicine and Molecular Imaging (SNMMI) Mars Shot Research Fund",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests how well 177Lu-PSMA-617 works in treating patients with prostate cancer that has spread from where it first started (primary site) to other places in the body (metastatic) and that remains despite treatment (resistant). Lutetium Lu 177 (177Lu), the radioactive (tracer) component being delivered by prostate-specific membrane antigen (PSMA)-617, has physical properties that make it ideal radionuclide (imaging tests that uses a small dose tracer) for treatment of metastatic castrate-resistant prostate cancer (mCRPC). 177Lu-PSMA-617 works by binding to prostate cancer cells and inducing damage to deoxyribonucleic acid (DNA) inside prostate cancer cells. Giving 177Lu-PSMA-617 may improve treatment outcomes for patients with mCRPC.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive 177Lu-PSMA-617 intravenously (IV) over 30 minutes on days 1, 8, 50, 57, 99 and 141. Treatment repeats every 7 days for cycles 1 and 3 and every 6 weeks for cycle 2 and subsequent cycles for up to 6 cycles in the absence of disease progression or unacceptable toxicity. Patients undergo PSMA positron emission tomography/computed tomography (PET/CT) during screening and single photon emission computed tomography (SPECT)/CT on study. Patients also undergo CT or magnetic resonance imaging (MRI), bone scan, as well as blood sample collection throughout the study.\n\nAfter completion of study treatment, patients are followed up at 30 days and then every 12 weeks for up to 2 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Castration-Resistant Prostate Carcinoma",
+        "Stage IVB Prostate Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 51,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (177Lu-PSMA-617)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive 177Lu-PSMA-617 IV over 30 minutes on days 1, 8, 50, 57, 99 and 141. Treatment repeats every 7 days for cycles 1 and 3 and every 6 weeks for cycle 2 and subsequent cycles for up to 6 cycles in the absence of disease progression or unacceptable toxicity. Patients undergo PSMA-PET/CT during screening and SPECT/CT on study. Patients also undergo CT or MRI, bone scan, as well as blood sample collection throughout the study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Scan",
+            "Procedure: Computed Tomography",
+            "Drug: Lutetium Lu 177 Vipivotide Tetraxetan",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: PSMA PET-CT Scan",
+            "Other: Questionnaire Administration",
+            "Procedure: Single Photon Emission Computed Tomography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo blood sample collection",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Scan",
+          "description": "Undergo bone scan",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "Bone Scintigraphy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo SPECT/CT and CT",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Lutetium Lu 177 Vipivotide Tetraxetan",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "177Lu-labeled PSMA-617",
+            "177Lu-PSMA-617",
+            "AAA 617",
+            "AAA-617",
+            "AAA617",
+            "Lu177-PSMA-617",
+            "Lutetium Lu 177-PSMA-617",
+            "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+            "Lutetium-177-PSMA-617",
+            "Pluvicto"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "PSMA PET-CT Scan",
+          "description": "Undergo PSMA PET/CT",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "PET-CT (PSMA)",
+            "Prostate-specific Membrane Antigen PET-CT",
+            "PSMA PET-CT"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Single Photon Emission Computed Tomography",
+          "description": "Undergo SPECT/CT",
+          "armGroupLabels": [
+            "Treatment (177Lu-PSMA-617)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Single Photon Emission Computed Tomography",
+            "Single Photon Emission Tomography",
+            "Single-Photon Emission Computed",
+            "single-photon emission computed tomography",
+            "SPECT",
+            "SPECT imaging",
+            "SPECT SCAN",
+            "SPET",
+            "ST",
+            "tomography, emission computed, single photon",
+            "Tomography, Emission-Computed, Single-Photon"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Prostate-specific antigen (PSA) progression-free survival (PFS)",
+          "description": "PSA progression is defined as a rise in PSA at \\> 12 weeks by more than 25% and more than 2ng/mL above the nadir (lowest PSA point). Time-to-event endpoints will be analyzed graphically and numerically using the Kaplan-Meier method and summarized in terms of median or 1-year survival point estimates with corresponding 95% confidence intervals.",
+          "timeFrame": "From enrollment to PSA progression or death from any cause, assessed up to 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have the ability to understand and sign an approved informed consent.\n* Patients must have the ability to understand and comply with all protocol requirements.\n* Patients must be ≥ 18 years of age.\n* Patients must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 2.\n* Patients must have a life expectancy \\> 6 months.\n* Patients must have histological, pathological, and/or cytological confirmation of prostate cancer.\n* Patients must have a positive 68Ga-PSMA PET/CT scan with no PSMA negative lesion, as determined by the Nuclear Medicine site investigator. The presence of PSMA-positive lesions was defined as 68Ga-PSMA-11 uptake greater than that of liver parenchyma in one or more metastatic lesions of any size in any organ system. PSMA negative disease defined as lymph nodes of 2.5 cm or visceral lesions or soft tissue component of a lytic bone lesion of 1.0 cm or larger with uptake less than that of liver parenchyma.\n* Patients must have whole body tumor SUVmean of \\< 10 on 68Ga-PSMA PET/CT scan, as determined by the Nuclear Medicine site investigator. 68GaPSMA PET/CT will be analyzed using a semi-quantitative approach with MIM software (MIM Software Inc.). The workflow identified whole-body regions of interest (ROIs) with an maximum standardized uptake value (SUVmax) greater than 3 and a lesion size of at least 0.5 mm. The reviewer then manually removes any instances of physiological activity or uptake that are not related to the disease. The method of whole-body quantification will automatically calculate the whole body SUVmean.\n* Patients must have prior orchiectomy and/or ongoing androgen-deprivation therapy and a castrate level of serum testosterone (\\< 50 ng/dL or \\< 1.7 nmol/L) at the most recent evaluation before enrollment.\n* Patients must have received at least one androgen receptor pathway inhibitor (ARPI) (such as enzalutamide and/or abiraterone).\n* Patients must have progressive mCRPC. Documented progressive mCRPC will be based on at least 1 of the following criteria:\n\n  * Serum PSA progression defined as 2 consecutive increases in PSA over a previous reference value measured at least 1 week prior. The minimal start value is 2.0 ng/mL.\n  * Soft-tissue progression defined as an increase ≥ 20% in the sum of the diameter (SOD) (short axis for nodal lesions and long axis for non-nodal lesions) of all target lesions based on the smallest SOD since treatment started or the appearance of one or more new lesions.\n  * Progression of bone disease: evaluable disease or new bone lesions(s) by bone scan (2+2 Prostate Cancer Working Group 3 (PCWG3) criteria, Scher et al 2016).\n* Patients must have ≥ 1 metastatic lesion that is present on baseline CT, MRI, or bone scan imaging obtained ≤ 45 days prior to beginning study therapy. Measurable disease by per Response Evaluation Criteria in Solid Tumors (RECIST) version (v) 1.1 is not required, as prostate cancer patients may not have RECIST-measurable disease but have detectable disease on bone scan.\n* Patients must have recovered to ≤ grade 2 from all clinically significant toxicities related to prior therapies (i.e. prior chemotherapy, radiation, immunotherapy, etc.).\n* White blood cell (WBC) count ≥ 2.5 x 10\\^9/L (2.5 x 10\\^9/L is equivalent to 2.5 x 10\\^3/uL and 2.5 x K/uL and 2.5 x 10\\^3/cumm and 2500/uL) OR absolute neutrophil count (ANC) ≥ 1.5 x 10\\^9/L (1.5 x 10\\^9/L is equivalent to 1.5 x 10\\^3/uL and 1.5 x K/uL and 1.5 x 10\\^3/cumm and 1500/uL).\n* Platelets ≥ 100 x 10\\^9/L (100 x 10\\^9/L is equivalent to 100 x 10\\^3/uL and 100 x K/uL and 100 x 10\\^3/cumm and 100,000/uL).\n* Hemoglobin ≥ 9 g/dL (9 g/dL is equivalent to 90 g/L and 5.59 mmol/L).\n* Total bilirubin ≤ 1.5 x the institutional upper limit of normal (ULN). For patients with known Gilbert's syndrome ≤ 3 x ULN is permitted.\n* Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) ≤ 3.0 x ULN OR ≤ 5.0 x ULN for patients with liver metastases.\n* Albumin \\> 3.0 g/dL (3.0 g/dL is equivalent to 30 g/L).\n* Serum creatinine ≤ 1.5 x ULN or creatinine clearance ≥ 50 mL/min.\n* HIV-infected patients who are healthy and have a low risk of AIDS-related outcomes are included in this trial. HIV-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months are eligible for this trial.\n* For patients who have partners of childbearing potential: Partner and/or patient must use a method of birth control with adequate barrier protection, deemed acceptable by the principal investigator during the study and for 14 weeks after last study drug administration. The patients should not donate sperm throughout the treatment period and for 14 weeks following the last treatment.\n* For patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated. Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load.\n\nExclusion Criteria:\n\n* Previous treatment with Strontium-89, Samarium-153, Rhenium-186, Rhenium-188, Radium-223 or hemi-body irradiation within 6 months prior to treatment day 1. Previous PSMA-targeted radioligand therapy is not allowed.\n* Any systemic anti-cancer therapy (e.g. chemotherapy, immunotherapy or biological therapy \\[including monoclonal antibodies\\]) within 30 days prior to treatment day 1.\n\n  * Concurrent bone strengthening agents such as bisphosphonates (such as zolendronic acid) and RANKL inhibitors (such as denosumab) are allowed.\n* Any investigational agents within 30 days prior to treatment day 1.\n* Known hypersensitivity to the components of the study therapy or its analogs.\n* Other concurrent cytotoxic chemotherapy, immunotherapy, radioligand therapy, or investigational therapy.\n* Transfusion within 30 days of treatment day 1.\n* Patients with a history of central nervous system (CNS) metastases must have received therapy (surgery, radiotherapy, gamma knife) and be neurologically stable, asymptomatic, and not receiving corticosteroids for the purposes of maintaining neurologic integrity. Patients with epidural disease, canal disease and prior cord involvement are eligible if those areas have been treated, are stable, and not neurologically impaired.\n* Symptomatic cord compression, or clinical or radiologic findings indicative of impending cord compression.\n* Concurrent serious (as determined by the Principal Investigator) medical conditions, including, but not limited to, New York Heart Association class III or IV congestive heart failure, history of congenital prolonged QT syndrome, uncontrolled infection, active hepatitis B or C, or other significant co-morbid conditions that in the opinion of the investigator would impair study participation or cooperation.",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California San Francisco",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Olive View-University of California Los Angeles Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Sylmar",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011471",
+          "term": "Prostatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005834",
+          "term": "Genital Neoplasms, Male"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D011469",
+          "term": "Prostatic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

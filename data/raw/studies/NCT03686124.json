@@ -1,0 +1,594 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03686124",
+      "briefTitle": "ACTengine® IMA203/IMA203CD8 as Monotherapy or in Combination With Nivolumab in Recurrent and/or Refractory Solid Tumors",
+      "officialTitle": "Phase 1/2 Study Evaluating Genetically Modified Autologous T Cells Expressing a TCR Recognizing a Cancer/Germline Antigen as Monotherapy or in Combination With Nivolumab in Patients With Recurrent and/or Refractory Solid Tumors",
+      "acronym": "ACTengine"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-05",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-05-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2018-09-25",
+      "studyFirstSubmitQcDate": "2018-09-25",
+      "studyFirstPostDateStruct": {
+        "date": "2018-09-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Immatics US, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The study's purpose is to establish the safety and tolerability of IMA203/IMA203CD8 products with or without combination with nivolumab in patients with solid tumors that express preferentially expressed antigen in melanoma (PRAME).",
+      "detailedDescription": "SCREENING: Patient eligibility will be determined by protocol inclusion/exclusion criteria including HLA (human leukocyte antigen) screening and a biopsy (or collection of archival tumor tissue) for biomarker screening. If the patient is eligible, white blood cells will be taken during leukapheresis for the manufacture of IMA203 or IMA203CD8 product.\n\nMANUFACTURING: IMA203 or IMA203CD8 products will be made from the patients' white blood cells.\n\nTREATMENT: Lymphodepletion with cyclophosphamide and fludarabine will occur in the days before the IMA203/IMA203CD8 product infusion to improve the duration of time that IMA203/IMA203CD8 product stays in the body. The patient will be admitted to the hospital during the T-cell infusion.\n\nAfter the IMA203/IMA203CD8 product infusion, if applicable, a low dose of IL-2 will be given subcutaneously until day 10.\n\nIn Extension Cohort B (IMA203) nivolumab will be administered intravenously.\n\nPatients will be monitored closely throughout the study. The follow-up phase ends 5 years post infusion."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Refractory Cancer",
+        "Recurrent Cancer",
+        "Solid Tumor, Adult",
+        "Cancer"
+      ],
+      "keywords": [
+        "T-cell therapy",
+        "immunotherapy",
+        "Melanoma (Skin)",
+        "Melanoma, Uveal",
+        "Ovarian Carcinoma",
+        "Uterine Carcinoma",
+        "Uterine Carcinosarcoma",
+        "Immatics"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 375,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation A (closed to enrollment)",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation of IMA203",
+          "interventionNames": [
+            "Biological: IMA203 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Extension Cohort A",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203 at RP2D",
+          "interventionNames": [
+            "Biological: IMA203 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Extension Cohort B (closed to enrollment)",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203 at RP2D + nivolumab",
+          "interventionNames": [
+            "Biological: IMA203 Product",
+            "Drug: Nivolumab"
+          ]
+        },
+        {
+          "label": "Extension Cohort AA",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203 at final RP2D (flat dose)",
+          "interventionNames": [
+            "Biological: IMA203 product- flat dose",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Uveal Melanoma",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203 at RP2D",
+          "interventionNames": [
+            "Biological: IMA203 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Dose Escalation B",
+          "type": "EXPERIMENTAL",
+          "description": "Dose escalation of IMA203CD8",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Extension Cohort C",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203CD8 at dose levels confirmed to be safe",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Extension Cohort D",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203CD8 at dose levels confirmed to be safe; without IL-2",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Ovarian",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203CD8 monotherapy at dose levels confirmed to be safe",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Endometrial",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203CD8 monotherapy at dose levels confirmed to be safe",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Head and Neck, Lung, and Triple Negative Breast Cancer",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203CD8 monotherapy at dose levels confirmed to be safe",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        },
+        {
+          "label": "Rare Cancers",
+          "type": "EXPERIMENTAL",
+          "description": "IMA203CD8 monotherapy at dose levels confirmed to be safe",
+          "interventionNames": [
+            "Biological: IMA203CD8 Product",
+            "Device: IMADetect®"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203 Product",
+          "description": "The cell dose will be based on viable CD3+CD8+ HLA- Dextramer+ cells per body surface area (BSA) as defined by the Mosteller formula",
+          "armGroupLabels": [
+            "Dose Escalation A (closed to enrollment)",
+            "Extension Cohort A",
+            "Extension Cohort B (closed to enrollment)",
+            "Uveal Melanoma"
+          ],
+          "otherNames": [
+            "anzutresgene autoleucel",
+            "anzu-cel"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203 product- flat dose",
+          "description": "The cell dose will be based on viable CD3+CD8+ HLA- Dextramer+ cells",
+          "armGroupLabels": [
+            "Extension Cohort AA"
+          ],
+          "otherNames": [
+            "anzutresgene autoleucel",
+            "anzu-cel"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "IMA203CD8 Product",
+          "description": "The cell dose will be based on viable CD3+CD8+ HLA- Dextramer+ cells per body surface area (BSA) as defined by the Mosteller formula",
+          "armGroupLabels": [
+            "Dose Escalation B",
+            "Endometrial",
+            "Extension Cohort C",
+            "Extension Cohort D",
+            "Head and Neck, Lung, and Triple Negative Breast Cancer",
+            "Ovarian",
+            "Rare Cancers"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Nivolumab",
+          "description": "Nivolumab will be given post IMA203/IMA203CD8 infusion, after hematologic recovery is achieved. Clinical supply provided by Bristol Myers Squibb.",
+          "armGroupLabels": [
+            "Extension Cohort B (closed to enrollment)"
+          ],
+          "otherNames": [
+            "Opdivo®"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "IMADetect®",
+          "description": "IMADetect® is developed as a companion diagnostic to aid in selecting patients with relapsed and/or refractory solid cancers who might be eligible for enrollment in Immatics clinical trials.",
+          "armGroupLabels": [
+            "Dose Escalation A (closed to enrollment)",
+            "Dose Escalation B",
+            "Endometrial",
+            "Extension Cohort A",
+            "Extension Cohort AA",
+            "Extension Cohort C",
+            "Extension Cohort D",
+            "Head and Neck, Lung, and Triple Negative Breast Cancer",
+            "Ovarian",
+            "Rare Cancers",
+            "Uveal Melanoma"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 1: Determine the MTD and/or recommended dose for extension for IMA203/IMA203CD8",
+          "description": "Number of patients with dose-limiting toxicities (DLTs)",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Phase 1 and Phase 2: Number and grade of treatment emergent adverse events and adverse events of special interest in subjects treated.",
+          "description": "Treatment emergent adverse events (TEAEs), Adverse events of special interest (AESIs) and Treatment-emergent serious adverse events (TESAEs).",
+          "timeFrame": "35 days"
+        },
+        {
+          "measure": "Phase 1 and Phase 2: Tumor Response",
+          "description": "Objective response rate (ORR) based on best overall response (BOR) of complete response (CR) and partial response (PR) centrally assessed (by a BICR1) using RECIST1.1",
+          "timeFrame": "5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have recurrent/progressing and/or refractory solid tumors and must have received or not be eligible for all available indicated standard of care treatment.\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-1\n* HLA-A\\*02:01 positive\n* For patients with ovarian/fallopian tube cancer only: Patients must have confirmed diagnosis of high-grade serous or endometrioid epithelial ovarian cancer (EOC), primary peritoneal cancer, or fallopian tube cancer.\n* For patients with endometrial carcinoma only: Patients must have a histologically confirmed diagnosis of recurrent or persistent endometrial carcinoma.\n* Measurable disease according to RECIST 1.1\n* Adequate selected organ function per protocol\n* Patient's tumor must express tumor antigen by \"IMADetect® RT-qPCR. Retrospective testing will be required for patients that qualify.\n* Life expectancy more than 5 months\n* Female patient of childbearing potential must use adequate contraception prior to study entry until 12 months after the infusion of IMA203/IMA203CD8\n* Male patient must agree to use effective contraception or be abstinent while on study and for 6 months after the infusion of IMA203/IMA203CD8\n* The patient must have recovered from any side effects of prior therapy to Grade 1 or lower prior to lymphodepletion.\n\nExclusion Criteria:\n\n* History of other malignancies (except for adequately treated basal or squamous cell carcinoma or carcinoma in situ) within the last 3 years\n* Pregnant or breastfeeding\n* Serious autoimmune disease Note: At the discretion of the investigator, these patients may be included if their disease is well controlled without the use of immunosuppressive agents.\n* History of cardiac conditions as per protocol\n* Prior stem cell transplantation or solid organ transplantation\n* Concurrent severe and/or uncontrolled medical disease that could compromise participation in the study\n* History of or current immunodeficiency disease or prior treatment compromising immune function at the discretion of the treating physician\n* Positive for HIV infection or with active hepatitis B virus (HBV) or active hepatitis C virus (HCV) infection.\n* Patients with LDH greater than 2.0-fold ULN.\n* Any condition contraindicating leukapheresis, lymphodepletion, low-dose IL-2, and/or IMA203/IMA203CD8 treatment\n* Patients with active brain metastases\n* Concurrent treatment in another clinical trial.\n* For nivolumab treatment, patients must not have a history of severe immune-related toxicities, defined as any Grade 3 or 4 toxicities related to prior PD1/PD-L1 inhibitor therapy (e.g., atezolizumab, pembrolizumab or nivolumab etc.).\n\nOther protocol defined inclusion/exclusion criteria could apply",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Stanford Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado, Anschutz Medical Campus",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami Hospital and Clinics",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University Wexner Medical Center Gynecologic Oncology at Mill Run",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania, Perelamn Center for Advanced Medicine",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University, Honickman Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Universitätsklinikum Heidelberg, Nationales Centrum für Tumorerkrankungen (NCT)",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum rechts der Isar der Technischen Universität München",
+          "status": "RECRUITING",
+          "city": "Munich",
+          "state": "Bavaria",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Würzburg",
+          "status": "RECRUITING",
+          "city": "Würzburg",
+          "state": "Bavaria",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Bonn - Medizinische Klinik III",
+          "status": "RECRUITING",
+          "city": "Bonn",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsmedizin der Johannes Gutenberg-Universität Mainz",
+          "status": "RECRUITING",
+          "city": "Mainz",
+          "state": "Rhineland-Palatinate",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum C.-G.-Carus Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "state": "Saxony",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charité Benjamin Franklin - Klinik für Hämatologie und Onkologie",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Hamburg-Eppendorf",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        },
+        {
+          "id": "D008545",
+          "term": "Melanoma"
+        },
+        {
+          "id": "D000098943",
+          "term": "Uveal Melanoma"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D018326",
+          "term": "Nevi and Melanomas"
+        },
+        {
+          "id": "D012878",
+          "term": "Skin Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D014604",
+          "term": "Uveal Neoplasms"
+        },
+        {
+          "id": "D005134",
+          "term": "Eye Neoplasms"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        },
+        {
+          "id": "D014603",
+          "term": "Uveal Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

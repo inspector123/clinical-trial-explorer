@@ -1,0 +1,926 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06162221",
+      "briefTitle": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
+      "officialTitle": "A Platform Study of RAS(ON) Inhibitors in Patients With RAS-Mutated Non-Small Cell Lung Cancer (NSCLC)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-01-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-11-30",
+      "studyFirstSubmitQcDate": "2023-11-30",
+      "studyFirstPostDateStruct": {
+        "date": "2023-12-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Revolution Medicines, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this platform study is to evaluate the safety, tolerability, pharmacokinetics (PK), and preliminary antitumor activity of novel RAS(ON) inhibitors as a monotherapy or combined with Standard(s) of Care (SOC) or with each other.\n\nThe first four subprotocols include the following:\n\nSubprotocol A: RMC-6291 +/- RMC-6236 + SOC Subprotocol B: RMC-6236 + SOC Subprotocol C: RMC-9805 +/- RMC-6236 + SOC Subprotocol D: RMC-9805",
+      "detailedDescription": "The platform study design allows combinations of RAS(ON) inhibitors with other anticancer agents or as a monotherapy to be evaluated in patients with RAS-mutated solid tumors with a focus on NSCLC.\n\nThis is an open-label platform Phase 1b/2 study to evaluate the safety, tolerability, pharmacokinetics (PK), and preliminary antitumor activity of novel RAS(ON) inhibitors combined with Standard of Care (SOC), or as a monotherapy and to define the Recommended Phase 2 Dose and Schedule (RP2DS). Enrollment of patients with KRAS or RAS mutations will be specified in each subprotocol.\n\nSubprotocol A is an open-label, multicenter, Phase 1b/2 study of RMC-6291, with or without RMC-6236, in combination with pembrolizumab, with or without chemotherapy, in patients with KRAS G12C-mutated advanced solid tumors.\n\nSubprotocol B is an open-label, multicenter, Phase1b/2 study of RMC-6236 in combination with pembrolizumab, with or without chemotherapy, in patients with RAS-mutated non-small cell lung cancer (NSCLC)\n\nSubprotocol C is an open-label, multicenter, Phase1b/2 study of RMC-9805 with or without RMC-6236, in combination with other anticancer agents, in patients with RAS G12D-mutated non-small cell lung cancer (NSCLC)\n\nSubprotocol D is a Phase 2, Open-label, Multicenter Study of Zoldonrasib (RMC-9805) in Previously Treated Patients with RAS G12D-Mutant Non-Small Cell Lung Cancer (NSCLC)\n\nSubprotocols A, B, and C consist of two parts: Part 1 - Dose Exploration and Part 2 - Dose Expansion. Subprotocol D consists of only one part."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-Small Cell Lung Cancer, NSCLC",
+        "KRAS, NRAS, HRAS-mutated NSCLC",
+        "KRAS G12C-mutated Solid Tumors, Lung Cancer",
+        "Lung Cancer Stage IV, Advanced Solid Tumor, Cancer",
+        "RAS G12D-mutated NSCLC"
+      ],
+      "keywords": [
+        "NSCLC",
+        "KRAS G12C",
+        "RAS Mutation",
+        "KRAS G12X",
+        "Non-Small Cell Lung Cancer",
+        "Lung Cancer",
+        "Lung Cancer Stage IV",
+        "Advanced Solid Tumor",
+        "Cancer",
+        "RAS G12D"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 616,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Subprotocol A: KRAS G12C-Mutated Solid Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-6291 (BID), RMC-6236 (QD), and Pembrolizumab (Q3W) with or without Chemotherapy (Q3W)",
+          "interventionNames": [
+            "Drug: RMC-6291",
+            "Drug: RMC-6236",
+            "Drug: Pembrolizumab",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin",
+            "Drug: Pemetrexed"
+          ]
+        },
+        {
+          "label": "Subprotocol B: RAS-mutated NSCLC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-6236 (QD) and Pembrolizumab (Q3W) with or without Chemotherapy (Q3W)",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: Pembrolizumab",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin",
+            "Drug: Pemetrexed"
+          ]
+        },
+        {
+          "label": "Subprotocol C: RAS G12D-mutated NSCLC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-9805 (QD or BID), RMC-6236 (QD), and Pembrolizumab (Q3W) with or without Chemotherapy (Q3W).",
+          "interventionNames": [
+            "Drug: RMC-6236",
+            "Drug: Pembrolizumab",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin",
+            "Drug: Pemetrexed",
+            "Drug: RMC-9805"
+          ]
+        },
+        {
+          "label": "Subprotocol D: RAS G12D-mutated NSCLC",
+          "type": "EXPERIMENTAL",
+          "description": "RMC-9805 (QD)",
+          "interventionNames": [
+            "Drug: RMC-9805"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "RMC-6291",
+          "description": "Oral tablet",
+          "armGroupLabels": [
+            "Subprotocol A: KRAS G12C-Mutated Solid Tumors"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-6236",
+          "description": "Oral tablet",
+          "armGroupLabels": [
+            "Subprotocol A: KRAS G12C-Mutated Solid Tumors",
+            "Subprotocol B: RAS-mutated NSCLC",
+            "Subprotocol C: RAS G12D-mutated NSCLC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pembrolizumab",
+          "description": "IV Infusion",
+          "armGroupLabels": [
+            "Subprotocol A: KRAS G12C-Mutated Solid Tumors",
+            "Subprotocol B: RAS-mutated NSCLC",
+            "Subprotocol C: RAS G12D-mutated NSCLC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cisplatin",
+          "description": "IV Infusion",
+          "armGroupLabels": [
+            "Subprotocol A: KRAS G12C-Mutated Solid Tumors",
+            "Subprotocol B: RAS-mutated NSCLC",
+            "Subprotocol C: RAS G12D-mutated NSCLC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin",
+          "description": "IV Infusion",
+          "armGroupLabels": [
+            "Subprotocol A: KRAS G12C-Mutated Solid Tumors",
+            "Subprotocol B: RAS-mutated NSCLC",
+            "Subprotocol C: RAS G12D-mutated NSCLC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pemetrexed",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Subprotocol A: KRAS G12C-Mutated Solid Tumors",
+            "Subprotocol B: RAS-mutated NSCLC",
+            "Subprotocol C: RAS G12D-mutated NSCLC"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "RMC-9805",
+          "description": "Oral Tablet",
+          "armGroupLabels": [
+            "Subprotocol C: RAS G12D-mutated NSCLC",
+            "Subprotocol D: RAS G12D-mutated NSCLC"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Adverse events",
+          "description": "Incidence and severity of treatment-emergent Adverse Events (AEs) and serious AEs and clinically significant changes in laboratory values, ECGs and vital signs",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Dose limiting toxicities",
+          "description": "Number of participants with dose limiting toxicities",
+          "timeFrame": "21 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\nAll Patients (unless otherwise noted):\n\n* ≥ 18 years of age\n* ECOG PS is 0 to 1\n* Adequate organ function as outlined by the study\n* Received prior standard therapy appropriate for tumor type and stage\n* Must have pathologically documented, locally advanced or metastatic KRAS G12C-mutated solid tumor malignancy (not amenable to curative surgery) (Subprotocol A)\n* Must have pathologically documented, locally advanced or metastatic RAS-mutated NSCLC (Subprotocol B)\n* Must have pathologically documented, locally advanced or metastatic RAS G12D-mutated NSCLC (Subprotocol C and Subprotocol D)\n\nExclusion criteria:\n\nAll Patients:\n\n* Primary central nervous system (CNS) tumors\n* Impaired gastrointestinal (GI) function that may significantly alter the absorption of RMC drugs\n* Major surgery \\< 28 days of first dose\n* Active or history of interstitial lung disease (ILD) or pneumonitis requiring steroids\n\nOther inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope - Duarte",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope - Lennar",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Davis, Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSF Medical Center - Mission Bay",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford University - Stanford Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Kaiser Permanente",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Vallejo",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Georgetown University Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Boca Raton Clinical Research Associates",
+          "status": "RECRUITING",
+          "city": "Plantation",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Cancer Specialists of North Florida",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Saint Augustine",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "H Lee Moffitt Cancer Center and Research Institute",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Cancer - Detroit (Brigitte Harris Cancer Pavilion)",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Intermountain Health - St. Vincent Frontier Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Nebraska Cancer Specialist",
+          "status": "RECRUITING",
+          "city": "Grand Island",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "New York University Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Clinical Research Alliance",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Westbury",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Baptist Medical Center",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology Dallas",
+          "status": "RECRUITING",
+          "city": "Irving",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "NEXT Oncology Virginia",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Chris O'Brien Lifehouse Hosptial",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Camperdown",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Liverpool Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Liverpool",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal North Shore Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "St Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Monash Health",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Clayton",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Linear Clinical Research",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "country": "Australia"
+        },
+        {
+          "facility": "Universitätsklinikum St. Pölten",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Sankt Pölten",
+          "state": "Austria",
+          "country": "Austria"
+        },
+        {
+          "facility": "Wiener Gesundheitsverbund - Klinik Floridsdorf",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Nemocnice AGEL Novy Jicin a.s",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Nový Jičín",
+          "state": "Czech Republic",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Odense University Hospital, Department of Oncology",
+          "status": "RECRUITING",
+          "city": "Odense",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Hospices Civils de Lyon - Hôpital Louis Pradel",
+          "status": "RECRUITING",
+          "city": "Bron",
+          "state": "Auvergne-Rhône-Alpes",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Georges François Leclerc",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "state": "Bourgogne-Franche-Comté",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Lille Institut Cœur Poumon",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "state": "Hauts-de-France",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Nantes",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Nantes",
+          "state": "Hauts-de-France",
+          "country": "France"
+        },
+        {
+          "facility": "EDOG - Institut Bergonié",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "state": "New Aquitaine",
+          "country": "France"
+        },
+        {
+          "facility": "Institut de Cancerologie de Ouest (ICO) - Angers",
+          "status": "RECRUITING",
+          "city": "Angers",
+          "country": "France"
+        },
+        {
+          "facility": "Ambroise-Paré Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Boulogne",
+          "country": "France"
+        },
+        {
+          "facility": "Centre François Baclesse",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Cochin",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Tenon - AP-HP",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Foch",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Suresnes",
+          "country": "France"
+        },
+        {
+          "facility": "Oncopole Claudius Regaud",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Curie",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "state": "Île-de-France Region",
+          "country": "France"
+        },
+        {
+          "facility": "Charite-Universitaetsmedizin Berlin - Campus Charite Mitte",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Uniklinik Köln",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Carl Gustav Carus an der TU Dresden",
+          "status": "RECRUITING",
+          "city": "Dresden",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Frankfurt",
+          "status": "RECRUITING",
+          "city": "Frankfurt am Main",
+          "country": "Germany"
+        },
+        {
+          "facility": "Thoraxklinik Heidelberg gGmbH - Universitätsklinikum Heidelberg",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Lungenfachklinik Immenhausen",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Immenhausen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Krankenhaus Bethanien Moers",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Moers",
+          "country": "Germany"
+        },
+        {
+          "facility": "Henry Dunant Hospital Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Athens",
+          "country": "Greece"
+        },
+        {
+          "facility": "Thoracic General Hospital of Athens \"I SOTIRIA\"",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Athens",
+          "country": "Greece"
+        },
+        {
+          "facility": "General Hospital of Thessaloniki",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Thessaloniki",
+          "country": "Greece"
+        },
+        {
+          "facility": "Istituto Romagnolo per lo Studio dei Tumori \"Dino Amadori\" - IRST S.r.l",
+          "status": "RECRUITING",
+          "city": "Meldola",
+          "state": "Emilia-Romagna",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Istituto Nazionale dei tumori",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Instituto Europeo Di Oncologia",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST Grande Ospedale Metropolitano Niguarda",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "A.O.U. San Luigi Gonzaga-Orbassano - SCDU Oncologia Medica",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Orbassano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale Santa Maria Delle Croci",
+          "status": "RECRUITING",
+          "city": "Ravenna",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Instituto Nazionale tumori Ragina Elena",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Policlinico Universitario A Gemelli-Rome",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "The Netherlands Cancer Institute (NKI)",
+          "status": "RECRUITING",
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "University Medical Centre Groningen",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Groningen",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Leiden University Medical Center",
+          "status": "RECRUITING",
+          "city": "Leiden",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "University Medical Center Utrecht",
+          "status": "RECRUITING",
+          "city": "Utrecht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seoul",
+          "state": "Gangnam-gu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "National Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Goyang-si",
+          "state": "Gyeonggi-do",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seongnam-si",
+          "state": "Gyeonggido",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul St. Mary's Hospital, The Catholic University of Korea",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seoul",
+          "state": "Seocho-gu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Seoul",
+          "state": "Seodaemun-Gu",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Clinico San Carlos",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "state": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "state": "Navarre",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari i Politecnic La Fe de Valencia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "state": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Complejo Hospitalario Universitario A Coruña",
+          "status": "RECRUITING",
+          "city": "A Coruña",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall D' Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "ICO Badalona - H.U. Germans Trias i Pujol",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Quironsalud - NEXT Oncology, Madrid",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Regional Universitario de Malaga - Hospital Civil",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen del Rocio - PPDS",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "country": "Spain"
+        },
+        {
+          "facility": "Fundacion Instituto Valenciano de Oncologia",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Taipei Municipal Wanfang Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Taipei",
+          "state": "Wenshan Dist",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Kaohsiung Medical University Chung-Ho Memorial Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Kaohsiung City",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taichung Veterans General Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Taichung",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Chi Mei Hospital, Liouying",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tainan",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Taipei",
+          "country": "Taiwan"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

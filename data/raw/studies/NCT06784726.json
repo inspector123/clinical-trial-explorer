@@ -1,0 +1,336 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06784726",
+      "briefTitle": "Odronextamab for Relapsed and Refractory Large B-cell Lymphomas Before CAR-T",
+      "officialTitle": "Odronextamab for Relapsed/Refractory Large B-Cell Lymphomas Before Definitive Lymphoma-Directed Therapies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2025-09-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-04-10",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2033-04-11",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-01-14",
+      "studyFirstSubmitQcDate": "2025-01-14",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "University of Washington",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Regeneron Pharmaceuticals",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests the effectiveness of odronextamab given before chimeric antigen receptor T (CAR-T) cell therapy (bridging therapy) in patients with large B-cell lymphomas that have come back after a period of improvement (relapsed) or that have not responded to previous treatment (refractory). Odronextamab is a bispecific antibody that can bind to two different antigens at the same time. Odronextamab binds to CD3, a T-cell surface antigen, and CD20 (a tumor-associated antigen that is expressed on B-cells during most stages of B-cell development and is often overexpressed in B-cell cancers) and may interfere with the ability of cancer cells to grow and spread. Bridging therapy has been used to maintain disease control and to increase the chance of successful receipt of CAR-T cell therapy. However, bridging therapy is typically given after leukapheresis, which does not help prevent disease progression between the decision for CAR-T cell therapy and leukapheresis. Giving odronextamab as bridging therapy before leukapheresis may delay disease progression to allow leukapheresis and increase the likelihood of successful CAR-T cell therapy in patients with relapsed or refractory large B-cell lymphomas.",
+      "detailedDescription": "OUTLINE:\n\nPatients receive odronextamab intravenously (IV) on days 1, 2, 8, 9, 15 and 16 of cycle 1 (dose step-up), and on days 1, 8 and 15 of cycles 2-4 and then once every other week of remaining cycles. Cycles repeat every 21 days for the first 4 cycles, then every other week for up to a total of 12 months (including the first 2 cycles). After 2 cycles, patients undergo leukapheresis followed by lymphodepletion and CAR-T infusion per standard of care. If there is a significant delay of leukapheresis, patients may receive up to 12 additional weeks of treatment. Patients who achieve CR after cycle 2 may opt out of leukapheresis and CAR-T cell infusion and may continue to receive odronextamab in the absence of disease progression or unacceptable toxicity. Patients undergo positron emission tomography (PET)/computed tomography (CT), collection of blood and oral or rectal swab samples and tissue biopsy throughout the study. Additionally, patients may undergo lumbar puncture and bone marrow aspiration and/or biopsy on study.\n\nAfter completion of study treatment, patients are followed till 90 days or the initiation of the next lymphoma directed therapy for toxicity check, and total duration of follow-up is up to 5 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Diffuse Large B-Cell Lymphoma",
+        "Recurrent Diffuse Large B-Cell Lymphoma, Not Otherwise Specified",
+        "Recurrent Grade 3b Follicular Lymphoma",
+        "Recurrent High Grade B-Cell Lymphoma",
+        "Recurrent Primary Mediastinal Large B-Cell Lymphoma",
+        "Recurrent Transformed Indolent B-Cell Non-Hodgkin Lymphoma to Diffuse Large B-Cell Lymphoma",
+        "Refractory Diffuse Large B-Cell Lymphoma",
+        "Refractory Diffuse Large B-Cell Lymphoma, Not Otherwise Specified",
+        "Refractory Grade 3b Follicular Lymphoma",
+        "Refractory High Grade B-Cell Lymphoma",
+        "Refractory Primary Mediastinal Large B-Cell Lymphoma",
+        "Refractory Transformed Indolent B-Cell Non-Hodgkin Lymphoma to Diffuse Large B-Cell Lymphoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (odronextamab)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive odronextamab IV based on the following schedules:\n\n* Step-up dosing during cycle 1: 0.2 mg on C1D1, 0.5 mg on C1D2, 2 mg on C1D8 and C1D9, respectively, and 10 mg on C1D15 and C1D16, respectively (0.7/4/20 regimen).\n* Dosing during cycles 2-4: Odron will be given at 160 mg weekly.\n* Once every other week at 320 mg of remaining cycles.\n\nPlease see the Detailed Description for additional information.",
+          "interventionNames": [
+            "Biological: Odronextamab",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Bone Marrow Aspiration",
+            "Procedure: Bone Marrow Biopsy",
+            "Biological: Chimeric Antigen Receptor T-Cell Therapy",
+            "Procedure: Computed Tomography",
+            "Procedure: Leukapheresis",
+            "Procedure: Lumbar Puncture",
+            "Procedure: Positron Emission Tomography",
+            "Other: Questionnaire Administration",
+            "Procedure: Biopsy Procedure"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Odronextamab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "REGN1979",
+            "Anti-CD20 x Anti-CD3 Bispecific Monoclonal Antibody REGN1979",
+            "WHO 11035"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biospecimen Collection",
+          "description": "Undergo collection of blood and oral or rectal swab samples",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Aspiration",
+          "description": "Undergo bone marrow aspiration",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Bone Marrow Biopsy",
+          "description": "Undergo bone marrow biopsy",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "Biopsy of Bone Marrow",
+            "Biopsy, Bone Marrow"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Chimeric Antigen Receptor T-Cell Therapy",
+          "description": "Undergo CAR-T cell therapy",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "CAR T Infusion",
+            "CAR T Therapy",
+            "CAR T-cell Therapy",
+            "Chimeric Antigen Receptor T-cell Infusion"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Computed Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "tomography"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Leukapheresis",
+          "description": "Undergo leukapheresis",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "Leukocyte Adsorptive Apheresis",
+            "Leukocytopheresis",
+            "Therapeutic Leukopheresis",
+            "White Blood Cell Reduction Apheresis"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Lumbar Puncture",
+          "description": "Undergo lumbar puncture",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "LP",
+            "Spinal Tap"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Positron Emission Tomography",
+          "description": "Undergo PET/CT",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "proton magnetic resonance spectroscopic imaging",
+            "PT"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Biopsy Procedure",
+          "description": "Undergo tissue biopsy",
+          "armGroupLabels": [
+            "Treatment (odronextamab)"
+          ],
+          "otherNames": [
+            "Bx"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Failure to undergo leukapheresis",
+          "description": "Will include failures due to disease progression or adverse events (AEs) due to odronextamab (Odron), or requirement of other lymphoma-directed therapy for bridging before leukapheresis due to lack of response. Will report the total number and percentage with 95% confidence interval (CI).",
+          "timeFrame": "Up to 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed large B cell lymphoma, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma, DLBCL arising from indolent lymphoma, follicular lymphoma (FL) grade 3B\n* Measurable disease, defined as at least one measurable lesion ≥ 15 mm on PET, CT, or magnetic resonance imaging (MRI) within one month of screening, according to the International Working Group consensus response evaluation criteria in lymphoma\n* Prior frontline therapy for large B cell lymphoma must have failed the patient, and criteria must be met for receiving commercial axicabtagene ciloleucel (axi-cel), lisocabtagene maraleucel (liso-cel), or tisagenlecleucel (tisa-cel) per Food and Drug Administration (FDA) label\n* Age ≥ 18 years\n* Capable of understanding and providing a written informed consent\n* Prior treatment with an anti-CD20 antibody therapy\n* Eastern Cooperative Oncology Group performance status of 0-1; we allow enrollment of patients with a performance status of 2 if it is attributed to lymphoma per discretion of the treating physician or principal investigator (PI)\n* Creatinine clearance ≥ 45 mL/min calculated by Cockcroft-Gault equation\n* Total bilirubin ≤ 1.5 x the upper limit of normal (ULN), except in patients with Gilbert's syndrome\n* Aspartate aminotransferase and alanine aminotransferase ≤ 2.5 x the ULN\n* Adequate pulmonary function, defined as ≤ grade 1 dyspnea and oxygen saturation (SpO2) ≥ 92% on room air\n* Adequate cardiac function, defined as left ventricular ejection fraction ≥ 50% and without evidence for pericardial effusion\n* Platelet count ≥ 75 x 10\\^9 /L\n* Hemoglobin (Hg) level ≥ 9 g/dL\n* Absolute neutrophil count (ANC) ≥ 1 x 10\\^9 /L\n* Patients with bone marrow involvement or splenic sequestration: Platelet count ≥ 25 x 10\\^9 /L\n* Patients with bone marrow involvement or splenic sequestration: Hg ≥ 7.0 g/dL\n* Patients with bone marrow involvement or splenic sequestration: ANC ≥ 0.5 x 10\\^9 /L\n* Negative serum pregnancy test within 2 days of initiating odronextamab for women of childbearing potential (WOCBP), defined as those who have not been surgically sterilized or who have not been free of menses for at least 1 year\n* Fertile male and WOCBP patients must be willing to use highly effective contraceptive methods from study recruitment to at least 6 months after the CAR T-cell infusion\n* Patients must not provide egg or sperm donation until at least 6 months after the completion of the last dose of Odron\n\nExclusion Criteria:\n\n* Detectable cerebrospinal fluid malignant cells, or brain metastases, or with a history of cerebrospinal fluid malignant cells or brain metastases. Patients with a history of secondary central nervous system (CNS) lymphoma may be eligible provided that there has been no evidence of CNS disease from lymphoma for at least 3 months at the time of screening\n* History of a seizure disorder, cerebrovascular ischemia/hemorrhage, dementia, cerebellar disease, or any autoimmune disease with central nervous system (CNS) involvement\n* Standard anti-neoplastic chemotherapy (non-biologic) within 5-times the half-life or within 2 weeks, whichever is shorter, prior to first administration of study drug\n* Standard radiotherapy within 2 weeks of first administration of study drug\n* Prior treatment with an anti-CD20 x anti-CD3 bispecific therapy, unless all the following are met: disease responded to prior bispecific therapy (CR or PR per Lugano criteria) and did not experience disease progression within 12 months of the last dose of prior bispecific therapy, and the tumor must still express CD20 (CD20 examination per standard of care \\[SOC\\])\n* Allogeneic stem cell transplantation\n* Any CAR-T cell therapy\n* Patients may not be receiving other investigational agents\n* Treatment with rituximab, alemtuzumab, or other investigational or commercial biologic agent within 2 weeks prior to first administration of study drug\n* Immunosuppressive therapy (other than biologic) within 2 weeks of first administration of study drug\n* Treatment with an investigational non-biologic agent within 2 weeks of first administration of study drug\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition of study drug\n* History of hypersensitivity to any compound in the tetracycline antibiotics group\n* Concurrent active malignancy for which the patient is receiving systemic treatment, unless approved by PI\n* Known active and uncontrolled bacterial, viral, fungal, mycobacterial, or other infection\n* Evidence of significant concurrent disease or medical condition that could interfere with the conduct of the study, or put the patient at significant risk including, but not limited to, significant cardiovascular disease (e.g., New York Heart Association class III or IV cardiac disease, myocardial infarction within the previous 6 months, unstable arrhythmias, or unstable angina) and/or significant pulmonary disease (e.g., obstructive pulmonary disease and history of symptomatic bronchospasm)\n* Ongoing systemic corticosteroid treatment, with the exception of corticosteroid use for other (non-tumor and non-immunosuppressive) indications up to a maximum of 10 mg/day of prednisone or equivalent. A short course of corticosteroid for lymphoma disease control during screening is allowed\n* Infection with human immunodeficiency virus (unless viral load is undetectable and CD4 count ≥ 400) or chronic infection with hepatitis B virus or hepatitis C virus. Patients with hepatitis B (hepatitis B surface antigen positive \\[HepBsAg+\\]) with controlled infection were permitted upon consultation with the physician managing the infection\n* Known hypersensitivity to both allopurinol and rasburicase\n* Pregnant or breast-feeding women\n* Administration of live vaccination within 28 days of first administration of study drug",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016403",
+          "term": "Lymphoma, Large B-Cell, Diffuse"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

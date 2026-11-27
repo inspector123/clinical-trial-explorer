@@ -1,0 +1,302 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06433947",
+      "briefTitle": "Study to Assess Safety and Tolerability of OPN-6602 in Subjects With Relapsed and/or Refractory Multiple Myeloma",
+      "officialTitle": "A Phase 1b, Dose Escalation/Dose Expansion, Multicenter, Open-Label Study to Assess the Safety and Tolerability of OPN-6602 Monotherapy and in Combination With Dexamethasone in Subjects With Relapsed and/or Refractory Multiple Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-08-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-05-23",
+      "studyFirstSubmitQcDate": "2024-05-23",
+      "studyFirstPostDateStruct": {
+        "date": "2024-05-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Opna Bio LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase 1b, open-label study evaluating the safety, tolerability, pharmacokinetics, preliminary antitumor activity, and pharmacodynamics of OPN-6602 monotherapy and in combination with dexamethasone in subjects with relapsed and/or refractory MM."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Multiple Myeloma",
+        "Refractory Multiple Myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 130,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose escalation monotherapy",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: OPN-6602"
+          ]
+        },
+        {
+          "label": "Dose escalation in combo with dexamethasone",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: OPN-6602",
+            "Drug: Dexamethasone"
+          ]
+        },
+        {
+          "label": "Dose expansion",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: OPN-6602"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OPN-6602",
+          "description": "orally active, small molecule inhibitor of EP300 and CBP bromodomain; dosed daily",
+          "armGroupLabels": [
+            "Dose escalation in combo with dexamethasone",
+            "Dose escalation monotherapy",
+            "Dose expansion"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Dexamethasone",
+          "description": "Synthetic glucocorticoid; 40 mg Days 1, 8, 15 of each cycle",
+          "armGroupLabels": [
+            "Dose escalation in combo with dexamethasone"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number and type of dose-limiting toxicities (DLTs)",
+          "timeFrame": "Through up to approximately 30 days following last dose of OPN-6602"
+        },
+        {
+          "measure": "Number and type of treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "Through up to approximately 30 days following last dose of OPN-6602"
+        },
+        {
+          "measure": "Number of Participants With Clinical Laboratory Test Abnormalities",
+          "description": "Number of participants who experienced a clinical laboratory test abnormality, including hematology and serum chemistry, and coagulation. Abnormalities considered are those Grade 3-4 events with a \\>= 1 grade increase from baseline using National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version 5.0.",
+          "timeFrame": "Through up to approximately 30 days following last dose of OPN-6602"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed diagnosis of multiple myeloma (MM)\n* Relapsed or refractory to 3 or more different prior lines of therapy for MM that included immunomodulatory agents, proteosome inhibitors, and anti-CD38 antibody and not a candidate for or intolerant to established therapy known to provide clinical benefit\n* Adequate hematologic, renal, liver, cardiac function\n\nExclusion Criteria:\n\n* Monoclonal gammopathy of undetermined significance (MGUS), smoldering myeloma, Waldenström's macroglobulinemia, or IgM myeloma\n* Active plasma cell leukemia\n* Polyneuropathy, organomegaly, endocrinopathy, monoclonal protein and skin changes (POEMS syndrome)\n* Prior Stevens Johnson syndrome\n* Localized radiation therapy to disease site(s) within 2 weeks of the first dose\n* Prior autologous peripheral stem cell transplant or prior autologous bone marrow transplantation within \\<90 days of the first dose of study drug\n* Prior allogeneic stem cell transplantation or solid organ transplantation within 12 months of first dose of study drug; subjects receiving immunosuppressive medication for active graft vs host disease will be excluded.\n* Prior chemotherapy, targeted anticancer or radiation therapy within 2 weeks prior to first dose of study drug\n* Concomitant high-dose corticosteroids (except subjects on chronic steroids given for disorders other than myeloma)\n* Known central nervous system involvement by multiple myeloma\n* Active known second malignancy with exception of adequately treated basal cell carcinoma, squamous cell carcinoma of the skin, or in situ cervical cancer; adequately treated Stage 1 cancer from which the subject is currently in remission and has been in remission for ≥2 years; low-risk prostate cancer with a Gleason score \\<7 and a PSA level \\<10 ng/mL; any other cancer from which the subject has been disease-free for ≥3 years\n* Ongoing systemic infection requiring parenteral treatment\n* Poorly controlled Type 2 diabetes",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Banner MD Anderson",
+          "status": "RECRUITING",
+          "city": "Gilbert",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory Winchip Cancer Center",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Clinical Research Center",
+          "status": "RECRUITING",
+          "city": "Westwood",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "START Midwest",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester Medical Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina Hospitals at Hillsborough",
+          "status": "RECRUITING",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Center Institute University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

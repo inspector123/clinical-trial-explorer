@@ -1,0 +1,422 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07116031",
+      "briefTitle": "A Study of Belumosudil in Children With Chronic Graft Versus Host Disease (schoolROCK)",
+      "officialTitle": "An Open-label, Phase 1/2, Multicenter Study of Belumosudil in Children Aged 1 to <18 Years Requiring Systemic Treatment for Active Moderate-to-severe Chronic Graft Versus Host Disease (cGVHD)",
+      "acronym": "schoolROCK"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-09-25",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2031-02-28",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-25",
+      "studyFirstSubmitQcDate": "2025-08-04",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Sanofi",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Meiji Seika Pharma Co., Ltd.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label, single group, Phase 1/2, 1-arm study for treatment of children aged 1 to \\<18 years with active moderate-to-severe cGVHD that is refractory to or recurred after at least 2 prior lines of systemic therapy for cGVHD.\n\nThe purpose of Phase 1 is to determine the PK profiles and to establish the Recommended Pediatric Equivalent Dose (RPED) of belumosudil in participants aged 1 to \\<12 years with active moderate to severe cGVHD. Upon completion and evaluation of Phase 1, Phase 2 will commence with the purpose of determining safety and efficacy (ORR by 24 weeks) of belumosudil in participants aged 1 to \\<18 years.\n\nStudy details include:\n\nThe end of study is defined as 3 years after the last participant is recruited or all participants have discontinued treatment, or have died, whichever comes first.\n\nMinimum of 6 participants ages 1 to 6 years will be enrolled for each phase of study\n\nIndividual participant duration on study will consist of:\n\nUp to 4 weeks for screening. Treatment until clinically significant progression of cGVHD, relapse/recurrence of the underlying disease, start of a new systemic treatment for cGVHD, experience of an unacceptable adverse event, request from participant or Investigator, or until the end of the study is reached, whichever comes first.\n\n30 days of post treatment safety follow-up. Long-term follow-up until death or end of study, whichever occurs first."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Graft Versus Host Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 37,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "belumosudil",
+          "type": "EXPERIMENTAL",
+          "description": "Participant will take IMP with a meal approximately the same time each morning. IMP dose will be according to weight and will be increased to daily dose of twice a day (BID) in participants who concomitantly receive proton pump inhibitors (PPIs) or strong CYP3A4 inducers. No concomitant PPIs are allowed during Phase 1 up to and including Cycle 1 Day 15. From Day 16 onwards, PPIs will be permitted, resulting in an increased dose of Belumosudil to BID. No concomitant strong CYP3A4 inducers are allowed during Phase 1.",
+          "interventionNames": [
+            "Drug: Belumosudil"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Belumosudil",
+          "description": "Pharmaceutical form:Oral suspension -Route of administration:Oral or nasogastric tube",
+          "armGroupLabels": [
+            "belumosudil"
+          ],
+          "otherNames": [
+            "SAR445761",
+            "REZUROCK"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Belumosudil",
+          "description": "Pharmaceutical form:Tablet formulation-Route of administration:Oral",
+          "armGroupLabels": [
+            "belumosudil"
+          ],
+          "otherNames": [
+            "SAR445761",
+            "REZUROCK"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase 1: AUC",
+          "description": "PK parameter (AUC at steady state)",
+          "timeFrame": "Cycle 1 Day 15 after the last participant dosed in the phase 1 part."
+        },
+        {
+          "measure": "Proportion of participants who achieve an overall response (partial response [PR] or complete response [CR]) by Week 25 or Cycle 7 Day 1 whichever is first",
+          "description": "Proportion of participants who achieve an overall response (partial response \\[PR\\] or complete response \\[CR\\]) with up to 24 weeks of therapy (i.e. by the Week 25 or Cycle 7 Day 1 visit whichever is first), as defined by the National Institute of Health (NIH) Consensus response criteria",
+          "timeFrame": "Last participant completing 24 weeks (Week 25 visit or Cycle 7 Day 1 visit, whichever comes first) in the study"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant must be 1 to \\<18 years of age, at the time the consent/assent is signed. For Phase 1: participant must be 1 to \\<12 years of age, at the time the consent/assent is signed. For Phase 2: participant must be 1 to \\<18 years of age, at the time the consent/assent is signed.\n* Participant has undergone an allogeneic HCT\n* Has active moderate to severe cGVHD, defined using the NIH Consensus diagnosis and staging criteria for which systemic therapy is required\n* cGVHD is refractory to or has recurred after at least 2 prior lines of systemic treatment\n* Has received at least two lines of prior systemic therapy for cGVHD, but no more than 5 lines.\n* If participant receives corticosteroid therapy for cGVHD, the dose must be stable for at least 2 weeks prior to the first dose of the IMP\n* Has a Lansky-Play (if aged \\<16 years) or Karnofsky (if aged ≥16 years) performance scale of ≥60\n* Body weight of 8 kg and above\n* Contraceptive use by sexually active male and female should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies\n* The participant or their legally authorized representative (LAR) must be capable of giving signed informed consent\n* Life expectancy of \\>6 months\n* Participants can take the IMP orally or via a nasogastric tube\n\nExclusion Criteria:\n\n* Progressive underlying disease or post-transplant lymphoproliferative disease within 4 weeks prior to the first dose of the IMP.\n* Diagnosed with another malignancy (other than malignancy for which transplant was performed) within 3 years prior to the first dose of the IMP\n* History or other evidence of severe illness or any other conditions that would make the participant, in the opinion of the Investigator, unsuitable for the study (such as malabsorption syndromes, active, uncontrolled infections, or poorly controlled psychiatric disease)\n* Has a forced expiratory volume (in the first second; FEV1) ≤39% or has lung score of 3\n* Female participants who are pregnant or breastfeeding\n* Participants who meet any of the following criteria regarding systemic GVHD treatments:\n* Participants who newly initiated any systemic GVHD treatment within 14 days prior to the first dose of belumosudil.\n* Participants receiving systemic GVHD treatments ibrutinib, ruxolitinib, mycophenolate (MMF), methotrexate, rituximab, axatilimab, or imatinib who are unable to meet the following requirements:\n* No dose increases from 14 days prior to belumosudil initiation and continuing for the first 14 days of belumosudil treatment (dose reductions and discontinuations are permitted during this period)\n* Ability to discontinue these therapies within 14 days after initiating belumosudil (allowing for a maximum overlap period of up to 14 days with belumosudil treatment)\n* Participants receiving other systemic GVHD treatments (apart from corticosteroids and calcineurin inhibitors) including investigational treatments who have not completed a washout period of at least 28 days or 5 half-lives (whichever is shorter) prior to the first dose of belumosudil. No washout period is required for extracorporeal photopheresis (ECP) or sirolimus therapy, but these must be discontinued before study treatment initiation.\n\nNote: Corticosteroids and calcineurin inhibitors may continue throughout the study.\n\n* The use of herbal and recreational drugs within 7 days before the start of study intervention\n* Participant has had previous exposure to belumosudil\n* Administration of live or live-attenuated vaccines is prohibited within 28 days or 5 elimination half-lives of the respective vaccine, whichever is longer, prior to IMP administration and until study intervention discontinuation\n* Treatment with any non-GVHD investigational agent, or any investigational device or procedure, within 28 days (or 5 half-lives, whichever is longer) of enrollment, prior to the first dose of the IMP\n* For Phase 1 only: Administration with strong CYP3A4 inducers is not allowed within 14 days or 5 half-lives (whichever is longer) of the first dose of IMP until the study intervention discontinuation.\n* For Phase 1 only: PPIs are not allowed within 1 day or 5 half-lives (whichever is longer) of the first dose of IMP and Day 15 of Cycle 1. They can be restarted on Cycle 1 Day 16.\n* Absolute neutrophil count \\<1.0 × 109/L. The use of granulocyte-colony stimulating factor (G-CSF) is not allowed within 7 days prior to the ANC test to reach this level during screening\n* Platelet count \\<25 × 109/L. Platelet transfusions are not allowed within 72 hours before hematology screening test. Participants with platelet transfusion refractoriness will be excluded. (Participants who have suboptimal responses to at least 2 transfusions will be considered as platelet transfusion refractory)\n* Alanine aminotransferase (ALT) and/or aspartate aminotransferase (AST) \\>3× upper limit of normal (ULN) (\\> 5x ULN if abnormalities are due to cGVHD)\n* Total bilirubin \\>1.5 × ULN (\\>3 x ULN if Gilbert's syndrome or if abnormalities are due to cGVHD)\n* Glomerular filtration rate (GFR) \\<30 mL/min/1.73 m2 using the revised Bedside Schwartz calculator\n* Participants with an active viral disease including hepatitis B virus (HBV) and hepatitis C virus (HCV)\n* Active uncontrolled Cytomegalovirus (CMV) or Epstein-Barr virus (EBV) infection\n* Known history of human immunodeficiency virus (HIV)\n* Not suitable for participation, whatever the reason, as judged by the Investigator, including medical or clinical conditions, or participants potentially at risk of noncompliance to study procedures\n\nThe above information is not intended to contain all considerations relevant to a patient's potential participation in a clinical trial.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "1 Year",
+      "maximumAge": "18 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Children's Hospital Los Angeles- Site Number : 8400009",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's National Medical Center - Washington- Site Number : 8400005",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Healthcare of Atlanta - Egleston Hospital- Site Number : 8400003",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute- Site Number : 8400007",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - New York - York Avenue- Site Number : 8400001",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Children's Hospital- Site Number : 8400008",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center- Site Number : 8400002",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Investigational Site Number : 0560003",
+          "status": "RECRUITING",
+          "city": "Ghent",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Investigational Site Number : 0560001",
+          "status": "RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Investigational Site Number : 1240001",
+          "status": "RECRUITING",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada"
+        },
+        {
+          "facility": "Investigational Site Number : 1240002",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "country": "Canada"
+        },
+        {
+          "facility": "Investigational Site Number : 1560003",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560001",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560004",
+          "status": "RECRUITING",
+          "city": "Shenzhen",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 1560002",
+          "status": "RECRUITING",
+          "city": "Suzhou",
+          "country": "China"
+        },
+        {
+          "facility": "Investigational Site Number : 2500002",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "Investigational Site Number : 2500001",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Investigational Site Number : 2760001",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Investigational Site Number : 3760005",
+          "status": "RECRUITING",
+          "city": "Haifa",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760002",
+          "status": "RECRUITING",
+          "city": "Jerusalem",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760004",
+          "status": "RECRUITING",
+          "city": "Petah Tikva",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760003",
+          "status": "RECRUITING",
+          "city": "Ramat Gan",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3760001",
+          "status": "RECRUITING",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        },
+        {
+          "facility": "Investigational Site Number : 3800001",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "state": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800003",
+          "status": "RECRUITING",
+          "city": "Turin",
+          "state": "Torino",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3800002",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Investigational Site Number : 3920002",
+          "status": "RECRUITING",
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        {
+          "facility": "Investigational Site Number : 5280001",
+          "status": "RECRUITING",
+          "city": "Utrecht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Investigational Site Number : 7240003",
+          "status": "RECRUITING",
+          "city": "Esplugues de Llobregat",
+          "state": "Barcelona [Barcelona]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7240001",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Catalunya [Cataluña]",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7240002",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Investigational Site Number : 7920003",
+          "status": "RECRUITING",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Investigational Site Number : 7920001",
+          "status": "RECRUITING",
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Investigational Site Number : 8260002",
+          "status": "RECRUITING",
+          "city": "Newcastle upon Tyne",
+          "state": "England",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Investigational Site Number : 8260001",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "London, City of",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092122",
+          "term": "Bronchiolitis Obliterans Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092124",
+          "term": "Organizing Pneumonia"
+        },
+        {
+          "id": "D001989",
+          "term": "Bronchiolitis Obliterans"
+        },
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D006086",
+          "term": "Graft vs Host Disease"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,16 @@
+{
+  "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+  "params": {
+    "countTotal": "true",
+    "fields": "NCTId|BriefTitle|OfficialTitle|Acronym|StatusModule|LeadSponsor|Collaborator|BriefSummary|DetailedDescription|ConditionsModule|DesignModule|ArmsInterventionsModule|PrimaryOutcome|EligibilityModule|LocationFacility|LocationStatus|LocationCity|LocationState|LocationCountry|ConditionBrowseModule|HasResults",
+    "filter.overallStatus": "RECRUITING",
+    "markupFormat": "markdown",
+    "pageSize": "1000",
+    "query.locn": "\"Fred Hutch\" OR \"Fred Hutchinson\""
+  },
+  "fetchedAt": "2026-11-27T19:09:32Z",
+  "apiVersion": "2.0.5",
+  "dataTimestamp": "2026-11-27T10:00:05",
+  "totalCount": 345,
+  "pageCount": 1
+}

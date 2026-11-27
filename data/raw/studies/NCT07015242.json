@@ -1,0 +1,493 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07015242",
+      "briefTitle": "A Study of the Efficacy and Safety of Lisocabtagene Maraleucel (Liso-cel) as First-Line Therapy in Adults With Transplant-Ineligible Primary Central Nervous System Lymphoma",
+      "officialTitle": "The CAROLYN Trial: Lisocabtagene Maraleucel as First-Line Therapy for Primary Central Nervous System Lymphoma (PCNSL) in Transplant-Ineligible Patients"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-11-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-01-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-06-03",
+      "studyFirstSubmitQcDate": "2025-06-03",
+      "studyFirstPostDateStruct": {
+        "date": "2025-06-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Juno Therapeutics, Inc., a Bristol-Myers Squibb Company",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of lisocabtagene maraleucel (Breyanzi/liso-cel/BMS-986387) in adults as first-line treatment in transplant-ineligible Primary Central Nervous System Lymphoma (PCNSL)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lymphoma"
+      ],
+      "keywords": [
+        "primary CNS lymphoma",
+        "newly diagnosed",
+        "JCAR017"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 65,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Liso-cel Administration",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Rituximab",
+            "Drug: Methotrexate",
+            "Drug: Procarbazine",
+            "Drug: Temozolomide",
+            "Biological: Liso-cel",
+            "Drug: Fludarabine",
+            "Drug: Cyclophosphamide",
+            "Drug: Calcium folinate"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Rituximab",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Methotrexate",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Procarbazine",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Temozolomide",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Liso-cel",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ],
+          "otherNames": [
+            "JCAR017",
+            "Breyanzi"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Calcium folinate",
+          "description": "Specified dose on specified days",
+          "armGroupLabels": [
+            "Liso-cel Administration"
+          ],
+          "otherNames": [
+            "Leucovorin"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free Survival (PFS)",
+          "description": "Defined as the time from the date of liso-cel infusion to the date of first documented disease relapse or progression as assessed by the investigator, or death from any cause, whichever occurs first",
+          "timeFrame": "12 months after liso-cel infusion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* Participant must be 18 years or older at the time of signing the informed consent form (ICF).\n* Histologically confirmed primary central nervous system (CNS) lymphoma (PCNSL) prior to screening, as assessed by local pathology.\n* Transplant-ineligible based on physician's assessment and meeting at least one of the following criteria: age ≥65 years or HCT-CI (Hematopoietic Cell Transplantation-specific Comorbidity Index) score ≥3.\n* Participant must be suitable, per investigator, to receive a high dose methotrexate (HD-MTX) based treatment regimen.\n* Prior to signing ICF, anti-cancer therapy for the treatment of PCNSL must be limited to HD-MTX based standard of care regimens with a minimum of 4 and maximum of 6 doses of MTX. Corticosteroids used as part of standard-of-care management for PCNSL symptom control are permitted prior to ICF signature but must be discontinued at the time of ICF signature. For medical conditions other than PCNSL, non-therapeutic corticosteroids use may be permitted on study.\n* Prior to enrollment, participant's disease must be sensitive to prior high-dose methotrexate-based (HD-MTX) regimens, as demonstrated by a complete response (CR, no remaining signs of PCNSL) or a partial response (PR, signs of PNCSL mostly gone) per Investigator's assessment, based on the International Primary CNS Lymphoma Collaborative Group (IPCG) criteria.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1, or 2.\n* No prior experimental treatments for PCNSL.\n* Individuals of childbearing potential (IOCBP) must have a negative highly sensitive pregnancy test within 24 hours prior to the start of study intervention.\n\nExclusion Criteria\n\n* Participant has a diagnosis of secondary CNS lymphoma due to systemic disease.\n* Primary intraocular lymphoma (PIOL)/ Primary vitreoretinal lymphoma (PVRL), isolated cerebrospinal fluid (CSF) disease, or a relapsed or refractory PCNSL.\n* Any significant medical condition including the presence of laboratory abnormalities, which places the participant at unacceptable risk if he/she was to participate in the study based on investigator's judgement.\n* History of another primary malignancy that has not been in remission for ≥2 years.\n\n  a. Exceptions include certain adequately treated non-invasive malignancies, localized prostate cancer treated with curative intent, and completely resected Stage 1 solid tumors with a low risk of recurrence.\n* Prior treatment with CAR T-cell or any other gene therapy product that utilizes human genome-editing technology.\n* History of or active human immunodeficiency virus (HIV).\n* Active hepatitis B or active hepatitis C.\n* Active autoimmune disease requiring immunosuppressive therapy.\n* History of prior allogeneic transplant, or solid organ transplant requiring immunosuppressive therapy.\n* Other protocol-defined Inclusion/Exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University Of Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Robert H. Lurie Comprehensive Cancer Center of Northwestern University",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine in St. Louis",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "The Ohio State University Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pennsylvania",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Sarah Cannon Research Institute Oncology Partners",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Local Institution - 0111",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nice",
+          "state": "Alpes-Maritimes",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire de Nantes - L' Hopital l'hôtel-Dieu",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "state": "Loire-Atlantique",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Lyon Sud",
+          "status": "RECRUITING",
+          "city": "Pierre-Bénite",
+          "state": "Rhône",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Dijon Bourgogne - Hopital Francois Mitterand",
+          "status": "RECRUITING",
+          "city": "Dijon",
+          "country": "France"
+        },
+        {
+          "facility": "Chru De Lille - Hopital Claude Huriez",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France"
+        },
+        {
+          "facility": "Local Institution - 0112",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Marseille",
+          "country": "France"
+        },
+        {
+          "facility": "CHU Montpellier",
+          "status": "RECRUITING",
+          "city": "Montpellier",
+          "country": "France"
+        },
+        {
+          "facility": "Local Institution - 0114",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Pitie-Salpetriere",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire (CHU) de Bordeaux - Hopital Haut-Leveque",
+          "status": "RECRUITING",
+          "city": "Pessac",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Rennes - Hopital de Pontchaillou",
+          "status": "RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Henri Becquerel",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Curie - site Saint-Cloud",
+          "status": "RECRUITING",
+          "city": "Saint-Cloud",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Strasbourg-Hopital de Hautepierre",
+          "status": "RECRUITING",
+          "city": "Strasbourg",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Universitaire du Cancer de Toulouse (IUCT) - Oncopole",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France"
+        },
+        {
+          "facility": "CHU de Nancy Hopitaux de Brabois",
+          "status": "RECRUITING",
+          "city": "Vandœuvre-lès-Nancy",
+          "country": "France"
+        },
+        {
+          "facility": "Local Institution - 0202",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Freiburg im Breisgau",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Ulm",
+          "status": "RECRUITING",
+          "city": "Ulm",
+          "state": "Baden-Wurttemberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Köln",
+          "status": "RECRUITING",
+          "city": "Cologne",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Essen",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Chemnitz gGmbH",
+          "status": "RECRUITING",
+          "city": "Chemnitz",
+          "state": "Saxony",
+          "country": "Germany"
+        },
+        {
+          "facility": "Charité - Universitätsmedizin Berlin",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsmedizin Göttingen",
+          "status": "RECRUITING",
+          "city": "Göttingen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Hamburg-Eppendorf",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Heidelberg",
+          "status": "RECRUITING",
+          "city": "Heidelberg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Klinikum Stuttgart - Katharinenhospital",
+          "status": "RECRUITING",
+          "city": "Stuttgart",
+          "country": "Germany"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,690 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07007559",
+      "briefTitle": "ASPEN-09-03: A Study of Evorpacept in Combination With Trastuzumab and Chemotherapy in Metastatic HER2-Positive Breast Cancer",
+      "officialTitle": "Protocol ASPEN-09-03: A Single-arm Phase 2 Multicenter Study of Evorpacept in Combination With Trastuzumab and Chemotherapy in Participants With Metastatic HER2-Positive Breast Cancer, a Substudy Under Master Protocol ASPEN-09: A Phase 1b/2, Multicenter, Multi Arm Study of Evorpacept in Combination With Anti-cancer Therapies in Advanced / Metastatic Malignancies",
+      "acronym": "ASPEN-09-03"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-05-22",
+      "studyFirstSubmitQcDate": "2025-06-03",
+      "studyFirstPostDateStruct": {
+        "date": "2025-06-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "ALX Oncology Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The Substudy Protocol ASPEN-09-03 is a Phase 2, single-arm, multicenter study evaluating the efficacy, safety, and tolerability of evorpacept in combination with trastuzumab and chemotherapy in participants with HER2-positive metastatic breast cancer who have previously received trastuzumab-deruxtecan. This substudy is actively recruiting.\n\nASPEN-09-03 is a substudy under Master Protocol ASPEN-09, and additional substudies are as follows:\n\n* Metastatic colorectal cancer (CRC) - dose escalation phase to evaluate evorpacept in combination with other drugs. This substudy is not open.\n* Recurrent/metastatic head and neck cancer (HNSCC) - dose escalation phase to evaluate evorpacept in combination with other drugs. This substudy is not open.",
+      "detailedDescription": "Participants will continue study treatment until disease progression, death, unacceptable toxicity, participant request to stop treatment, investigator decision or study termination by the sponsor.\n\nAs ASPEN-09-03 (MBC) is the only substudy open under ASPEN-09, the information reflected in the enrollment number, arms/interventions, outcome measures, and eligibility criteria currently includes only MBC."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Breast Cancer, Metastatic"
+      ],
+      "keywords": [
+        "metastatic",
+        "Her2+",
+        "metastatic HER2-positive breast cancer",
+        "breast cancer",
+        "HER2-positive",
+        "Evorpacept",
+        "CD47",
+        "ERBB2",
+        "Enhertu",
+        "trastuzumab deruxtecan",
+        "ASPEN-09",
+        "Herceptin",
+        "solid tumors",
+        "trastuzumab",
+        "ALX148",
+        "mBC",
+        "ASPEN-Breast"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer",
+          "type": "EXPERIMENTAL",
+          "description": "* Evorpacept (IV) - once every 3 weeks (Q3W)\n* Trastuzumab (IV) - once every 3 weeks (Q3W)\n* Chemotherapy (physician selects one of the following):\n\n  * Capecitabine (Oral) twice a day for 14 days every 3 weeks\n  * Eribulin (IV) twice every 3 weeks\n  * Gemcitabine (IV) twice every 3 weeks\n  * Paclitaxel (IV) once every 3 weeks (Q3W) or once weekly (QW)\n  * Vinolrebine (IV) twice every 3 weeks",
+          "interventionNames": [
+            "Drug: Evorpacept (ALX148)",
+            "Drug: Trastuzumab",
+            "Drug: Paclitaxel",
+            "Drug: Capecitabine",
+            "Drug: Eribulin",
+            "Drug: Gemcitabine",
+            "Drug: Vinorelbine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Evorpacept (ALX148)",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ],
+          "otherNames": [
+            "Herceptin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Paclitaxel",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ],
+          "otherNames": [
+            "Taxol"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Capecitabine",
+          "description": "Oral administration",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ],
+          "otherNames": [
+            "Xeloda"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Eribulin",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ],
+          "otherNames": [
+            "Halaven"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ],
+          "otherNames": [
+            "Gemzar"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Vinorelbine",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Evorpacept+Trastuzumab+Chemo in participants with metastatic HER2+ breast cancer"
+          ],
+          "otherNames": [
+            "Navelbine"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Response Rate (ORR) using RECIST v1.1 based on BICR assessment",
+          "description": "Evaluate the ORR of evorpacept in combination with trastuzumab and single-agent chemotherapy in the sub-population of participants with metastatic HER2-positive breast cancer who express CD47 (CD47+). ORR is defined as a best overall response (BOR) of confirmed complete response (CR) or partial response (PR) using RECIST v1.1 based on BICR assessment.",
+          "timeFrame": "Approximately 6 months after the last participant is enrolled"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed invasive HER2+ breast cancer based on an evaluable tumor tissue biopsy obtained after cessation of T-DXd (ENHERTU) treatment and no more than 6 months prior to C1D1.\n* Received no more than 4 prior lines of HER2-directed therapy including at least one prior line of T-DXd (ENHERTU) for locally advanced/metastatic HER2+ breast cancer. Prior neoadjuvant therapy which resulted in relapse within 6 months of completion of T-DXd will be considered a line of treatment for metastatic disease. Participants who discontinue T-DXd due to intolerance are considered eligible.\n* Progressed on or following the most recent line of therapy.\n* Eligible to receive one of the following chemotherapy options (capecitabine, eribulin, gemcitabine, paclitaxel or vinorelbine).\n* Measurable disease as defined by RECIST v1.1.\n* LVEF ≥50%.\n* Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) must be 0 to 1.\n* Life expectancy of at least 3 months.\n* Adequate renal function (estimated creatinine clearance ≥30 mL/min as calculated using the Cockcroft-Gault equation or Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) equation.\n* Adequate liver function:\n\n  * Total bilirubin ≤1.5 x upper limit of normal (ULN) (≤3.0 x ULN if the participant has documented Gilbert syndrome);\n  * Aspartate and alanine transaminase (AST and ALT) ≤3 x ULN (≤5.0 x ULN if liver involved by metastatic disease).\n* Participants must have recovered from all AEs due to previous therapies, procedures, and surgeries to baseline severity or ≤Grade 1 per NCI CTCAE v5.0 except for AEs not deemed reversible and which do not constitute a safety risk by Investigator judgment.\n\nExclusion Criteria:\n\n* Untreated CNS metastases.\n* Prior exposure to any anti-CD47 or anti-SIRPα agent.\n* Any condition that would be contraindicated to receiving trastuzumab\n* Has a diagnosis of complete dihydropyrimidine dehydrogenase (DPD) deficiency or significant toxicity with prior flurouracil (5FU) based regimen\n* Following anti-cancer therapy with insufficient washout before start of treatment:\n\n  1. chemotherapy, hormonal therapy, radiation therapy or small molecule anti-cancer therapy within 14 days or 5 half-lives (whichever is shorter) of start of treatment.\n  2. Immune therapy or other biologic therapy (e.g., monoclonal antibodies, antibody-drug conjugates) for the treatment of cancer for: 28 days or 5 half-lives (whichever is shorter) of start of treatment).\n* History of autoimmune hemolytic anemia, autoimmune thrombocytopenia, or hemolytic transfusion reaction.\n* Had an allogeneic tissue/solid organ transplant.\n* Any active, unstable cardiovascular disease.\n* Intolerance to or who have had a severe allergic or anaphylactic reaction to antibodies or infused therapeutic proteins or participants who have had a severe allergic or anaphylactic reaction to any of the substances included in the study drug (including excipients).\n* Has an active autoimmune disease that has required systemic treatment in past 2 years.\n* Other primary malignancy within 2 years.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Mayo Clinic Building-Phoenix",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Arizona Cancer Center - North Campus",
+          "status": "RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health - Chao Family Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Joseph Hospital - Cancer Centers of Colorado",
+          "status": "WITHDRAWN",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Lutheran Hospital - Cancer Centers of Colorado",
+          "status": "RECRUITING",
+          "city": "Golden",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Saint Mary's Regional Hospital - Cancer Centers of Colorado",
+          "status": "RECRUITING",
+          "city": "Grand Junction",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical Oncology Hematology Consultants, PA",
+          "status": "RECRUITING",
+          "city": "Newark",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "The George Washington Medical facility Associates",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Sylvester Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "status": "RECRUITING",
+          "city": "Tampa",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope Chicago",
+          "status": "RECRUITING",
+          "city": "Zion",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan Rogel Cancer Center",
+          "status": "RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "HealthPartners Frauenshuh Cancer Center",
+          "status": "RECRUITING",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Missouri Cancer Associates",
+          "status": "RECRUITING",
+          "city": "Columbia",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine- Siteman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Vincent Regional Hospital - Cancer Centers of Montana",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Hematology West, Pc Dba Nebraska Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Gabrail Cancer Center",
+          "status": "RECRUITING",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health and Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Specialists, P.C.",
+          "status": "RECRUITING",
+          "city": "Tigard",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology - Central South",
+          "status": "RECRUITING",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Houston Methodist Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "The University of Texas M.D. Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Cancer Specialists",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University Health Network, Princess Margaret Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHU de Besancon",
+          "status": "RECRUITING",
+          "city": "Besançon",
+          "country": "France"
+        },
+        {
+          "facility": "Institut Bergonie",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital de l'Institut Curie",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Europeen Georges Pompidou (HEGP)",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire (CHU) de Poitiers",
+          "status": "RECRUITING",
+          "city": "Poitiers",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Eugene Marquis",
+          "status": "RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "Azienda Ospedaliero Universitaria delle Marche",
+          "status": "RECRUITING",
+          "city": "Torrette",
+          "state": "AN",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Azienda Ospedaliera Metropolitana",
+          "status": "RECRUITING",
+          "city": "Genova",
+          "state": "GE",
+          "country": "Italy"
+        },
+        {
+          "facility": "ASST Papa Giovanni XXIII",
+          "status": "RECRUITING",
+          "city": "Bergamo",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS Azienda Ospedaliero- Universitaria di Bologna, Policlinico di Sant'Orsola",
+          "status": "RECRUITING",
+          "city": "Bologna",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS- Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS San Gerardo Dei Tintori",
+          "status": "RECRUITING",
+          "city": "Monza",
+          "country": "Italy"
+        },
+        {
+          "facility": "Azienda Ospedaliero- Universitaria Maggiore della CaritÃ, SCDU Oncologia",
+          "status": "RECRUITING",
+          "city": "Novara",
+          "country": "Italy"
+        },
+        {
+          "facility": "National Cancer Centre Singapore",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Curie Oncology - Farrer",
+          "status": "RECRUITING",
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        {
+          "facility": "Inha University Hospital",
+          "status": "RECRUITING",
+          "city": "Incheon",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Asan Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Korea University Guro Hospital",
+          "status": "RECRUITING",
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        {
+          "facility": "Hospital Universitario Virgen de la Victoria",
+          "status": "RECRUITING",
+          "city": "Málaga",
+          "state": "Andalusia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Virgen Macarena",
+          "status": "RECRUITING",
+          "city": "Seville",
+          "state": "Andalusia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario De Basurto",
+          "status": "RECRUITING",
+          "city": "Bilbao",
+          "state": "Basque Country",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "state": "Catalonia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitari Arnau de Villanova",
+          "status": "RECRUITING",
+          "city": "Lleida",
+          "state": "Catalonia",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital de la Santa Creu i Sant Pau",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Beata Maria Ana",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Barts Health NHS Trust - St Bartholomew's Hospital",
+          "status": "RECRUITING",
+          "city": "London",
+          "state": "Greater London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Velindre Cancer Centre, Velindre University NHS Trust",
+          "status": "RECRUITING",
+          "city": "Cardiff",
+          "state": "Wales",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Nottingham University Hospital NHS Trust",
+          "status": "RECRUITING",
+          "city": "Nottingham",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

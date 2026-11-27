@@ -1,0 +1,261 @@
+{
+  "id": "NCT06765109",
+  "title": "Neladalkib (NVL-655) for TKI-naive Patients With Advanced ALK-Positive NSCLC",
+  "acronym": "ALKAZAR",
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE3",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Non-small Cell Lung Cancer",
+    "Anaplastic Lymphoma Kinase-positive"
+  ],
+  "conditionGroups": [
+    "lung"
+  ],
+  "meshTerms": [
+    "Carcinoma, Non-Small-Cell Lung",
+    "Lung Neoplasms",
+    "Lung Diseases"
+  ],
+  "keywords": [
+    "NSCLC",
+    "Lung cancer",
+    "Lung neoplasms",
+    "Lung diseases",
+    "ALK positive NSCLC",
+    "TKI naive",
+    "ALK TKI naive",
+    "Treatment naive"
+  ],
+  "interventionNames": [
+    "Neladalkib (NVL-655)",
+    "Alectinib"
+  ],
+  "summaryExcerpt": "Multicenter, randomized, controlled, open-label, Phase 3 study designed to demonstrate that neladalkib (NVL-655) is superior to alectinib in prolonging progression-free survival (PFS) in patients with treatment-naïve, Anaplastic Lymphoma…",
+  "leadSponsor": {
+    "id": "nuvalent-inc",
+    "name": "Nuvalent Inc.",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 450,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 159,
+  "countryCount": 29,
+  "lastUpdatePosted": "2026-09-30",
+  "statusVerified": "2026-08",
+  "notes": [],
+  "officialTitle": "A Phase 3 Study of the Selective Anaplastic Lymphoma Kinase (ALK) Inhibitor NVL-655 Compared to Alectinib in First-Line Treatment of Patients With ALK-Positive Advanced Non-Small Cell Lung Cancer (ALKAZAR)",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06765109",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "Multicenter, randomized, controlled, open-label, Phase 3 study designed to demonstrate that neladalkib (NVL-655) is superior to alectinib in prolonging progression-free survival (PFS) in patients with treatment-naïve, Anaplastic Lymphoma Kinase (ALK) positive, advanced Non-Small Cell Lung Cancer (NSCLC).",
+  "detailedDescription": "Patients will be randomized in a 1:1 ratio (approximately 225 in each arm) to receive either neladalkib (NVL-655) or alectinib.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed locally advanced (not amenable for multimodality treatment) or metastatic Non-small Cell Lung Cancer (NSCLC)\n2. Documented Anaplastic Lymphoma Kinase (ALK) rearrangement via testing of tissue or blood\n3. No prior systemic anticancer treatment for NSCLC (adjuvant/neoadjuvant chemotherapy allowed if 12 months prior to randomization; prior ALK tyrosine kinase inhibitor \\[TKI\\] such as alectinib is not allowed in any setting)\n4. Measurable disease (1 or more target lesions per Response Evaluation Criteria in Solid Tumors \\[RECIST\\] 1.1)\n5. Pretreatment tumor tissue\n\nExclusion Criteria:\n\n1. Patient's cancer has a known oncogenic driver alteration other than ALK.\n2. Known allergy/hypersensitivity to excipients of neladalkib or alectinib.\n3. Ongoing or recent radiotherapy as per protocol-specified timeframes prior to randomization\n4. Major surgery within 4 weeks prior to randomization\n5. Uncontrolled clinically relevant infection requiring systemic therapy\n6. Known active tuberculosis, or active Hepatitis B or C\n7. QT corrected for heart rate by Fridericia's formula (QTcF) \\> 470 msec on repeated assessments\n8. Clinically significant cardiovascular disease\n9. Brain metastases associated with progressive neurological symptoms or requiring increasing doses of corticosteroids to control CNS disease\n10. Active malignancy requiring therapy within 2 years prior to randomization",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "masking": "SINGLE",
+    "maskedParties": [
+      "OUTCOMES_ASSESSOR"
+    ],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "Neladalkib (NVL-655)",
+      "type": "EXPERIMENTAL",
+      "description": "150mg taken orally once daily (QD)"
+    },
+    {
+      "label": "Alectinib",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "600mg taken orally twice daily (BID)"
+    }
+  ],
+  "interventions": [
+    {
+      "name": "Neladalkib (NVL-655)",
+      "type": "DRUG",
+      "description": "Oral tablet of Neladalkib (NVL-655)",
+      "otherNames": [],
+      "armLabels": [
+        "Neladalkib (NVL-655)"
+      ]
+    },
+    {
+      "name": "Alectinib",
+      "type": "DRUG",
+      "description": "Oral capsule of alectinib",
+      "otherNames": [
+        "Alecensa"
+      ],
+      "armLabels": [
+        "Alectinib"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Progression-free survival (PFS) per blinded independent central review (BICR)",
+      "timeFrame": "Up to 5 years after first patient dosed"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "University of Washington - Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 23
+    },
+    {
+      "country": "Italy",
+      "siteCount": 12
+    },
+    {
+      "country": "France",
+      "siteCount": 10
+    },
+    {
+      "country": "Japan",
+      "siteCount": 10
+    },
+    {
+      "country": "Spain",
+      "siteCount": 10
+    },
+    {
+      "country": "Brazil",
+      "siteCount": 8
+    },
+    {
+      "country": "United Kingdom",
+      "siteCount": 8
+    },
+    {
+      "country": "Malaysia",
+      "siteCount": 6
+    },
+    {
+      "country": "Mexico",
+      "siteCount": 6
+    },
+    {
+      "country": "South Korea",
+      "siteCount": 6
+    },
+    {
+      "country": "Thailand",
+      "siteCount": 6
+    },
+    {
+      "country": "Germany",
+      "siteCount": 5
+    },
+    {
+      "country": "Greece",
+      "siteCount": 5
+    },
+    {
+      "country": "Chile",
+      "siteCount": 4
+    },
+    {
+      "country": "Hungary",
+      "siteCount": 4
+    },
+    {
+      "country": "Poland",
+      "siteCount": 4
+    },
+    {
+      "country": "Portugal",
+      "siteCount": 4
+    },
+    {
+      "country": "Taiwan",
+      "siteCount": 4
+    },
+    {
+      "country": "Argentina",
+      "siteCount": 3
+    },
+    {
+      "country": "Australia",
+      "siteCount": 3
+    },
+    {
+      "country": "Belgium",
+      "siteCount": 3
+    },
+    {
+      "country": "Denmark",
+      "siteCount": 3
+    },
+    {
+      "country": "Hong Kong",
+      "siteCount": 3
+    },
+    {
+      "country": "Netherlands",
+      "siteCount": 3
+    },
+    {
+      "country": "Singapore",
+      "siteCount": 2
+    },
+    {
+      "country": "Austria",
+      "siteCount": 1
+    },
+    {
+      "country": "Canada",
+      "siteCount": 1
+    },
+    {
+      "country": "Czechia",
+      "siteCount": 1
+    },
+    {
+      "country": "Switzerland",
+      "siteCount": 1
+    }
+  ],
+  "startDate": {
+    "value": "2025-07-17",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2029-12",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2029-12",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-01-09",
+  "hasResults": false
+}

@@ -1,0 +1,693 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07387367",
+      "briefTitle": "A Phase 3 Trial to Compare IV BCV Versus IV CDV for Treatment of Adenovirus Infection After Allo-HCT",
+      "officialTitle": "A Phase 3, Multicenter, Prospective, Randomized, Open-label Efficacy and Safety Study of Intravenous Brincidofovir Versus Intravenous Cidofovir for Treatment of Adenovirus Infection in Pediatric and Adult Subjects After Allogeneic Hematopoietic Cell Transplantation (Allo-HCT)",
+      "acronym": "ENOVIA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "startDateStruct": {
+        "date": "2026-03-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-01-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-06-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-01-20",
+      "studyFirstSubmitQcDate": "2026-01-27",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "SymBio Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized, open-label, parallel group, two-arm, multi-center assessment will compare IV BCV with IV CDV in adult and pediatric allogeneic HCT recipients with AdV viremia. A virologic response-driven approach to duration of treatment will be evaluated, in which randomized subjects are treated with either BCV or CDV until AdV viremia is confirmed as undetectable or until a maximum of 12 weeks of therapy, whichever occurs first. All subjects will be followed for a total of 24 weeks post-randomization, regardless of treatment assignment. Subjects will be assessed on a weekly basis through the end of treatment visit (EOT). Additional assessments will be performed at the test of cure (TOC) visit, which is 4 weeks after the last dose of study drug and at Weeks 12 and 24 post W1D1.",
+      "detailedDescription": "This Phase 3 multi-center, randomized, open-label study will assess efficacy of IV BCV, compared to IV CDV, in allo-HCT subjects with AdV viremia. Randomized subjects will be treated for up to a maximum of 12 weeks of therapy for both arms. Primary efficacy assessment will be performed at W5D1. Consistent with ECIL guidelines for high-risk patients, AdV viremia will be assessed weekly. Subjects randomized to receive BCV or CDV are treated until AdV DNA is confirmed to be undetectable in plasma for two consecutive tests 7 days apart, or until Week 12 post W1D1, whichever occurs first. Subjects will continue BCV or CDV as long as AdV viremia is detectable, contingent on tolerability, until viremia clears, or the subject reaches a maximum duration of 12 weeks of study drug treatment.\n\nSubjects will receive assigned randomized therapy until time of AdV virological success plus 2 weeks, for up to a maximum of 12 weeks. All subjects will be followed through 24 weeks. All study visits and follow-up assessments must be completed regardless of the study drug treatment duration. All subjects are considered on study through the Week 24 follow-up visit.\n\nFor subjects who achieve virological success from their initial randomized study drug treatment and experience an AdV viremia recurrence, repeat treatment with their randomized study drug is allowed. There is no cross-over study drug treatment allowed in this study and subjects can only receive retreatment with their randomized study drug.\n\nSubjects who stop study drug therapy due to confirmed undetectable AdV viremia may re-initiate study drug treatment if AdV viremia is subsequently confirmed at ≥ 1000 IU/mL by the designated central virology laboratory (recurrence). For the purposes of re-initiating study drug therapy, \"confirmed viremia ≥ 1000 IU/mL\" is defined as two consecutive results ≥ 1000 IU/mL from the designated central laboratory, with the second sample drawn at least 48 hours after the first sample.\n\nSubjects who permanently discontinue study drug therapy for toxicity reasons are not eligible to re-initiate study drug dosing. Study procedures are to be followed during these Retreatment visits as applicable for BCV and CDV outlined in the schedule of assessments (SOA).\n\nAn independent Data Safety Monitoring Board (DSMB) will review accumulated safety data for this study when total combined enrollment in both arms is approximately 25% (45 subjects) and 50% (90 subjects). They will also review adverse events on an ongoing basis. They will make recommendations to the Sponsor based on review of these safety data. Further details regarding data safety monitoring guidelines will be included in the DSMB Charter. The DSMB will make determinations regarding continued enrolment and/or stopping the study for safety reasons.\n\nAn Endpoint Adjudication Committee (EAC) will be convened to evaluate baseline diagnosis and AdV disease clinical response as outlined in the EAC charter."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Adenovirus Infections"
+      ],
+      "keywords": [
+        "Brincidofovir",
+        "Cidofovir",
+        "Adenovirus",
+        "allo-HCT",
+        "BCV-PA02",
+        "ENOVIA"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 180,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "IV BCV",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Brincidofovir"
+          ]
+        },
+        {
+          "label": "IV CDV",
+          "type": "ACTIVE_COMPARATOR",
+          "interventionNames": [
+            "Drug: cidofovir"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "cidofovir",
+          "description": "CDV does not have a labeled indication for treating Adenovirus infection. CDV will be administered according to local guidelines and institutional standard of care practice.",
+          "armGroupLabels": [
+            "IV CDV"
+          ],
+          "otherNames": [
+            "IV CDV"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Brincidofovir",
+          "description": "Intravenous",
+          "armGroupLabels": [
+            "IV BCV"
+          ],
+          "otherNames": [
+            "SyB V-1901"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To assess efficacy of intravenous (IV) brincidofovir (BCV), compared with IV cidofovir (CDV), in subjects after allo-HCT with adenovirus (AdV) viremia.",
+          "description": "The primary efficacy endpoint is defined as AdV virological success at W5D1.\n\n-Proportion of subjects with AdV virological success",
+          "timeFrame": "Week (W) 5 Day (D) 1."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male and female, post-allo HCT within last 180 days, aged 2 months and older at time of signing informed consent form.\n2. Subject/Guardian willing and able to understand and provide written informed consent to participate in the study.\n3. In the investigator's judgement, the subject's clinical condition justifies treatment with IV BCV or IV CDV for AdV infection.\n4. Has adenoviremia, based on any of:\n\n   * AdV viremia DNA ≥10,000 IU/mL, OR\n   * Two consecutive and rising AdV viremia DNA results of ≥1,000 IU/mL at screening, OR\n   * AdV viremia DNA of ≥1,000 IU/mL, AND\n\n1\\. Lymphocyte count \\<180/mm3, OR 2. Received T cell depletion, cord blood, or haploidentical transplant, OR 3. prior alemtuzumab, OR 4. anti-thymocyte globulin (ATG)\n\nExclusion Criteria:\n\n1. Subject received an allo-HCT with a matched sibling donor\n2. Subject received more than 5 mg/kg of CDV for any reason in the 21 days prior to first dose of study drug.\n3. Subject is allergic or hypersensitive to IV BCV or IV CDV or any of their components.\n4. Subject received anti-AdV-specific cell-based therapy within 3 weeks prior to W1D1 or an anti-AdV vaccine at any time.\n5. Subject has participated in any other investigational study within 30 days (or within 5.5 half-lives of the investigational product, whichever is longer) before signing the informed consent form (ICF), is currently participating in another interventional treatment trial with an investigational agent or is using an investigational device at the time of Screening.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "2 Months",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Phoenix Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Medicine Children's Health",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Davis",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rady Children's Hospital",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital Colorado-Center for Cancer and Blood Disorders",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's National Hospital",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins All Children's Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Healthcare of Atlanta",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Ann and Robert H Lurie Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Riley Children's Health (Indiana University)",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute-Brighman and Women's",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber/Boston Children's Cancer and Blood Disorders Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Helen Devos Children's Hospital / Michigan State University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "St Louis Children's Hospital - Barnes Jewish Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Nebraska",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Joseph M Sanzari Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Cohen Children's Medical Center",
+          "status": "RECRUITING",
+          "city": "New Hyde Park",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Irving Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Weill Cornell Medicine",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cincinnati Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Nationwide Children's Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Philadelphia",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Pittsburgh Medical Center Children's Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Jude Children's Research Hospital",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "UT Southwestern Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Seattle Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical College of Wisconsin / Children's Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Anna Kinderspital- Childrens Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Vienna",
+          "country": "Austria"
+        },
+        {
+          "facility": "Leuven, University Hospital Gasthuisberg",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Leuven",
+          "country": "Belgium"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire (CHU) de Liège",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Liège",
+          "country": "Belgium"
+        },
+        {
+          "facility": "University Health Network- Princess Margaret Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "state": "Ontario Province",
+          "country": "Canada"
+        },
+        {
+          "facility": "Hopital Maisonneuve-Rosemont - CIUSSS de l Est de L Ile de Montreal",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec Province",
+          "country": "Canada"
+        },
+        {
+          "facility": "Montreal Children's Hospital - McGill University Health Centre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Montreal",
+          "state": "Quebec Province",
+          "country": "Canada"
+        },
+        {
+          "facility": "Alberta Children's Hospital University of Calgary",
+          "status": "RECRUITING",
+          "city": "Calgary",
+          "country": "Canada"
+        },
+        {
+          "facility": "CHU Sainte Justine Hospital",
+          "status": "RECRUITING",
+          "city": "Montreal",
+          "country": "Canada"
+        },
+        {
+          "facility": "The Hospital for Sick Children",
+          "status": "RECRUITING",
+          "city": "Toronto",
+          "country": "Canada"
+        },
+        {
+          "facility": "Rigshospitalet",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Copenhagen",
+          "country": "Denmark"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire (CHU) de Bordeaux - Hôpital Pellegrin",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bordeaux",
+          "country": "France"
+        },
+        {
+          "facility": "Hopital Jeanne de Flandre",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Régional Universitaire de Nancy (CHRU) - Hopitaux de Brabois - Hôpital d'enfants",
+          "status": "RECRUITING",
+          "city": "Nancy",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire (CHU) de Nantes - Hôpital Mère-Enfants",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nantes",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpital Saint-Louis",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Necker Hospital",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Robert-Debré Hospital, APHP Nord Université de Paris Cité.",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Hospitalier Universitaire (CHU) de Rennes - Hôpital Sud",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpitaux Universitaires de Strasbourg - Hôpital de Hautepierre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Strasbourg",
+          "country": "France"
+        },
+        {
+          "facility": "Charité University Hospital",
+          "status": "RECRUITING",
+          "city": "Berlin",
+          "country": "Germany"
+        },
+        {
+          "facility": "Essen University Hospital",
+          "status": "RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Hospital Frankfurt, am Main",
+          "status": "RECRUITING",
+          "city": "Frankfurt",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Medical Center Freiburg",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Freiburg im Breisgau",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Medical Center Hamburg-Eppendorf (UKE)",
+          "status": "RECRUITING",
+          "city": "Hamburg",
+          "country": "Germany"
+        },
+        {
+          "facility": "Medizinische Hochschule Hannover",
+          "status": "RECRUITING",
+          "city": "Hanover",
+          "country": "Germany"
+        },
+        {
+          "facility": "University Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Münster",
+          "country": "Germany"
+        },
+        {
+          "facility": "Kinderheilkunde I | Universitätsklinikum Tübingen",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Tübingen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Istituto Giannina Gaslini",
+          "status": "RECRUITING",
+          "city": "Genova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione IRCCS Policlinico San Matteo",
+          "status": "RECRUITING",
+          "city": "Pavia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Perugia Hospital",
+          "status": "RECRUITING",
+          "city": "Perugia",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale Pediatrico Bambino Gesu'",
+          "status": "RECRUITING",
+          "city": "Rome",
+          "country": "Italy"
+        },
+        {
+          "facility": "IRCCS San Raffaele Hospital",
+          "status": "RECRUITING",
+          "city": "San Raffaele",
+          "country": "Italy"
+        },
+        {
+          "facility": "Leiden Unviversity Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Leiden",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Princess Maxima Center & UMC Utrecht",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Utrecht",
+          "country": "Netherlands"
+        },
+        {
+          "facility": "Instituto Português de Oncologia de Lisboa (IPO Lisboa) Francisco Gentil, EPE",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lisbon",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Instituto Português de Oncologia do Porto (IPO Porto) Francisco Gentil, EPE",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Porto",
+          "country": "Portugal"
+        },
+        {
+          "facility": "Vall d'Hebron University Hospital",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Clinica Universidad de Navarra",
+          "status": "RECRUITING",
+          "city": "Pamplona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario de Salamanca",
+          "status": "RECRUITING",
+          "city": "Salamanca",
+          "country": "Spain"
+        },
+        {
+          "facility": "Karolinska University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Stockholm",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Birmingham Women's and Children's Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Birmingham",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Leeds Teaching Hospitals NHS Trust",
+          "status": "RECRUITING",
+          "city": "Leeds",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Great Ormond Street Hospital for Children",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "University College London Hospitals NHS Foundation Trust",
+          "status": "RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Manchester Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Manchester",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "The Newcastle upon Tyne Hospitals NHS Foundation Trust - Freeman Hospital",
+          "status": "RECRUITING",
+          "city": "Newcastle upon Tyne",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Sheffield Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Sheffield",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Royal Marsden Hospital",
+          "status": "RECRUITING",
+          "city": "Sutton",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000257",
+          "term": "Adenoviridae Infections"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004266",
+          "term": "DNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}
