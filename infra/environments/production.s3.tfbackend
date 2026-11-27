@@ -1,0 +1,6 @@
+# State for production, in a bucket that lives in the production account.
+bucket       = "trial-explorer-production-tfstate-222222222222"
+key          = "trial-explorer/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

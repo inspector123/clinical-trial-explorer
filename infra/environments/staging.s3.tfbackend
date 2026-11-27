@@ -1,0 +1,6 @@
+# State for staging, in a bucket that lives in the staging account.
+bucket       = "trial-explorer-staging-tfstate-111111111111"
+key          = "trial-explorer/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

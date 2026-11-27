@@ -1,0 +1,25 @@
+This configuration passes `terraform validate` in CI and has never been applied.
+
+# Infrastructure
+
+Terraform for the production path described in [docs/aws-production-plan.md](../docs/aws-production-plan.md): the private site and pipeline buckets, CloudFront with its viewer-request function and release pointer, AWS WAF, the certificate and DNS records, the CodeBuild release project and its schedule, the IAM roles, and the alarms. `edge/viewer-request.js` is the CloudFront Function and `release/release.sh` is the script the release project runs. Neither has run on AWS.
+
+## Checks
+
+`pnpm infra:check` (or `bash infra/check.sh`) runs `terraform fmt -check`, `terraform init -backend=false` and `terraform validate`, checks the syntax of the edge function and runs shellcheck on both scripts. It needs no AWS credentials. When `.tools/terraform` is missing it downloads Terraform 1.17.2 there and checks the archive against HashiCorp's published SHA-256 sums. The provider is downloaded once into the git-ignored `.cache/terraform-plugins/`, and `infra/.terraform/` links to it. `pnpm exec vitest run infra` tests the edge function. `validate` proves syntax, references, types and provider schemas; it proves nothing about IAM semantics, free bucket names, quotas or apply-time errors.
+
+## First apply, per environment (staging first)
+
+1. In the environment's account, create the state bucket named in `environments/<env>.s3.tfbackend` (versioning and Block Public Access on), and a public hosted zone for the hostname, delegated from the parent domain.
+2. Replace the example values in `environments/<env>.tfvars`.
+3. As Administrator: `terraform -chdir=infra init -backend-config=environments/staging.s3.tfbackend`, then `terraform -chdir=infra apply -var-file=environments/staging.tfvars`. Writing the pointer key is the first call to the KeyValueStore API. That API is signed with SigV4A, which accepts only version 2 session tokens; if the call is refused, `aws iam set-security-token-service-preferences --global-endpoint-token-version v2Token` makes the global STS endpoint issue them.
+4. Confirm the two SNS email subscriptions from their inboxes. `site-unhealthy` and `data-stale` alarm until the first release is live.
+5. Test the function in the CloudFront console with a viewer-request event for `/trials/NCT01234567`: it should answer 301.
+6. Start the release project once with its defaults (`aws codebuild start-build --project-name trial-explorer-staging-release`) and watch it publish. It is the build role's first use of the KeyValueStore API, so watch for the same refusal as in step 3.
+7. Watch the next scheduled run start a build.
+8. Repeat for production. Then create the GitHub environments `staging` and `production`, allow only `main` to deploy to them, and set `AWS_DEPLOY_ROLE_ARN` in each from the `github_deploy_role_arn` output.
+
+## Operations
+
+- Roll back: read the ETag with `aws cloudfront-keyvaluestore describe-key-value-store --kvs-arn <release_store_arn>`, then `aws cloudfront-keyvaluestore put-key --kvs-arn <release_store_arn> --key release --value <previous release ID> --if-match <ETag>`. Release IDs are the folders under `s3://<site_bucket>/releases/`. Then revert the commit or disable the schedule, or the next run publishes the problem again.
+- Prune releases by hand, as Administrator, keeping the live release and the 30 newest. Nothing deletes them automatically, because deleting is the operation that can take the site down.
