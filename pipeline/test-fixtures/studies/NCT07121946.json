@@ -1,0 +1,268 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07121946",
+      "briefTitle": "This is a Phase 1 Study to Evaluate the Safety of LTZ-301 in Patients With Non-Hodgkin Lymphoma",
+      "officialTitle": "A Phase 1, Open-label, Multicenter Study of LTZ-301 in Subjects With Relapsed/Refractory Non-Hodgkin Lymphoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-01-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-12",
+      "studyFirstSubmitQcDate": "2025-08-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "LTZ Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a first-in-human (FIH), Phase 1, multicenter, open-label study to determine the safety, tolerability, pharmacokinetics, pharmacodynamics, and evaluate the preliminary anti-tumor activity of LTZ-301 administered as a single agent in adult subjects with relapsed or refractory B-cell non-Hodgkin lymphoma",
+      "detailedDescription": "LTZ-301 is a bispecific antibody which is a Myeloid cell engager, which targets B-cells via CD79B, and triggers phagocytosis"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-Hodgkin Lymphoma Refractory/ Relapsed",
+        "DLBCL - Diffuse Large B Cell Lymphoma",
+        "Mantle Cell Lymphoma (MCL)",
+        "Follicular Lymphoma ( FL)",
+        "Marginal Zone Lymphoma (MZL)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 42,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose Escalation",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects in this arm will participate in one (1) of eight (8) escalating defined dose level cohorts. Subjects will receive up to 54 weeks of LTZ-301 intravenously.",
+          "interventionNames": [
+            "Biological: LTZ-301"
+          ]
+        },
+        {
+          "label": "Backfill Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects may be dosed at levels previously declared safe to further explore safety, tolerability, and clinical activity at particular dose levels.",
+          "interventionNames": [
+            "Biological: LTZ-301"
+          ]
+        },
+        {
+          "label": "Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "A dose level will be selected to enroll additional subjects to explore safety, tolerability, and clinical activity for a selected lymphoma type.",
+          "interventionNames": [
+            "Biological: LTZ-301"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "LTZ-301",
+          "description": "LTZ-301 will be dosed IV, in initial 28 day cycles. First cycle dosing is every week. Second through fifth cycles are dosed every 2 weeks. Sixth cycle and beyond are 21 day cycles, and are dosed once every 3 weeks.",
+          "armGroupLabels": [
+            "Dose Escalation"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "LTZ-301",
+          "description": "LTZ-301will be dosed IV, as above",
+          "armGroupLabels": [
+            "Backfill Expansion"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "LTZ-301",
+          "description": "LTZ-301will be dosed IV, as above",
+          "armGroupLabels": [
+            "Expansion"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety and Tolerability",
+          "description": "To determine the incidence of adverse events according to CTCAE v5.0 and meeting protocol defined and dose limiting toxicity criteria.",
+          "timeFrame": "Up to 54 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Relapsed or refractory to at least 2 prior systemic treatment regimens\n* At least 1 bi-dimensionally measurable lesion (≥ 1.5 cm) in longest dimension\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1\n* Adequate bone marrow, cardiac, pulmonary, renal, and hepatic function\n\nExclusion Criteria:\n\n* CLL, or Richters transformation\n* Prior solid organ transplant\n* Prior allogeneic stem cell transplant\n* ASCT within 100 days prior to the first LTZ-301 administration\n* Prior CAR-T within 60 days prior to the first LTZ-301 administration\n* Current central nervous system (CNS) lymphoma\n* Known history of human immunodeficiency virus (HIV) seropositivity\n* Active autoimmune disease\n* History of clinically significant cardiovascular disease\n* symptomatic deep vein thrombosis (DVT) within 3 months of enrollment\n* History of other malignancy within 3 years prior to screening",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University School of Medicine",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Buffalo",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center - Bergen",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Tennessee Oncology",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D054739",
+          "term": "Dendritic Cell Sarcoma, Interdigitating"
+        },
+        {
+          "id": "D020522",
+          "term": "Lymphoma, Mantle-Cell"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        },
+        {
+          "id": "D018442",
+          "term": "Lymphoma, B-Cell, Marginal Zone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015620",
+          "term": "Histiocytic Disorders, Malignant"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D015614",
+          "term": "Histiocytosis"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

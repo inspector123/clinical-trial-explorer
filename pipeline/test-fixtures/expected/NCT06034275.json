@@ -1,0 +1,155 @@
+{
+  "id": "NCT06034275",
+  "title": "Study of VIP943 in Subjects With Advanced CD123+ Hematologic Malignancies",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Acute Myeloid Leukemia",
+    "B-cell Acute Lymphoblastic Leukemia",
+    "High-risk Myelodysplastic Syndrome"
+  ],
+  "conditionGroups": [
+    "leukemia",
+    "lymphoma"
+  ],
+  "meshTerms": [
+    "Leukemia, Myeloid, Acute",
+    "Burkitt Lymphoma",
+    "Hematologic Neoplasms",
+    "Leukemia",
+    "Hematologic Diseases",
+    "Bone Marrow Diseases"
+  ],
+  "keywords": [
+    "ADC",
+    "Hematologic Malignancies",
+    "Leukemia",
+    "CD123",
+    "B-ALL",
+    "AML",
+    "MDS",
+    "Relapsed/ Refractory",
+    "Hematologic Diseases",
+    "Bone Marrow Diseases"
+  ],
+  "interventionNames": [
+    "VIP943 (QW)",
+    "VIP943 (BIW)"
+  ],
+  "summaryExcerpt": "Dose Escalation - Determine the maximum tolerated dose (MTD), if possible, or minimum optimal biologic dose (OBD), and evaluate the safety and tolerability of VIP943 in subjects with advanced CD123+ hematologic malignancies",
+  "leadSponsor": {
+    "id": "vincerx-pharma-inc",
+    "name": "Vincerx Pharma, Inc.",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 36,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 5,
+  "countryCount": 1,
+  "lastUpdatePosted": "2024-11-15",
+  "statusVerified": "2024-11",
+  "notes": [
+    "PRIMARY_COMPLETION_ESTIMATE_PASSED",
+    "STATUS_NOT_VERIFIED_12_MONTHS"
+  ],
+  "officialTitle": "An Open-label, Multicenter Phase 1 Study to Characterize Safety, Tolerability, Preliminary Antitumor Activity, Pharmacokinetics, and Pharmacodynamics of VIP943 Monotherapy in Subjects With Advanced CD123+ Hematologic Malignancies",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT06034275",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "Dose Escalation - Determine the maximum tolerated dose (MTD), if possible, or minimum optimal biologic dose (OBD), and evaluate the safety and tolerability of VIP943 in subjects with advanced CD123+ hematologic malignancies",
+  "detailedDescription": "Relapsed or refractory AML, MDS, or B-ALL subjects who are CD123 positive. Subjects must have exhausted all available standard therapies or be deemed ineligible for potential available therapies.",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed AML, B-ALL or MDS. Subjects must have exhausted all available standard therapies or be deemed ineligible for potential available therapies.\n* Evidence of ≥5% bone marrow or blood blasts (acute leukemia) or ≥5% bone marrow or blood myeloblasts (MDS) to allow for assessment of drug activity.\n* Evidence of CD123 expression from a local laboratory.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 2\n\nExclusion Criteria:\n\n* Known central nervous system (CNS) metastases and/or carcinomatous meningitis.\n* Clinically significant cardiac disease including congestive heart failure \\> New York Heart Association (NYHA) Class II), evidence for coronary artery disease (eg, unstable angina (anginal symptoms at rest) or new-onset angina (within the last 6 months or myocardial infarction within the past 6 months before first dose.",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "Dose Escalation of VIP943 (QW)",
+      "type": "EXPERIMENTAL",
+      "description": "Subjects with AML, MDS, and B-ALL with CD123 expression will be administered VIP 943 in sequential ascending doses as a monotherapy via intravenous (IV) administration weekly (QW)."
+    },
+    {
+      "label": "Dose Escalation of VIP943 (BIW)",
+      "type": "EXPERIMENTAL",
+      "description": "Subjects with AML, MDS, and B-ALL with CD123 expression will be administered VIP 943 in sequential ascending doses as a monotherapy via intravenous (IV) administration twice weekly (BIW)."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "VIP943 (QW)",
+      "type": "DRUG",
+      "description": "VIP943 will be administered by IV Infusion weekly",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Escalation of VIP943 (QW)"
+      ]
+    },
+    {
+      "name": "VIP943 (BIW)",
+      "type": "DRUG",
+      "description": "VIP943 will be administered by IV Infusion bi-weekly",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Escalation of VIP943 (BIW)"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Incidence of DLT (Dose limit toxicity) of VIP943",
+      "timeFrame": "Cycle 1 Day 1 through Cycle 2 Day 1, where each cycle is up to 28 days"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 5
+    }
+  ],
+  "startDate": {
+    "value": "2023-09-13",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2025-05-30",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2025-12-31",
+    "precision": "day",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2023-09-13",
+  "hasResults": false
+}

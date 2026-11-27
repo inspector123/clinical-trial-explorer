@@ -1,0 +1,205 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07722741",
+      "briefTitle": "Personalized Neoantigen Vaccine Plus IL-12 (INO-9012) Versus Active Surveillance in Subjects With High-Risk HCC",
+      "officialTitle": "IMPACT31: A Randomized Open-label, Multi-center, Phase II Adjuvant Study of a Personalized Neoantigen DNA Vaccine (GNOS-PV02) and Plasmid Encoded IL-12 (INO-9012) Versus Active Surveillance in Subjects With High-Risk HCC",
+      "acronym": "IMPACT31"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-09",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2032-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-07-20",
+      "studyFirstSubmitQcDate": "2026-07-20",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Geneos Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, open-label, multi-site Phase II study of a personalized neoantigen DNA vaccine (GNOS-PV02) and plasmid encoded IL-12 (INO-9012) in subjects with histologically or cytologically confirmed diagnosis of HCC based on pathology report, who were eligible to undergo definitive resection, have demonstrated laboratory, radiographic and/or pathologic high-risk criteria for recurrence (described under eligibility), have no evidence of disease (NED) as per MRI approximately 28 days post resection, and are able to provide a tissue sample for personalized neoantigen DNA vaccine development."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "HCC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Adjuvant Therapy, Active Surveillance",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Personalized Immunotherapy for Cancer:",
+          "type": "EXPERIMENTAL",
+          "description": "GNOS-PV02 + INO-9012 ID followed by electroporation every 3 weeks for 4 doses, then every 9 weeks (Q9W) until week 104, then every 12 weeks (Q12W) until week 260 followed by 3 years follow-up survival",
+          "interventionNames": [
+            "Biological: GNOS-PV02 + INO-9012 delivered by intradermal injection, followed by electroporation",
+            "Device: Electroporation Device",
+            "Biological: INO-9012"
+          ]
+        },
+        {
+          "label": "Standard of Care",
+          "type": "NO_INTERVENTION",
+          "description": "Active Surveillance for 5 years or until recurrence, plus 3 years follow-up survival."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "GNOS-PV02 + INO-9012 delivered by intradermal injection, followed by electroporation",
+          "description": "delivered by intradermal injection and electroporation",
+          "armGroupLabels": [
+            "Personalized Immunotherapy for Cancer:"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Electroporation Device",
+          "description": "GNOS-PV02 + INO-9012 ID followed by electroporation",
+          "armGroupLabels": [
+            "Personalized Immunotherapy for Cancer:"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "INO-9012",
+          "description": "cytokine interleukin-12 (IL-12), a vaccine adjuvant",
+          "armGroupLabels": [
+            "Personalized Immunotherapy for Cancer:"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Recurrence-free survival",
+          "description": "RFS is defined as the time from randomization to any recurrence (local, locoregional, regional or distant), occurrence of new primary HCC, as assessed by the investigator, or death due to any cause, whichever occurs first.",
+          "timeFrame": "Up to 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Written informed consent\n2. ≥18 years of age\n3. Histologically or cytologically confirmed diagnosis of HCC (not accepted: fibrolamellar, sarcomatoid, mixed cholangiocarcinoma)\n4. Child-Pugh Class A liver score\n5. Documented virology status of hepatitis\n6. Availability of a representative post-resection tumor tissue sample\n7. ECOG performance status of 0 or 1\n8. Adequate organ function\n9. Women of childbearing potential (WOCBP) and men must be willing to use an adequate method of contraception\n\nExclusion Criteria:\n\n1. Is currently participating in and receiving study drug or has participated in a study of an investigational agent and received study drug or used an investigation device, within 4 weeks to baseline\n2. Evidence of residual, recurrent, or metastatic disease at randomization\n3. Active or history of autoimmune disease or immune deficiency\n4. Diagnosis of immunodeficiency or is receiving systemic steroid therapy or any other form of immunosuppressive therapy within 7 days prior to the first dose of study drug\n5. Diagnosed additional malignancy within 5 years prior to baseline, except for: (a) non-invasive carcinomas subject to successful curative treatment in the opinion of the investigator which require no further therapy and (b) other malignancies for which subjects have undergone potentially curative therapy and have been considered disease free for at least 3 years prior to screening.\n6. Active infection requiring systemic therapy\n7. Is pregnant, breastfeeding or expecting to conceive or father children within the study's projected duration\n8. History of human immunodeficiency virus (HIV) (HIV I/II antibodies).\n9. Co-infection with HBV and hepatitis D viral infection\n10. Co-infection with HBV and HCV\n11. Has received a live vaccine within 30 days of planned start of study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Emory University",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Louisiana State University Health Sciences Center",
+          "status": "RECRUITING",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Johns Hopkins University",
+          "status": "RECRUITING",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Michigan",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "New York Presbyterian Hospital-Columbia University Irving Medical Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Auckland City Hospital (Te Toka Tumai)",
+          "status": "RECRUITING",
+          "city": "Auckland",
+          "country": "New Zealand"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

@@ -1,0 +1,153 @@
+{
+  "id": "NCT07121946",
+  "title": "This is a Phase 1 Study to Evaluate the Safety of LTZ-301 in Patients With Non-Hodgkin Lymphoma",
+  "acronym": null,
+  "studyType": "INTERVENTIONAL",
+  "phase": "PHASE1",
+  "fredHutchSiteStatus": "RECRUITING",
+  "conditions": [
+    "Non-Hodgkin Lymphoma Refractory/ Relapsed",
+    "DLBCL - Diffuse Large B Cell Lymphoma",
+    "Mantle Cell Lymphoma (MCL)",
+    "Follicular Lymphoma ( FL)",
+    "Marginal Zone Lymphoma (MZL)"
+  ],
+  "conditionGroups": [
+    "lymphoma"
+  ],
+  "meshTerms": [
+    "Dendritic Cell Sarcoma, Interdigitating",
+    "Lymphoma, Mantle-Cell",
+    "Lymphoma, Follicular",
+    "Lymphoma, B-Cell, Marginal Zone"
+  ],
+  "keywords": [],
+  "interventionNames": [
+    "LTZ-301"
+  ],
+  "summaryExcerpt": "This study is a first-in-human (FIH), Phase 1, multicenter, open-label study to determine the safety, tolerability, pharmacokinetics, pharmacodynamics, and evaluate the preliminary anti-tumor activity of LTZ-301 administered as a single…",
+  "leadSponsor": {
+    "id": "ltz-therapeutics-inc",
+    "name": "LTZ Therapeutics, Inc.",
+    "class": "INDUSTRY"
+  },
+  "enrollment": {
+    "count": 42,
+    "type": "ESTIMATED"
+  },
+  "ageGroups": [
+    "ADULT",
+    "OLDER_ADULT"
+  ],
+  "minimumAge": {
+    "value": 18,
+    "unit": "YEARS"
+  },
+  "maximumAge": "NO_LIMIT",
+  "sex": "ALL",
+  "acceptsHealthyVolunteers": false,
+  "siteCount": 6,
+  "countryCount": 1,
+  "lastUpdatePosted": "2026-07-24",
+  "statusVerified": "2026-07",
+  "notes": [],
+  "officialTitle": "A Phase 1, Open-label, Multicenter Study of LTZ-301 in Subjects With Relapsed/Refractory Non-Hodgkin Lymphoma",
+  "registryUrl": "https://clinicaltrials.gov/study/NCT07121946",
+  "overallStatus": "RECRUITING",
+  "conditionGroupSource": "mesh",
+  "briefSummary": "This study is a first-in-human (FIH), Phase 1, multicenter, open-label study to determine the safety, tolerability, pharmacokinetics, pharmacodynamics, and evaluate the preliminary anti-tumor activity of LTZ-301 administered as a single agent in adult subjects with relapsed or refractory B-cell non-Hodgkin lymphoma",
+  "detailedDescription": "LTZ-301 is a bispecific antibody which is a Myeloid cell engager, which targets B-cells via CD79B, and triggers phagocytosis",
+  "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Relapsed or refractory to at least 2 prior systemic treatment regimens\n* At least 1 bi-dimensionally measurable lesion (≥ 1.5 cm) in longest dimension\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1\n* Adequate bone marrow, cardiac, pulmonary, renal, and hepatic function\n\nExclusion Criteria:\n\n* CLL, or Richters transformation\n* Prior solid organ transplant\n* Prior allogeneic stem cell transplant\n* ASCT within 100 days prior to the first LTZ-301 administration\n* Prior CAR-T within 60 days prior to the first LTZ-301 administration\n* Current central nervous system (CNS) lymphoma\n* Known history of human immunodeficiency virus (HIV) seropositivity\n* Active autoimmune disease\n* History of clinically significant cardiovascular disease\n* symptomatic deep vein thrombosis (DVT) within 3 months of enrollment\n* History of other malignancy within 3 years prior to screening",
+  "design": {
+    "studyType": "INTERVENTIONAL",
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "masking": "NONE",
+    "maskedParties": [],
+    "primaryPurpose": "TREATMENT"
+  },
+  "arms": [
+    {
+      "label": "Dose Escalation",
+      "type": "EXPERIMENTAL",
+      "description": "Subjects in this arm will participate in one (1) of eight (8) escalating defined dose level cohorts. Subjects will receive up to 54 weeks of LTZ-301 intravenously."
+    },
+    {
+      "label": "Backfill Expansion",
+      "type": "EXPERIMENTAL",
+      "description": "Subjects may be dosed at levels previously declared safe to further explore safety, tolerability, and clinical activity at particular dose levels."
+    },
+    {
+      "label": "Expansion",
+      "type": "EXPERIMENTAL",
+      "description": "A dose level will be selected to enroll additional subjects to explore safety, tolerability, and clinical activity for a selected lymphoma type."
+    }
+  ],
+  "interventions": [
+    {
+      "name": "LTZ-301",
+      "type": "BIOLOGICAL",
+      "description": "LTZ-301 will be dosed IV, in initial 28 day cycles. First cycle dosing is every week. Second through fifth cycles are dosed every 2 weeks. Sixth cycle and beyond are 21 day cycles, and are dosed once every 3 weeks.",
+      "otherNames": [],
+      "armLabels": [
+        "Dose Escalation"
+      ]
+    },
+    {
+      "name": "LTZ-301",
+      "type": "BIOLOGICAL",
+      "description": "LTZ-301will be dosed IV, as above",
+      "otherNames": [],
+      "armLabels": [
+        "Backfill Expansion"
+      ]
+    },
+    {
+      "name": "LTZ-301",
+      "type": "BIOLOGICAL",
+      "description": "LTZ-301will be dosed IV, as above",
+      "otherNames": [],
+      "armLabels": [
+        "Expansion"
+      ]
+    }
+  ],
+  "primaryOutcomes": [
+    {
+      "measure": "Safety and Tolerability",
+      "timeFrame": "Up to 54 weeks"
+    }
+  ],
+  "collaborators": [],
+  "fredHutchSites": [
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "state": "Washington",
+      "status": "RECRUITING"
+    }
+  ],
+  "sitesByCountry": [
+    {
+      "country": "United States",
+      "siteCount": 6
+    }
+  ],
+  "startDate": {
+    "value": "2026-01-29",
+    "precision": "day",
+    "type": "ACTUAL"
+  },
+  "primaryCompletionDate": {
+    "value": "2028-02",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "completionDate": {
+    "value": "2028-02",
+    "precision": "month",
+    "type": "ESTIMATED"
+  },
+  "firstPosted": "2025-08-14",
+  "hasResults": false
+}

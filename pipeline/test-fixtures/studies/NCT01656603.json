@@ -1,0 +1,621 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01656603",
+      "briefTitle": "Safety Study of Unlicensed IND Cord Blood Units Manufactured by the National Cord Blood Program for Unrelated Transplantation",
+      "officialTitle": "A Multicenter Safety Study of Unlicensed, Investigational Cryopreserved Cord Blood Units Manufactured by the National Cord Blood Program and Provided for Unrelated Hematopoietic Stem Cell Transplantation of Pediatric and Adult Patients"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-04",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-02"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-07-31",
+      "studyFirstSubmitQcDate": "2012-07-31",
+      "studyFirstPostDateStruct": {
+        "date": "2012-08-03",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2026-04-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "New York Blood Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will evaluate the safety of infusion of the investigational cord blood units by carefully documenting all infusion-related problems.",
+      "detailedDescription": "The primary aim of this study is to examine the safety of administration of the unlicensed investigational NCBP hematopoietic progenitor cell-cord blood (HPC-CORD BLOOD) products in a multi-institution setting. Therefore, the study will evaluate prospectively the incidence of serious adverse reactions as well as the incidence of all infusion related reactions after administration of the unlicensed, investigational NCBP CBU.\n\nDefinitions of Infusion-related adverse reactions:\n\nMild - Moderate: reactions during or after the infusion of the cord blood (CB) product that require some medical intervention but do not affect the overall patient status or outcome.\n\nSevere: serious, life-threatening or fatal infusion reactions, requiring major medical intervention. These include: anaphylactic shock, acute cardiac, pulmonary or renal failure, seizures, patient transfer to the Intensive Care Unit, or death within 48 hours of the CB infusion. Adverse Reactions will also be classified by grade, according to the Common Terminology Criteria for Adverse Events v4.0 (CTCAE)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Infusion Reactions"
+      ],
+      "keywords": [
+        "cord blood",
+        "transplantation",
+        "stem cells",
+        "adverse event"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 9999,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "unlicensed CBU",
+          "type": "EXPERIMENTAL",
+          "description": "The Principal Investigators will be the transplant physicians at participating US transplant centers",
+          "interventionNames": [
+            "Biological: unlicensed CBU"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "unlicensed CBU",
+          "description": "infusion of unlicensed cord blood units",
+          "armGroupLabels": [
+            "unlicensed CBU"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of infusion-related reactions",
+          "description": "The primary aim of this study is to examine the safety of administration of the unlicensed investigational cord blood products in a multi-institution setting. The study will evaluate prospectively the incidence of serious adverse reactions as well as the incidence of all infusion related reactions after administration of the unlicensed, investigational NCBP cord blood units.",
+          "timeFrame": "within 48 hours of infusion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Diagnosis: Patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment.\n2. Patients: Patients of any age and either gender\n3. Cord blood product manufactured by the NCBP (at least one, if the graft contains more than one units)\n\nExclusion Criteria:\n\n1. Patients who are receiving licensed cord blood products (only)\n2. Patients who are receiving unlicensed cord blood products from other banks (only)\n3. Patients who are transplanted at non-US transplant centers\n4. Patients who are receiving cord blood products that will be \"manipulated\" post-thaw (e.g., ex vivo expansion, incubation in vitro, etc.)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Children's of Alabama",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Phoenix Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Arizona",
+          "status": "COMPLETED",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arizona Medical Center",
+          "status": "COMPLETED",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCSD Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars Sinai Medical Center",
+          "status": "COMPLETED",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UCLA Healthcare",
+          "status": "COMPLETED",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Rady Children's Hospital",
+          "status": "RECRUITING",
+          "city": "San Diego",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Health Care",
+          "status": "RECRUITING",
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "The Children's Hospital of Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Hospital",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Presbyterian / St. Luke's Medical Center",
+          "status": "RECRUITING",
+          "city": "Denver",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Alfred I. DuPont Hospital for Children",
+          "status": "RECRUITING",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's National Medical Center",
+          "status": "RECRUITING",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        {
+          "facility": "Nemour's Children's Clinic and Hospital",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami Health System Sylvester Comprehensive Cancer Center",
+          "status": "COMPLETED",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami/Jackson Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Hospital, Florida Center for Cellular Therapy",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "All Children's Hospital, John Hopkins Medicine",
+          "status": "RECRUITING",
+          "city": "St. Petersburg",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Northside Hosptal",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Healthcare of Atlanta",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Ann & Robert H. Lurie Children's Hospital of Chicago",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Memorial Hospital",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Loyola University Medical Center",
+          "status": "COMPLETED",
+          "city": "Maywood",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Midwestern Regional Medical Center",
+          "status": "COMPLETED",
+          "city": "Zion",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "James Graham Brown Cancer Center",
+          "status": "RECRUITING",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "National Institutes of Health",
+          "status": "RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Instistute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Michigan",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Health System",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Helen DeVos Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic Rochester",
+          "status": "COMPLETED",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Mississippi Medical Center",
+          "status": "RECRUITING",
+          "city": "Jackson",
+          "state": "Mississippi",
+          "country": "United States"
+        },
+        {
+          "facility": "Barnes-Jewish Hospital at University of Washington / Sireman Cancer Center",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Louis University Hospital",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "The Nebraska Medical Center",
+          "status": "RECRUITING",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwell Health - North Shore University Hospital",
+          "status": "RECRUITING",
+          "city": "Lake Success",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cohen Children's Medical Center of NY",
+          "status": "RECRUITING",
+          "city": "New Hyde Park",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "New York Presbyterian Hospital WCMC",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Hospital",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan-Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester Medical Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Akron Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Akron",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cincinnati Children's Hospital Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Seidman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Foundation",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Nationwide Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Arthur G. James Cancer Hospital",
+          "status": "RECRUITING",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Stephenson Oklahoma Cancer Center",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Southwestern Regional Medical Center",
+          "status": "COMPLETED",
+          "city": "Tulsa",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Doernbecher Children's Hospital / Oregon Health & Science University",
+          "status": "COMPLETED",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Penn State Health / Penn State Milton S. Hershey Medical Center",
+          "status": "RECRUITING",
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Abramson Cancer Center of the University of Pennsylvania Medical Center",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Philadelphia",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hopsital of Pittsburgh of UPMC",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "status": "RECRUITING",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "St Jude Children's Research Center",
+          "status": "RECRUITING",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Medical Center of Dallas",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Cook Children's Medical Center",
+          "status": "RECRUITING",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Children's Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Methodist Hospital / Texas Transplant Institute",
+          "status": "COMPLETED",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth University Massey Cancer Center",
+          "status": "RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center / Seattle Cancer Care Alliance",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "West Virginia University Hospitals Inc",
+          "status": "RECRUITING",
+          "city": "Morgantown",
+          "state": "West Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Hospital and Clinics",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Children's Hospital of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

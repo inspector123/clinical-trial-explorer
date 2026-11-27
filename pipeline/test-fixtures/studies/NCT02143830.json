@@ -1,0 +1,363 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02143830",
+      "briefTitle": "HSCT for Patients With Fanconi Anemia Using Risk-Adjusted Chemotherapy",
+      "officialTitle": "A Phase II Trial of HSCT for the Treatment of Patients With Fanconi Anemia Lacking a Genotypically Identical Donor, Using a Risk-Adjusted Chemotherapy Only Cytoreduction With Busulfan, Cyclophosphamide and Fludarabine",
+      "acronym": "RAFA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-04"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-04-28",
+      "studyFirstSubmitQcDate": "2014-05-16",
+      "studyFirstPostDateStruct": {
+        "date": "2014-05-21",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2025-11-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Children's Hospital Medical Center, Cincinnati",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Memorial Sloan Kettering Cancer Center",
+          "class": "OTHER"
+        },
+        {
+          "name": "Fred Hutchinson Cancer Center",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether the use of lower doses of busulfan and the elimination of cyclosporine will further reduce transplant-related side effects for patients with Fanconi Anemia (FA). Patients will undergo a transplant utilizing mis-matched related or matched unrelated donors following a preparative regimen of busulfan, fludarabine, anti-thymocyte globulin and cyclophosphamide.",
+      "detailedDescription": "The trial proposed is a three arm phase II treatment protocol designed to investigate the safety and efficacy of risk-adjusted chemotherapy-based cytoreductive regimen plus a CD34+ selected T-cell depleted peripheral blood stem cell (PBSC) stem cell transplant for the treatment of patients with Fanconi anemia and severe hematologic disease. Candidates for this trial will include patients with Fanconi anemia presenting with severe marrow failure (transfusion dependent) or myelodysplastic syndrome, or acute myelogenous leukemia for whom an allogeneic stem cell transplant is indicated."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Fanconi Anemia",
+        "Severe Marrow Failure",
+        "Myelodysplastic Syndrome (MDS)",
+        "Acute Myelogenous Leukemia (AML)"
+      ],
+      "keywords": [
+        "marrow aplasia",
+        "cytopenia",
+        "myelodysplasia",
+        "AML",
+        "bone marrow transplant",
+        "cytoreductive regimen",
+        "T-cell reduction"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 70,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A: Good Risk Patients",
+          "type": "EXPERIMENTAL",
+          "description": "Patients 18 years old or younger with marrow aplasia or single lineage cytopenias will be receive intravenous busulfan (4 doses x 2 days), cyclophosphamide (4 doses x 4 days) and fludarabine (4 doses x 4 days), as used in our most current study that led to \\> 90% survival rates . Busulfan pharmacokinetics will not be used. All patients will receive rabbit ATG (4 doses x 4 days) prior to and granulocyte-colony stimulating factor (G-CSF) after transplant to promote engraftment. Cyclosporine will not be used for GVHD prophylaxis. The source of the stem cells for all patients will be peripheral blood stem cells mobilized by treatment of the donor with G-CSF. T-cell depletion will be performed by positive CD34 selection with the use of the Miltenyi system (CliniMACS device). Enrollment on this arm will include up to 50 patients.",
+          "interventionNames": [
+            "Drug: Busulfan",
+            "Drug: Cyclophosphamide",
+            "Drug: Fludarabine",
+            "Drug: rabbit ATG",
+            "Drug: G-CSF",
+            "Biological: Peripheral blood stem cell"
+          ]
+        },
+        {
+          "label": "Arm B: Intermediate Risk Patients",
+          "type": "EXPERIMENTAL",
+          "description": "Patients 18 years old or younger with MDS or AML will receive intravenous busulfan (4 doses x 2 days), cyclophosphamide (4 doses x 4 days) and fludarabine (4 doses x 4 days). Busulfan pharmacokinetics will be used in this arm, as the dose of busulfan is higher. All patients will receive rabbit ATG (thymoglobulin) (4 doses x 4 days) prior to and G-CSF post transplant to promote engraftment. Cyclosporine will not be used for prophylaxis against GVHD. The source of the stem cells for all patients will be peripheral blood stem cells induced and mobilized by treatment of the donor. T-cell will be performed by positive CD34 selection with the use of the Miltenyi system (CliniMACS device).\n\nThe maximum number of patients enrolled in this arm will be 10.",
+          "interventionNames": [
+            "Drug: Busulfan",
+            "Drug: Cyclophosphamide",
+            "Drug: Fludarabine",
+            "Drug: rabbit ATG",
+            "Drug: G-CSF",
+            "Biological: Peripheral blood stem cell"
+          ]
+        },
+        {
+          "label": "Arm C: High Risk Patients",
+          "type": "EXPERIMENTAL",
+          "description": "Patients 19 years old or older with marrow aplasia or MDS or AML will receive intravenous busulfan (4 doses x 2 days), cyclophosphamide (4 doses x 4 days) and fludarabine (4 doses x 4 days). In this study, we will test whether outcomes can be improved, yet engraftment maintained, with a slightly reduced dose of busulfan. Patients will receive rabbit ATG (4 doses x 4 days) prior to and G-CSF post transplant to promote engraftment. Cyclosporine will not be used for GVHD prophylaxis. The source of the stem cells will be peripheral blood stem cells collected from donors treated with G-CSF. T-cell depletion will be performed by positive CD34 selection with the use of the Miltenyi system (CliniMACS device). The maximum number of patients enrolled will be 10.",
+          "interventionNames": [
+            "Drug: Busulfan",
+            "Drug: Cyclophosphamide",
+            "Drug: Fludarabine",
+            "Drug: rabbit ATG",
+            "Drug: G-CSF",
+            "Biological: Peripheral blood stem cell"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Busulfan",
+          "description": "A standard dose of busulfan, associated with excellent outcomes in our previous trial will be used for young patients with marrow aplasia (arm A).\n\nA higher dose of busulfan will be used in younger patients with MDS and AML (arm B) to maximize disease control.\n\nA lower dose of busulfan will be used in older patients (arm C) to minimize toxicity.",
+          "armGroupLabels": [
+            "Arm A: Good Risk Patients",
+            "Arm B: Intermediate Risk Patients",
+            "Arm C: High Risk Patients"
+          ],
+          "otherNames": [
+            "Myleran",
+            "Busulfex IV"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Arms A, B and C - Cytoxan will be given as a 1-2 hour infusion for 4 days. The dose will be adjusted according to patients ideal body weight for obese patients.",
+          "armGroupLabels": [
+            "Arm A: Good Risk Patients",
+            "Arm B: Intermediate Risk Patients",
+            "Arm C: High Risk Patients"
+          ],
+          "otherNames": [
+            "Cytoxan"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fludarabine",
+          "description": "Arms A, B and C - Fludarabine will be given IV over 30 minutes daily for 4 days. The dose will be adjusted according to renal function according to Institutional guidelines.",
+          "armGroupLabels": [
+            "Arm A: Good Risk Patients",
+            "Arm B: Intermediate Risk Patients",
+            "Arm C: High Risk Patients"
+          ],
+          "otherNames": [
+            "Fludara"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "rabbit ATG",
+          "description": "Arms A, B and C - 4 doses will be given prior to transplant to promote engraftment.",
+          "armGroupLabels": [
+            "Arm A: Good Risk Patients",
+            "Arm B: Intermediate Risk Patients",
+            "Arm C: High Risk Patients"
+          ],
+          "otherNames": [
+            "thymoglobulin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "G-CSF",
+          "description": "All patients will also receive G-CSF post-transplant to foster engraftment.",
+          "armGroupLabels": [
+            "Arm A: Good Risk Patients",
+            "Arm B: Intermediate Risk Patients",
+            "Arm C: High Risk Patients"
+          ],
+          "otherNames": [
+            "Granulocyte colony-stimulating factor",
+            "filgrastim",
+            "neupogen"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Peripheral blood stem cell",
+          "description": "The source of stem cells for all patients will be peripheral blood stem cells (PBSC) induced and mobilized by treatment of the donor with G-CSF for 4-6 days. T-cell depletion will be uniformly performed by positive CD34 selection with the use of the Miltenyi system (CliniMACS device).",
+          "armGroupLabels": [
+            "Arm A: Good Risk Patients",
+            "Arm B: Intermediate Risk Patients",
+            "Arm C: High Risk Patients"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Graft Failure or Rejection",
+          "description": "Primary non-engraftment is diagnosed when the patient fails to achieve an ANC \\>=500/mm3 at any time in the first 28 days post-transplant. If (1) after achievement of an absolute neutrophil count (ANC) \\>=500/mm3, the ANC declines to \\<500/mm3 for more than 3 consecutive days in the absence of relapse, or, (2) there is absence of donor cells in the marrow and/or blood as demonstrated by chimerism assay in the absence of relapse, a diagnosis of secondary graft failure is made. The patient is not evaluable for graft failure or rejection if recurrence of host MDS is detected concurrently.",
+          "timeFrame": "5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have a diagnosis of Fanconi anemia\n* Patients must have one of the following hematologic diagnoses:\n\n  1. Severe Aplastic Anemia (SAA), with bone marrow cellularity of \\<25% OR Severe Isolated Single Lineage Cytopenia and at least one of the following features:\n\n     1. Platelet count \\<20 x 109/L or platelet transfusion dependence\\*\n     2. ANC \\<1000 x 109/L\n     3. Hgb \\<8 gm/dl or red cell transfusion dependence\\*\n  2. Myelodysplastic Syndrome (MDS) (based on WHO or IPSS Classification\n  3. Acute Myelogenous Leukemia (untreated, in remission or with refractory or relapsed disease)\n* Donors will be either human leukocyte antigen (HLA) compatible unrelated or HLA-genotypically matched related donors (no fully matched sibling donor).\n* Patients and donors may be of either gender or any ethnic background.\n* Patients must have a Karnofsky adult, or Lansky pediatric performance scale status \\> 70%.\n* Patients must have adequate physical function measured by:\n\n  1. Cardiac: asymptomatic or if symptomatic then 1) left ventricular ejection fraction (LVEF) at rest must be \\> 50% and must improve with exercise or 2) Shortening Fraction \\> 29%\n  2. Hepatic: \\< 5 x upper limit of normal (ULN) alanine transaminase (ALT) and \\< 2.0 mg/dl total serum bilirubin.\n  3. Renal: serum creatinine \\<1.5 mg/dl or if serum creatinine is outside the normal range, then CrCl \\> 50 ml/min/1.73 m2\n  4. Pulmonary: asymptomatic or if symptomatic, DLCO \\> 50% of predicted\n* Each patient must be willing to participate as a research subject and must sign an informed consent form.\n* Female patients and donors must not be pregnant or breastfeeding at the time of signing consent. Women must be willing to undergo a pregnancy test prior to transplant and avoid becoming pregnant while on study.\n\nExclusion Criteria:\n\n* Active CNS leukemia\n* Female patients who are pregnant (positive serum or urine HCG) or breast-feeding.\n* Active uncontrolled viral, bacterial or fungal infection\n* Patient seropositive for HIV-I/II; HTLV -I/II",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "3 Months",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "COMPLETED",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Cincinnati Children's Hospital Medical Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005199",
+          "term": "Fanconi Anemia"
+        },
+        {
+          "id": "D009190",
+          "term": "Myelodysplastic Syndromes"
+        },
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        },
+        {
+          "id": "D000095542",
+          "term": "Cytopenia"
+        },
+        {
+          "id": "D000754",
+          "term": "Anemia, Refractory, with Excess of Blasts"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D029502",
+          "term": "Anemia, Hypoplastic, Congenital"
+        },
+        {
+          "id": "D000741",
+          "term": "Anemia, Aplastic"
+        },
+        {
+          "id": "D000740",
+          "term": "Anemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D000080984",
+          "term": "Congenital Bone Marrow Failure Syndromes"
+        },
+        {
+          "id": "D000080983",
+          "term": "Bone Marrow Failure Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D049914",
+          "term": "DNA Repair-Deficiency Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D000753",
+          "term": "Anemia, Refractory"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

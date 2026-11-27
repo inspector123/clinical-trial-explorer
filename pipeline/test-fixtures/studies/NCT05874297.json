@@ -1,0 +1,195 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05874297",
+      "briefTitle": "Online Nutrition Education to Decrease the Side Effects of Chemotherapy in Patients With Breast Cancer",
+      "officialTitle": "Feasibility and Pilot Study Testing an Online Digital Intervention to Improve Symptom Management During Breast Cancer Chemotherapy",
+      "acronym": "ONE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-07-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-12-20",
+      "studyFirstSubmitQcDate": "2023-05-23",
+      "studyFirstPostDateStruct": {
+        "date": "2023-05-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial tests an online nutrition education program focused on decreasing nutrition-related side effects of chemotherapy in patients with breast cancer. Patients undergoing chemotherapy are at risk for complications such as diarrhea or constipation which can lead to poor nutritional intake and malabsorption of nutrients. This study is testing the effects of information delivered via the Cook for Your Life website in conjunction with standard clinical care to improve symptom management during chemotherapy treatment for breast cancer, which could serve as a new model for supportive oncology care.",
+      "detailedDescription": "OUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I: Patients receive standard of care consisting of symptom monitoring, scheduled nurse visits, and access to current Cook for Your Life website.\n\nARM II: Patients receive standard of care as in Arm I and access to enhanced Cook for Your Life information on symptom management."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anatomic Stage I Breast Cancer AJCC v8",
+        "Anatomic Stage II Breast Cancer AJCC v8",
+        "Anatomic Stage III Breast Cancer AJCC v8"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (standard of care)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients receive standard of care consisting of symptom monitoring, scheduled nurse visits, and access to current Cook for Your Life website.",
+          "interventionNames": [
+            "Other: Best Practice",
+            "Other: Questionnaire Administration"
+          ]
+        },
+        {
+          "label": "Arm II (enhanced Cook for Your Life)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive standard of care as in Arm I and access to enhanced Cook for Your Life information on symptom management.",
+          "interventionNames": [
+            "Behavioral: Internet-Based Intervention",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Best Practice",
+          "description": "Receive standard of care",
+          "armGroupLabels": [
+            "Arm I (standard of care)"
+          ],
+          "otherNames": [
+            "standard of care",
+            "standard therapy"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Internet-Based Intervention",
+          "description": "Access to enhanced Cook for your life website",
+          "armGroupLabels": [
+            "Arm II (enhanced Cook for Your Life)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Arm I (standard of care)",
+            "Arm II (enhanced Cook for Your Life)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Accrual rate",
+          "description": "Accrual rate to the study.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "Use of cook for your life website pages (adherence: visiting website) will be measured via Google analytics",
+          "description": "Google analytics will be used to identify whether participants visit the website.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "Use of cook for your life website pages (adherence: webpages viewed) will be measured via Google analytics",
+          "description": "Google analytics will be used to identify what webpages participants view.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "Time of use of cook for your life website (adherence: total time) will be measured via Google analytics",
+          "description": "Google analytics will be used to measure how much total time spent on the website.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "Time of use of cook for your life website (adherence: time per webpage) will be measured via Google analytics",
+          "description": "Google analytics will be used to measure time spent per webpage visited.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "User pathways of cook for your life website (adherence) will be measured via Google analytics",
+          "description": "Google analytics will be used to determine the order/sequence of webpages participants follow to navigate through the website.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "Participant retention will be measured via participants competing surveys at all timepoints",
+          "description": "The number of participants who complete all study activities through the end of chemotherapy.",
+          "timeFrame": "~4 months"
+        },
+        {
+          "measure": "Acceptability of cook for your life website will be measured via an exit interview",
+          "description": "Participant acceptability of cook for your life website will be assessed via a short semi-structured exit interview.",
+          "timeFrame": "~4 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age or older.\n* Stage I-III breast cancer.\n* Current breast cancer patients scheduled to receive ddAC-T(+/-C), TCHP, or TCPembro-AC chemotherapy at Fred Hutch South Lake Union (can enroll prior to receipt of 2nd cycle).\n* Not pregnant and no plan to become pregnant during chemotherapy treatment.\n* Ability to speak and read English.\n* Access to smartphone, tablet, or computer and Internet.\n* Willing and able to complete all study activities through the end of chemotherapy, including completing online questionnaires and telephone assessments.\n* Women must not be pregnant at time of enrollment based on self-report.\n* Able to understand and willing to sign written informed electronic (e) consent in English.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {},
+  "hasResults": false
+}

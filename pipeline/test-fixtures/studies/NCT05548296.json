@@ -1,0 +1,863 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05548296",
+      "briefTitle": "A Phase 2 Study of ACR-368 in Endometrial Adenocarcinoma",
+      "officialTitle": "A Phase 2 Study of ACR-368 Therapy in Subjects With Endometrial Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-08-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-05-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-11-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-08-29",
+      "studyFirstSubmitQcDate": "2022-09-16",
+      "studyFirstPostDateStruct": {
+        "date": "2022-09-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Acrivon Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "GOG Foundation",
+          "class": "NETWORK"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open label Phase 2 study to evaluate the efficacy and safety of ACR-368 as monotherapy or with ultra-low dose gemcitabine (ULDG) sensitization in participants with endometrial cancer.",
+      "detailedDescription": "OncoSignature Selected Cohorts (Arms 1 and 2):\n\nParticipants in Arms 1 \\& 2 will be allocated into two arms based on prospectively predicted sensitivity to ACR-368 using the OncoSignature® Companion Diagnostic test, as follows:\n\nArm 1: OncoSignature Positive tumors\n\nArm 2: OncoSignature Negative tumors (completed)\n\nOncoSignature Unselected Cohort (Arm 3 \\& Arm 4):\n\nIn Arm 3 and Arm 4, participants will not require a biopsy or OncoSignature result.\n\nParticipants in Arm 1 and Arm 4 will receive ACR-368 as monotherapy. Participants in Arms 2 and 3 will receive ACR-368 with ULDG sensitization. Participants in all arms will be treated until disease progression, unacceptable toxicity or any criterion for stopping the study drug or withdrawal from the trial occurs.\n\nArms 1 and 2 do not apply to sites in the European Union (EU), which will enroll subjects in Arm 3 and Arm 4."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometrial Adenocarcinoma"
+      ],
+      "keywords": [
+        "Endometrial Cancer",
+        "Endometrial Neoplasm",
+        "Ultralow dose gemcitabine",
+        "ACR-368"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Participants with an OncoSignature Positive test will enter the Arm 1 cohort that will assess the efficacy of ACR-368 as monotherapy in endometrial cancer. Participants with an OncoSignature Negative test will enter the Arm 2 cohort to assess the efficacy and safety of ACR-368 with ULDG sensitization. Arm 2 is completed and not enrolling. Participants without OncoSignature testing will enter an OncoSignature Unselected Arm 3 cohort to assess the efficacy and safety of ACR-368 with ULDG sensitization or in the Arm 4 cohort to assess the efficacy and safety of ACR-368 monotherapy.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 350,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "OncoSignature Positive Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "ARM 1: Participants with OncoSignature Positive Tumors will enter a Phase 2 Simon 2-Stage Study that will assess the efficacy of ACR-368 as monotherapy.",
+          "interventionNames": [
+            "Drug: ACR-368",
+            "Diagnostic Test: OncoSignature"
+          ]
+        },
+        {
+          "label": "OncoSignature Negative Tumors",
+          "type": "EXPERIMENTAL",
+          "description": "Arm 2: Participants with OncoSignature Negative Tumors will receive ACR-368 with ULDG sensitization. The Phase 2 Study will assess the efficacy and safety of ACR-368 with ULDG sensitization.",
+          "interventionNames": [
+            "Drug: ACR-368",
+            "Drug: Gemcitabine",
+            "Diagnostic Test: OncoSignature"
+          ]
+        },
+        {
+          "label": "OncoSignature Unselected (Serous All-Comers) ACR-368 with ULDG",
+          "type": "EXPERIMENTAL",
+          "description": "Arm 3: Participants who are OncoSignature Unselected will receive ACR-368 with ULDG sensitization. The Phase 2 Study will assess the efficacy and safety of ACR-368 with ULDG sensitization.",
+          "interventionNames": [
+            "Drug: ACR-368",
+            "Drug: Gemcitabine"
+          ]
+        },
+        {
+          "label": "OncoSignature Unselected (Serous All-Comers) ACR-368",
+          "type": "EXPERIMENTAL",
+          "description": "Arm 4: Participants who are OncoSignature Unselected will receive ACR-368. The Phase 2 Study will assess the efficacy and safety of ACR-368.",
+          "interventionNames": [
+            "Drug: ACR-368"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ACR-368",
+          "description": "ACR-368 is an experimental drug",
+          "armGroupLabels": [
+            "OncoSignature Negative Tumors",
+            "OncoSignature Positive Tumors",
+            "OncoSignature Unselected (Serous All-Comers) ACR-368",
+            "OncoSignature Unselected (Serous All-Comers) ACR-368 with ULDG"
+          ],
+          "otherNames": [
+            "prexasertib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine",
+          "description": "Sensitization of tumor cells is provided through administration of ULDG",
+          "armGroupLabels": [
+            "OncoSignature Negative Tumors",
+            "OncoSignature Unselected (Serous All-Comers) ACR-368 with ULDG"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "OncoSignature",
+          "description": "Prospective prediction of drug sensitivity based on a pretreatment tumor biopsy",
+          "armGroupLabels": [
+            "OncoSignature Negative Tumors",
+            "OncoSignature Positive Tumors"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Arm 1: Anti-tumor activity of ACR-368 in Endometrial cancer subjects that are OncoSignature Positive.",
+          "description": "Assess Objective Response Rate (ORR) per RECIST v1.1 by computed tomography or magnetic resonance imaging.",
+          "timeFrame": "Response will be assessed every 8 weeks from baseline through 2 years or death."
+        },
+        {
+          "measure": "Arm 2: Anti-tumor activity of ACR-368 with ULDG sensitization in Endometrial cancer subjects that are OncoSignature Negative.",
+          "description": "Objective Response Rate (ORR) per RECIST v1.1 by computed tomography or magnetic resonance imaging.",
+          "timeFrame": "Response will be assessed every 8 weeks from baseline through 2 years or death."
+        },
+        {
+          "measure": "Arm 3: Anti-tumor activity of ACR-368 with ULDG sensitization in Endometrial cancer subjects (Serous All-Comers).",
+          "description": "Objective Response Rate (ORR) per RECIST v1.1 by computed tomography or magnetic resonance imaging.",
+          "timeFrame": "Response will be assessed every 8 weeks from baseline through 2 years or death."
+        },
+        {
+          "measure": "Arm 4: Anti-tumor activity of ACR-368 with ULDG sensitization in Endometrial cancer subjects (Serous All-Comers).",
+          "description": "Objective Response Rate (ORR) per RECIST v1.1 by computed tomography or magnetic",
+          "timeFrame": "Response will be assessed every 8 weeks from baseline through 2 years or death."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria: General\n\n1. Participant must be able to give signed, written informed consent.\n2. Participant must have histologically documented, high-grade endometrial cancer.\n\n   Arms 1 and 2\n   1. All high-grade epithelial endometrial histological subtypes are eligible including: endometrioid (all Grade 3), serous, carcinosarcomas, clear-cell carcinoma, and mixed histologies.\n\n      Note: Subjects with p53 mutant Grade 2 endometrioid cancer are eligible\n\n      Arms 3 and 4\n   2. Serous carcinoma or mixed tumors with a majority component of serous carcinoma or carcinosarcoma where the carcinomatous component is serous carcinoma.\n3. Treatment History Requirements:\n\n   Arms 1 and 2\n   1. Subject must have received prior platinum-based chemotherapy\n   2. Subject must have received prior anti-PD-(L)1 therapy\n   3. Subject must not have received more than three lines of prior systemic therapy Arms 3 and 4\n\n   <!-- -->\n\n   1. Subject must have received prior platinum-based chemotherapy\n   2. Subject must have received prior anti-PD-(L)1 therapy\n   3. Subject must not have received more than two lines of prior systemic therapy\n4. Participant must have histologically confirmed metastatic cancer that has progressed during or after at least 1 prior therapeutic regimen.\n5. Participant must have at least 1 measurable lesion per RECIST v1.1 criteria (by local Investigator) in a baseline tumor imaging that has been obtained within 28 days of the treatment start. Participant must have radiographic evidence of disease progression based on RECIST v1.1 criteria following the most recent line of treatment.\n6. Arm 1 and 2 only: Participant must be willing to provide tissue from a newly obtained tumor biopsy from an accessible tumor lesion not previously irradiated after written informed consent.\n\n   Newly obtained is defined as a specimen taken after written informed consent is obtained, during the 28-day Screening period.\n\n   Note: Subjects at EU sites are not eligible for Arm 1 and Arm 2\n7. For all subjects participating in Arm 3 and 4, archival tumor tissue must be provided either during or after screening either as a tissue block or at least 20 unstained slides.\n8. Participant must have stabilized or recovered (Grade 1 or baseline) from all prior therapy related toxicities, except as follows:\n\n   1. Alopecia is accepted.\n   2. Endocrine events from prior immunotherapy stabilized at ≤ Grade 2 due to need for replacement therapy are accepted (including hypothyroidism, diabetes mellitus, or adrenal insufficiency).\n   3. Neuropathy events from prior cytotoxic therapies stabilized at ≤ Grade 2 are accepted.\n9. Participant must have an Eastern Cooperative Oncology Group Performance Status 0 or 1.\n10. Participant must have an estimated life expectancy of longer than 3 months in the clinical judgment of the investigator.\n11. Participant must have adequate organ function at Screening, defined as:\n\n    1. Absolute neutrophil count \\> 1500 cells/µL without growth factor support within 2 weeks prior to obtaining the hematology values at Screening.\n    2. Hemoglobin ≥ 9.0 g/dL.\n    3. Platelets ≥ 150,000 cells/µL without transfusion within 1 week prior to obtaining the hematology values at Screening.\n    4. Renal function is defined as Glomerular filtration rate (GFR) ≥ 50 mL/min/1.73m2. Note: GFR may be estimated using site standard methods (e.g., CKD-EPI, MDRD, or Cockcroft-Gault) or measured using 24-hour urine collection or Chrome-EDTA clearance, as per site standard practice.\n    5. Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 3 × upper limit of normal (ULN); ≤ 5 × ULN if liver metastases are present.\n    6. Total bilirubin ≤ 1.5 × ULN not associated with Gilbert's syndrome. If associated with Gilbert's syndrome ≤ 3 x ULN is acceptable.\n    7. Serum albumin ≥ 3 g/dL.\n12. Participant must have adequate coagulation profile as defined below if not on anticoagulation. If subject is receiving anticoagulation therapy, then subject must be on a stable dose of anticoagulation for ≥ 1 month:\n\n    1. Prothrombin time within 1.5 x ULN.\n    2. Activated partial thromboplastin time within 1.5 x ULN.\n\nExclusion Criteria: General\n\n1. Participant with known symptomatic brain metastases requiring \\> 10 mg/day of prednisolone (or its equivalent). Participants with previously diagnosed brain metastases are eligible if they have completed their treatment, have recovered from the acute effects of radiation therapy or surgery prior to the start of ACR-368 treatment, fulfill the steroid requirement for these metastases, and are neurologically stable based on central nervous system imaging ≥ 4 weeks after treatment.\n2. Participant has mesenchymal tumors of the uterus.\n3. Participant has a history of clinically meaningful ascites, defined as history of paracentesis or thoracentesis with therapeutic intent, within 4 weeks of Screening. Subjects with planned therapeutic paracentesis or thoracentesis between Screening and Cycle 1 Day 1 dosing are excluded.\n4. Participant had systemic therapy or radiation therapy within 3 weeks prior to the first dose of study drug.\n5. Participants has known human immunodeficiency virus (HIV), hepatitis B, or hepatitis C infection that is considered uncontrolled based on the criteria included in Appendix 2.\n6. Participant has a history of clinically meaningful coagulopathy, bleeding diathesis.\n7. Participant has cardiovascular disease, defined as:\n\n   1. Uncontrolled hypertension defined as blood pressure \\> 160/90 mmHg at Screening confirmed by repeat (medication permitted).\n   2. History of torsades de pointes, significant Screening electrocardiogram (ECG) abnormalities, including ventricular rhythm disturbances, unstable cardiac arrhythmia requiring medication, pathologic symptomatic bradycardia, left bundle branch block, second degree atrioventricular (AV) block type II, third degree AV block, Grade ≥ 2 bradycardia, uncorrected hypokalemia not amenable to correction, congenital long QT syndrome, prolonged QT interval due to medications, corrected QT based on Fridericia's formula (QTcF) \\> 450 msec (for men) or \\> 470 msec (for women).\n   3. Symptomatic heart failure (per New York Heart Association guidelines; (Caraballo, 2019), unstable angina, myocardial infarction, severe cardiovascular disease (ejection fraction \\< 20%, transient ischemic attack, or cerebrovascular accident within 6 months of Day 1).\n8. Participant has a history of major surgery within 4 weeks of Screening.\n9. Participant has experienced bowel obstruction related to the current cancer within the last 4 weeks or signs or symptoms of intestinal obstruction, which include nausea, vomiting, or objective radiologic finding of bowel obstruction in the last 4 weeks before the start of the treatment.\n10. Participant has taken a prior cell cycle CHK1 inhibitor, including ACR-368",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of South Alabama Mitchell Cancer Institute",
+          "status": "COMPLETED",
+          "city": "Mobile",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Alaska Women's Cancer Center",
+          "status": "COMPLETED",
+          "city": "Anchorage",
+          "state": "Alaska",
+          "country": "United States"
+        },
+        {
+          "facility": "HonorHealth",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "Arizona Oncology Associate, PC- HOPE",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Arkansas for Medical Sciences",
+          "status": "RECRUITING",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States"
+        },
+        {
+          "facility": "City of Hope National Medical Center",
+          "status": "RECRUITING",
+          "city": "Duarte",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "USC/Norris Comprehensive Cancer Center",
+          "status": "COMPLETED",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Cedars Sinai Medical Center",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Hoag Cancer Center",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "UC Irvine Health",
+          "status": "COMPLETED",
+          "city": "Orange",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford Cancer Center",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Davis Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Sacramento",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California Los Angeles (UCLA)",
+          "status": "RECRUITING",
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "status": "COMPLETED",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "Florida Gynecologic Oncology/Regional Cancer Center",
+          "status": "COMPLETED",
+          "city": "Fort Myers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Miami Beach",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northeast Georgia Medical Center",
+          "status": "COMPLETED",
+          "city": "Gainesville",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Illinois Cancer Center",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Medicine",
+          "status": "RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Carle Cancer Center",
+          "status": "RECRUITING",
+          "city": "Urbana",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Ascension St. Vicent Hospital, Inc.",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Iowa",
+          "status": "RECRUITING",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "country": "United States"
+        },
+        {
+          "facility": "LSU Health Sciences",
+          "status": "RECRUITING",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "Trials365, LLC",
+          "status": "RECRUITING",
+          "city": "Shreveport",
+          "state": "Louisiana",
+          "country": "United States"
+        },
+        {
+          "facility": "American Oncology Partners of Maryland PA",
+          "status": "COMPLETED",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "National Institutes of Health, Clinical Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Bethesda",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Holy Cross Hospital",
+          "status": "COMPLETED",
+          "city": "Silver Spring",
+          "state": "Maryland",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Massachusetts Chan Medical School",
+          "status": "COMPLETED",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Karmanos Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "HCA Midwest",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center",
+          "status": "RECRUITING",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute of NJ",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "Laura & Isaac Perlmutter Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "New York Presbyterian Hospital-Columbia University Medical Center",
+          "status": "COMPLETED",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan-Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Mount Sinai Health System",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester Medical Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of North Carolina at Chapel Hill",
+          "status": "COMPLETED",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "FirstHealth of the Carolinas",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Pinehurst",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Gabrail Cancer Center",
+          "status": "COMPLETED",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Miami Valley Hospital South",
+          "status": "RECRUITING",
+          "city": "Centerville",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Cincinnati Cancer Center",
+          "status": "RECRUITING",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic Foundation",
+          "status": "COMPLETED",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Ohio State University",
+          "status": "RECRUITING",
+          "city": "Hilliard",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Stephenson Cancer Center at OU Health",
+          "status": "RECRUITING",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States"
+        },
+        {
+          "facility": "Oncology Associates of Oregon",
+          "status": "COMPLETED",
+          "city": "Eugene",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health & Sciences University",
+          "status": "COMPLETED",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Fox Chase Cancer Center",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "West Penn Hospital",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "Women & Infants Hospital",
+          "status": "RECRUITING",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "country": "United States"
+        },
+        {
+          "facility": "Sanford Health",
+          "status": "RECRUITING",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology-Dallas Presbyterian Hospital",
+          "status": "COMPLETED",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "COMPLETED",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Texas Oncology",
+          "status": "COMPLETED",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas, MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Institute, University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Virginia Health System",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Virginia Commonwealth University",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Swedish Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutchinson Cancer Center",
+          "status": "COMPLETED",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Providence Sacred Heart Medical Center and Children's Hospital",
+          "status": "RECRUITING",
+          "city": "Spokane",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Summit Cancer Center",
+          "status": "COMPLETED",
+          "city": "Spokane",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwest Cancer Specialists, P.C.",
+          "status": "COMPLETED",
+          "city": "Vancouver",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "Froedtert and Medical College of Wisconsin",
+          "status": "RECRUITING",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "Centre François Baclesse",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "country": "France"
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Insitute de Cancérologie de l'Ouest",
+          "status": "RECRUITING",
+          "city": "Saint-Herblain",
+          "country": "France"
+        },
+        {
+          "facility": "Institute Gustave Roussy",
+          "status": "RECRUITING",
+          "city": "Villejuif",
+          "country": "France"
+        },
+        {
+          "facility": "KEM | Evang. Kliniken Essen-Mitte",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Essen",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Münster, Klinik für Frauenheilkunde und Geburtshilfe",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Münster",
+          "country": "Germany"
+        },
+        {
+          "facility": "Universitätsklinikum Ulm, Frauenheilunde und Geburtshilfe",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Ulm",
+          "country": "Germany"
+        },
+        {
+          "facility": "CRO Aviano",
+          "status": "RECRUITING",
+          "city": "Aviano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Clinico Cannizzaro Catania",
+          "status": "RECRUITING",
+          "city": "Catania",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "status": "RECRUITING",
+          "city": "Milan",
+          "country": "Italy"
+        },
+        {
+          "facility": "Fondazione Pascale Istituto Tumori",
+          "status": "RECRUITING",
+          "city": "Naples",
+          "country": "Italy"
+        },
+        {
+          "facility": "Humanitas University",
+          "status": "RECRUITING",
+          "city": "Pieve Emanuele",
+          "country": "Italy"
+        },
+        {
+          "facility": "Policlinico Gemelli",
+          "status": "RECRUITING",
+          "city": "Roma",
+          "country": "Italy"
+        },
+        {
+          "facility": "Ospedale Mauriziano Torino",
+          "status": "RECRUITING",
+          "city": "Turin",
+          "country": "Italy"
+        },
+        {
+          "facility": "Hospital Clínic de Barcelona",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Puerta de Hierro",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Vall d'Hebron Institute of Oncology (VHIO)",
+          "status": "RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario Ramón y Cajal",
+          "status": "RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Fundacion Instituto Valenciano de Oncologia (IVO)",
+          "status": "RECRUITING",
+          "city": "Valencia",
+          "country": "Spain"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}
