@@ -2,10 +2,12 @@ import type { Glossary, TrialDetail } from '@shared/contract';
 import { describe, expect, it } from 'vitest';
 import { buildDataset, GLOSSARY } from '../build-dataset';
 import { toJsonText } from '../lib/files';
+import { isFredHutchFacility } from '../normalize/sites';
 import { RawStudySchema, type RawStudy } from '../raw/raw-schema';
 import { FIXTURE_SNAPSHOT_DATE, FIXTURES, fixtureSnapshot, normalizeFixture, readFixture } from '../test-fixtures/index';
 import {
   checkAllRecruiting,
+  checkFieldPaths,
   checkGlossary,
   checkManifest,
   checkOrganizationIds,
@@ -86,6 +88,26 @@ describe('record rules', () => {
     expect(brokenRules(check(broken))).toEqual(['R4']);
   });
 
+  it('R1 rejects a Fred Hutch site status the contract does not know, because that status is published', () => {
+    const broken = study();
+    for (const location of broken.protocolSection.contactsLocationsModule.locations) {
+      if (isFredHutchFacility(location.facility ?? '')) location.status = 'PAUSED';
+    }
+    expect(brokenRules(check(broken))).toEqual(['R1']);
+  });
+
+  it('only warns about an unknown status at another site, because other sites are only counted', () => {
+    const changed = study(FIXTURES.phase2And3ManySites);
+    const otherSite = changed.protocolSection.contactsLocationsModule.locations.find(
+      (location) => !isFredHutchFacility(location.facility ?? ''),
+    );
+    if (otherSite === undefined) throw new Error('The fixture has no site other than Fred Hutch.');
+    otherSite.status = 'PAUSED';
+    const result = check(changed, FIXTURES.phase2And3ManySites);
+    expect(result.accepted).toBe(true);
+    expect(result.accepted ? result.warnings.map((warning) => warning.rule) : []).toContain('unknown-site-status');
+  });
+
   it('R5 rejects an intervention that names an arm the study does not list', () => {
     const broken = study();
     const intervention = broken.protocolSection.armsInterventionsModule?.interventions?.[0];
@@ -115,7 +137,8 @@ describe('dataset rules', () => {
 
   it('pass on the fixtures, apart from the trial count', () => {
     const { report } = buildDataset(fixtureSnapshot());
-    expect(report.counts).toEqual({ fetched: 22, trials: 22, rejected: 0 });
+    const count = Object.keys(FIXTURES).length;
+    expect(report.counts).toEqual({ fetched: count, trials: count, rejected: 0 });
     expect(rulesOf(report.errors)).toEqual(['D4']);
   });
 
@@ -170,6 +193,17 @@ describe('dataset rules', () => {
     const phases = GLOSSARY.vocabularies.phase.map((value) => ({ ...value, short: null }));
     const glossary: Glossary = { ...GLOSSARY, vocabularies: { ...GLOSSARY.vocabularies, phase: phases } };
     expect(rulesOf(checkGlossary(trials, glossary))).toEqual(['D6']);
+  });
+
+  it('D6 passes on a snapshot without observational studies, since field paths are checked against the contract', () => {
+    const interventional = trials.filter((trial) => trial.studyType === 'INTERVENTIONAL');
+    expect(interventional.length).toBeLessThan(trials.length);
+    expect(checkGlossary(interventional, GLOSSARY)).toEqual([]);
+  });
+
+  it('D6 fails on a path in shared/fields.ts that names no field of the contract', () => {
+    expect(checkFieldPaths(['design.timePerspective', 'arms.type', 'notes', 'fredHutchSites.status'])).toEqual([]);
+    expect(rulesOf(checkFieldPaths(['design.blinding']))).toEqual(['D6']);
   });
 
   it('D7 fails when two organization names share one id', () => {

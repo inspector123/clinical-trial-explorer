@@ -25,7 +25,9 @@ export function usePlaceMemory(search: string, listShown: boolean): (nctId: stri
     const place = JSON.parse(stored) as Place;
     if (place.search !== window.location.search) return;
     window.scrollTo({ top: place.scrollY, behavior: 'instant' });
-    document.getElementById(cardLinkId(place.nctId))?.focus({ preventScroll: true });
+    // The page above the list can be shorter than before (More filters remounts
+    // closed on phones), so focus may scroll the link into view; it scrolls only if needed.
+    document.getElementById(cardLinkId(place.nctId))?.focus();
   }, [listShown]);
 
   return useCallback((nctId: string) => {

@@ -1,6 +1,7 @@
 'use client';
 
 import type { FacetDefinition } from '@/lib/facets';
+import { formatCount } from '@/lib/format';
 import { FacetChart, type ChartRow } from './FacetChart';
 import styles from './Explorer.module.css';
 
@@ -68,13 +69,22 @@ export function PhaseChart({
   disabled?: boolean;
   onToggle: (id: string) => void;
 }) {
-  const nothingToCount = !loading && rows.every((row) => row.count === 0);
+  // Every trial is in exactly one bar, so the bars add up to the trials that match the other filters.
+  const counted = rows.reduce((sum, row) => sum + (row.count ?? 0), 0);
+  const nothingToCount = !loading && counted === 0;
 
   return (
     <section className={styles.chartSection} aria-labelledby="phase-chart-heading" aria-busy={loading}>
       <h2 id="phase-chart-heading">How far along in testing are these trials?</h2>
       <p className={styles.caption}>
-        Each trial is counted once. Check phases to narrow the list.
+        {loading ? (
+          'Each trial is counted once.'
+        ) : (
+          <>
+            <strong className={styles.total}>{formatCount(counted, 'trial', 'trials')}</strong>, each counted once.
+          </>
+        )}{' '}
+        Check phases to narrow the list.
         {otherFiltersActive && ' Counts include only trials that match your search and other filters.'}
       </p>
       {nothingToCount && (

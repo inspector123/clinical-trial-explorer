@@ -95,6 +95,24 @@ resource "aws_cloudwatch_metric_alarm" "release_build_failed" {
   alarm_actions       = [aws_sns_topic.routine.arn]
 }
 
+# release.sh puts RollbackFailed when it exits while a new release may be live
+# without a passed smoke check: the move back failed, or the build was stopped.
+# Readers may be on a broken release, so this one pages.
+resource "aws_cloudwatch_metric_alarm" "rollback_failed" {
+  alarm_name          = "${local.name}-rollback-failed"
+  alarm_description   = "A release may be live without a passed smoke check. Check the site, then put the previous release ID back (infra/README.md, Roll back)."
+  namespace           = local.metric_namespace
+  metric_name         = "RollbackFailed"
+  dimensions          = { Environment = var.environment }
+  statistic           = "Sum"
+  period              = 60
+  evaluation_periods  = 1
+  comparison_operator = "GreaterThanOrEqualToThreshold"
+  threshold           = 1
+  treat_missing_data  = "notBreaching"
+  alarm_actions       = [aws_sns_topic.urgent.arn]
+}
+
 resource "aws_cloudwatch_metric_alarm" "refresh_dlq" {
   alarm_name          = "${local.name}-refresh-dlq"
   alarm_description   = "The scheduler could not start a release build. The queue message holds the error."

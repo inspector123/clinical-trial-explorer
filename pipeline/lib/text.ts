@@ -97,22 +97,25 @@ export function compareCodeUnits(a: string, b: string): number {
 }
 
 const EXCERPT_MAX_LENGTH = 240;
+const ELLIPSIS = '…';
+
+/** A list item marker at the start of a line: "*", "+", "-", "1." or "1)", with the spaces around it. */
+const LIST_MARKER = /^[ \t]*(?:[*+-]|\d+[.)])[ \t]+/gm;
+
+/** CommonMark lets a backslash escape any ASCII punctuation character, as in "\>" or "\[". */
+const BACKSLASH_ESCAPE = /\\([!-/:-@[-`{-~])/g;
 
 /**
  * A plain-text excerpt of a Markdown text for a card: Markdown escapes and
  * list markers removed, whitespace collapsed to single spaces, and, when the
- * result is longer than 240 characters, cut at the last word boundary that
- * keeps it at 239 characters or fewer, followed by "…".
+ * result is longer than 240 characters, cut at the last space that leaves
+ * room for "…" within those 240 characters.
  */
 export function excerpt(markdown: string): string {
-  const text = markdown
-    .replace(/^[ \t]*(?:[*+-]|\d+[.)])[ \t]+/gm, '')
-    .replace(/\\([!-/:-@[-`{-~])/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim();
+  const text = markdown.replace(LIST_MARKER, '').replace(BACKSLASH_ESCAPE, '$1').replace(/\s+/g, ' ').trim();
   if (text.length <= EXCERPT_MAX_LENGTH) return text;
 
-  const lastSpace = text.lastIndexOf(' ', EXCERPT_MAX_LENGTH - 1);
-  const cutAt = lastSpace > 0 ? lastSpace : EXCERPT_MAX_LENGTH - 1;
-  return `${text.slice(0, cutAt)}…`;
+  const room = EXCERPT_MAX_LENGTH - ELLIPSIS.length;
+  const lastSpace = text.lastIndexOf(' ', room);
+  return `${text.slice(0, lastSpace > 0 ? lastSpace : room)}${ELLIPSIS}`;
 }

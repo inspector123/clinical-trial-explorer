@@ -108,14 +108,33 @@ test('a failed load shows an alert with Try again, and trying again loads the li
   expect(await cards(page).count()).toBeGreaterThan(0);
 });
 
-test('the glossary and the About page have no accessibility violations', async ({ page }) => {
-  await page.goto('glossary/');
+test('a glossary link from a trial page gets focus back after Back', async ({ page }) => {
+  await page.goto('');
+  await waitForList(page);
+  await cards(page).first().getByRole('link').click();
+  const more = page.getByRole('link', { name: /^More about / }).last();
+  const name = (await more.textContent()) ?? '';
+  await more.click();
   await expect(page.getByRole('heading', { level: 1, name: 'Glossary' })).toBeVisible();
-  await expectNoAxeViolations(page);
-  await page.goto('about/');
-  await expect(page.getByRole('heading', { level: 1, name: 'About the data' })).toBeVisible();
-  await expectNoAxeViolations(page);
+  await page.goBack();
+  await expect(page.getByRole('link', { name, exact: true }).last()).toBeFocused();
 });
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  test(`the glossary, About and not-found pages have no accessibility violations in ${colorScheme} mode`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme });
+    await page.goto('glossary/');
+    await expect(page.getByRole('heading', { level: 1, name: 'Glossary' })).toBeVisible();
+    await expectNoAxeViolations(page);
+    await page.goto('about/');
+    await expect(page.getByRole('heading', { level: 1, name: 'About the data' })).toBeVisible();
+    await expectNoAxeViolations(page);
+    const response = await page.goto('no-such-page/');
+    expect(response?.status()).toBe(404);
+    await expect(page.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
+    await expectNoAxeViolations(page);
+  });
+}
 
 test('the overview has no accessibility violations in dark mode', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });

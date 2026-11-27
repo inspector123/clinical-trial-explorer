@@ -58,7 +58,7 @@
     "conditionGroups": {
       "label": "Condition group",
       "short": "A broad group such as lung cancer or leukemia, assigned by this site so similar studies can be found together.",
-      "definition": "A small set of groups made for this site so that studies can be filtered by the kind of condition they study. The groups come from the MeSH terms that the registry assigned to the conditions of a study. Only when the registry assigned none are they taken from the condition names. A study can belong to more than one group, so the group counts add up to more than the number of studies.",
+      "definition": "A small set of groups made for this site so that studies can be filtered by the kind of condition they study. The groups of a study come from two sources together: the MeSH terms that the registry assigned to it, with the broader headings above them, and the words of the conditions the sponsor entered. The registry matches conditions and keywords to MeSH terms automatically, so its terms can add a group that the conditions do not name. A study can belong to more than one group, so the group counts add up to more than the number of studies.",
       "source": {
         "kind": "project",
         "url": null
@@ -66,8 +66,8 @@
     },
     "meshTerms": {
       "label": "MeSH terms",
-      "short": "Standard medical terms the registry matched to the sponsor's condition names.",
-      "definition": "Terms from Medical Subject Headings (MeSH), the vocabulary that the U.S. National Library of Medicine uses to index medical topics. ClinicalTrials.gov matches the condition names of each study to MeSH terms, which gives one name to a disease that sponsors spell in different ways. When no condition name matches, the registry assigns no terms.",
+      "short": "Standard medical terms the registry matched to the sponsor's conditions and keywords.",
+      "definition": "Terms from Medical Subject Headings (MeSH), the vocabulary that the U.S. National Library of Medicine uses to index medical topics. ClinicalTrials.gov matches the conditions and keywords of each study to MeSH terms automatically, which gives one name to a disease that sponsors spell in different ways. When nothing matches, the registry assigns no terms.",
       "source": {
         "kind": "project",
         "url": null
@@ -383,7 +383,7 @@
       {
         "code": "PHASE1_PHASE2",
         "label": "Phase 1/Phase 2",
-        "short": "Phases 1 and 2 in one study: it finds a safe dose, then looks for early signs that the treatment works.",
+        "short": "Phases 1 and 2 in one study: it tests doses for safety, then looks for early signs that the treatment works.",
         "definition": "Trials that are a combination of phases 1 and 2.",
         "source": {
           "kind": "ctgov",
@@ -403,7 +403,7 @@
       {
         "code": "PHASE2_PHASE3",
         "label": "Phase 2/Phase 3",
-        "short": "Phases 2 and 3 in one study: it checks that a treatment works, then compares it in a larger group.",
+        "short": "Phases 2 and 3 in one study: it tests whether a treatment works, then compares it with usual care in more people.",
         "definition": "Trials that are a combination of phases 2 and 3.",
         "source": {
           "kind": "ctgov",
@@ -413,7 +413,7 @@
       {
         "code": "PHASE3",
         "label": "Phase 3",
-        "short": "Larger studies that compare a treatment with the usual care to confirm that it works and is safe.",
+        "short": "Larger studies that compare a treatment with usual care, to test how well it works and how safe it is.",
         "definition": "A phase of research to describe clinical trials that gather more information about a drug's safety and effectiveness by studying different populations and different dosages and by using the drug in combination with other drugs. These studies typically involve more participants.",
         "source": {
           "kind": "ctgov",
@@ -433,7 +433,7 @@
       {
         "code": "NA",
         "label": "Not applicable",
-        "short": "The study does not test a drug, so it has no phase. Examples are studies of devices, procedures or behavior.",
+        "short": "No FDA-defined phase applies to this study, as with many studies of devices, procedures or behavior.",
         "definition": "Describes trials without FDA-defined phases, including trials of devices or behavioral interventions.",
         "source": {
           "kind": "ctgov",
@@ -598,7 +598,7 @@
         "code": "leukemia",
         "label": "Leukemia",
         "short": "Cancers of the blood-forming cells in the bone marrow, such as AML, ALL, CLL and CML.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Leukemia\" (D007938), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions leukemia (or leukaemia), or the abbreviation AML, ALL, CLL or CML.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Leukemia\" (D007938), or to a narrower heading. From its condition text: a condition mentions leukemia (or leukaemia), or the abbreviation AML, ALL, CLL or CML.",
         "source": {
           "kind": "project",
           "url": null
@@ -608,7 +608,7 @@
         "code": "lymphoma",
         "label": "Lymphoma",
         "short": "Cancers that start in lymphocytes, white blood cells of the immune system found in lymph nodes.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Lymphoma\" (D008223), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions lymphoma.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Lymphoma\" (D008223), or to a narrower heading. From its condition text: a condition mentions lymphoma, other than in the gene name \"anaplastic lymphoma kinase\".",
         "source": {
           "kind": "project",
           "url": null
@@ -618,7 +618,7 @@
         "code": "myeloma",
         "label": "Myeloma and plasma cell disorders",
         "short": "Multiple myeloma and related conditions of plasma cells, the white blood cells that make antibodies.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Multiple Myeloma\" (D009101), \"Neoplasms, Plasma Cell\" (D054219) or \"Paraproteinemias\" (D010265), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions myeloma, plasma cell, gammopathy or amyloidosis.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Multiple Myeloma\" (D009101), \"Neoplasms, Plasma Cell\" (D054219) or \"Paraproteinemias\" (D010265), or to a narrower heading. From its condition text: a condition mentions myeloma, plasma cell, gammopathy or amyloidosis.",
         "source": {
           "kind": "project",
           "url": null
@@ -628,7 +628,7 @@
         "code": "mds-mpn",
         "label": "Myelodysplastic and myeloproliferative neoplasms",
         "short": "Bone marrow diseases in which blood cells form abnormally or in excess. Some can turn into leukemia.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Myelodysplastic Syndromes\" (D009190) or \"Myeloproliferative Disorders\" (D009196), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions myelodysplasia, myeloproliferative or myelofibrosis, or the abbreviation MDS or MPN.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Myelodysplastic Syndromes\" (D009190) or \"Myeloproliferative Disorders\" (D009196), or to a narrower heading. From its condition text: a condition mentions myelodysplasia, myeloproliferative or myelofibrosis, or the abbreviation MDS or MPN.",
         "source": {
           "kind": "project",
           "url": null
@@ -638,7 +638,7 @@
         "code": "gvhd",
         "label": "Graft-versus-host disease",
         "short": "A complication of a donor stem cell transplant in which the donor's immune cells attack the patient's body.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Graft vs Host Disease\" (D006086), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions graft versus host (or graft-vs-host), or the abbreviation GVHD.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Graft vs Host Disease\" (D006086), or to a narrower heading. From its condition text: a condition mentions graft versus host (or graft-vs-host), or the abbreviation GVHD.",
         "source": {
           "kind": "project",
           "url": null
@@ -648,7 +648,7 @@
         "code": "breast",
         "label": "Breast cancer",
         "short": "Cancer that starts in the breast.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Breast Neoplasms\" (D001943), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions breast together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Breast Neoplasms\" (D001943) or \"Breast Carcinoma In Situ\" (D000071960), or to a narrower heading. From its condition text: a condition mentions breast together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -658,7 +658,7 @@
         "code": "lung",
         "label": "Lung cancer",
         "short": "Cancer that starts in the lungs, including non-small cell and small cell lung cancer.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Lung Neoplasms\" (D008175), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions lung together with a cancer word, or the abbreviation NSCLC or SCLC. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Lung Neoplasms\" (D008175), or to a narrower heading. From its condition text: a condition mentions lung together with a cancer word, or the abbreviation NSCLC or SCLC. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -668,7 +668,7 @@
         "code": "prostate",
         "label": "Prostate cancer",
         "short": "Cancer that starts in the prostate, a gland below the bladder in men.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Prostatic Neoplasms\" (D011471), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions prostate or prostatic together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Prostatic Neoplasms\" (D011471), or to a narrower heading. From its condition text: a condition mentions prostate or prostatic together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -678,7 +678,7 @@
         "code": "digestive",
         "label": "Digestive system cancers",
         "short": "Cancers of the digestive system, such as colon, rectal, stomach, esophageal, liver and pancreatic cancer.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Digestive System Neoplasms\" (D004067), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions colorectal, colon, rectal, anal, pancreas or pancreatic, liver, hepatocellular, gastric, stomach, esophagus or esophageal, gastrointestinal, GI, biliary or cholangiocarcinoma together with a cancer word, or the abbreviation HCC. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Digestive System Neoplasms\" (D004067) or \"Cholangiocarcinoma\" (D018281), or to a narrower heading. From its condition text: a condition mentions colorectal, colon, rectal, anal, pancreas or pancreatic, liver, hepatocellular, gastric, stomach, esophagus or esophageal, gastrointestinal, GI, biliary, gallbladder or cholangiocarcinoma together with a cancer word, or the abbreviation HCC. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -688,7 +688,7 @@
         "code": "gynecologic",
         "label": "Gynecologic cancers",
         "short": "Cancers of the female reproductive organs, such as ovarian, uterine, endometrial and cervical cancer.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Genital Neoplasms, Female\" (D005833), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions ovary or ovarian, endometrium or endometrial, cervix or cervical, uterus or uterine, fallopian, peritoneal, vulva or vulvar, vagina or vaginal, or female reproductive together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Genital Neoplasms, Female\" (D005833), or to a narrower heading. From its condition text: a condition mentions ovary or ovarian, endometrium or endometrial, cervix or cervical, uterus or uterine, fallopian, peritoneal, vulva or vulvar, vagina or vaginal, or female reproductive together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -698,7 +698,7 @@
         "code": "urologic",
         "label": "Bladder, kidney and urinary tract cancers",
         "short": "Cancers of the bladder, kidneys and the tubes that carry urine.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Urologic Neoplasms\" (D014571), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions bladder, urothelial, renal, kidney, ureter or ureteral together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Urologic Neoplasms\" (D014571) or \"Carcinoma, Transitional Cell\" (D002295), or to a narrower heading. From its condition text: a condition mentions bladder (but not gall bladder), urothelial, renal, kidney, ureter or ureteral together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -708,7 +708,7 @@
         "code": "skin",
         "label": "Melanoma and skin cancers",
         "short": "Melanoma, wherever it starts, and other cancers that start in the skin.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Skin Neoplasms\" (D012878) or \"Melanoma\" (D008545), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions melanoma or Merkel, or skin or cutaneous together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Skin Neoplasms\" (D012878) or \"Melanoma\" (D008545), or to a narrower heading. From its condition text: a condition mentions melanoma or Merkel, or skin or cutaneous together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -717,8 +717,8 @@
       {
         "code": "head-neck",
         "label": "Head and neck cancers",
-        "short": "Cancers of the mouth, throat, voice box, nose, salivary glands or thyroid.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Head and Neck Neoplasms\" (D006258), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions head and neck, oral cavity, oropharynx, larynx, nasopharynx, thyroid or salivary together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "short": "Cancers of the mouth, throat, voice box, nose, salivary glands, thyroid or esophagus.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Head and Neck Neoplasms\" (D006258), or to a narrower heading. From its condition text: a condition mentions head and neck, oral cavity, oropharynx, larynx, nasopharynx, thyroid, salivary, or esophagus or esophageal together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -727,8 +727,8 @@
       {
         "code": "brain-spine",
         "label": "Brain and spinal cord tumors",
-        "short": "Tumors that start in the brain or spinal cord, such as glioma and glioblastoma.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Central Nervous System Neoplasms\" (D016543), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions glioma, glioblastoma, astrocytoma, medulloblastoma or ependymoma, or brain, spinal cord or CNS together with a cancer word. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "short": "Tumors in the brain or spinal cord, including gliomas and cancers that have spread there.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Central Nervous System Neoplasms\" (D016543) or \"Glioma\" (D005910), or to a narrower heading. From its condition text: a condition mentions glioma, glioblastoma, astrocytoma, medulloblastoma or ependymoma, or brain, spinal cord or CNS together with a cancer word, which includes cancer that has spread to the brain. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -738,7 +738,7 @@
         "code": "sarcoma",
         "label": "Sarcoma",
         "short": "Cancers that start in bone or in soft tissues such as muscle, fat and blood vessels.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Sarcoma\" (D012509), or to a narrower heading. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions sarcoma.",
+        "definition": "A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition or keyword to \"Sarcoma\" (D012509), or to a narrower heading. From its condition text: a condition mentions sarcoma, but not carcinosarcoma.",
         "source": {
           "kind": "project",
           "url": null
@@ -747,8 +747,8 @@
       {
         "code": "several-or-unspecified-cancers",
         "label": "Several or unspecified cancers",
-        "short": "Studies open to people with many kinds of cancer, or that do not name one type of cancer.",
-        "definition": "Grouped by MeSH: the registry mapped a condition to \"Neoplasms\" (D009369) or a narrower heading, but to none of the groups above. Grouped from the condition text, only when the registry assigned no MeSH terms: a condition contains a cancer word, and no group above matched. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.",
+        "short": "Cancer studies that name no type covered by the other groups, such as studies open to any solid tumor.",
+        "definition": "No group above matched, and the study is about cancer: the registry assigned \"Neoplasms\" (D009369) or a narrower heading, or a condition contains a cancer word. MeSH also files paraneoplastic syndromes under Neoplasms, so a study whose headings include \"Paraneoplastic Syndromes\" (D010257) counts here only through its condition text. A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta. A condition that says it is non-malignant does not count.",
         "source": {
           "kind": "project",
           "url": null
@@ -758,7 +758,7 @@
         "code": "other-condition",
         "label": "Conditions other than cancer",
         "short": "Studies of conditions that are not cancer, such as infections or memory loss.",
-        "definition": "The registry assigned MeSH terms to the conditions, but none of them is \"Neoplasms\" (D009369), a heading below it, or a heading of the groups above.",
+        "definition": "The registry assigned MeSH terms, no group above matched, and neither the MeSH headings nor the condition text show that the study is about cancer.",
         "source": {
           "kind": "project",
           "url": null
@@ -768,7 +768,7 @@
         "code": "unclassified",
         "label": "Not grouped",
         "short": "No group could be assigned from the conditions listed. These studies are counted here, never hidden.",
-        "definition": "The registry assigned no MeSH terms, and no condition matched the text rule of any group. The conditions are shown as the sponsor entered them.",
+        "definition": "The registry assigned no MeSH terms, no condition matched the text rule of any group, and no condition contains a cancer word. The conditions are shown as the sponsor entered them.",
         "source": {
           "kind": "project",
           "url": null
@@ -778,9 +778,9 @@
     "conditionGroupSource": [
       {
         "code": "mesh",
-        "label": "MeSH terms",
-        "short": "Grouped by the standard medical terms the registry matched to the study's conditions.",
-        "definition": "The registry matched at least one condition of the study to a MeSH term, so the groups come from those terms and the broader headings above them. The condition names are not used.",
+        "label": "MeSH terms and condition text",
+        "short": "Grouped by the registry's standard medical terms and by the words of the sponsor's conditions.",
+        "definition": "The registry assigned MeSH terms to the study, so its groups come from those terms and the broader headings above them, together with the words of its conditions. The definition of each group states both rules.",
         "source": {
           "kind": "project",
           "url": null
@@ -788,9 +788,9 @@
       },
       {
         "code": "text",
-        "label": "Condition text",
-        "short": "The registry matched no standard medical terms, so the groups come from the condition names.",
-        "definition": "The registry assigned no MeSH terms to the study, so the groups come from words in the condition names. The definition of each group states the words it looks for.",
+        "label": "Condition text only",
+        "short": "The registry matched no standard medical terms, so the groups come from the condition names alone.",
+        "definition": "The registry assigned no MeSH terms to the study, so its groups come from the words of its conditions alone. The definition of each group states the words it looks for.",
         "source": {
           "kind": "project",
           "url": null

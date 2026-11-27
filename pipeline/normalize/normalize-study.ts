@@ -33,12 +33,20 @@ import { toAgeLimit } from './ages';
 import { assignConditionGroups } from './condition-groups';
 import { checkDate, checkDay, estimatePassed, toRegistryDate, verificationOverdue } from './dates';
 import { toPhaseCode } from './phase';
-import { countSitesByCountry, mostOpenStatus, toFredHutchSites, type Location } from './sites';
+import {
+  countSitesByCountry,
+  mostOpenStatus,
+  toFredHutchSites,
+  unknownStatusesAtOtherSites,
+  type Location,
+} from './sites';
 
 export interface NormalizedStudy {
   detail: TrialDetail;
   /** HTML entities found in plain-text fields, reported as build warnings. */
   entities: EntityLog;
+  /** Status codes the contract does not know at sites other than Fred Hutch, reported as build warnings. */
+  unknownSiteStatuses: string[];
 }
 
 /** Cleans plain text and records the HTML entities it decodes. */
@@ -126,7 +134,7 @@ export function normalizeStudy(study: RawStudy, snapshotDate: string): Normalize
     firstPosted: checkDay(status.studyFirstPostDateStruct.date),
     hasResults: study.hasResults,
   };
-  return { detail, entities };
+  return { detail, entities, unknownSiteStatuses: unknownStatusesAtOtherSites(locations) };
 }
 
 /** Markdown is kept exactly as the registry wrote it. A blank value counts as missing. */

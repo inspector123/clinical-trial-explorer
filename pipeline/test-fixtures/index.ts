@@ -38,7 +38,7 @@ export const FIXTURES = {
   enrollment9999Unclassified: 'NCT01656603',
   /** Conditions written with the HTML entity &#39;. */
   htmlEntity: 'NCT06922188',
-  /** A keyword encoded twice: "&amp;amp;". */
+  /** A keyword encoded twice: "&amp;amp;". Also lists brain metastases from several cancers. */
   doubleEncodedEntity: 'NCT06253871',
   /** The Fred Hutch site has completed while the study recruits elsewhere. */
   fredHutchSiteCompleted: 'NCT05548296',
@@ -56,10 +56,40 @@ export const FIXTURES = {
   resultsPosted: 'NCT04710576',
   /** A collaborator whose organization type is UNKNOWN. */
   collaboratorClassUnknown: 'NCT06236139',
-  /** A basket trial in six condition groups. */
-  sixConditionGroups: 'NCT05107674',
+  /** A basket trial whose conditions name melanoma, prostate and urothelial cancer among many others. */
+  basketTrial: 'NCT05107674',
   /** An age limit written with the singular "Year". */
   singularYearAge: 'NCT07227571',
+
+  // Condition groups: one fixture for each case the grouping rules must get right.
+  /** A glioma trial that the registry also matched to "Lymphoma, Follicular". */
+  gliomaMatchedToLymphoma: 'NCT05303519',
+  /** A basket trial that includes glioblastoma and medullary thyroid cancer. */
+  basketWithGlioblastoma: 'NCT06814496',
+  /** A B-cell acute lymphoblastic leukemia trial that the registry matched to "Burkitt Lymphoma". */
+  leukemiaMatchedToLymphoma: 'NCT07936266',
+  /** Urothelial carcinoma, which MeSH files under "Carcinoma, Transitional Cell". */
+  urothelialCarcinoma: 'NCT06524544',
+  /** Cholangiocarcinoma, a bile duct cancer. */
+  cholangiocarcinoma: 'NCT07673341',
+  /** Ductal carcinoma in situ of the breast. */
+  ductalCarcinomaInSitu: 'NCT06075953',
+  /** Lists the lung cancers only as "NSCLC" and "SCLC", which the registry did not match. */
+  lungCancerAbbreviations: 'NCT06657222',
+  /** Chronic myeloid leukemia with the registry's real MeSH headings. */
+  chronicMyeloidLeukemia: 'NCT06088888',
+  /** Autoimmune nerve diseases whose MeSH headings include "Paraneoplastic Syndromes". */
+  paraneoplasticHeading: 'NCT07304154',
+  /** The only condition is "Non-Malignant Neoplasm". */
+  nonMalignantNeoplasm: 'NCT04083183',
+  /** Barrett's esophagus and esophageal cancer, which MeSH files under head and neck cancers too. */
+  barrettsEsophagus: 'NCT00288119',
+  /** Lists "Gall Bladder Cancer", a digestive cancer. */
+  gallBladderCancer: 'NCT04585750',
+  /** Lists "Anaplastic Lymphoma Kinase-positive", a gene, not a lymphoma. */
+  anaplasticLymphomaKinase: 'NCT06765109',
+  /** Lists ovarian and peritoneal carcinosarcoma, mixed tumors that are not sarcomas. */
+  carcinosarcoma: 'NCT06580314',
 } as const;
 
 /** The day the fixtures were fetched. Tests use it as the snapshot date, so the data notes stay fixed. */

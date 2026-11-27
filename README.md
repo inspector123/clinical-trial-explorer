@@ -1,6 +1,6 @@
 # Clinical Trial Explorer
 
-A small full-stack system that turns raw ClinicalTrials.gov records into a site for exploring the clinical trials that are recruiting at Fred Hutch in Seattle. It has three parts:
+A small full-stack system that turns raw ClinicalTrials.gov records into a site for exploring the recruiting clinical trials that have a study site at Fred Hutch in Seattle. It has three parts:
 
 1. **A data pipeline** that copies raw study records from the public registry, normalizes them, validates them and writes the JSON files the site reads.
 2. **A static site** (Next.js, exported as plain files) with a chart of the trials by phase, filters, search and one readable page per trial.
@@ -95,7 +95,7 @@ The records nest (a trial has many conditions, arms and sites), and the differen
 
 - **Summary and detail.** `TrialDetail` extends `TrialSummary`. The pipeline builds the detail record first and derives the summary from it, and a validation rule re-reads both files and fails the build if any shared field differs.
 - **Trial to sponsor and collaborators.** Organizations are stored inline as `{ id, name, class }`, where the id is a slug of the exact registry name. Equal names share an id. Different spellings are not merged, because merging "Genentech" into "Hoffmann-La Roche" would assert a relationship the registry does not state.
-- **Trial to conditions.** Three layers: the free text as the sponsor entered it (898 distinct strings), the MeSH terms the registry assigned, and a fixed vocabulary of 18 condition groups used for filtering. A group comes from the registry's MeSH terms and their ancestors. For the 57 trials with no MeSH terms, and only for those, a text rule on the condition strings applies. Each record says which source was used, and three trials that match no rule appear as "Not grouped" instead of being hidden.
+- **Trial to conditions.** Three layers: the free text as the sponsor entered it (898 distinct strings), the MeSH terms the registry matched to the study, and a fixed vocabulary of 18 condition groups used for filtering. A trial's groups are the union of two sources: the registry's MeSH terms with their ancestors, and a text rule on the sponsor's condition strings. Neither source is enough alone. 57 trials have no MeSH terms, and the MeSH tree files some cancers only by tumor type, so a urothelial carcinoma trial would miss the urologic group without the text rule. The registry's term matching is automatic and sometimes adds a group the condition text does not name; the glossary says so. 80 trials are in more than one group, and 4 that match no rule appear as "Not grouped" instead of being hidden.
 - **Trial to arms and interventions.** Each intervention lists the labels of the arms that use it, which is the registry's own link.
 - **Trial to sites.** A trial can have more than 1,200 sites. The detail record keeps the Fred Hutch sites in full and counts the other sites by country. The overall status and the status at the Fred Hutch site are separate fields, because 27 trials are recruiting overall but not at Fred Hutch.
 - **Fields to glossary.** [shared/fields.ts](shared/fields.ts) maps each field to its glossary term and vocabulary. The site takes every label and definition from the glossary through this map, and the pipeline walks the same map to prove that every code in the data has an entry.
@@ -129,7 +129,7 @@ The build is deterministic. It reads no clock, network or environment, so the sa
 
 The chart answers "how far along in testing are these trials?" with one horizontal bar per phase category. I chose phase for three reasons. Every trial is in exactly one category, so the bars add up to the list. The categories are the registry's own vocabulary, so the chart makes no editorial grouping. And phase is the central unfamiliar term, so a definition beside each bar teaches it while the reader looks at the counts.
 
-Each bar is also a checkbox that filters the list. A bar's count is the number of trials that match the search and every other filter, so the sum of the checked bars always equals the number of cards shown. A unit test checks this for every combination of phase selections against the real data. Trials with no phase get their own bars ("No phases", "Observational study"), so the chart never drops a record. The same numbers are available as a table under the chart.
+Each bar is also a checkbox that filters the list. A bar's count is the number of trials that match the search and every other filter, and the chart and the list are computed from the same filter state, so the sum of the checked bars equals the number of cards shown. A unit test checks this for every combination of phase selections against the real data. Trials with no phase get their own bars ("Not applicable", "No phase (observational study)"), so the chart never drops a record. The same numbers are available as a table under the chart.
 
 The chart is HTML and CSS with native checkboxes and no chart library. Each bar needs to be a real control with an accessible name, labels need to wrap on a phone, and the component is short enough to read in one sitting.
 
@@ -140,7 +140,7 @@ I rejected a chart of conditions by phase. A trial with several conditions would
 - **State in the URL.** Search and filters live in the query string, so a view can be shared and the back button undoes the last change. Returning from a trial page restores the scroll position and focuses the link that was opened.
 - **Interaction states.** Loading (a skeleton with the real phase labels), empty results (with one button per filter showing how many trials removing it would restore), load failure (a message by cause and a retry), stale data (a warning when the data is more than 30 days old), and "Not reported" for every missing field.
 - **Terms explained in place.** Definitions are always visible next to the term, with a link to the glossary page. There are no hover tooltips, because they do not work on touch screens.
-- **Accessibility.** WCAG 2.2 AA is the target: landmarks and one h1 per page, skip links, native controls, visible focus, a live region that announces result counts, color never used alone, reduced-motion and forced-colors support, and light and dark themes. Playwright runs axe on every page type in both themes and fails on any violation.
+- **Accessibility.** WCAG 2.2 AA is the target: landmarks and one h1 per page, skip links, native controls, visible focus, a live region that announces result counts, color never used alone, reduced-motion and forced-colors support, and light and dark themes. Playwright runs axe on each page type and fails on any violation. I have not yet done a manual screen reader pass.
 - **Responsive.** One column on a phone with filters in an inline disclosure, and the chart beside the list from 1024 pixels.
 - **Static pages.** Each trial page is generated at build time, so it is complete HTML that works without JavaScript and can be indexed. Markdown from the registry is rendered at build time with raw HTML disabled.
 
@@ -161,13 +161,13 @@ Lighthouse 13.6 in its default mobile mode, run against the local static preview
 
 ## AWS production plan
 
-The plan is in [docs/aws-production-plan.md](docs/aws-production-plan.md), with Terraform in [infra/](infra/). Nothing has been deployed: the Terraform passes `terraform fmt` and `terraform validate` in CI and has never been applied. In short:
+The plan is in [docs/aws-production-plan.md](docs/aws-production-plan.md), with Terraform in [infra/](infra/). Nothing has been deployed: `pnpm infra:check` runs `terraform fmt -check` and `terraform validate`, and the Terraform has never been applied. In short:
 
 - **Hosting:** a private S3 bucket behind CloudFront with origin access control. A small CloudFront Function resolves clean URLs.
 - **Content updates:** a scheduled build fetches the registry twice a day, validates the data, rebuilds the site and uploads it to a new immutable release folder. One pointer write makes the release live, and one pointer write rolls it back.
 - **Backend responsibilities:** ingestion, validation and publication on a schedule. Nothing runs per request, because 345 records that change twice a day do not need an API. The plan names the measurable triggers for adding search, accounts or server rendering.
-- **Permissions:** least-privilege roles for the build, the scheduler and GitHub (through OIDC, with no long-lived keys). No automated role can delete data.
-- **Failure handling:** a failed refresh publishes nothing, so the site keeps serving the last good release with its true data date. The plan lists each failure with its detection, automatic response and operator action.
+- **Permissions:** least-privilege roles for the build, the scheduler and GitHub (through OIDC, with no long-lived keys). No automated role can delete data. The build can overwrite files, so the plan covers that case and its recovery from object versions.
+- **Failure handling:** a refresh that fails its data or build checks publishes nothing, so the site keeps serving the last good release with its true data date. A release that fails the check of the live site is moved back automatically, after being live for up to about three minutes. The plan lists each failure with its detection, automatic response and operator action.
 
 ## Repository layout
 

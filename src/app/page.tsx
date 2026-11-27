@@ -36,7 +36,7 @@ export default function OverviewPage() {
           they are, then narrow the list to the ones worth a closer look.
         </p>
         <p className={styles.definition}>
-          {manifest.cohort.definition} Data from ClinicalTrials.gov as of{' '}
+          <strong>Included:</strong> {manifest.cohort.definition} Data from ClinicalTrials.gov as of{' '}
           {formatDate(dataDate(manifest.source.dataTimestamp))}. <Link href="/about/">About the data</Link>
         </p>
       </div>

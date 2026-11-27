@@ -43,6 +43,13 @@ function querySuffix(querystring) {
 async function handler(event) {
   const request = event.request;
   const uri = request.uri;
+  // A path that starts with // or contains a backslash would turn the redirect
+  // below into a link to another site: browsers read //host and /\host as a
+  // host name. No page of the site has such a path.
+  if (uri.startsWith('//') || uri.indexOf('\\') !== -1) {
+    return { statusCode: 404, statusDescription: 'Not Found' };
+  }
+
   const lastSegment = uri.slice(uri.lastIndexOf('/') + 1);
 
   // A last segment without a dot is a page, not a file: redirect to the slash form.

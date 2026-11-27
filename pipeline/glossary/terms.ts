@@ -72,19 +72,21 @@ export const TERMS: Record<TermKey, GlossaryTerm> = {
     short: 'A broad group such as lung cancer or leukemia, assigned by this site so similar studies can be found together.',
     definition:
       'A small set of groups made for this site so that studies can be filtered by the kind of condition they ' +
-      'study. The groups come from the MeSH terms that the registry assigned to the conditions of a study. Only ' +
-      'when the registry assigned none are they taken from the condition names. A study can belong to more than ' +
-      'one group, so the group counts add up to more than the number of studies.',
+      'study. The groups of a study come from two sources together: the MeSH terms that the registry assigned to ' +
+      'it, with the broader headings above them, and the words of the conditions the sponsor entered. The registry ' +
+      'matches conditions and keywords to MeSH terms automatically, so its terms can add a group that the ' +
+      'conditions do not name. A study can belong to more than one group, so the group counts add up to more than ' +
+      'the number of studies.',
     source: WRITTEN_FOR_PROJECT,
   },
   meshTerms: {
     label: 'MeSH terms',
-    short: "Standard medical terms the registry matched to the sponsor's condition names.",
+    short: "Standard medical terms the registry matched to the sponsor's conditions and keywords.",
     definition:
       'Terms from Medical Subject Headings (MeSH), the vocabulary that the U.S. National Library of Medicine uses ' +
-      'to index medical topics. ClinicalTrials.gov matches the condition names of each study to MeSH terms, which ' +
-      'gives one name to a disease that sponsors spell in different ways. When no condition name matches, the ' +
-      'registry assigns no terms.',
+      'to index medical topics. ClinicalTrials.gov matches the conditions and keywords of each study to MeSH terms ' +
+      'automatically, which gives one name to a disease that sponsors spell in different ways. When nothing ' +
+      'matches, the registry assigns no terms.',
     source: WRITTEN_FOR_PROJECT,
   },
   interventions: {

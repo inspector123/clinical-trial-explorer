@@ -1,6 +1,5 @@
 'use client';
 
-import type { Ref } from 'react';
 import type { TrialSummary } from '@shared/contract';
 import uiStyles from '@/components/ui/ui.module.css';
 import type { CardLabels } from '@/lib/explorer-config';
@@ -18,14 +17,12 @@ export const RESULTS_HEADING_ID = 'results-heading';
  * retry, and the status line that screen readers announce after changes.
  */
 export function ResultsHeading({
-  headingRef,
   loading,
   shown,
   total,
   filtered,
   announcement,
 }: {
-  headingRef?: Ref<HTMLHeadingElement>;
   loading: boolean;
   shown: number;
   total: number;
@@ -38,7 +35,7 @@ export function ResultsHeading({
 
   return (
     <div className={styles.resultsHeader}>
-      <h2 id={RESULTS_HEADING_ID} ref={headingRef} tabIndex={-1}>
+      <h2 id={RESULTS_HEADING_ID} tabIndex={-1}>
         {heading}
       </h2>
       <p className="visually-hidden" role="status">

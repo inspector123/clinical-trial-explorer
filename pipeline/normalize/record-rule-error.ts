@@ -5,8 +5,8 @@
  */
 export class RecordRuleError extends Error {
   constructor(
-    /** R2: the phase list. R3: a date or an age limit. */
-    readonly rule: 'R2' | 'R3',
+    /** R1: a Fred Hutch site status the contract does not know. R2: the phase list. R3: a date or an age limit. */
+    readonly rule: 'R1' | 'R2' | 'R3',
     message: string,
   ) {
     super(message);

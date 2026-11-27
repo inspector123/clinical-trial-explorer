@@ -204,6 +204,7 @@
     "conditionGroups": [
       "leukemia",
       "lymphoma",
+      "myeloma",
       "mds-mpn"
     ],
     "meshTerms": [
@@ -638,7 +639,8 @@
     ],
     "conditionGroups": [
       "lymphoma",
-      "lung"
+      "lung",
+      "prostate"
     ],
     "meshTerms": [
       "Small Cell Lung Carcinoma",
@@ -1430,7 +1432,7 @@
       "Non-Malignant Neoplasm"
     ],
     "conditionGroups": [
-      "several-or-unspecified-cancers"
+      "unclassified"
     ],
     "meshTerms": [],
     "keywords": [],
@@ -2123,7 +2125,8 @@
       "Small Lymphocytic Lymphoma"
     ],
     "conditionGroups": [
-      "leukemia"
+      "leukemia",
+      "lymphoma"
     ],
     "meshTerms": [
       "Leukemia, Lymphocytic, Chronic, B-Cell"
@@ -3577,7 +3580,8 @@
       "Refractory Small Lymphocytic Lymphoma"
     ],
     "conditionGroups": [
-      "leukemia"
+      "leukemia",
+      "lymphoma"
     ],
     "meshTerms": [
       "Leukemia, Lymphocytic, Chronic, B-Cell"
@@ -3931,6 +3935,7 @@
       "Unresectable Mucosal Melanoma"
     ],
     "conditionGroups": [
+      "breast",
       "lung",
       "skin"
     ],
@@ -4007,8 +4012,11 @@
       "lymphoma",
       "breast",
       "lung",
+      "prostate",
       "digestive",
       "gynecologic",
+      "urologic",
+      "skin",
       "head-neck"
     ],
     "meshTerms": [
@@ -4579,7 +4587,8 @@
       "Oligodendroglioma, IDH-Mutant and 1p/19q-Codeleted"
     ],
     "conditionGroups": [
-      "lymphoma"
+      "lymphoma",
+      "brain-spine"
     ],
     "meshTerms": [
       "Glioma",
@@ -5879,7 +5888,8 @@
       "Extrapulmonary Neuroendocrine Carcinoma (EP-NEC)"
     ],
     "conditionGroups": [
-      "lung"
+      "lung",
+      "prostate"
     ],
     "meshTerms": [
       "Small Cell Lung Carcinoma",
@@ -6052,7 +6062,8 @@
       "Astrocytoma, Grade III"
     ],
     "conditionGroups": [
-      "lymphoma"
+      "lymphoma",
+      "brain-spine"
     ],
     "meshTerms": [
       "Astrocytoma",
@@ -7034,6 +7045,7 @@
     "conditionGroups": [
       "breast",
       "lung",
+      "prostate",
       "digestive",
       "gynecologic",
       "head-neck"
@@ -7355,7 +7367,8 @@
     ],
     "conditionGroups": [
       "leukemia",
-      "lymphoma"
+      "lymphoma",
+      "mds-mpn"
     ],
     "meshTerms": [
       "Leukemia, Myeloid, Acute",
@@ -7722,7 +7735,7 @@
       "Ductal Carcinoma in Situ"
     ],
     "conditionGroups": [
-      "several-or-unspecified-cancers"
+      "breast"
     ],
     "meshTerms": [
       "Carcinoma, Intraductal, Noninfiltrating"
@@ -8565,6 +8578,7 @@
       "breast",
       "lung",
       "digestive",
+      "urologic",
       "brain-spine"
     ],
     "meshTerms": [
@@ -8962,7 +8976,8 @@
     ],
     "conditionGroups": [
       "breast",
-      "digestive"
+      "digestive",
+      "head-neck"
     ],
     "meshTerms": [
       "Breast Neoplasms",
@@ -9371,6 +9386,7 @@
     ],
     "conditionGroups": [
       "lung",
+      "digestive",
       "gynecologic",
       "urologic",
       "skin",
@@ -10122,7 +10138,7 @@
       "Unresectable Urothelial Carcinoma"
     ],
     "conditionGroups": [
-      "several-or-unspecified-cancers"
+      "urologic"
     ],
     "meshTerms": [
       "Carcinoma, Transitional Cell"
@@ -11000,6 +11016,7 @@
     ],
     "conditionGroups": [
       "breast",
+      "lung",
       "head-neck"
     ],
     "meshTerms": [
@@ -11882,6 +11899,7 @@
       "breast",
       "lung",
       "prostate",
+      "digestive",
       "gynecologic",
       "urologic",
       "head-neck"
@@ -12254,7 +12272,9 @@
       "lung",
       "gynecologic",
       "urologic",
-      "skin"
+      "skin",
+      "head-neck",
+      "brain-spine"
     ],
     "meshTerms": [
       "Melanoma",
@@ -12319,7 +12339,7 @@
       "Respiratory Syncytial Virus Infection"
     ],
     "conditionGroups": [
-      "other-condition"
+      "several-or-unspecified-cancers"
     ],
     "meshTerms": [
       "Autoimmune Diseases",
@@ -12973,7 +12993,7 @@
       "Tobacco-Related Carcinoma"
     ],
     "conditionGroups": [
-      "other-condition"
+      "several-or-unspecified-cancers"
     ],
     "meshTerms": [
       "Tobacco Use Disorder"
@@ -13808,7 +13828,8 @@
       "Small Lymphocytic Lymphoma"
     ],
     "conditionGroups": [
-      "leukemia"
+      "leukemia",
+      "lymphoma"
     ],
     "meshTerms": [
       "Leukemia, Lymphocytic, Chronic, B-Cell"
@@ -14361,7 +14382,11 @@
       "Medullary Thyroid Carcinoma"
     ],
     "conditionGroups": [
-      "lung"
+      "lung",
+      "prostate",
+      "gynecologic",
+      "skin",
+      "head-neck"
     ],
     "meshTerms": [
       "Small Cell Lung Carcinoma",
@@ -15365,7 +15390,9 @@
       "Metastatic Large Cell Neuroendocrine Carcinoma of the Lung"
     ],
     "conditionGroups": [
-      "several-or-unspecified-cancers"
+      "lung",
+      "prostate",
+      "skin"
     ],
     "meshTerms": [
       "Carcinoma, Neuroendocrine"
@@ -16484,7 +16511,8 @@
       "Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma"
     ],
     "conditionGroups": [
-      "leukemia"
+      "leukemia",
+      "lymphoma"
     ],
     "meshTerms": [
       "Leukemia, Lymphocytic, Chronic, B-Cell"
@@ -16882,8 +16910,11 @@
       "Urethral Squamous Cell Carcinoma"
     ],
     "conditionGroups": [
+      "lung",
       "digestive",
+      "gynecologic",
       "urologic",
+      "skin",
       "head-neck"
     ],
     "meshTerms": [
@@ -17258,7 +17289,8 @@
       "Lymphoblastic Lymphoma"
     ],
     "conditionGroups": [
-      "leukemia"
+      "leukemia",
+      "lymphoma"
     ],
     "meshTerms": [
       "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
@@ -18061,7 +18093,7 @@
       "Multiple Sclerosis"
     ],
     "conditionGroups": [
-      "several-or-unspecified-cancers"
+      "other-condition"
     ],
     "meshTerms": [
       "Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",
@@ -18287,7 +18319,8 @@
       "Esophageal Adenocarcinoma"
     ],
     "conditionGroups": [
-      "digestive"
+      "digestive",
+      "head-neck"
     ],
     "meshTerms": [
       "Stomach Neoplasms",
@@ -18817,7 +18850,8 @@
       "Neuroendocrine Prostate Cancer (NEPC)"
     ],
     "conditionGroups": [
-      "lung"
+      "lung",
+      "prostate"
     ],
     "meshTerms": [
       "Small Cell Lung Carcinoma",
@@ -19901,7 +19935,7 @@
       "Cholangiocarcinoma"
     ],
     "conditionGroups": [
-      "several-or-unspecified-cancers"
+      "digestive"
     ],
     "meshTerms": [
       "Cholangiocarcinoma"
@@ -20469,6 +20503,7 @@
       "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
     ],
     "conditionGroups": [
+      "leukemia",
       "lymphoma"
     ],
     "meshTerms": [

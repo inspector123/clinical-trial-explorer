@@ -1,5 +1,21 @@
 'use client';
 
+/*
+ * The filters live in the URL, and this hook keeps four pieces of state next to it:
+ *
+ * - selection: the checked phases, condition groups and age groups. A click
+ *   changes it at once, so the checkbox never flickers; the URL follows.
+ * - typed: the search box text exactly as typed, trailing space included.
+ * - written: the search text this hook last wrote to the URL. When the URL's
+ *   search text differs from it, the reader went Back or Forward, so the
+ *   box takes the URL's text.
+ * - seenSearch: the URL query string at the last render. When it changes
+ *   without a click from this page (Back, Forward), selection is reset from it.
+ *
+ * The last two are set during render, which is React's documented way to
+ * adjust state when an input changes, and avoids a second render with stale state.
+ */
+
 import { useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { FacetId } from '@/lib/facets';
@@ -29,9 +45,6 @@ function writeUrl(state: FilterState, mode: 'push' | 'replace'): void {
  * without a new entry, so Back undoes the last deliberate change rather than
  * one letter. Next.js documents that the native history methods update
  * useSearchParams; router.push would treat each change as a navigation.
- *
- * Changes show at once from local state; the URL catches up a moment later.
- * When the URL changes on its own (Back, Forward), local state takes its value.
  */
 export function useFilterUrl(optionIds: FacetOptionIds) {
   const fromUrl = parseFilters(useSearchParams().toString(), optionIds);
@@ -39,8 +52,6 @@ export function useFilterUrl(optionIds: FacetOptionIds) {
 
   const [selection, setSelection] = useState<Selection>({ phase: fromUrl.phase, area: fromUrl.area, age: fromUrl.age });
   const [typed, setTyped] = useState(fromUrl.q);
-  // The query the box last wrote to the URL. A query the box wrote itself is
-  // not copied back into it, because that would drop a space just typed.
   const [written, setWritten] = useState(fromUrl.q);
   const [seenSearch, setSeenSearch] = useState(search);
   if (search !== seenSearch) {

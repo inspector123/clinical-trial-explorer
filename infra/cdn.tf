@@ -192,8 +192,8 @@ resource "aws_cloudfront_distribution" "site" {
     }
   }
 
-  # 403 is not mapped on purpose: CloudFront may list the bucket, so S3 sends
-  # 403 only when a permission is broken, and that must show up as an error.
+  # A 403 from S3 is not mapped on purpose: CloudFront may list the bucket, so S3
+  # sends 403 only when a permission is broken, and that must show up as an error.
   custom_error_response {
     error_code            = 404
     response_code         = 404

@@ -1,0 +1,273 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07936266",
+      "briefTitle": "Asciminib and Inotuzumab Ozogamicin for Relapsed or Refractory Philadelphia Chromosome-positive B-cell Acute Lymphoblastic Leukemia (R/R Ph+ B-ALL)",
+      "officialTitle": "A Phase I Open-label, Multicenter Trial of Asciminib (ABL001) Added to Inotuzumab Ozogamicin (Besponsa®) in Patients With Relapsed or Refractory Philadelphia Chromosome-positive B-cell Acute Lymphoblastic Leukemia"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2027-03-31",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-10-27",
+      "studyFirstSubmitQcDate": "2026-11-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Sunil G. Iyer",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Novartis",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multi-center phase 1 open-label study to determine the safety of ABL001 and INO in patients with relapsed or refractory Philadelphia chromosome-positive b-cell acute lymphoblastic leukemia.",
+      "detailedDescription": "This study will test a combination of two drugs for people with Philadelphia chromosome-positive B-cell acute lymphoblastic leukemia (Ph-positive B-ALL), a fast-growing blood cancer. Asciminib is a targeted oral drug that is FDA-approved for chronic myeloid leukemia, but is not FDA-approved for Ph-positive B-ALL. Inotuzumab ozogamicin (also called Besponsa) is an FDA-approved treatment that uses an antibody (a protein) to deliver a small amount of chemotherapy directly to leukemia cells. It is commonly used when leukemia has come back after earlier treatment (relapsed) or has not improved with treatment (refractory). This study aims to find the safest dose of asciminib when it is given together with inotuzumab ozogamicin. The goal is to see whether this combination can provide a more effective and better tolerated treatment option for people whose leukemia has returned or has not responded to previous therapies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
+      ],
+      "keywords": [
+        "B-ALL",
+        "Ph-positive B-ALL",
+        "Asciminib",
+        "Inotuzumab Ozogamicin",
+        "Relapsed or Refractory Philadelphia Chromosome-positive B-cell Acute Lymphoblastic Leukemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Cohort size: 3; maximum number of cohorts: 9",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 45,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Single-Arm",
+          "type": "EXPERIMENTAL",
+          "description": "All participants enrolled to the treatment arm of the study will receive Asciminib in combination with Inotuzumab Ozogamicin.\n\nINO is to be dosed in a fractionated schedule as follows:\n\n* Prior to achieving compositive complete remission (CRc): 0.8 mg/m2 day 1, 0.5 mg/m2 days 8 and 15\n* Once CRc achieved (even if MR3/MR4 not achieved): 0.5 mg/m2 days 1, 8, 15\n\nAsciminib will be administered at a dose of 40, 60, 80, 160, or 200 mg twice daily.",
+          "interventionNames": [
+            "Drug: Asciminib",
+            "Drug: Inotuzumab ozogamicin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Asciminib",
+          "description": "Asciminib is a first-in-class STAMP (Specifically Targeting the ABL Myristoyl Pocket), and is an approved TKI in newly-diagnosed and previously-treated chronic myeloid leukemia (CML). It is a non-chemotherapeutic, oral agent which specifically and potently targets the mutant Philadelphia chromosome driven by t(9;22). Due to its novel mechanism of action as a STAMP, asciminib is active in the setting of mutations in the BCR-ABL ATP-binding pocket including the T315I gatekeeper mutations, which confers resistance to first- and second-generation tyrosine kinase inhibitors (TKIs). Asciminib has not yet been studied in Philadelphia-chromosome positive B-ALL.",
+          "armGroupLabels": [
+            "Single-Arm"
+          ],
+          "otherNames": [
+            "ABL001"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Inotuzumab ozogamicin",
+          "description": "Inotuzumab ozogamicin (INO) is an antibody-drug conjugate which targets CD22, an antigen present in \\>90% of B-ALL cases. INO is FDA approved and a standard-of-care treatment in relapsed/refractory B-ALL. The drug is approved and active in Ph-positive and -negative disease.",
+          "armGroupLabels": [
+            "Single-Arm"
+          ],
+          "otherNames": [
+            "INO",
+            "BESPONSA"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of adverse events",
+          "description": "The safety profile of asciminib added to inotuzumab ozogamicin (INO) will be evaluated by the rates of adverse events categorized by the NCI Common Terminology Criteria for Adverse Events \\[CTCAE\\] v5.0.",
+          "timeFrame": "36 Months"
+        },
+        {
+          "measure": "Maximum Tolerated Dose (MTD) of asciminib",
+          "description": "The MTD of asciminib will be determined using a dose escalation strategy. The MTD is defined as the highest dose that be administered without causing dose-limiting toxicities in 75% of participants.",
+          "timeFrame": "36 Months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Documented and confirmed CD22+ R/R Ph+ B-ALL according to the World Health Organization (WHO) classification\n\n   * Relapsed ALL is defined as the detection of ≥ 5% blasts in the bone marrow with or without non-central nervous system (CNS) extramedullary disease\n   * Refractory ALL is defined as the failure to obtain a CRc after at least two courses of intensive induction or immunotherapy such as blinatumomab, or to CAR-T cells. Persistent MRD without ≥ 5% blasts in the bone marrow will not be sufficient for inclusion\n2. Disease must be positive for Ph (p190 or p210 transcript) by cytogenetics or PCR\n3. Disease must be positive for CD22, defined as any percentage of leukemic blasts expressing CD22\n4. Disease must be positive for t(9;22) by Cytogenetics and FISH. Subjects with complex translocations resulting in BCR::ABL1 fusion protein are eligible.\n5. BCR-ABL mutational panel performed within 90 days prior to start of treatment, including the following 4 mutations: T315I and M244V, A337V, or F359C/I/V mutations. Specific panel may be determined per institution, however must include all aforementioned mutations. Note: T315I mutated patients are only eligible once Dose Level 3 is open to enrollment\n6. Subject must have recovered (no worse than Grade 1 severity) from effects of all previous treatments.\n7. Able to provide informed consent\n8. Age ≥18 years of age\n9. Eastern Cooperative Oncology Group (ECOG) performance score of 0 to 2 or Karnofsky ≥60%\n10. Adequate organ function defined by the following parameters:\n\n    * Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 2.5x the upper limit of normal (ULN)\n    * Total bilirubin ≤1.5x the ULN unless due to known Gilbert's disease or hemolysis due to blood transfusion\n    * For patients with Gilbert's disease: total bilirubin ≤ 3x the ULN\n    * Calculated glomerular filtration rate (GFR) of ≥ 15 mL/min/1.73 m2\n11. Female patients of childbearing potential must not be nursing or planning to become pregnant\n12. Female patients of childbearing potential require a negative urine or serum pregnancy test within 30 days of study therapy.\n13. Female patients of childbearing potential must be willing to use at least 1 method of highly effective contraception during the study until 8 months after last dose of inotuzumab ozogamicin, or 1 week after the last dose of asciminib, whichever is later.\n14. Male patients who are sexually active must be willing to use condoms and refrain from sperm donation during the study until 5 months after last dose of inotuzumab ozogamicin\n15. Willing to provide pretreatment bone marrow aspirate and biopsies samples as well as subsequent bone marrow aspirate and biopsies samples during the study.\n\nExclusion Criteria:\n\n1. Presence of severe and/or uncontrollable concurrent medical disease that in the opinion of the investigator could cause unacceptable safety risks or compromise compliance with the protocol (e.g. uncontrolled diabetes, active or uncontrolled infection)\n2. All prior Philadelphia chromosome-directed TKI therapy must be discontinued at least five days prior to study entry; corticosteroids and hydroxyurea are permitted during this period\n3. Treatment with chemotherapy, radiotherapy, or biologic therapy within 3 weeks prior to treatment Note: Hydroxyurea or corticosteroids is permitted; Previous treatment with ≥1 BCR-ABL-directed TKI\n4. Prior allogeneic stem cell transplant \\< 90 days prior to anticipated treatment start\n5. Patients with active GVHD (graft versus host disease) and/or receiving immunosuppressive drugs for GVHD\n6. Patients receiving calcineurin inhibitors \\< 4 weeks prior to anticipated treatment start\n7. Ph-directed TKI within 5 days of treatment start\n8. Prior exposure to INO\n9. Prior exposure to asciminib\n10. The presence of mixed phenotype acute leukemia or CML in lymphoid blast phase\n11. Presence of BCR-ABL1 M244V, A337V, or F359C/I/V mutations other n-lobe known to confer clinical resistance to asciminib as detected by ABL1 kinase mutational panel\n12. Patients with T315I mutation as detected by ABL1 kinase mutational panel are excluded from asciminib dose levels lower than 200mg BID\n13. Clinical suspicion for active CNS involvement by ALL; previously treated CNS involvement is allowed\n14. Second malignancy requiring treatment within 6 months of study enrollment, with the exception of non-melanoma skin cancers or cancers requiring hormonal therapy only\n15. Active, uncontrolled infection\n16. Human immunodeficiency virus (HIV) not controlled by standard therapy\n17. Active hepatitis B or C infection. Participants whose infections are controlled with antiviral therapy are allowed.\n18. Patients with end stage renal disease requiring dialysis",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Miami Sylvester Comprehensive Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago Comprehensive Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Irving Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Washington Fred Hutchinson Comprehensive Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002051",
+          "term": "Burkitt Lymphoma"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020031",
+          "term": "Epstein-Barr Virus Infections"
+        },
+        {
+          "id": "D006566",
+          "term": "Herpesviridae Infections"
+        },
+        {
+          "id": "D004266",
+          "term": "DNA Virus Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014412",
+          "term": "Tumor Virus Infections"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

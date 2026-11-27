@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "cohort": {
-    "title": "Studies recruiting at Fred Hutch",
-    "definition": "Every study on ClinicalTrials.gov whose overall status is Recruiting and that lists at least one study site whose name contains \"Fred Hutch\" or \"Fred Hutchinson\"."
+    "title": "Recruiting studies with a site at Fred Hutch",
+    "definition": "This is every study on ClinicalTrials.gov whose overall status is Recruiting and that lists at least one study site whose name contains “Fred Hutch” or “Fred Hutchinson”."
   },
   "source": {
     "endpoint": "https://clinicaltrials.gov/api/v2/studies",
@@ -28,13 +28,13 @@
   "files": [
     {
       "path": "glossary.json",
-      "bytes": 82032,
-      "sha256": "ee1707fb1707caaadce4dfeb3037c59e0d1e45d7315da2675c2ece184b5de29e"
+      "bytes": 83543,
+      "sha256": "e107033219d20e492d20e44013e7aaa7d84e1a8ffb6782891ed25a84f5e99670"
     },
     {
       "path": "trials.json",
-      "bytes": 600538,
-      "sha256": "ee043c776229540b6f8509e4cdc5f7c3371962d9712b880f57164da4e729de05"
+      "bytes": 601065,
+      "sha256": "4aeaa12212df9c51689a2710648e3a1e855706b65caf49087d801f2538f6c801"
     },
     {
       "path": "trials/NCT00288119.json",
@@ -53,8 +53,8 @@
     },
     {
       "path": "trials/NCT01351545.json",
-      "bytes": 6754,
-      "sha256": "9a28331de84b03b3b5a64e8ec64346322a908095e367c5223a462c5703102ae1"
+      "bytes": 6769,
+      "sha256": "42d25990c446716377e263510865bacbbb5011e1c6e27a44437cf2ab27576dc9"
     },
     {
       "path": "trials/NCT01656603.json",
@@ -88,8 +88,8 @@
     },
     {
       "path": "trials/NCT03460977.json",
-      "bytes": 12970,
-      "sha256": "72b65d15e9c3482a3d635a64f13d3a8476718a88b3a004d8a529f2f73140fe31"
+      "bytes": 12986,
+      "sha256": "270d37af9dbd9a7b1ceb09dc84e9ca27a841ab84e1c7021c5f16781d9889b77b"
     },
     {
       "path": "trials/NCT03486873.json",
@@ -153,8 +153,8 @@
     },
     {
       "path": "trials/NCT04083183.json",
-      "bytes": 16272,
-      "sha256": "afa3dae7434e42115245c53cbfa8575231d88c5110a01e0927526cb5f6833b10"
+      "bytes": 16254,
+      "sha256": "880c681c2829e1b8f7154aee0252c544f0ab6147c1c26b6ff530a478b8a21370"
     },
     {
       "path": "trials/NCT04098445.json",
@@ -208,8 +208,8 @@
     },
     {
       "path": "trials/NCT04269902.json",
-      "bytes": 22277,
-      "sha256": "e6fb8fdbdc07b67d9c95c527efe79741f801c35e366948fd5a137748765ac53d"
+      "bytes": 22293,
+      "sha256": "7a23bf20b1b933476b14bd0b90c3298e52f01d84f7eacc370aa023d9f7489e4f"
     },
     {
       "path": "trials/NCT04282187.json",
@@ -323,8 +323,8 @@
     },
     {
       "path": "trials/NCT04941716.json",
-      "bytes": 13981,
-      "sha256": "2f2e239b5207bbfc95b03e81c48c4c58ce292a2961b7add3958b9c8ca5e13fc1"
+      "bytes": 13997,
+      "sha256": "9b490c026a6dfdcb52727210504123a22b7ea045fd99722581dc1c2c86423372"
     },
     {
       "path": "trials/NCT05006716.json",
@@ -353,13 +353,13 @@
     },
     {
       "path": "trials/NCT05098210.json",
-      "bytes": 26070,
-      "sha256": "aad33d9b51c004af8162aa72bc41502da2cd72c438b6d0aa9d73675b641b60cc"
+      "bytes": 26084,
+      "sha256": "cc75691f7cd4ead8ebb37a84eaa2a1c58ed5fdf1785f9796822c54fc48602404"
     },
     {
       "path": "trials/NCT05107674.json",
-      "bytes": 18654,
-      "sha256": "d8b0866e3f19ab0b7128516a564557fa24eda7d166d474d6588ec675cc5a0f77"
+      "bytes": 18698,
+      "sha256": "169a0e5ffbff372ae57416d0bbc6f268f80a19ed097234c9809f3e9b359a388c"
     },
     {
       "path": "trials/NCT05112601.json",
@@ -403,8 +403,8 @@
     },
     {
       "path": "trials/NCT05303519.json",
-      "bytes": 17245,
-      "sha256": "111e4ab8c22598f98f788cc6091c74deeb96a34ca4a9f757fac42aaca1ddba8a"
+      "bytes": 17264,
+      "sha256": "6659a9d937202ed372d1b8398f3cbcb160d91902829449cf1b33736fc12fca6f"
     },
     {
       "path": "trials/NCT05358379.json",
@@ -508,8 +508,8 @@
     },
     {
       "path": "trials/NCT05652686.json",
-      "bytes": 10745,
-      "sha256": "8088e01c097da21dab6855b25c99282c5ab2125d73641a3480525ce20321773a"
+      "bytes": 10761,
+      "sha256": "962abc071d7efa2664b8641f93955a4b241ba3d086d020051fc4be46adf1aa81"
     },
     {
       "path": "trials/NCT05687110.json",
@@ -523,8 +523,8 @@
     },
     {
       "path": "trials/NCT05765812.json",
-      "bytes": 14277,
-      "sha256": "505f5a5936e561a9bdefc2349a0f9b9dee0acb44f976b8ba91eab3def7840e8d"
+      "bytes": 14296,
+      "sha256": "9cf33131335296a6a00497d784473a01867d56b743ecbeba6fa8541acbb7791c"
     },
     {
       "path": "trials/NCT05786924.json",
@@ -608,8 +608,8 @@
     },
     {
       "path": "trials/NCT05983432.json",
-      "bytes": 21061,
-      "sha256": "468dd1bb9fa5bba8c63dd760f976987a0733500612d56d2a345fcdcfb478d47c"
+      "bytes": 21077,
+      "sha256": "140271097259ea19b9c9907a8ad33b49e24c7ebbb9f01e5ebd43eee2c47c142a"
     },
     {
       "path": "trials/NCT05996627.json",
@@ -633,8 +633,8 @@
     },
     {
       "path": "trials/NCT06034275.json",
-      "bytes": 5664,
-      "sha256": "1241ff0147dfa6984bbbe356f8e5e3ed5b6a8adc1d6a726af702c0fd42ffaa87"
+      "bytes": 5679,
+      "sha256": "a5db3f7b5ca6a3bd70ccecadb7912a81298b71aca57d61520871d51a1062025f"
     },
     {
       "path": "trials/NCT06039371.json",
@@ -663,8 +663,8 @@
     },
     {
       "path": "trials/NCT06075953.json",
-      "bytes": 14509,
-      "sha256": "1dda3e6a48ef441545a82e78cb08d703b594ed2ba5287be68412009165864613"
+      "bytes": 14485,
+      "sha256": "164144dc89544a1a03a9ad574d3177028ea70cba883f2a0f2a0a5f7356933cd3"
     },
     {
       "path": "trials/NCT06084416.json",
@@ -733,8 +733,8 @@
     },
     {
       "path": "trials/NCT06253871.json",
-      "bytes": 10945,
-      "sha256": "4829635c967dcf04f0168c715cc5e01a64080cdd1cd6635cd3edb8d5377dc0e1"
+      "bytes": 10961,
+      "sha256": "8cb7f4fd3fd22c3f24a43651166fba0121e0952878b07376a4f1fb3c18c5794b"
     },
     {
       "path": "trials/NCT06265727.json",
@@ -768,8 +768,8 @@
     },
     {
       "path": "trials/NCT06324357.json",
-      "bytes": 15055,
-      "sha256": "c5e8b2544cab65793d76b93a8eae13ef7af94bb64be39aa316bfc385028ba684"
+      "bytes": 15072,
+      "sha256": "cf49bcb112c3de75d90c8140bef88ceba51233f22790f9d6d57e1d142cecc25b"
     },
     {
       "path": "trials/NCT06343402.json",
@@ -803,8 +803,8 @@
     },
     {
       "path": "trials/NCT06444815.json",
-      "bytes": 8377,
-      "sha256": "62be36c30a3d4832030a2e37670c0516c6d455a609be6313cb06bdfa45d5f087"
+      "bytes": 8394,
+      "sha256": "5d8c40914f09a3b9e3ec505f2fedc65e863781811e44c6339aea195fe68136a2"
     },
     {
       "path": "trials/NCT06445062.json",
@@ -863,8 +863,8 @@
     },
     {
       "path": "trials/NCT06524544.json",
-      "bytes": 24592,
-      "sha256": "e824a266e315b9f0662964f6ed7c5dd8c0f4aed6ba830caa05ce96e6b5412377"
+      "bytes": 24570,
+      "sha256": "4b35f7f8d0a5e53c56c5d7182fcd122b6412e02544d1ded66c0de6b1f0604e1c"
     },
     {
       "path": "trials/NCT06525298.json",
@@ -938,8 +938,8 @@
     },
     {
       "path": "trials/NCT06657222.json",
-      "bytes": 7543,
-      "sha256": "c8aa097953b7a10f0c5c1c726f97880999e239760784419fd20fdf6e20170a1b"
+      "bytes": 7555,
+      "sha256": "65c682dd73df09478355bbb460b9987934d5953aaf8bfc58903aafc5b9a17533"
     },
     {
       "path": "trials/NCT06662786.json",
@@ -1013,8 +1013,8 @@
     },
     {
       "path": "trials/NCT06778863.json",
-      "bytes": 6595,
-      "sha256": "5958bf64aa355a36556de7e2d1dffbe06ab777acaec7d1fcc60232c2997651f2"
+      "bytes": 6612,
+      "sha256": "3e021277052a61a8d26b9c16235dcee8fa47998895fb19a8b835e1870d270976"
     },
     {
       "path": "trials/NCT06780670.json",
@@ -1043,13 +1043,13 @@
     },
     {
       "path": "trials/NCT06814496.json",
-      "bytes": 24663,
-      "sha256": "d00e9e36dd3b710645362f97648ddb2369b41a8f864d022619f3273b0d354be0"
+      "bytes": 24699,
+      "sha256": "74bc6c4e8f608e203a8fc1502cfbd76d237e60bfe594bc893d3c68e451a7cbe6"
     },
     {
       "path": "trials/NCT06817889.json",
-      "bytes": 11334,
-      "sha256": "eaa0b8ef582df12fde86375f0ff3078ef01ff743e5c67e120872ee34ce63d2c6"
+      "bytes": 11349,
+      "sha256": "9333625373fe50866afbc9e42573df22f32d23a6253009a5abd6855e83a2108f"
     },
     {
       "path": "trials/NCT06822530.json",
@@ -1103,8 +1103,8 @@
     },
     {
       "path": "trials/NCT06909500.json",
-      "bytes": 8119,
-      "sha256": "185c13d5ad5828c7dc0d7f8b920be6aaa6c261f5caad204df02d3fa7bc2008c9"
+      "bytes": 8134,
+      "sha256": "36e3d79533513dd145dd7eb3be7034f6b784dbf3783e104cdaa4bc39e8183857"
     },
     {
       "path": "trials/NCT06917079.json",
@@ -1173,8 +1173,8 @@
     },
     {
       "path": "trials/NCT06973187.json",
-      "bytes": 7141,
-      "sha256": "dd7845c58d2184d1c7f6a811e20f57db6dbbb81f1401a097a59e1bfd1eadd9e4"
+      "bytes": 7157,
+      "sha256": "bb3d7ae296aa6a2486a12ebb8e4ff54f608e4e5af985aa92560605dc5705f5bd"
     },
     {
       "path": "trials/NCT06975293.json",
@@ -1218,8 +1218,8 @@
     },
     {
       "path": "trials/NCT07006727.json",
-      "bytes": 9810,
-      "sha256": "71c11c5c2148ca982cadd83fa502c318c694dccb5c3ba8679a0d2c00e1fd17b7"
+      "bytes": 9874,
+      "sha256": "21e942bec0abf87e822aeea1ddd266d1a1ba12fb4f197797fa44db13a0b0c1c6"
     },
     {
       "path": "trials/NCT07007559.json",
@@ -1298,8 +1298,8 @@
     },
     {
       "path": "trials/NCT07080242.json",
-      "bytes": 8094,
-      "sha256": "1737e64f346e26b254028e8bad44da95d09479decb2a18ec7b931694d790f4c4"
+      "bytes": 8096,
+      "sha256": "3ec6ea130c371b3043d97080f6e85cca81506cfea2d97d04ba23b5a2cf10a50a"
     },
     {
       "path": "trials/NCT07082920.json",
@@ -1403,8 +1403,8 @@
     },
     {
       "path": "trials/NCT07194980.json",
-      "bytes": 15872,
-      "sha256": "2ec09e7897b78e03e14275c14edfa51d6e39e70f3895b5f66adbae42a398a62a"
+      "bytes": 15888,
+      "sha256": "fcc2b0fdc500cb9c15a80fb81b1444ff60d7ecceffbf95d4f8e4e19db0544053"
     },
     {
       "path": "trials/NCT07198074.json",
@@ -1438,8 +1438,8 @@
     },
     {
       "path": "trials/NCT07217171.json",
-      "bytes": 10118,
-      "sha256": "79867687c53b25c96eba464575e14f49459c70d98775e420238d214098c3a898"
+      "bytes": 10161,
+      "sha256": "46db5d39dd0a2f6cda0df3ed4e4dd47721b194b2ed972b5830032a59210fdf5c"
     },
     {
       "path": "trials/NCT07220187.json",
@@ -1468,8 +1468,8 @@
     },
     {
       "path": "trials/NCT07224100.json",
-      "bytes": 20669,
-      "sha256": "9f8b91cfdc185208b33734166cf9ee39f545441c760265665b7462d64f16f96c"
+      "bytes": 20685,
+      "sha256": "5d267b96a9a7e2ac87bffbda9e1a6b4c4014537c376dcaa0c882a2756b346bbc"
     },
     {
       "path": "trials/NCT07225127.json",
@@ -1538,8 +1538,8 @@
     },
     {
       "path": "trials/NCT07304154.json",
-      "bytes": 13285,
-      "sha256": "1c751a8d872061d1cd09adb42877b3cae1ab9ad2936d6965dce33e2e8ca59637"
+      "bytes": 13270,
+      "sha256": "09977c32f6ce200b65a16866364cdb1bff1b8bf1a3ed63c1efd35f0db160af8e"
     },
     {
       "path": "trials/NCT07322341.json",
@@ -1558,8 +1558,8 @@
     },
     {
       "path": "trials/NCT07392892.json",
-      "bytes": 7715,
-      "sha256": "93f7957d95bb272e7a8e33abf3bef6131cf6a2426a9f2603fb1d1c363eb06778"
+      "bytes": 7732,
+      "sha256": "ea2f6aea727d5b6f8fb2e97fdeb804d68709057602ccc7becc502b8852e15d37"
     },
     {
       "path": "trials/NCT07396584.json",
@@ -1603,8 +1603,8 @@
     },
     {
       "path": "trials/NCT07488923.json",
-      "bytes": 8215,
-      "sha256": "e4a7506cc54ea95a0997647c2534f8ad5973fd8ee689f754d212e6674acd81d8"
+      "bytes": 8231,
+      "sha256": "bbf3688f8418d92978fd767f031896510a003a97e9d44222900044700307768e"
     },
     {
       "path": "trials/NCT07489066.json",
@@ -1698,8 +1698,8 @@
     },
     {
       "path": "trials/NCT07673341.json",
-      "bytes": 8426,
-      "sha256": "ed6b537cc9dfe59fb8d9710831533512c31a992015685409620747a4b1cd888e"
+      "bytes": 8405,
+      "sha256": "ac8104c77ad6231bd7d383e77020c81e5de0e91733d7649e55a71110540f07cf"
     },
     {
       "path": "trials/NCT07684170.json",
@@ -1753,8 +1753,8 @@
     },
     {
       "path": "trials/NCT07936266.json",
-      "bytes": 11004,
-      "sha256": "0ff0d8c06e64a315697fc572fa7322184dbbba437f284c7dd19b7df2792771a8"
+      "bytes": 11020,
+      "sha256": "3b82829dc36607a9a365c73e6b8611b1c7f3fad37d59fae4cc8370d5aa6190fd"
     },
     {
       "path": "trials/NCT07945821.json",

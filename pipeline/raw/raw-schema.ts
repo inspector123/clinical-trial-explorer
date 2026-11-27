@@ -131,10 +131,12 @@ const MeshTermSchema = z.object({ id: z.string().min(1), term: RequiredText });
  * A location row. Facility, city, state, country and status are the only
  * location fields fetched. Every row needs a city and a country, because the
  * site counts all sites by country and shows the city of each Fred Hutch site.
+ * The status is checked against the contract only for Fred Hutch sites, the
+ * only rows whose status is published (pipeline/normalize/sites.ts).
  */
 const LocationSchema = z.object({
   facility: z.string().optional(),
-  status: SiteStatusSchema.optional(),
+  status: z.string().optional(),
   city: RequiredText,
   state: z.string().optional(),
   country: RequiredText,

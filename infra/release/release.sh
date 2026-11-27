@@ -19,8 +19,13 @@
 #    8. move the release pointer
 #    9. check the public site, and move the pointer back if anything fails
 #   10. publish the 404 page and put the success metrics
-# Readers see nothing of a new release before step 8. A failure before step 8
-# leaves the live release untouched; a failure in step 9 puts it back.
+# Readers see nothing of a new release before step 8. Steps 3 to 5 check the
+# data and the build and step 7 checks the upload, all before the pointer moves;
+# a failure there leaves the live release untouched. Step 9 checks the release
+# after it went live, which takes up to about three minutes, and moves the
+# pointer back if anything fails. If that move back fails, or the build is
+# stopped while the release is unchecked, the exit trap puts RollbackFailed,
+# which pages.
 #
 # Environment, set on the CodeBuild project:
 #   ENVIRONMENT         staging or production; the dimension of the metrics
@@ -30,7 +35,9 @@
 #   SITE_URL            https://<hostname>, for the smoke check
 #   SNAPSHOT_SOURCE     fetch (scheduled refresh) or live (code deploy)
 #   ALLOW_LARGE_CHANGE  true lets this build publish a record count outside
-#                       80 to 150 percent of the live release
+#                       80 to 150 percent of the live release. The pipeline's
+#                       own bounds (276 to 690 trials, pipeline/config.ts) still
+#                       apply; only a reviewed commit changes those.
 #   CODEBUILD_RESOLVED_SOURCE_VERSION  the commit being built, set by CodeBuild
 
 set -euo pipefail
@@ -56,7 +63,9 @@ release_id="$(date -u +%Y%m%dT%H%M%SZ)-${git_sha:0:7}"
 readonly release_id
 work_dir="$(mktemp -d)"
 readonly work_dir
-trap 'rm -rf "$work_dir"' EXIT
+# True from just before the pointer moves until the smoke check has passed or
+# the previous release is back; on_exit reads it.
+unchecked_release_live=false
 
 # Set by step 1.
 live_id=""
@@ -77,6 +86,26 @@ fail() {
   printf '[release] FAILED: %s\n' "$*" >&2
   exit 1
 }
+
+# Runs on every exit. While a new release may be live without a passed smoke
+# check, an exit means the move back failed or the build was stopped, so it puts
+# RollbackFailed, whose alarm pages. A SIGKILL ends the shell without running it.
+on_exit() {
+  local status=$? current=""
+  if [ "$unchecked_release_live" = "true" ]; then
+    current="$(get_pointer)" || current=""
+    # Someone else moved the pointer away from this release: nothing to report.
+    if [ "$current" = "$release_id" ] || [ -z "$current" ]; then
+      printf '[release] release %s may be live without a passed smoke check\n' "$release_id" >&2
+      put_metric RollbackFailed || true
+    fi
+  fi
+  rm -rf "$work_dir"
+  exit "$status"
+}
+trap on_exit EXIT
+trap 'exit 143' TERM
+trap 'exit 130' INT
 
 require_count() {
   [[ "$2" =~ ^[0-9]+$ ]] || fail "$1 is '$2', not a number"
@@ -192,7 +221,10 @@ build_data() {
 }
 
 # Step 4. A refresh that loses or gains many trials at once is more likely an
-# upstream problem than news, so it waits for a person to read the report.
+# upstream problem than news, so it waits for a person to read the report. This
+# gate is relative to the live release and ALLOW_LARGE_CHANGE overrides it. The
+# pipeline's absolute bounds in step 3 have no override: moving them takes a
+# reviewed commit, so a change that large gets a second person's review.
 check_record_count() {
   if [ "$live_id" = "$NO_RELEASE" ]; then
     return
@@ -284,10 +316,13 @@ move_pointer() {
   flip "$live_id" "$release_id"
 }
 
-# Step 9. Check the site the way a reader reaches it: DNS, CloudFront, the
-# function and the new prefix. Edges pick up the pointer within seconds, so
-# first wait until /release.json shows the new ID. This function returns a
-# status instead of exiting, so that the caller can put the previous release back.
+# Step 9. Check the site the way a reader reaches it. It runs after the pointer
+# moved because it is the only check that exercises DNS, TLS, AWS WAF, the
+# function and the pointer together. Edges pick up the pointer within seconds,
+# so it first waits up to 2 minutes for /release.json to show the new ID, then
+# makes five requests of up to 10 seconds each: a release that fails is live for
+# up to about three minutes. This function returns a status instead of exiting,
+# so that the caller can put the previous release back.
 smoke_check() {
   local deadline served trial_path
   deadline=$((SECONDS + SMOKE_CHECK_TIMEOUT_SECONDS))
@@ -355,12 +390,15 @@ main() {
   build_site
   upload_release
   verify_upload
+  unchecked_release_live=true
   move_pointer
   if ! smoke_check; then
     log "smoke check failed; putting $live_id back"
     flip "$release_id" "$live_id"
+    unchecked_release_live=false
     fail "release $release_id failed its smoke check, and $live_id is live again"
   fi
+  unchecked_release_live=false
   finish_release
 }
 

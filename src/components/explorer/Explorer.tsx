@@ -1,6 +1,6 @@
 'use client';
 
-import { useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useMemo, type ReactNode } from 'react';
 import type { ExplorerConfig } from '@/lib/explorer-config';
 import type { FacetId } from '@/lib/facets';
 import {
@@ -23,45 +23,20 @@ import { EmptyState, LoadingCards, ResultsHeading, RESULTS_HEADING_ID, TrialList
 import { SearchForm } from './SearchForm';
 import { DataWarningBanner, LoadError } from './StatusPanel';
 import { useFilterUrl } from './useFilterUrl';
+import { useFocusAfterChange } from './useFocusAfterChange';
 import { usePlaceMemory } from './usePlaceMemory';
+import { useResultAnnouncement } from './useResultAnnouncement';
 import { useTrialData } from './useTrialData';
 import styles from './Explorer.module.css';
-
-const ANNOUNCE_DELAY_MS = 500;
-
-/**
- * The words the status region gives screen readers: set 500 ms after the
- * reader's last change, so a burst of changes is announced once, and never
- * on first load, when the heading already says how many trials there are.
- */
-function useResultAnnouncement(message: string | null, view: string): string {
-  const [announcement, setAnnouncement] = useState('');
-  const firstLoadSeen = useRef(false);
-
-  useEffect(() => {
-    if (message === null) return;
-    if (!firstLoadSeen.current) {
-      firstLoadSeen.current = true;
-      return;
-    }
-    const timer = window.setTimeout(() => {
-      // A repeated message gets a trailing no-break space, so the region changes and is announced again.
-      setAnnouncement((previous) => (previous === message ? `${message}\u00a0` : message));
-    }, ANNOUNCE_DELAY_MS);
-    return () => window.clearTimeout(timer);
-  }, [message, view]);
-
-  return announcement;
-}
 
 /**
  * The overview's interactive part: search, the phase chart, the condition
  * and age filters, and the list. The chart and the list are both computed
- * here from the one array in trials.json, so a count always equals the
- * number of records behind it.
+ * here from the one array in trials.json and the same filter value, so a
+ * count always equals the number of records behind it.
  */
 export function Explorer({ config }: { config: ExplorerConfig }) {
-  const { facets, labels, total } = config;
+  const { facets, labels } = config;
   const optionIds = useMemo<FacetOptionIds>(
     () => ({
       phase: facets.phase.options.map((option) => option.id),
@@ -71,64 +46,47 @@ export function Explorer({ config }: { config: ExplorerConfig }) {
     [facets],
   );
 
-  const { data, attempt, retrying, retry } = useTrialData(config.dataUrl, total, config.expectedSha256);
+  const { data, attempt, retrying, retry } = useTrialData(config.dataUrl, config.total, config.expectedSha256);
   const { filters, typed, setTyped, search, commit } = useFilterUrl(optionIds);
-  // The list may lag a keystroke behind on a slow device; the search box and the chart never do.
-  const listFilters = useDeferredValue(filters);
 
   const rows = useMemo(() => (data.status === 'ready' ? indexTrials(data.trials) : null), [data]);
-  const shown = useMemo(() => (rows ? filterTrials(rows, listFilters) : null), [rows, listFilters]);
+  const shown = useMemo(() => (rows ? filterTrials(rows, filters) : null), [rows, filters]);
   const chartRows = useMemo(() => {
     const rowsFor = (facet: FacetId): ChartRow[] =>
       rows ? facetCounts(rows, filters, facet, facets[facet].options) : loadingRows(facets[facet], filters[facet]);
     return { phase: rowsFor('phase'), area: rowsFor('area'), age: rowsFor('age') };
   }, [rows, filters, facets]);
+  // After a partial load, every count covers only the records that arrived.
+  const total = rows?.length ?? config.total;
 
   const rememberPlace = usePlaceMemory(search, shown !== null);
   const chips = activeFilters(filters);
-  const listFiltered = activeFilters(listFilters).length > 0;
   const announcement = useResultAnnouncement(
     shown === null ? null : shown.length === 0 ? 'No trials match these filters.' : `${shown.length} of ${total} trials match.`,
-    serializeFilters(listFilters),
+    serializeFilters(filters),
   );
-
-  // Focus moves once the change it follows has rendered: to the next chip after a
-  // chip is removed, or to the results heading after Clear all and the empty-state buttons.
-  const pendingFocus = useRef<string | null>(null);
-  useEffect(() => {
-    const id = pendingFocus.current;
-    if (id === null) return;
-    pendingFocus.current = null;
-    document.getElementById(id)?.focus();
-  }, [filters]);
-
-  // After a successful retry, focus moves to the results heading.
-  const focusAfterRetry = useRef(false);
-  useEffect(() => {
-    if (data.status !== 'ready' || !focusAfterRetry.current) return;
-    focusAfterRetry.current = false;
-    document.getElementById(RESULTS_HEADING_ID)?.focus();
-  }, [data]);
+  const { focusAfterChange, focusAfterRetry } = useFocusAfterChange(filters, data);
 
   function retryLoading() {
-    focusAfterRetry.current = true;
+    focusAfterRetry();
     retry();
   }
 
+  // Removing a chip moves focus to the next chip, else the previous one, else the results heading.
   function removeChip(filter: ActiveFilter) {
     const index = chips.findIndex((chip) => chip.facet === filter.facet && chip.id === filter.id);
     const neighbor = chips[index + 1] ?? chips[index - 1];
-    pendingFocus.current = neighbor ? chipId(neighbor) : RESULTS_HEADING_ID;
+    focusAfterChange(neighbor ? chipId(neighbor) : RESULTS_HEADING_ID);
     commit(withoutFilter(filters, filter));
   }
 
   function removeSuggested(filter: ActiveFilter) {
-    pendingFocus.current = RESULTS_HEADING_ID;
+    focusAfterChange(RESULTS_HEADING_ID);
     commit(withoutFilter(filters, filter));
   }
 
   function clearAll() {
-    pendingFocus.current = RESULTS_HEADING_ID;
+    focusAfterChange(RESULTS_HEADING_ID);
     commit(NO_FILTERS);
   }
 
@@ -154,7 +112,7 @@ export function Explorer({ config }: { config: ExplorerConfig }) {
   else if (shown.length === 0)
     list = (
       <EmptyState
-        suggestions={removalSuggestions(rows, listFilters)}
+        suggestions={removalSuggestions(rows, filters)}
         facets={facets}
         total={total}
         onRemove={removeSuggested}
@@ -183,7 +141,7 @@ export function Explorer({ config }: { config: ExplorerConfig }) {
           loading={shown === null}
           shown={shown?.length ?? 0}
           total={total}
-          filtered={listFiltered}
+          filtered={chips.length > 0}
           announcement={announcement}
         />
         {shown !== null && (

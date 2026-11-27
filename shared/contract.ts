@@ -180,7 +180,7 @@ export interface TrialSummary {
   conditions: string[];
   /** At least one, in vocabulary order. 'unclassified' when no rule matched. */
   conditionGroups: ConditionGroupId[];
-  /** MeSH terms the registry assigned to the conditions. [] means it assigned none. Used by search. */
+  /** MeSH terms the registry matched to the study's conditions and keywords. [] means it matched none. Used by search. */
   meshTerms: string[];
   /** Sponsor-entered keywords. Used by search. */
   keywords: string[];

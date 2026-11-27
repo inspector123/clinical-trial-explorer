@@ -12,7 +12,7 @@
 import { isDeepStrictEqual } from 'node:util';
 import type { Glossary, TrialDetail, TrialSummary } from '@shared/contract';
 import { FIELDS } from '@shared/fields';
-import type { z } from 'zod';
+import { z } from 'zod';
 import { BUILD_LIMITS } from '../config';
 import { sha256Hex } from '../lib/files';
 import { compareCodeUnits, dedupeIgnoringCase } from '../lib/text';
@@ -59,7 +59,7 @@ export type RecordResult =
 /**
  * Applies the record rules to one study file.
  *
- * R1 The study parses with RawStudySchema.
+ * R1 The study parses with RawStudySchema, and every Fred Hutch site has a status the contract knows.
  * R2 The phase list is empty, ['NA'], one phase, or two adjacent phases.
  * R3 Dates are real calendar dates, and age limits are a whole number and a unit.
  * R4 At least one site is a Fred Hutch site, which is the cohort definition.
@@ -100,6 +100,13 @@ export function checkRecord(study: SnapshotStudy, snapshotDate: string): RecordR
   }
   if (dedupeIgnoringCase(trial.conditions).length < trial.conditions.length) {
     warnings.push({ rule: 'repeated-conditions', id, message: 'The same condition is listed more than once.' });
+  }
+  if (normalized.unknownSiteStatuses.length > 0) {
+    warnings.push({
+      rule: 'unknown-site-status',
+      id,
+      message: `Sites other than Fred Hutch have status codes the contract does not know: ${listCounts(normalized.unknownSiteStatuses)}. They are counted but not published.`,
+    });
   }
   if (trial.fredHutchSiteStatus !== trial.overallStatus) {
     warnings.push({
@@ -217,51 +224,16 @@ export function checkSummariesMatchDetails(files: ReadonlyMap<string, string>): 
 }
 
 /**
- * D6: every code in a field that shared/fields.ts ties to a vocabulary has an
- * entry in that vocabulary, every path in shared/fields.ts names a real field,
- * and the glossary text is complete.
+ * D6: the glossary explains every field and code the site shows. The glossary
+ * text is complete, every path in shared/fields.ts names a field of the
+ * contract, and every code in the data has an entry in its vocabulary.
  */
 export function checkGlossary(trials: readonly TrialDetail[], glossary: Glossary): RuleError[] {
-  const errors: RuleError[] = [];
-  const parsed = GlossarySchema.safeParse(glossary);
-  if (!parsed.success) {
-    errors.push(...parsed.error.issues.map((issue) => ({ rule: 'D6', message: `glossary: ${describeIssue(issue)}` })));
-  }
-
-  for (const [path, field] of Object.entries(FIELDS)) {
-    const values = trials.flatMap((trial) => valuesAtPath(trial, path));
-    if (values.length === 0) {
-      errors.push({ rule: 'D6', message: `The path ${path} in shared/fields.ts matches no field of any trial.` });
-    }
-    if (!('vocabulary' in field)) continue;
-    const codes = new Set(glossary.vocabularies[field.vocabulary].map((value) => value.code));
-    const unknownCodes = new Set(values.flat().filter((value) => value !== null && !codes.has(String(value))));
-    for (const code of unknownCodes) {
-      errors.push({ rule: 'D6', message: `${path} holds ${String(code)}, which the ${field.vocabulary} vocabulary lacks.` });
-    }
-  }
-
-  for (const [key, values] of Object.entries(glossary.vocabularies)) {
-    const codes = values.map((value) => value.code);
-    if (new Set(codes).size !== codes.length) {
-      errors.push({ rule: 'D6', message: `The ${key} vocabulary lists a code more than once.` });
-    }
-  }
-
-  for (const key of VOCABULARIES_THAT_NEED_SHORT_TEXT) {
-    for (const value of glossary.vocabularies[key].filter((entry) => entry.short === null)) {
-      errors.push({ rule: 'D6', message: `${key} ${value.code} has no short text.` });
-    }
-  }
-
-  const sources = [
-    ...Object.values(glossary.terms).map((term) => term.source),
-    ...Object.values(glossary.vocabularies).flatMap((values) => values.map((value) => value.source)),
+  return [
+    ...checkGlossaryText(glossary),
+    ...checkFieldPaths(Object.keys(FIELDS)),
+    ...checkVocabularyCodes(trials, glossary),
   ];
-  if (sources.some((source) => source !== null && source.kind !== 'project' && source.url === null)) {
-    errors.push({ rule: 'D6', message: 'A glossary entry copied or adapted from the registry has no URL.' });
-  }
-  return errors;
 }
 
 /** The interface shows these values next to their labels, so each value needs a short explanation. */
@@ -275,19 +247,86 @@ const VOCABULARIES_THAT_NEED_SHORT_TEXT = [
   'conditionGroup',
 ] as const;
 
+/** No text is empty or too long, no code is listed twice, and text from the registry names its page. */
+function checkGlossaryText(glossary: Glossary): RuleError[] {
+  const parsed = GlossarySchema.safeParse(glossary);
+  const errors: RuleError[] = parsed.success
+    ? []
+    : parsed.error.issues.map((issue) => ({ rule: 'D6', message: `glossary: ${describeIssue(issue)}` }));
+
+  for (const [key, values] of Object.entries(glossary.vocabularies)) {
+    const codes = values.map((value) => value.code);
+    if (new Set(codes).size !== codes.length) {
+      errors.push({ rule: 'D6', message: `The ${key} vocabulary lists a code more than once.` });
+    }
+  }
+  for (const key of VOCABULARIES_THAT_NEED_SHORT_TEXT) {
+    for (const value of glossary.vocabularies[key].filter((entry) => entry.short === null)) {
+      errors.push({ rule: 'D6', message: `${key} ${value.code} has no short text.` });
+    }
+  }
+  const sources = [
+    ...Object.values(glossary.terms).map((term) => term.source),
+    ...Object.values(glossary.vocabularies).flatMap((values) => values.map((value) => value.source)),
+  ];
+  if (sources.some((source) => source !== null && source.kind !== 'project' && source.url === null)) {
+    errors.push({ rule: 'D6', message: 'A glossary entry copied or adapted from the registry has no URL.' });
+  }
+  return errors;
+}
+
 /**
- * The values found at a dotted path such as 'arms.type'. Arrays along the way
- * are walked element by element; the value at the end is returned as it is.
+ * Every path names a field of TrialDetail. Paths are checked against the
+ * contract's schema rather than the data, so a snapshot that happens to hold
+ * no observational study does not fail the build.
+ */
+export function checkFieldPaths(paths: readonly string[]): RuleError[] {
+  return paths
+    .filter((path) => !schemaHasPath(TrialDetailSchema, path.split('.')))
+    .map((path) => ({ rule: 'D6', message: `The path ${path} in shared/fields.ts names no field of the contract.` }));
+}
+
+/** True when `keys` lead to a field, looking through lists, null values and each variant of the design. */
+function schemaHasPath(schema: z.core.$ZodType, keys: readonly string[]): boolean {
+  const [key, ...rest] = keys;
+  if (key === undefined) return true;
+  if (schema instanceof z.ZodNullable) return schemaHasPath(schema.unwrap(), keys);
+  if (schema instanceof z.ZodArray) return schemaHasPath(schema.element, keys);
+  if (schema instanceof z.ZodUnion) return schema.options.some((option) => schemaHasPath(option, keys));
+  if (schema instanceof z.ZodObject) {
+    const field = (schema.shape as Record<string, z.core.$ZodType | undefined>)[key];
+    return field !== undefined && schemaHasPath(field, rest);
+  }
+  return false;
+}
+
+/** Every code in a field that shared/fields.ts ties to a vocabulary has an entry in that vocabulary. */
+function checkVocabularyCodes(trials: readonly TrialDetail[], glossary: Glossary): RuleError[] {
+  const errors: RuleError[] = [];
+  for (const [path, field] of Object.entries(FIELDS)) {
+    if (!('vocabulary' in field)) continue;
+    const known = new Set(glossary.vocabularies[field.vocabulary].map((value) => value.code));
+    const codes = new Set(trials.flatMap((trial) => valuesAtPath(trial, path)));
+    for (const code of [...codes].filter((value) => !known.has(String(value)))) {
+      errors.push({ rule: 'D6', message: `${path} holds ${String(code)}, which the ${field.vocabulary} vocabulary lacks.` });
+    }
+  }
+  return errors;
+}
+
+/**
+ * The values at a dotted path such as 'arms.type', looking into every list on
+ * the way and at the end, so 'notes' gives each note. Missing and null values
+ * are left out.
  */
 function valuesAtPath(record: unknown, path: string): unknown[] {
   let values: unknown[] = [record];
   for (const key of path.split('.')) {
     values = values
-      .flatMap((value) => (Array.isArray(value) ? value : [value]))
-      .filter((value): value is Record<string, unknown> => typeof value === 'object' && value !== null && key in value)
-      .map((value) => value[key]);
+      .map((value) => (typeof value === 'object' && value !== null ? (value as Record<string, unknown>)[key] : undefined))
+      .flatMap((value) => (Array.isArray(value) ? value : [value]));
   }
-  return values;
+  return values.filter((value) => value !== undefined && value !== null);
 }
 
 /** D7: one organization id stands for exactly one organization name. */

@@ -109,7 +109,7 @@ const phase = vocabulary<PhaseCode>({
   },
   PHASE1_PHASE2: {
     label: 'Phase 1/Phase 2',
-    short: 'Phases 1 and 2 in one study: it finds a safe dose, then looks for early signs that the treatment works.',
+    short: 'Phases 1 and 2 in one study: it tests doses for safety, then looks for early signs that the treatment works.',
     definition: 'Trials that are a combination of phases 1 and 2.',
     source: FROM_DEFINITIONS,
   },
@@ -126,13 +126,13 @@ const phase = vocabulary<PhaseCode>({
   },
   PHASE2_PHASE3: {
     label: 'Phase 2/Phase 3',
-    short: 'Phases 2 and 3 in one study: it checks that a treatment works, then compares it in a larger group.',
+    short: 'Phases 2 and 3 in one study: it tests whether a treatment works, then compares it with usual care in more people.',
     definition: 'Trials that are a combination of phases 2 and 3.',
     source: FROM_DEFINITIONS,
   },
   PHASE3: {
     label: 'Phase 3',
-    short: 'Larger studies that compare a treatment with the usual care to confirm that it works and is safe.',
+    short: 'Larger studies that compare a treatment with usual care, to test how well it works and how safe it is.',
     definition:
       "A phase of research to describe clinical trials that gather more information about a drug's safety and " +
       'effectiveness by studying different populations and different dosages and by using the drug in ' +
@@ -150,7 +150,7 @@ const phase = vocabulary<PhaseCode>({
   },
   NA: {
     label: 'Not applicable',
-    short: 'The study does not test a drug, so it has no phase. Examples are studies of devices, procedures or behavior.',
+    short: 'No FDA-defined phase applies to this study, as with many studies of devices, procedures or behavior.',
     definition: 'Describes trials without FDA-defined phases, including trials of devices or behavioral interventions.',
     source: FROM_GLOSSARY,
   },
@@ -293,13 +293,13 @@ const conditionGroup: VocabularyValue[] = [
   })),
 ];
 
-/** States the rule that placed a study in the group, so a reader can check any assignment. */
+/** States the rules that place a study in the group, so a reader can check any assignment. */
 function specificGroupDefinition(group: SpecificGroup): string {
   const headings = group.mesh.map((heading) => `"${heading.term}" (${heading.id})`);
   const definition =
-    `Grouped by MeSH: the registry mapped a condition to ${joinWithOr(headings)}, or to a narrower heading. ` +
-    `Grouped from the condition text, only when the registry assigned no MeSH terms: a condition mentions ` +
-    `${group.textRule}.`;
+    `A study is in this group when either rule matches. From its MeSH terms: the registry matched a condition ` +
+    `or keyword to ${joinWithOr(headings)}, or to a narrower heading. From its condition text: a condition ` +
+    `mentions ${group.textRule}.`;
   return group.matchWithCancerWord.length > 0 ? `${definition} ${CANCER_WORDS_DESCRIPTION}` : definition;
 }
 
@@ -310,19 +310,20 @@ function joinWithOr(items: readonly string[]): string {
 
 const conditionGroupSource = vocabulary<'mesh' | 'text'>({
   mesh: {
-    label: 'MeSH terms',
-    short: "Grouped by the standard medical terms the registry matched to the study's conditions.",
+    label: 'MeSH terms and condition text',
+    short: "Grouped by the registry's standard medical terms and by the words of the sponsor's conditions.",
     definition:
-      'The registry matched at least one condition of the study to a MeSH term, so the groups come from those ' +
-      'terms and the broader headings above them. The condition names are not used.',
+      'The registry assigned MeSH terms to the study, so its groups come from those terms and the broader ' +
+      'headings above them, together with the words of its conditions. The definition of each group states both ' +
+      'rules.',
     source: WRITTEN_FOR_PROJECT,
   },
   text: {
-    label: 'Condition text',
-    short: 'The registry matched no standard medical terms, so the groups come from the condition names.',
+    label: 'Condition text only',
+    short: 'The registry matched no standard medical terms, so the groups come from the condition names alone.',
     definition:
-      'The registry assigned no MeSH terms to the study, so the groups come from words in the condition names. ' +
-      'The definition of each group states the words it looks for.',
+      'The registry assigned no MeSH terms to the study, so its groups come from the words of its conditions ' +
+      'alone. The definition of each group states the words it looks for.',
     source: WRITTEN_FOR_PROJECT,
   },
 });

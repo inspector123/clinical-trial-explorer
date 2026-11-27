@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { BackToResults } from '@/components/trial/BackToResults';
+import { ReturnFocusFromGlossary } from '@/components/trial/GlossaryLink';
 import { Eligibility } from '@/components/trial/Eligibility';
 import { FactList } from '@/components/trial/FactList';
 import { Interventions } from '@/components/trial/Interventions';
@@ -72,6 +73,7 @@ export default async function TrialPage({ params }: TrialPageProps) {
   return (
     <article className={`container ${styles.page}`}>
       <BackToResults />
+      <ReturnFocusFromGlossary />
 
       <header className={styles.header}>
         <p className={styles.kicker}>

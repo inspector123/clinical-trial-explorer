@@ -1,23 +1,20 @@
-import { beforeAll, describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import type { AgeLimit } from '@shared/contract';
-import {
-  formatAgeLimit,
-  formatAgeRange,
-  formatCount,
-  formatDate,
-  formatMonth,
-  formatShortList,
-  truncateAtWord,
-} from './format';
 import { daysSince } from './freshness';
 
 // A time zone west of UTC turns "2026-03-01" into February 28 when a date is
-// parsed as UTC midnight and printed in local time. These tests run there.
-beforeAll(() => {
-  process.env.TZ = 'America/Los_Angeles';
-});
+// parsed as UTC midnight and printed in local time. format.ts builds its
+// formatters when it is imported, so the zone is set first and the module is
+// imported after it.
+vi.stubEnv('TZ', 'America/Los_Angeles');
+const { formatAgeLimit, formatAgeRange, formatCount, formatDate, formatMonth, formatShortList, truncateAtWord } =
+  await import('./format');
 
 describe('dates', () => {
+  it('runs in a time zone west of UTC', () => {
+    expect(new Date(Date.UTC(2026, 2, 1)).getDate()).toBe(28);
+  });
+
   it('prints each date at its own precision', () => {
     expect(formatDate('2028-06')).toBe('June 2028');
     expect(formatDate('2026-03-01')).toBe('March 1, 2026');

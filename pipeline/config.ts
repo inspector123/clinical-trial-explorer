@@ -61,11 +61,16 @@ export const COHORT_PARAMS = {
   ...RESPONSE_PARAMS,
 } as const;
 
+/**
+ * How the site names the cohort. "Recruiting" describes each study as a
+ * whole: 27 of the 345 studies were recruiting elsewhere but not at their
+ * Fred Hutch site when this was written, so the title does not claim more.
+ */
 export const COHORT = {
-  title: 'Studies recruiting at Fred Hutch',
+  title: 'Recruiting studies with a site at Fred Hutch',
   definition:
-    'Every study on ClinicalTrials.gov whose overall status is Recruiting and that lists at least one study site ' +
-    'whose name contains "Fred Hutch" or "Fred Hutchinson".',
+    'This is every study on ClinicalTrials.gov whose overall status is Recruiting and that lists at least one ' +
+    'study site whose name contains “Fred Hutch” or “Fred Hutchinson”.',
 } as const;
 
 /**

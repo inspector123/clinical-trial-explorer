@@ -1,0 +1,827 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05303519",
+      "briefTitle": "SIGMA (Safusidenib in IDH1 Mutant Glioma Maintenance)",
+      "officialTitle": "A Phase 3, Multicenter, Clinical Study to Evaluate the Efficacy and Safety of Safusidenib Erbumine in Participants With Isocitrate Dehydrogenase 1 (IDH1)-Mutant Glioma",
+      "acronym": "SIGMA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-06-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-03-13",
+      "studyFirstSubmitQcDate": "2022-03-21",
+      "studyFirstPostDateStruct": {
+        "date": "2022-03-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "name": "Nuvation Bio Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "AnHeart Therapeutics Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a 3-part study. The purpose of Part 1 of the study is to evaluate the efficacy, safety, and pharmacokinetic (PK) characteristics of safusidenib in participants with recurrent/progressive IDH1-mutant World Health Organization (WHO) Grade 2 or Grade 3 glioma.\n\nThe purpose of Part 2 will be to evaluate the efficacy of maintenance safusidenib treatment versus placebo in IDH1-mutant Grade 2 or Grade 3 astrocytoma with high-risk features or IDH1-mutant Grade 4 astrocytoma, following standard-of-care radiation or chemoradiation and adjuvant temozolomide. Part 2 will be randomized, double-blind, and placebo-controlled.\n\nThe purpose of Part 3 will be to evaluate the efficacy of safusidenib in participants with residual or recurrent IDH1-mutant Grade 3 oligodendroglioma who have received surgery as their only treatment. Part 3 will be an open-label single-arm cohort and will enroll participants concurrently with Part 2.",
+      "detailedDescription": "Part 1 of this study will enroll up to 25 patients that will be randomized 1:1:1:1:1 (5 patients per group) to receive one of the daily oral doses of safusidenib at 125 mg twice a day (BID), 250 mg BID, 500 mg once daily (QD), 375 mg BID, or 500 mg BID. The PK characteristics and safety and initial efficacy data will be assessed in Part 1.\n\nPart 1 was fully enrolled as of 19 Dec 2023 and participants are currently ongoing.\n\nPart 2 will include approximately 300 participants with IDH1-mutant Grade 2 or Grade 3 astrocytoma with high-risk features or IDH1-mutant Grade 4 astrocytoma, following standard-of-care radiation or chemoradiation and adjuvant temozolomide. Participants will be randomized (1:1) after their last dose of adjuvant temozolomide to receive either oral safusidenib 250 mg BID or placebo in 28-day continuous cycles. Patients will continue treatment until progression of disease or until other discontinuation criteria are met. The tumor response evaluation will be conducted on a regular basis until progression of disease per Blinded Independent Central Review (BICR), consent withdrawal, or death, whichever occurs first. Long-term survival follow-up will be conducted as well.\n\nPart 3 will include approximately 40 participants with residual or recurrent IDH1-mutant Grade 3 oligodendroglioma with measurable disease who have undergone surgery as their only treatment and are not in need of immediate chemotherapy or radiotherapy. Participants will receive oral safusidenib 250 mg BID in 28-day continuous cycles until disease progression or another reason for discontinuation occurs."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Glioma",
+        "Astrocytoma, Grade IV",
+        "IDH1-mutant Glioma",
+        "Astrocytoma, IDH-Mutant, Grade 3",
+        "Astrocytoma, IDH-Mutant, Grade 4",
+        "Astrocytoma, IDH-Mutant, Grade 2",
+        "Oligodendroglioma",
+        "Oligodendroglioma, IDH-Mutant and 1p/19q-Codeleted"
+      ],
+      "keywords": [
+        "safusidenib",
+        "IDH1-mutant glioma",
+        "astrocytoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 365,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "safusidenib 125mg bid (part 1)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib 125mg bid administered continuously as a single agent dosed orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with safusidenib until disease progression or development of other unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        },
+        {
+          "label": "safusidenib 250mg bid (part 1)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib 250mg bid administered continuously as a single agent dosed orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with safusidenib until disease progression or development of other unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        },
+        {
+          "label": "safusidenib 500mg qd (part 1)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib 500mg qd administered continuously as a single agent dosed orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with safusidenib until disease progression or development of other unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        },
+        {
+          "label": "safusidenib 375mg bid (part 1)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib 375mg bid administered continuously as a single agent dosed orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with safusidenib until disease progression or development of other unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        },
+        {
+          "label": "safusidenib 500mg bid (part 1)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib 500mg bid administered continuously as a single agent dosed orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with safusidenib until disease progression or development of other unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        },
+        {
+          "label": "safusidenib 250mg bid (Part 2)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib administered continuously as dosed single agent orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment until disease progression or another reason for discontinuation occurs.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        },
+        {
+          "label": "placebo (Part 2)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo administered continuously as dosed single agent orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with placebo until disease progression or another reason for discontinuation occurs.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "safusidenib 250mg bid (Part 3)",
+          "type": "EXPERIMENTAL",
+          "description": "safusidenib administered continuously as dosed single agent orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment until disease progression or another reason for discontinuation occurs.",
+          "interventionNames": [
+            "Drug: safusidenib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "safusidenib",
+          "description": "safusidenib administered continuously as dosed single agent orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with agent safusidenib until disease progression or development of other unacceptable toxicity.",
+          "armGroupLabels": [
+            "safusidenib 125mg bid (part 1)",
+            "safusidenib 250mg bid (Part 2)",
+            "safusidenib 250mg bid (Part 3)",
+            "safusidenib 250mg bid (part 1)",
+            "safusidenib 375mg bid (part 1)",
+            "safusidenib 500mg bid (part 1)",
+            "safusidenib 500mg qd (part 1)"
+          ],
+          "otherNames": [
+            "DS-1001b",
+            "AB-218"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Placebo administered continuously as dosed single agent orally on Days 1 to 28 of a 28-day cycle. Subjects may continue treatment with placebo until disease progression or another reason for discontinuation occurs.",
+          "armGroupLabels": [
+            "placebo (Part 2)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: Incidence of adverse events (AEs) and serious adverse events (SAEs)",
+          "description": "calculate Percentage and numbers of participants with treatment emergent adverse events (TEAEs) and serious adverse events (SAEs) assessed by CTCAE 5.0",
+          "timeFrame": "From participants sign ICF to 30 days after last dose，average 2 years"
+        },
+        {
+          "measure": "Part 2: Progression-free survival (PFS) assessed by Blinded Independent Central Review (BICR) per Response Assessment in Neuro-Oncology (RANO) 2.0",
+          "description": "PFS is defined as the time from randomization to the date of the first documented disease progression assessed by BICR per RANO 2.0 or death (by any cause in the absence of disease progression).",
+          "timeFrame": "From randomization until the date of first documented disease progression, average 2 years"
+        },
+        {
+          "measure": "Part 3 Objective Response Rate (ORR) (Complete Response (CR), Partial Response (PR) and Minor Response (MR)) assessed by Blinded Independent Central Review (BICR) per Response Assessment in Neuro-Oncology (RANO) 2.0",
+          "timeFrame": "From the first dose of study drug until the date of first documented disease progression, average 18 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria for Part 1:\n\n1. Patient must be ≥ 18 years of age at the time of signing the informed consent form (ICF).\n2. Patient must have histologically confirmed recurrent or progressive WHO Grade 2 glioma or Grade 3 glioma with IDH1 R132H or R132C mutation confirmed by immunohistochemistry or molecular genetic testing.\n3. The IDH mutation, and other applicable gene/molecular alterations (see Table 10-2) are determined by a validated assay as performed in Clinical Laboratory Improvement Amendments (CLIA)-certified/College of American Pathologists (CAP)-accredited or locally equivalent clinical laboratories. Prior clinical pathology report fulfilling the diagnosis criteria prior to screening with tumor samples collected is acceptable for patient enrollment in both Part 1 and Part 2.\n4. Patient has received no more than 2 prior therapies for disease recurrence/progression.\n5. Patient has disease recurrence or progression or cannot tolerate the most recent therapy.\n6. Patient must have a measurable lesion(s) as per the RANO-HGG criteria for primarily enhancing lesions or RANO-LGG criteria for primarily non-enhancing lesions. The lesion (s) must be visible on 2 or more axial slices and have perpendicular diameters of at least 10 × 10 mm. The definition of primarily enhancing lesions or primarily non-enhancing lesions is referred to Section 8.3.1.\n\nKey Inclusion Criteria for Part 2 and 3:\n\n1. Must be ≥18 years old at the time of signing the ICF.\n2. Must agree to submit sufficient tumor tissue for retrospective biomarker and histological analyses. This requirement may be waived in rare circumstances with approval by the Sponsor.\n3. Has adequate hematologic and organ function\n\nKey Inclusion Criteria for Part 2:\n\n1. Diagnosis of histologically confirmed IDH1-mutant Grade 2, Grade 3 with high risk features or Grade 4 astrocytoma, per WHO 2021 classification and Investigator Assessment.\n2. Have an IDH1 mutation (R132H/C/G/S/L) based on IHC (R132H only), polymerase chain reaction (PCR), or next-generation sequencing (NGS). CDKN2A/B status and at least 1 of the following must be confirmed: absence of 1p19q co-deletion by fluorescence in situ hybridization, array comparative genomic hybridization, or NGS; presence of an ATRX loss of function mutation by NGS; or loss of normal ATRX expression by IHC. A validated assay performed in a CLIA-certified/CAP-accredited (or local equivalent) clinical laboratory must be used for all of the aforementioned results. Documentation of biomarker status, including redacted molecular pathology and NGS reports, must be provided during Screening.\n3. Must not have experienced tumor recurrence or progression between first day of radiotherapy and randomization by local assessment per RANO 2.0.\n4. Participants must have completed radiation therapy with a minimum of 80% of planned treatment completed (with or without concurrent temozolomide) and between 6 and 12 cycles of adjuvant . Randomization must occur at least 28 days and not more than 75 days after the final dose of temozolomide.\n\nKey Inclusion Criteria for Part 3:\n\n1. Have had at least 1 prior surgery for glioma (biopsy, sub-total resection, or gross total resection), with the most recent surgery having occurred at least 90 days and no longer than 5 years before the date of enrollment, have not had any other prior anticancer therapy, including chemotherapy and radiotherapy, and are not in need of immediate chemotherapy or radiotherapy in the opinion of the Investigator.\n2. Have histologically confirmed Grade 3 IDH-mutant oligodendroglioma according to WHO 2021 criteria per local assessment.\n3. Have residual or recurrent measurable disease per RANO 2.0 and confirmed by BICR, at the time of enrollment.\n4. Have an IDH1 mutation (R132H/C/G/S/L). The presence of 1p19q co-deletion must also be confirmed. All results must be generated using a validated assay performed in a CLIA-certified/CAP-accredited (or local equivalent) clinical laboratory.\n\nKey Exclusion Criteria for Part 1:\n\n1. Prior anti-cancer therapy, within the applicable periods shown below, before the start of the protocol treatment:\n2. Systemic drug therapies: within 3 weeks (lomustine within 6 weeks)\n3. Surgery: within 3 weeks\n4. Radiation therapy: within 12 weeks\n5. Investigational agents: within 5 half-lives for other investigational agents\n6. Patient did receive the prior therapy targeted to IDH1 mutation..\n7. Known hypersensitivity to safusidenib or to any drug with similar chemical structure or to any other excipient present in the pharmaceutical form of safusidenib.\n\nKey Exclusion Criteria for Part 2 and 3:\n\n1. Participants with prior or anticipated treatment with anti-angiogenic agents such as Avastin (bevacizumab), agents known to target IDH1 or IDH2, or investigational agents for glioma are excluded.\n2. Have brainstem or spinal cord involvement either as primary location, site of multifocal involvement, or by significant tumor extension.\n3. Significant functional or neurocognitive deficits, including uncontrolled seizures, that would preclude participation in protocol-defined study activities, as assessed by Investigator.\n4. Evidence of diffuse leptomeningeal disease.\n5. History of significant cardiac disease within 12 months prior to randomization (if applicable) or first dose of study drug (if randomization does not apply).\n6. If taking corticosteroids, must be on a stable or decreasing dose for the 14 days prior to randomization (if applicable) or first dose of study drug (if randomization does not apply).\n7. Participants with other malignancies must have received curative treatment and been disease-free for at least 3 years. Curatively resected skin cancer or curatively treated carcinoma in situ is allowed.\n8. Have a condition that would interfere with, or increase the risk of, study participation.\n\nKey Exclusion Criteria for Part 2 1. Participants may not have received any anticancer treatments other than surgery, radiation, concurrent/adjuvant temozolomide, and tumor-treating fields. Tumor-treating fields must be discontinued prior to randomization.\n\nKey Exclusion Criteria for Part 3:\n\n1\\. Participants may not have received any prior anticancer therapy other than surgery (biopsy, sub-total, or gross total resection) for treatment of glioma, including radiotherapy.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama",
+          "status": "RECRUITING",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Arizona",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "St. Joseph's Hospital and Medical Center",
+          "status": "RECRUITING",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California San Diego",
+          "status": "RECRUITING",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California, Los Angeles",
+          "status": "RECRUITING",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Hoag Memorial Hospital Presbyterian",
+          "status": "RECRUITING",
+          "city": "Newport Beach",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "Stanford University",
+          "status": "RECRUITING",
+          "city": "Palo Alto",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of California",
+          "status": "RECRUITING",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Colorado Health Cancer Care",
+          "status": "RECRUITING",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States"
+        },
+        {
+          "facility": "Yale University",
+          "status": "RECRUITING",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Florida Health",
+          "status": "RECRUITING",
+          "city": "Gainesville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Florida",
+          "status": "RECRUITING",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Miami Health",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Orlando Health Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Emory University",
+          "status": "RECRUITING",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        {
+          "facility": "Northwestern Medicine Robert H. Lurie Comprehensive Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Chicago",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        {
+          "facility": "Indiana University",
+          "status": "RECRUITING",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kansas Medical Center",
+          "status": "RECRUITING",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Kentucky",
+          "status": "RECRUITING",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "country": "United States"
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States"
+        },
+        {
+          "facility": "Henry Ford Hospital",
+          "status": "RECRUITING",
+          "city": "Detroit",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Minnesota",
+          "status": "RECRUITING",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Mayo Clinic - Rochester",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        {
+          "facility": "Washington University",
+          "status": "RECRUITING",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States"
+        },
+        {
+          "facility": "Billings Clinic",
+          "status": "RECRUITING",
+          "city": "Billings",
+          "state": "Montana",
+          "country": "United States"
+        },
+        {
+          "facility": "Rutgers Cancer Institute",
+          "status": "RECRUITING",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        {
+          "facility": "NYU Langone Health",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Columbia University Medical Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "status": "RECRUITING",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Rochester Medical Center",
+          "status": "RECRUITING",
+          "city": "Rochester",
+          "state": "New York",
+          "country": "United States"
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Atrium Health Wake Forest Baptist Comprehensive Cancer Center",
+          "status": "RECRUITING",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "country": "United States"
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "status": "RECRUITING",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States"
+        },
+        {
+          "facility": "Oregon Health Science University",
+          "status": "RECRUITING",
+          "city": "Portland",
+          "state": "Oregon",
+          "country": "United States"
+        },
+        {
+          "facility": "Thomas Jefferson University Hospital",
+          "status": "RECRUITING",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "UPMC Hillman Cancer Center",
+          "status": "RECRUITING",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        {
+          "facility": "OneOncology Research Network",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "Vanderbilt-Ingram Cancer Center",
+          "status": "RECRUITING",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Southwestern Medical Center",
+          "status": "RECRUITING",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "status": "RECRUITING",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Texas Health Mays Cancer Center",
+          "status": "RECRUITING",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "facility": "Huntsman Cancer Insititute, University of Utah",
+          "status": "RECRUITING",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States"
+        },
+        {
+          "facility": "UVA Health, Emily Couric Clinical Cancer Cente",
+          "status": "RECRUITING",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Inova Schar Cancer Institute",
+          "status": "RECRUITING",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "country": "United States"
+        },
+        {
+          "facility": "Fred Hutch Cancer Center",
+          "status": "RECRUITING",
+          "city": "Seattle",
+          "state": "Washington",
+          "country": "United States"
+        },
+        {
+          "facility": "University of Wisconsin Health",
+          "status": "RECRUITING",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States"
+        },
+        {
+          "facility": "St Vincents Hospital Sydney (Kinghorn)",
+          "status": "RECRUITING",
+          "city": "Darlinghurst",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal North Shore Hospital",
+          "status": "RECRUITING",
+          "city": "Saint Leonards",
+          "state": "New South Wales",
+          "country": "Australia"
+        },
+        {
+          "facility": "Royal Brisbane and Women's Hospital",
+          "status": "RECRUITING",
+          "city": "Herston",
+          "state": "Queensland",
+          "country": "Australia"
+        },
+        {
+          "facility": "Peter MacCallum Cancer Centre",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "The Alfred",
+          "status": "RECRUITING",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "country": "Australia"
+        },
+        {
+          "facility": "Sir Charles Gairdner Hospital",
+          "status": "RECRUITING",
+          "city": "Nedlands",
+          "state": "Washington",
+          "country": "Australia"
+        },
+        {
+          "facility": "Beijing Tiantan Hospital, Capital Medical University",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Sanbo Brain Hospital, Capital Medical University",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Xuanwu Hospital, Capital Medical University",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "Peking Union Medical College Hospital",
+          "status": "RECRUITING",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "The First Affiliated Hospital of Fujian Medical University",
+          "status": "RECRUITING",
+          "city": "Fuzhou",
+          "state": "Fujian",
+          "country": "China"
+        },
+        {
+          "facility": "Sun Yat-sen University Cancer Center",
+          "status": "RECRUITING",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China"
+        },
+        {
+          "facility": "Xiangya Hospital of Central South University",
+          "status": "RECRUITING",
+          "city": "Changsha",
+          "state": "Hunan",
+          "country": "China"
+        },
+        {
+          "facility": "Huashan Hospital Affiliated to Fudan University",
+          "status": "RECRUITING",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "country": "China"
+        },
+        {
+          "facility": "West China Hospital of Sichuan University",
+          "status": "RECRUITING",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China"
+        },
+        {
+          "facility": "Hospices Civils de Lyon - Departement Neurologie Pierre Wertheimer",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lyon",
+          "country": "France"
+        },
+        {
+          "facility": "Hôpitaux Universitaires Pitié Salpêtrière",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "facility": "Universitaetsklinikum Bonn - Klinik und Poliklinik fuer Neurologie",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bonn",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "St. Marien Hospital Lünen",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lünen",
+          "state": "North Rhine-Westphalia",
+          "country": "Germany"
+        },
+        {
+          "facility": "Gruppo Humanitas-Humanitas Research Hospital - Cancer Center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rozzano",
+          "state": "Milano",
+          "country": "Italy"
+        },
+        {
+          "facility": "Istituto Oncologico Veneto (IOV) - IRCCS",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Padova",
+          "country": "Italy"
+        },
+        {
+          "facility": "Vall d'Hebron Institut d'Oncologia (VHIO)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Barcelona",
+          "country": "Spain"
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre (H12O)",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Madrid",
+          "country": "Spain"
+        },
+        {
+          "facility": "Sahlgrenska University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Gothenburg",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Karolinska University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Solna",
+          "country": "Sweden"
+        },
+        {
+          "facility": "Royal Marsden Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005910",
+          "term": "Glioma"
+        },
+        {
+          "id": "D005909",
+          "term": "Glioblastoma"
+        },
+        {
+          "id": "D001254",
+          "term": "Astrocytoma"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        },
+        {
+          "id": "D009837",
+          "term": "Oligodendroglioma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018302",
+          "term": "Neoplasms, Neuroepithelial"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

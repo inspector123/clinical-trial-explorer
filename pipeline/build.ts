@@ -4,14 +4,15 @@
  * pnpm data:check     (--check) builds in memory and fails if public/data differs
  *                     by a single byte. It writes nothing; CI runs it.
  *
- * None of them uses the network. data:build and data:validate always write
- * data/validation-report.json, also when a rule fails.
+ * None of them uses the network. data:build and data:validate write
+ * data/validation-report.json whenever the rules run, also when a rule fails.
+ * They delete the old report first, so a run that crashes before the rules
+ * leaves no report rather than an old one that says "ok".
  */
-import { writeFile } from 'node:fs/promises';
+import { rm, writeFile } from 'node:fs/promises';
 import { buildDataset } from './build-dataset';
 import { PATHS } from './config';
-import { readFolder, replaceFolder, toJsonText } from './lib/files';
-import { compareCodeUnits } from './lib/text';
+import { listDifferences, readFolder, replaceFolder, toJsonText } from './lib/files';
 import { readSnapshot } from './raw/snapshot';
 import type { ValidationReport } from './validate/rules';
 
@@ -25,6 +26,7 @@ function parseMode(args: readonly string[]): Mode {
 }
 
 async function main(mode: Mode): Promise<boolean> {
+  if (mode !== 'check') await rm(PATHS.validationReport, { force: true });
   const snapshot = await readSnapshot(PATHS.rawDir);
   const { report, files } = buildDataset(snapshot);
   printReport(report);
@@ -42,8 +44,8 @@ async function main(mode: Mode): Promise<boolean> {
     console.log(`Wrote ${files.size} files to public/data.`);
   }
   if (mode === 'check') {
-    const differences = compareWithFolder(files, await readFolder(PATHS.publicDataDir));
-    for (const difference of differences) console.error(difference);
+    const differences = listDifferences(files, await readFolder(PATHS.publicDataDir));
+    for (const difference of differences) console.error(`public/data/${difference}`);
     if (differences.length > 0) {
       console.error('public/data differs from what data/raw and the code produce. Run pnpm data:build.');
       return false;
@@ -63,18 +65,6 @@ function printReport(report: ValidationReport): void {
   const warningCounts = new Map<string, number>();
   for (const warning of report.warnings) warningCounts.set(warning.rule, (warningCounts.get(warning.rule) ?? 0) + 1);
   for (const [rule, count] of warningCounts) console.log(`Warnings (${rule}): ${count}.`);
-}
-
-/** One line per path whose bytes differ, including files that are missing or should not be there. */
-function compareWithFolder(expected: ReadonlyMap<string, string>, actual: ReadonlyMap<string, Buffer>): string[] {
-  const paths = [...new Set([...expected.keys(), ...actual.keys()])].sort(compareCodeUnits);
-  return paths.flatMap((path) => {
-    const expectedText = expected.get(path);
-    const actualBytes = actual.get(path);
-    if (expectedText === undefined) return [`public/data/${path}: not produced by the build`];
-    if (actualBytes === undefined) return [`public/data/${path}: missing`];
-    return Buffer.from(expectedText, 'utf8').equals(actualBytes) ? [] : [`public/data/${path}: differs`];
-  });
 }
 
 try {

@@ -130,7 +130,7 @@ export function keyFacts(trial: TrialDetail, glossary: Glossary): Fact[] {
       glossary,
       'leadSponsor',
       trial.leadSponsor.name,
-      sponsorClass && codeEntry(glossary, 'leadSponsor.class', sponsorClass).label,
+      sponsorClass && `(${codeEntry(glossary, 'leadSponsor.class', sponsorClass).label})`,
     ),
     plainFact(
       trial,
@@ -139,9 +139,25 @@ export function keyFacts(trial: TrialDetail, glossary: Glossary): Fact[] {
       trial.collaborators.length > 0 ? trial.collaborators.map((organization) => organization.name) : 'None listed',
     ),
     codedFact(trial, glossary, 'overallStatus', trial.overallStatus),
-    codedFact(trial, glossary, 'fredHutchSiteStatus', trial.fredHutchSiteStatus),
+    siteStatusFact(trial, glossary),
     plainFact(trial, glossary, 'id', trial.id),
   ];
+}
+
+/**
+ * The Fred Hutch site's status. The status vocabulary's explanations describe
+ * a whole study, so this row uses the field's own explanation, and says so
+ * when the site's status differs from the study's overall status.
+ */
+function siteStatusFact(trial: TrialDetail, glossary: Glossary): Fact {
+  const fact = codedFact(trial, glossary, 'fredHutchSiteStatus', trial.fredHutchSiteStatus);
+  const differs = trial.fredHutchSiteStatus !== null && trial.fredHutchSiteStatus !== trial.overallStatus;
+  const overall = codeEntry(glossary, 'overallStatus', trial.overallStatus).label;
+  return {
+    ...fact,
+    explanation: explainField(glossary, 'fredHutchSiteStatus').short,
+    qualifier: differs ? `(different from the study’s overall status, “${overall}”)` : null,
+  };
 }
 
 /** How the study is set up. The rows depend on the study type, because each type records different design fields. */

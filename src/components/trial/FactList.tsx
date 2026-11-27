@@ -1,8 +1,8 @@
-import Link from 'next/link';
 import { Icon } from '@/components/ui/Icon';
 import { NotReported } from '@/components/ui/NotReported';
 import { glossaryHref } from '@/lib/glossary';
 import type { Fact } from '@/lib/trial-facts';
+import { GlossaryLink } from './GlossaryLink';
 import styles from './trial.module.css';
 
 function FactValue({ value }: { value: Fact['value'] }) {
@@ -44,7 +44,10 @@ export function FactList({ facts }: { facts: readonly Fact[] }) {
             ))}
             {fact.explanation && (
               <p className={styles.explanation}>
-                {fact.explanation} <Link href={glossaryHref(fact.more.anchor)}>More about {fact.more.label}</Link>
+                {fact.explanation}{' '}
+                <GlossaryLink id={`more-${fact.id}`} href={glossaryHref(fact.more.anchor)}>
+                  More about {fact.more.label}
+                </GlossaryLink>
               </p>
             )}
           </dd>

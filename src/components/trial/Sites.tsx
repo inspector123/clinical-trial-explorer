@@ -38,11 +38,11 @@ export function Sites({ trial, statusLabels }: { trial: TrialDetail; statusLabel
         <>
           <h3>Other sites</h3>
           <p>
-            The study also runs at {formatCount(otherSites, 'other site', 'other sites')}, in{' '}
-            {formatCount(trial.countryCount, 'country', 'countries')} in all.
+            The study also runs at {formatCount(otherSites, 'other site', 'other sites')}
+            {trial.countryCount > 1 && <>, in {formatCount(trial.countryCount, 'country', 'countries')} in all</>}.
           </p>
           <table className={styles.table}>
-            <caption>All {formatCount(trial.siteCount, 'site', 'sites')} by country</caption>
+            <caption>Sites by country, Fred Hutch included</caption>
             <thead>
               <tr>
                 <th scope="col">Country</th>

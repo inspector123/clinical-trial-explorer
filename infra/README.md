@@ -1,4 +1,4 @@
-This configuration passes `terraform validate` in CI and has never been applied.
+This configuration has never been applied. `bash infra/check.sh` runs `terraform fmt -check` and `terraform validate` on it, and the CI workflow runs that script on every pull request.
 
 # Infrastructure
 
@@ -12,7 +12,9 @@ Terraform for the production path described in [docs/aws-production-plan.md](../
 
 1. In the environment's account, create the state bucket named in `environments/<env>.s3.tfbackend` (versioning and Block Public Access on), and a public hosted zone for the hostname, delegated from the parent domain.
 2. Replace the example values in `environments/<env>.tfvars`.
-3. As Administrator: `terraform -chdir=infra init -backend-config=environments/staging.s3.tfbackend`, then `terraform -chdir=infra apply -var-file=environments/staging.tfvars`. Writing the pointer key is the first call to the KeyValueStore API. That API is signed with SigV4A, which accepts only version 2 session tokens; if the call is refused, `aws iam set-security-token-service-preferences --global-endpoint-token-version v2Token` makes the global STS endpoint issue them.
+3. As Administrator: `terraform -chdir=infra init -backend-config=environments/staging.s3.tfbackend`, then `terraform -chdir=infra apply -var-file=environments/staging.tfvars`.
+   - An account can hold only one IAM OIDC provider for GitHub's URL. If one exists, import it before the apply: `terraform -chdir=infra import -var-file=environments/staging.tfvars aws_iam_openid_connect_provider.github arn:aws:iam::<account id>:oidc-provider/token.actions.githubusercontent.com`.
+   - Writing the pointer key is the first call to the KeyValueStore API. That API is signed with SigV4A, which accepts only version 2 session tokens; if the call is refused, `aws iam set-security-token-service-preferences --global-endpoint-token-version v2Token` makes the global STS endpoint issue them.
 4. Confirm the two SNS email subscriptions from their inboxes. `site-unhealthy` and `data-stale` alarm until the first release is live.
 5. Test the function in the CloudFront console with a viewer-request event for `/trials/NCT01234567`: it should answer 301.
 6. Start the release project once with its defaults (`aws codebuild start-build --project-name trial-explorer-staging-release`) and watch it publish. It is the build role's first use of the KeyValueStore API, so watch for the same refusal as in step 3.
@@ -21,5 +23,17 @@ Terraform for the production path described in [docs/aws-production-plan.md](../
 
 ## Operations
 
-- Roll back: read the ETag with `aws cloudfront-keyvaluestore describe-key-value-store --kvs-arn <release_store_arn>`, then `aws cloudfront-keyvaluestore put-key --kvs-arn <release_store_arn> --key release --value <previous release ID> --if-match <ETag>`. Release IDs are the folders under `s3://<site_bucket>/releases/`. Then revert the commit or disable the schedule, or the next run publishes the problem again.
-- Prune releases by hand, as Administrator, keeping the live release and the 30 newest. Nothing deletes them automatically, because deleting is the operation that can take the site down.
+Roll back: read the ETag, then write the previous release ID with it. Release IDs are the folders under `s3://<site_bucket>/releases/`. Then revert the commit or disable the schedule, or the next run publishes the problem again.
+
+```bash
+aws cloudfront-keyvaluestore describe-key-value-store --kvs-arn <release_store_arn> --query ETag --output text
+aws cloudfront-keyvaluestore put-key --kvs-arn <release_store_arn> --key release --value <previous release ID> --if-match <ETag>
+```
+
+Prune releases by hand, as Administrator, keeping the live release and the 30 newest. Release IDs start with their UTC build time, so they sort by age. The deleted objects stay as old versions for 30 days, so a mistaken prune can be undone in that time. Nothing prunes automatically, because deleting is the operation that can take the site down.
+
+```bash
+live=$(aws cloudfront-keyvaluestore get-key --kvs-arn <release_store_arn> --key release --query Value --output text)
+aws s3 ls "s3://<site_bucket>/releases/" | awk '{print $2}' | tr -d / | sort | head -n -30 |
+  grep -vx "$live" | while read -r id; do aws s3 rm --recursive --only-show-errors "s3://<site_bucket>/releases/$id/"; done
+```

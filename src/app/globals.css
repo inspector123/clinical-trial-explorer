@@ -8,7 +8,6 @@
   color-scheme: light dark;
 
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --text-xs: 0.8125rem;
   --text-sm: 0.875rem;
   --text-md: 1rem;
   --text-lg: 1.125rem;
@@ -39,7 +38,6 @@
   --color-border: #d5dae1;
   --color-control: #6b7480;
   --color-accent: #1a56a8;
-  --color-on-accent: #ffffff;
   --color-track: #e3e8ef;
   --color-focus: #0b57d0;
   --color-warn-bg: #fff5e0;
@@ -63,7 +61,6 @@
     --color-border: #343c47;
     --color-control: #8a94a3;
     --color-accent: #8ab8ff;
-    --color-on-accent: #111418;
     --color-track: #2a313b;
     --color-focus: #a8c7fa;
     --color-warn-bg: #2e2410;
@@ -231,11 +228,6 @@ code {
   .container {
     padding-inline: var(--space-5);
   }
-}
-
-/* Text reads best at about 70 characters per line. */
-.prose {
-  max-width: var(--measure);
 }
 
 /* Skip links stay out of sight until a keyboard user tabs to them. */

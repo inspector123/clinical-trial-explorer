@@ -121,6 +121,27 @@ describe('viewer-request function', () => {
     });
   });
 
+  it('only prefixes /release.json, which the health check requests', async () => {
+    const handler = loadHandler(liveRelease());
+    const result = await handler(viewerRequest('/release.json'));
+    expect(result).toMatchObject({ uri: `/releases/${RELEASE_ID}/release.json` });
+  });
+
+  it('answers 404 instead of redirecting a path that starts with //', async () => {
+    const get = liveRelease();
+    const handler = loadHandler(get);
+    const result = await handler(viewerRequest('//evil.example/x'));
+    // A 301 to //evil.example/x/ would send the browser to another site.
+    expect(result).toEqual({ statusCode: 404, statusDescription: 'Not Found' });
+    expect(get).not.toHaveBeenCalled();
+  });
+
+  it('answers 404 for a path that contains a backslash', async () => {
+    const handler = loadHandler(liveRelease());
+    const result = await handler(viewerRequest('/\\evil.example/x'));
+    expect(result).toEqual({ statusCode: 404, statusDescription: 'Not Found' });
+  });
+
   it('returns 503 when the pointer key is missing', async () => {
     const handler = loadHandler(async () => {
       throw new Error('Key not found');
@@ -133,5 +154,12 @@ describe('viewer-request function', () => {
     const handler = loadHandler(async () => 'none');
     const result = await handler(viewerRequest('/trials/NCT01234567/'));
     expect(result).toMatchObject({ statusCode: 503 });
+  });
+
+  // Node runs this file in the tests and `node --check` checks its syntax, but
+  // both accept syntax that the CloudFront 2.0 runtime rejects. for...of is the
+  // one its statement list leaves out that a loop over arrays tends to gain.
+  it('uses no for...of loop, which the CloudFront 2.0 runtime does not support', () => {
+    expect(source).not.toMatch(/\bfor\s*\(\s*(?:const|let|var)?\s*[\w$]+\s+of\b/);
   });
 });

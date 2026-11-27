@@ -2,9 +2,16 @@
  * Condition groups: a fixed, small vocabulary that lets a reader filter 345
  * trials with about 900 distinct condition strings.
  *
- * A trial's groups come from the MeSH terms the registry assigned to its
- * conditions. Only when the registry assigned none does a text rule read the
- * condition strings. The two sources are never mixed within one trial.
+ * A trial's groups are the union of two sources, and both are read for every
+ * trial:
+ * - the MeSH terms the registry assigned, with the broader headings above
+ *   them. The registry matches the conditions and keywords to MeSH terms
+ *   automatically, so it can add a group that the condition text does not
+ * - the words of the conditions as the sponsor entered them, which catch
+ *   groups the registry's matching missed, as when it matched neither
+ *   "NSCLC" nor "SCLC" in a trial that lists both lung cancers.
+ * When neither source names a specific group, a fallback group says whether
+ * the trial is about cancer at all.
  */
 import type { ConditionGroupId } from '@shared/contract';
 
@@ -23,7 +30,7 @@ export interface SpecificGroup {
   mesh: readonly MeshHeading[];
   /** Text patterns that place a condition in the group on their own. */
   matchAlone: readonly RegExp[];
-  /** Text patterns that count only when the same condition also contains a cancer word. */
+  /** Text patterns that count only when the same condition also mentions cancer. */
   matchWithCancerWord: readonly RegExp[];
   /** The text rule in words, for the glossary. */
   textRule: string;
@@ -37,12 +44,24 @@ type FallbackGroupId = 'several-or-unspecified-cancers' | 'other-condition' | 'u
  */
 const CANCER_WORD = /cancer|carcinoma|neoplasm|tumou?r|malignan|metasta/i;
 
-/** CANCER_WORD in words, for the glossary. */
+/** "Non-Malignant Neoplasm" and "nonmalignant" say that a condition is not cancer. */
+const NOT_MALIGNANT = /\bnon-?\s*malignan/i;
+
+/** CANCER_WORD and NOT_MALIGNANT in words, for the glossary. */
 export const CANCER_WORDS_DESCRIPTION =
-  'A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or metasta.';
+  'A cancer word is cancer, carcinoma, neoplasm, tumor (or tumour), or a word that starts with malignan or ' +
+  'metasta. A condition that says it is non-malignant does not count.';
 
 /** The heading above every cancer in MeSH. */
 export const NEOPLASMS: MeshHeading = { id: 'D009369', term: 'Neoplasms' };
+
+/**
+ * MeSH also files paraneoplastic syndromes under Neoplasms. They are immune
+ * conditions that a cancer elsewhere can trigger, and the registry attaches
+ * them to autoimmune diseases such as myasthenia gravis, so this heading
+ * cancels "Neoplasms" as evidence that a trial is about cancer.
+ */
+export const PARANEOPLASTIC_SYNDROMES: MeshHeading = { id: 'D010257', term: 'Paraneoplastic Syndromes' };
 
 // Abbreviations are matched case-sensitively as whole words, so "ALL" matches
 // and "all patients" does not. Organ words start at a word boundary, so
@@ -62,9 +81,10 @@ export const SPECIFIC_GROUPS: readonly SpecificGroup[] = [
     label: 'Lymphoma',
     short: 'Cancers that start in lymphocytes, white blood cells of the immune system found in lymph nodes.',
     mesh: [{ id: 'D008223', term: 'Lymphoma' }],
-    matchAlone: [/lymphoma/i],
+    // "Anaplastic Lymphoma Kinase" names a gene, not a lymphoma.
+    matchAlone: [/lymphoma(?!\s+kinase)/i],
     matchWithCancerWord: [],
-    textRule: 'lymphoma',
+    textRule: 'lymphoma, other than in the gene name "anaplastic lymphoma kinase"',
   },
   {
     id: 'myeloma',
@@ -104,7 +124,10 @@ export const SPECIFIC_GROUPS: readonly SpecificGroup[] = [
     id: 'breast',
     label: 'Breast cancer',
     short: 'Cancer that starts in the breast.',
-    mesh: [{ id: 'D001943', term: 'Breast Neoplasms' }],
+    mesh: [
+      { id: 'D001943', term: 'Breast Neoplasms' },
+      { id: 'D000071960', term: 'Breast Carcinoma In Situ' },
+    ],
     matchAlone: [],
     matchWithCancerWord: [/\bbreast/i],
     textRule: 'breast together with a cancer word',
@@ -131,17 +154,20 @@ export const SPECIFIC_GROUPS: readonly SpecificGroup[] = [
     id: 'digestive',
     label: 'Digestive system cancers',
     short: 'Cancers of the digestive system, such as colon, rectal, stomach, esophageal, liver and pancreatic cancer.',
-    mesh: [{ id: 'D004067', term: 'Digestive System Neoplasms' }],
+    mesh: [
+      { id: 'D004067', term: 'Digestive System Neoplasms' },
+      { id: 'D018281', term: 'Cholangiocarcinoma' },
+    ],
     matchAlone: [/\bHCC\b/],
     matchWithCancerWord: [
-      /\b(?:colorectal|colon|rectal|anal|liver|hepatocellular|gastric|stomach|gastrointestinal|biliary)\b/i,
-      /\b(?:pancrea|esophag|cholangio)/i,
+      /\b(?:colorectal|colon|rectal|anal|liver|hepatocellular|gastric|stomach|gastrointestinal|biliary|gall ?bladder)\b/i,
+      /\b(?:pancrea|o?esophag|cholangio)/i,
       /\bGI\b/,
     ],
     textRule:
       'colorectal, colon, rectal, anal, pancreas or pancreatic, liver, hepatocellular, gastric, stomach, ' +
-      'esophagus or esophageal, gastrointestinal, GI, biliary or cholangiocarcinoma together with a cancer word, ' +
-      'or the abbreviation HCC',
+      'esophagus or esophageal, gastrointestinal, GI, biliary, gallbladder or cholangiocarcinoma together with a ' +
+      'cancer word, or the abbreviation HCC',
   },
   {
     id: 'gynecologic',
@@ -161,10 +187,15 @@ export const SPECIFIC_GROUPS: readonly SpecificGroup[] = [
     id: 'urologic',
     label: 'Bladder, kidney and urinary tract cancers',
     short: 'Cancers of the bladder, kidneys and the tubes that carry urine.',
-    mesh: [{ id: 'D014571', term: 'Urologic Neoplasms' }],
+    mesh: [
+      { id: 'D014571', term: 'Urologic Neoplasms' },
+      { id: 'D002295', term: 'Carcinoma, Transitional Cell' },
+    ],
     matchAlone: [],
-    matchWithCancerWord: [/\b(?:bladder|urothelial|renal|kidney)\b/i, /\bureter/i],
-    textRule: 'bladder, urothelial, renal, kidney, ureter or ureteral together with a cancer word',
+    // The gall bladder belongs to the digestive system.
+    matchWithCancerWord: [/\b(?:(?<!gall )bladder|urothelial|renal|kidney)\b/i, /\bureter/i],
+    textRule:
+      'bladder (but not gall bladder), urothelial, renal, kidney, ureter or ureteral together with a cancer word',
   },
   {
     id: 'skin',
@@ -179,37 +210,44 @@ export const SPECIFIC_GROUPS: readonly SpecificGroup[] = [
     textRule: 'melanoma or Merkel, or skin or cutaneous together with a cancer word',
   },
   {
+    // MeSH files esophageal cancer under head and neck cancers as well as
+    // under digestive system cancers, and the text rule does the same.
     id: 'head-neck',
     label: 'Head and neck cancers',
-    short: 'Cancers of the mouth, throat, voice box, nose, salivary glands or thyroid.',
+    short: 'Cancers of the mouth, throat, voice box, nose, salivary glands, thyroid or esophagus.',
     mesh: [{ id: 'D006258', term: 'Head and Neck Neoplasms' }],
     matchAlone: [],
     matchWithCancerWord: [
       /\b(?:head and neck|oral cavity|thyroid|salivary)\b/i,
-      /\b(?:oropharyn|laryn|nasopharyn)/i,
+      /\b(?:oropharyn|laryn|nasopharyn|o?esophag)/i,
     ],
     textRule:
-      'head and neck, oral cavity, oropharynx, larynx, nasopharynx, thyroid or salivary together with a cancer word',
+      'head and neck, oral cavity, oropharynx, larynx, nasopharynx, thyroid, salivary, or esophagus or ' +
+      'esophageal together with a cancer word',
   },
   {
     id: 'brain-spine',
     label: 'Brain and spinal cord tumors',
-    short: 'Tumors that start in the brain or spinal cord, such as glioma and glioblastoma.',
-    mesh: [{ id: 'D016543', term: 'Central Nervous System Neoplasms' }],
+    short: 'Tumors in the brain or spinal cord, including gliomas and cancers that have spread there.',
+    mesh: [
+      { id: 'D016543', term: 'Central Nervous System Neoplasms' },
+      { id: 'D005910', term: 'Glioma' },
+    ],
     matchAlone: [/glioma|glioblastoma|astrocytoma|medulloblastoma|ependymoma/i],
     matchWithCancerWord: [/\b(?:brain|spinal cord)\b/i, /\bCNS\b/],
     textRule:
       'glioma, glioblastoma, astrocytoma, medulloblastoma or ependymoma, or brain, spinal cord or CNS ' +
-      'together with a cancer word',
+      'together with a cancer word, which includes cancer that has spread to the brain',
   },
   {
     id: 'sarcoma',
     label: 'Sarcoma',
     short: 'Cancers that start in bone or in soft tissues such as muscle, fat and blood vessels.',
     mesh: [{ id: 'D012509', term: 'Sarcoma' }],
-    matchAlone: [/sarcoma/i],
+    // A carcinosarcoma is a mixed tumor, filed with the organ it starts in.
+    matchAlone: [/(?<!carcino)sarcoma/i],
     matchWithCancerWord: [],
-    textRule: 'sarcoma',
+    textRule: 'sarcoma, but not carcinosarcoma',
   },
 ];
 
@@ -218,32 +256,34 @@ export const FALLBACK_GROUPS: readonly { id: FallbackGroupId; label: string; sho
   {
     id: 'several-or-unspecified-cancers',
     label: 'Several or unspecified cancers',
-    short: 'Studies open to people with many kinds of cancer, or that do not name one type of cancer.',
+    short: 'Cancer studies that name no type covered by the other groups, such as studies open to any solid tumor.',
     definition:
-      'Grouped by MeSH: the registry mapped a condition to "Neoplasms" (D009369) or a narrower heading, but to ' +
-      'none of the groups above. Grouped from the condition text, only when the registry assigned no MeSH terms: ' +
-      `a condition contains a cancer word, and no group above matched. ${CANCER_WORDS_DESCRIPTION}`,
+      'No group above matched, and the study is about cancer: the registry assigned "Neoplasms" (D009369) or a ' +
+      'narrower heading, or a condition contains a cancer word. MeSH also files paraneoplastic syndromes under ' +
+      'Neoplasms, so a study whose headings include "Paraneoplastic Syndromes" (D010257) counts here only through ' +
+      `its condition text. ${CANCER_WORDS_DESCRIPTION}`,
   },
   {
     id: 'other-condition',
     label: 'Conditions other than cancer',
     short: 'Studies of conditions that are not cancer, such as infections or memory loss.',
     definition:
-      'The registry assigned MeSH terms to the conditions, but none of them is "Neoplasms" (D009369), a heading ' +
-      'below it, or a heading of the groups above.',
+      'The registry assigned MeSH terms, no group above matched, and neither the MeSH headings nor the condition ' +
+      'text show that the study is about cancer.',
   },
   {
     id: 'unclassified',
     label: 'Not grouped',
     short: 'No group could be assigned from the conditions listed. These studies are counted here, never hidden.',
     definition:
-      'The registry assigned no MeSH terms, and no condition matched the text rule of any group. The conditions ' +
-      'are shown as the sponsor entered them.',
+      'The registry assigned no MeSH terms, no condition matched the text rule of any group, and no condition ' +
+      'contains a cancer word. The conditions are shown as the sponsor entered them.',
   },
 ];
 
 export interface ConditionGrouping {
   groups: ConditionGroupId[];
+  /** 'text': the registry assigned no MeSH terms, so the groups come from the condition text alone. */
   source: 'mesh' | 'text';
 }
 
@@ -256,26 +296,27 @@ export function assignConditionGroups(
   assignedMesh: readonly MeshHeading[],
   meshAncestors: readonly MeshHeading[],
 ): ConditionGrouping {
-  if (assignedMesh.length === 0) return { groups: groupsFromText(conditions), source: 'text' };
   const headingIds = new Set([...assignedMesh, ...meshAncestors].map((heading) => heading.id));
-  return { groups: groupsFromMesh(headingIds), source: 'mesh' };
-}
+  const source = assignedMesh.length > 0 ? 'mesh' : 'text';
 
-function groupsFromMesh(headingIds: ReadonlySet<string>): ConditionGroupId[] {
-  const matched = SPECIFIC_GROUPS.filter((group) => group.mesh.some((heading) => headingIds.has(heading.id)));
-  if (matched.length > 0) return matched.map((group) => group.id);
-  return headingIds.has(NEOPLASMS.id) ? ['several-or-unspecified-cancers'] : ['other-condition'];
-}
+  const matched = SPECIFIC_GROUPS.filter(
+    (group) =>
+      group.mesh.some((heading) => headingIds.has(heading.id)) ||
+      conditions.some((condition) => textMatches(group, condition)),
+  );
+  if (matched.length > 0) return { groups: matched.map((group) => group.id), source };
 
-function groupsFromText(conditions: readonly string[]): ConditionGroupId[] {
-  const matched = SPECIFIC_GROUPS.filter((group) => conditions.some((condition) => textMatches(group, condition)));
-  if (matched.length > 0) return matched.map((group) => group.id);
-  return conditions.some((condition) => CANCER_WORD.test(condition))
-    ? ['several-or-unspecified-cancers']
-    : ['unclassified'];
+  const aboutCancer =
+    (headingIds.has(NEOPLASMS.id) && !headingIds.has(PARANEOPLASTIC_SYNDROMES.id)) || conditions.some(mentionsCancer);
+  if (aboutCancer) return { groups: ['several-or-unspecified-cancers'], source };
+  return { groups: [source === 'mesh' ? 'other-condition' : 'unclassified'], source };
 }
 
 function textMatches(group: SpecificGroup, condition: string): boolean {
   if (group.matchAlone.some((pattern) => pattern.test(condition))) return true;
-  return CANCER_WORD.test(condition) && group.matchWithCancerWord.some((pattern) => pattern.test(condition));
+  return mentionsCancer(condition) && group.matchWithCancerWord.some((pattern) => pattern.test(condition));
+}
+
+function mentionsCancer(condition: string): boolean {
+  return CANCER_WORD.test(condition) && !NOT_MALIGNANT.test(condition);
 }

@@ -27,14 +27,14 @@
   gap: 2px;
 }
 
-/* Narrow: checkbox, name and count on one line, then the definition, then a full-width bar. */
+/* Narrow: checkbox, name and count on one line, the bar on its own line under them, then the definition. */
 .row {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   grid-template-areas:
     'box name count'
-    '. definition definition'
-    '. bar bar';
+    '. bar bar'
+    '. definition definition';
   align-items: center;
   column-gap: var(--space-3);
   row-gap: var(--space-1);
@@ -90,7 +90,7 @@
 .bar {
   grid-area: bar;
   display: block;
-  height: 0.625rem;
+  height: 1rem;
   overflow: hidden;
   border-radius: 2px;
   background: var(--color-track);
@@ -123,13 +123,26 @@
   font-weight: var(--weight-regular);
 }
 
-/* Compact rows (condition groups, age groups): one line of text over a thin bar. */
-.compact .name {
+/*
+ * Compact rows (condition groups, age groups) are filters first: regular
+ * text and thin gray bars, so the phase chart stands out as the visualization.
+ */
+.compact .name,
+.compact .count {
   font-weight: var(--weight-regular);
 }
 
 .compact .bar {
   height: 0.375rem;
+}
+
+.compact .fill {
+  background: var(--color-control);
+}
+
+.compact .outlined {
+  background: transparent;
+  box-shadow: inset 0 0 0 2px var(--color-control);
 }
 
 /* Wide: name and definition in a 16rem column, then the bar, then the count, on one line. */
@@ -146,10 +159,6 @@
     grid-template-columns: auto 16rem minmax(0, 1fr) 3.5rem;
     grid-template-areas: 'box name bar count';
   }
-
-  .bar {
-    height: 0.75rem;
-  }
 }
 
 /* Windows contrast themes replace backgrounds, so the bars draw in system colors. */
@@ -160,12 +169,14 @@
     outline: 1px solid CanvasText;
   }
 
-  .fill {
+  .fill,
+  .compact .fill {
     forced-color-adjust: none;
     background: Highlight;
   }
 
-  .outlined {
+  .outlined,
+  .compact .outlined {
     background: Canvas;
     box-shadow: inset 0 0 0 2px Highlight;
   }

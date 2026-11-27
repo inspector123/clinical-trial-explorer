@@ -34,6 +34,10 @@ export async function replaceFolder(target: string, files: ReadonlyMap<string, s
   const staging = `${target}.next`;
   const previous = `${target}.previous`;
 
+  // A run that stopped between the two renames below left the old folder
+  // only under its previous name. Put it back before anything else.
+  if (!(await exists(target)) && (await exists(previous))) await rename(previous, target);
+
   await rm(staging, { recursive: true, force: true });
   try {
     for (const [path, text] of files) {
@@ -47,8 +51,14 @@ export async function replaceFolder(target: string, files: ReadonlyMap<string, s
   }
 
   await rm(previous, { recursive: true, force: true });
-  if (await exists(target)) await rename(target, previous);
-  await rename(staging, target);
+  const hadTarget = await exists(target);
+  if (hadTarget) await rename(target, previous);
+  try {
+    await rename(staging, target);
+  } catch (error) {
+    if (hadTarget) await rename(previous, target);
+    throw error;
+  }
   await rm(previous, { recursive: true, force: true });
 }
 
@@ -63,6 +73,22 @@ export async function readFolder(folder: string): Promise<Map<string, Buffer>> {
     .sort(compareCodeUnits);
   for (const path of paths) files.set(path, await readFile(join(folder, path)));
   return files;
+}
+
+/**
+ * One line per path whose bytes differ between the files a build would write
+ * and the files on disk, including files missing on disk and files the build
+ * would not write. An empty list means the two are identical.
+ */
+export function listDifferences(expected: ReadonlyMap<string, string>, actual: ReadonlyMap<string, Buffer>): string[] {
+  const paths = [...new Set([...expected.keys(), ...actual.keys()])].sort(compareCodeUnits);
+  return paths.flatMap((path) => {
+    const expectedText = expected.get(path);
+    const actualBytes = actual.get(path);
+    if (expectedText === undefined) return [`${path}: not produced by the build`];
+    if (actualBytes === undefined) return [`${path}: missing`];
+    return Buffer.from(expectedText, 'utf8').equals(actualBytes) ? [] : [`${path}: differs`];
+  });
 }
 
 export async function exists(path: string): Promise<boolean> {

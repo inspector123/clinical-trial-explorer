@@ -1,6 +1,8 @@
 import type { FredHutchSite, SiteStatus } from '@shared/contract';
 import { FRED_HUTCH_FACILITY } from '../config';
 import { compareCodeUnits } from '../lib/text';
+import { SiteStatusSchema } from '../raw/raw-schema';
+import { RecordRuleError } from './record-rule-error';
 
 /** A location row after its text has been cleaned. */
 export interface Location {
@@ -8,7 +10,8 @@ export interface Location {
   city: string;
   state: string | null;
   country: string;
-  status: SiteStatus | null;
+  /** As the registry wrote it. Only the status of a Fred Hutch site is published, so only that one is checked. */
+  status: string | null;
 }
 
 /**
@@ -33,10 +36,34 @@ export function isFredHutchFacility(facility: string): boolean {
   return FRED_HUTCH_FACILITY.test(facility);
 }
 
+/** The Fred Hutch sites in full. A status the contract does not know rejects the study (rule R1). */
 export function toFredHutchSites(locations: readonly Location[]): FredHutchSite[] {
   return locations.flatMap(({ facility, city, state, status }) =>
-    facility !== null && isFredHutchFacility(facility) ? [{ facility, city, state, status }] : [],
+    facility !== null && isFredHutchFacility(facility)
+      ? [{ facility, city, state, status: knownSiteStatus(status, facility) }]
+      : [],
   );
+}
+
+function knownSiteStatus(status: string | null, facility: string): SiteStatus | null {
+  if (status === null) return null;
+  const parsed = SiteStatusSchema.safeParse(status);
+  if (parsed.success) return parsed.data;
+  throw new RecordRuleError('R1', `The Fred Hutch site "${facility}" has the status ${status}, which the contract does not know.`);
+}
+
+/**
+ * Status codes the contract does not know, found at sites other than Fred
+ * Hutch. Those sites are only counted, so an unknown code there is a warning
+ * and does not reject the study.
+ */
+export function unknownStatusesAtOtherSites(locations: readonly Location[]): string[] {
+  const unknown: string[] = [];
+  for (const { facility, status } of locations) {
+    const isFredHutch = facility !== null && isFredHutchFacility(facility);
+    if (!isFredHutch && status !== null && !SiteStatusSchema.safeParse(status).success) unknown.push(status);
+  }
+  return unknown;
 }
 
 /** The most open status among the Fred Hutch sites, or null when none of them reports a status. */
