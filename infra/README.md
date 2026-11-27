@@ -1,6 +1,6 @@
-This configuration has never been applied. `bash infra/check.sh` runs `terraform fmt -check` and `terraform validate` on it, and the CI workflow runs that script on every pull request.
-
 # Infrastructure
+
+This configuration has never been applied. `bash infra/check.sh` runs `terraform fmt -check` and `terraform validate` on it, and the CI workflow runs that script on every pull request.
 
 Terraform for the production path described in [docs/aws-production-plan.md](../docs/aws-production-plan.md): the private site and pipeline buckets, CloudFront with its viewer-request function and release pointer, AWS WAF, the certificate and DNS records, the CodeBuild release project and its schedule, the IAM roles, and the alarms. `edge/viewer-request.js` is the CloudFront Function and `release/release.sh` is the script the release project runs. Neither has run on AWS.
 

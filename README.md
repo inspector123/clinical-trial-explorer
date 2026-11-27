@@ -78,7 +78,7 @@ The pipeline requests only the fields the site uses. It does not fetch, store or
 | `public/data/manifest.json` | Where the data came from (endpoint, query, registry data version, fetch time), record counts, rejected records with reasons, and a SHA-256 checksum of every other file. | 56 KB |
 | `public/data/trials.json` | One compact summary record per trial: everything the overview needs for its chart, filters, search and list, and nothing else. | 600 KB, 99 KB gzipped |
 | `public/data/trials/NCT….json` | One detail record per trial: every summary field unchanged, plus descriptions, eligibility criteria, design, arms, interventions, outcomes, sites and dates. | 11 KB median, 82 KB largest |
-| `public/data/glossary.json` | Plain-language definitions for 36 fields and for every coded value that appears in the data. | 81 KB |
+| `public/data/glossary.json` | Plain-language definitions for 36 fields and for every coded value that appears in the data. | 84 KB |
 
 The types of every emitted file are in [shared/contract.ts](shared/contract.ts). The pipeline writes these shapes and the site imports them, so a change to the contract fails the type check on both sides.
 
@@ -151,13 +151,13 @@ I rejected a chart of conditions by phase. A trial with several conditions would
 | Item | Measured | Budget |
 |---|---|---|
 | JavaScript loaded by the overview | 148.7 KB | 170 KB |
-| JavaScript loaded by the largest trial page | 140.9 KB | 145 KB |
-| HTML of the largest trial page | 33.6 KB | 60 KB |
-| `trials.json` | 98.2 KB | 120 KB |
+| JavaScript loaded by the largest trial page | 141.1 KB | 145 KB |
+| HTML of the largest trial page | 34.1 KB | 60 KB |
+| `trials.json` | 98.4 KB | 120 KB |
 
-An empty Next.js 16 page loads 135.3 KB of framework JavaScript, so the site's own code adds 13.4 KB on the overview and 5.6 KB on a trial page.
+An empty Next.js 16 page loads 135.3 KB of framework JavaScript, so the site's own code adds 13.4 KB on the overview and 5.8 KB on a trial page.
 
-Lighthouse 13.6 in its default mobile mode, run against the local static preview on November 27, 2026: the overview scored 100 for performance, accessibility, best practices and SEO (LCP 1.1 s, CLS 0, TBT 70 ms), and the largest trial page scored 97 for performance and 100 for the other three (LCP 2.1 s, CLS 0, TBT 40 ms).
+Lighthouse 13.6 in its default mobile mode, run against the local static preview on November 27, 2026: the overview scored 100 for performance, accessibility, best practices and SEO (LCP 1.1 s, CLS 0.002, TBT 70 ms), and the largest trial page scored 97 for performance and 100 for the other three (LCP 2.1 s, CLS 0, TBT 40 ms).
 
 ## AWS production plan
 

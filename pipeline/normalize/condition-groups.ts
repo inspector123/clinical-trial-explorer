@@ -7,6 +7,7 @@
  * - the MeSH terms the registry assigned, with the broader headings above
  *   them. The registry matches the conditions and keywords to MeSH terms
  *   automatically, so it can add a group that the condition text does not
+ *   name.
  * - the words of the conditions as the sponsor entered them, which catch
  *   groups the registry's matching missed, as when it matched neither
  *   "NSCLC" nor "SCLC" in a trial that lists both lung cancers.
