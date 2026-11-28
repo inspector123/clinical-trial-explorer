@@ -76,7 +76,7 @@ The pipeline requests only the fields the site uses. It does not fetch, store or
 |---|---|---|
 | `data/raw/studies/NCT….json` | One raw study per file, exactly as the API returned it. Committed, so builds and tests never need the network and every published value can be traced to its source. | 12 MB |
 | `public/data/manifest.json` | Where the data came from (endpoint, query, registry data version, fetch time), record counts, rejected records with reasons, and a SHA-256 checksum of every other file. | 56 KB |
-| `public/data/trials.json` | One compact summary record per trial: everything the overview needs for its chart, filters, search and list, and nothing else. | 600 KB, 99 KB gzipped |
+| `public/data/trials.json` | One summary record per trial, with the fields the overview uses for its chart, filters, search and list. | 600 KB, 99 KB gzipped |
 | `public/data/trials/NCT….json` | One detail record per trial: every summary field unchanged, plus descriptions, eligibility criteria, design, arms, interventions, outcomes, sites and dates. | 11 KB median, 82 KB largest |
 | `public/data/glossary.json` | Plain-language definitions for 36 fields and for every coded value that appears in the data. | 84 KB |
 
@@ -108,8 +108,8 @@ A missing value is `null`, not an empty string or "N/A". An empty array appears 
 |---|---|---|
 | Interventional study with phase "Not Applicable" (33) | `phase: "NA"` | Its own chart bar, with the definition |
 | Observational study, which has no phase field (20) | `phase: "NOT_COLLECTED"` | Its own chart bar |
-| Two phases (78) | `"PHASE1_PHASE2"`, `"PHASE2_PHASE3"` | One combined category. The trial is never split or counted twice |
-| Date with month precision only (85 primary completion dates) | `precision: "month"` | "March 2027". A day is never invented |
+| Two phases (78) | `"PHASE1_PHASE2"`, `"PHASE2_PHASE3"` | One combined category |
+| Date with month precision only (85 primary completion dates) | `precision: "month"` | "March 2027", with no day |
 | Estimated date or enrollment (all 345 enrollment counts) | `type: "ESTIMATED"` | "(estimated)" after the value |
 | Estimated date that has already passed (8) | A data note on the record | A notice that the record may be out of date |
 | Enrollment of 9,999 or 99,999 (2) | The count, plus a data note | "likely a placeholder, not a planned number" |
@@ -129,7 +129,7 @@ The build is deterministic. It reads no clock, network or environment, so the sa
 
 The chart answers "how far along in testing are these trials?" with one horizontal bar per phase category. Every trial is in exactly one category, so the bars add up to the list. The categories are the registry's own vocabulary, so the chart needs no grouping of my own. Phase is also the term readers are least likely to know, and each bar has its definition next to it.
 
-Each bar is also a checkbox that filters the list. A bar's count is the number of trials that match the search and every other filter, and the chart and the list are computed from the same filter state, so the sum of the checked bars equals the number of cards shown. A unit test checks this for every combination of phase selections against the real data. Trials with no phase get their own bars ("Not applicable", "No phase (observational study)"), so the chart never drops a record. The same numbers are available as a table under the chart.
+Each bar is also a checkbox that filters the list. A bar's count is the number of trials that match the search and every other filter. The chart and the list are computed from the same filter state, so the sum of the checked bars equals the number of cards shown. A unit test checks this for every combination of phase selections against the real data. Trials with no phase have their own bars ("Not applicable", "No phase (observational study)"). The same numbers are available as a table under the chart.
 
 The chart is HTML and CSS with native checkboxes and no chart library. Each bar has to be a real control with an accessible name, and labels have to wrap on a phone. The component is about 100 lines.
 
