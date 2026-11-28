@@ -191,6 +191,17 @@ docs/          The AWS production plan
 - **Merging sponsor names or mapping drugs to a vocabulary.** Either would assert facts the registry does not state.
 - **Analytics.** There are none, and the site sets no cookies.
 
+## How this was built
+
+I built this with Claude coding agents and directed the work in four stages.
+
+1. **Planning.** Three agents wrote separate plans for the data pipeline, the site and the AWS design. Each measured the live registry data before proposing anything. I merged the plans, settled where they disagreed, and fixed the data contract in `shared/contract.ts` before any code was written.
+2. **Building.** Three agents implemented the plans in parallel, each limited to its own folders, against that shared contract.
+3. **Review.** Three separate agents reviewed the finished work as a hiring team would and had to reproduce each defect. They found wrong condition groups, an open redirect in the edge function, a broken back-navigation on phones, and claims in the AWS document that the code did not support. All were fixed.
+4. **Checks and edits.** Type check, lint, unit tests, browser tests with accessibility scans, page-weight budgets and the Terraform checks run in CI on every push. I reviewed the result in the browser, made the open product decisions (cohort, chart, condition groups, what to leave out) and rewrote interface and README wording that read badly.
+
+The agents did not get to choose the scope. The decisions in this README and in the AWS plan are ones I can explain and change.
+
 ## License
 
 [MIT](LICENSE). The trial data is from ClinicalTrials.gov, a public registry run by the U.S. National Library of Medicine. This site is for information only. Confirm details with the study team before acting on them.
