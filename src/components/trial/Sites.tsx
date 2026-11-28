@@ -74,8 +74,8 @@ export function Sites({ trial, statusLabels }: { trial: TrialDetail; statusLabel
         </a>
       </p>
       <p className={styles.note}>
-        This site does not copy the names, phone numbers or email addresses of study staff, because they change often and
-        the registry is the place where they are kept up to date.
+        This site does not store the names, phone numbers or email addresses of study staff. The registry has the
+        current contact details.
       </p>
     </>
   );

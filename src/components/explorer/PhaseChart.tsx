@@ -17,7 +17,7 @@ function PhaseTable({ rows }: { rows: readonly ChartRow[] }) {
       <summary>Show the numbers as a table</summary>
       <table className={styles.table}>
         <caption>
-          Trials by phase{someChecked ? ', for the checked phases' : ''}. Each trial is counted once.
+          Trials by phase{someChecked ? ', for the checked phases' : ''}
         </caption>
         <thead>
           <tr>
@@ -77,19 +77,15 @@ export function PhaseChart({
     <section className={styles.chartSection} aria-labelledby="phase-chart-heading" aria-busy={loading}>
       <h2 id="phase-chart-heading">How far along in testing are these trials?</h2>
       <p className={styles.caption}>
-        {loading ? (
-          'Each trial is counted once.'
-        ) : (
+        {!loading && (
           <>
-            <strong className={styles.total}>{formatCount(counted, 'trial', 'trials')}</strong>, each counted once.
+            <strong className={styles.total}>{formatCount(counted, 'trial', 'trials')}</strong>.{' '}
           </>
-        )}{' '}
-        Check phases to narrow the list.
-        {otherFiltersActive && ' Counts include only trials that match your search and other filters.'}
+        )}
+        Check a phase to filter the list.
+        {otherFiltersActive && ' Counts reflect your search and other filters.'}
       </p>
-      {nothingToCount && (
-        <p className={styles.caption}>No trials match your search and other filters, so there is nothing to count.</p>
-      )}
+      {nothingToCount && <p className={styles.caption}>No trials match your search and other filters.</p>}
       <FacetChart name="phase" legend={facet.legend} legendHidden rows={rows} disabled={disabled} onToggle={onToggle} />
       {absentPhases && <p className={styles.caption}>{absentPhases}</p>}
       <PhaseTable rows={rows} />

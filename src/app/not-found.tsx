@@ -11,8 +11,8 @@ export default function NotFound() {
     <div className={`container ${styles.page}`}>
       <h1>Page not found</h1>
       <p>
-        There is no page at this address. If you followed a link to a trial, that trial may have stopped recruiting: the
-        site lists only recruiting studies, so a trial’s page goes away at the next data refresh after it closes.
+        There is no page at this address. If you followed a link to a trial, it may have stopped recruiting. This site
+        lists only recruiting studies.
       </p>
       <ul className={styles.links}>
         <li>

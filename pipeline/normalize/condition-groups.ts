@@ -275,7 +275,7 @@ export const FALLBACK_GROUPS: readonly { id: FallbackGroupId; label: string; sho
   {
     id: 'unclassified',
     label: 'Not grouped',
-    short: 'No group could be assigned from the conditions listed. These studies are counted here, never hidden.',
+    short: 'No group could be assigned from the conditions listed.',
     definition:
       'The registry assigned no MeSH terms, no condition matched the text rule of any group, and no condition ' +
       'contains a cancer word. The conditions are shown as the sponsor entered them.',

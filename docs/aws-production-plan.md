@@ -128,7 +128,7 @@ flowchart TD
 | GitHub Actions schedule | GitHub may delay scheduled runs under load or drop some, and disables them after 60 days without activity in a public repository. A dropped or disabled run leaves no failed run to alert on, while a scheduled start that fails here goes to the dead-letter queue and raises `refresh-dlq` |
 | ECS Fargate | A cluster, a task definition, an image pipeline and VPC networking for a job of a few minutes |
 
-`infra/release/release.sh` runs these steps in order; the order is the design.
+`infra/release/release.sh` runs these steps in order:
 
 1. Read the live release ID from the KeyValueStore and download its `release.json` (skipped while the value is `none`). Every later decision compares against it.
 2. Snapshot. `fetch` runs `pnpm data:fetch`; if the data version (`dataTimestamp`) and the commit both equal the live release's, it puts the success metric and stops, because there is nothing new. Otherwise it stores `data/raw/` as `snapshots/<snapshotId>/raw.tar.gz` before anything else, so every release can be rebuilt from its commit and snapshot. `live` downloads the live release's snapshot into `data/raw/`.
@@ -289,7 +289,7 @@ All metrics are in us-east-1, where CloudFront, Route 53 health check and ACM ce
 ```
 
 - Terraform: an Administrator applies after review, staging first. With a real account, pull requests that touch `infra/` would also get a `terraform plan` from a read-only role.
-- Production adds Dependabot version updates for npm packages, GitHub Actions and the Terraform provider; the lockfiles make builds reproducible.
+- Dependabot (`.github/dependabot.yml`) proposes version updates for npm packages, GitHub Actions and the Terraform provider; the lockfiles make builds reproducible.
 
 ## Environments and accounts
 
@@ -358,4 +358,4 @@ us-east-1 list prices, checked 2026-11-27. Assumptions:
 - **Real-user monitoring and analytics.** They add a script, an endpoint outside the site's origin and often cookies, on a site where search text can describe a health condition; the bundle budget in CI covers page weight. CloudWatch Synthetics canaries are left out too: the health check and the post-publish smoke check cover availability. Trigger: user journeys that break while `/release.json` still answers.
 - **Automated pruning of releases.** It would save about $1.10 a month after a year, and deletion is the operation that can take the site down.
 - **Terraform tests, policy scanners, a plan role for pull requests, Identity Center permission sets in code and a dashboard.** Each needs a real account, or a team that changes the infrastructure often enough to pay for it; eight alarms read fine in the alarm console.
-- **A deployed account.** Applying the Terraform, running the release script or adding a deploy workflow each needs a paid account, and the exercise does not require one. The static checks, the first-apply checklist and the deploy job above show the same understanding without spending money.
+- **A deployed account.** Applying the Terraform, running the release script or adding a deploy workflow each needs a paid account, and the exercise does not require one.

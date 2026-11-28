@@ -12,7 +12,7 @@ This is my submission for Option 2, the Clinical Trial Explorer. It is an indepe
 
 ## What a reader can do
 
-The reader I designed for is a patient, a family member, or the clinician advising them. They have no research training, and the registry gives them terms like "Phase 1/Phase 2" and "quadruple masking", summaries that run to hundreds of words, and records with estimated dates and missing fields. The site answers three questions:
+The intended reader is a patient, a family member, or a clinician advising them, with no research training. Registry records use terms like "Phase 1/Phase 2" and "quadruple masking", run to hundreds of words, and often have estimated dates and missing fields. The site answers three questions:
 
 1. **What kinds of studies are open here, and how far along in testing are they?** The chart on the overview page shows one bar per phase, with a plain-language definition next to each phase.
 2. **Which studies might fit me?** Search, the condition filter and the age filter narrow the list. Each card shows the conditions, what is being tested, the age range and whether the Fred Hutch site itself is recruiting.
@@ -28,7 +28,7 @@ flowchart LR
   emitted -->|"trials.json fetched<br/>by the browser"| explorer["Overview: chart, filters,<br/>search and list"]
 ```
 
-The same `trials.json` array drives the chart and the list, and the same per-trial file produces a trial's card and its page. That is what keeps the visualization and the records consistent: there is one copy of each fact.
+The chart and the list are both computed from `trials.json`. A trial's card and its page both come from the same per-trial file. Each value is stored once, so the visualization and the records cannot disagree.
 
 ## Run it
 
@@ -66,7 +66,7 @@ pnpm infra:check        # terraform fmt and validate, edge function syntax, shel
 
 The data comes from the [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api), which is public and needs no key. The cohort is every study whose overall status is Recruiting and that lists at least one site whose name contains "Fred Hutch" or "Fred Hutchinson": 345 studies on November 27, 2026.
 
-The obvious query, a location search for "Fred Hutchinson", returns 238 studies and misses 62 of the 63 recruiting trials that Fred Hutch itself leads, because those records name their site "Fred Hutch/University of Washington Cancer Consortium". The registry spells this one institution 60 different ways in this cohort. That finding shaped the design: the pipeline matches sites with a documented pattern, keeps every facility name exactly as entered, and never rewrites a sponsor's text.
+A location search for "Fred Hutchinson" returns 238 studies and misses 62 of the 63 recruiting trials that Fred Hutch itself leads, because those records name their site "Fred Hutch/University of Washington Cancer Consortium". The registry spells this institution 60 different ways in this cohort. The pipeline matches sites with one documented pattern and keeps every facility name as entered.
 
 The pipeline requests only the fields the site uses. It does not fetch, store or publish the names, phone numbers or email addresses of study staff. Contact details change often and a copy goes stale, so each trial page links to the official record for them.
 
@@ -102,7 +102,7 @@ The records nest (a trial has many conditions, arms and sites), and the differen
 
 ### Missing and unusual values
 
-The rule: a missing value is `null`, never an empty string or "N/A". An empty array appears only where "none" is a real answer. Registry codes that mean "not applicable" stay explicit codes.
+A missing value is `null`, not an empty string or "N/A". An empty array appears only where "none" is a real answer. Registry codes that mean "not applicable" stay as explicit codes.
 
 | Case (count in this dataset) | In the files | The site shows |
 |---|---|---|
@@ -117,7 +117,7 @@ The rule: a missing value is `null`, never an empty string or "N/A". An empty ar
 | No detailed description (91) | `null` | "The study team did not provide a detailed description." |
 | Status not verified by the sponsor for 12 months (11) | A data note | "Status last confirmed" with the date |
 
-Data notes are computed once, in the pipeline, relative to the date of the snapshot. The site displays them and never recomputes them.
+Data notes are computed in the pipeline, relative to the date of the snapshot. The site only displays them.
 
 ### Validation
 
@@ -127,11 +127,11 @@ The build is deterministic. It reads no clock, network or environment, so the sa
 
 ## The visualization
 
-The chart answers "how far along in testing are these trials?" with one horizontal bar per phase category. I chose phase for three reasons. Every trial is in exactly one category, so the bars add up to the list. The categories are the registry's own vocabulary, so the chart makes no editorial grouping. And phase is the central unfamiliar term, so a definition beside each bar teaches it while the reader looks at the counts.
+The chart answers "how far along in testing are these trials?" with one horizontal bar per phase category. Every trial is in exactly one category, so the bars add up to the list. The categories are the registry's own vocabulary, so the chart needs no grouping of my own. Phase is also the term readers are least likely to know, and each bar has its definition next to it.
 
 Each bar is also a checkbox that filters the list. A bar's count is the number of trials that match the search and every other filter, and the chart and the list are computed from the same filter state, so the sum of the checked bars equals the number of cards shown. A unit test checks this for every combination of phase selections against the real data. Trials with no phase get their own bars ("Not applicable", "No phase (observational study)"), so the chart never drops a record. The same numbers are available as a table under the chart.
 
-The chart is HTML and CSS with native checkboxes and no chart library. Each bar needs to be a real control with an accessible name, labels need to wrap on a phone, and the component is short enough to read in one sitting.
+The chart is HTML and CSS with native checkboxes and no chart library. Each bar has to be a real control with an accessible name, and labels have to wrap on a phone. The component is about 100 lines.
 
 I rejected a chart of conditions by phase. A trial with several conditions would be counted in several bars, so the bars would no longer add up to the list. Condition groups are a filter with counts instead, and its legend says that a trial can appear in more than one group.
 
@@ -183,7 +183,7 @@ infra/         Terraform, the CloudFront Function and the release script
 docs/          The AWS production plan
 ```
 
-## Left out on purpose
+## Not included
 
 - **A second chart, a map or a timeline.** Completion dates are almost all estimates and every trial shares the Fred Hutch site by definition, so these would chart guesses or constants.
 - **Machine-written summaries of trials.** They would add text that no sponsor wrote to a health-related page.

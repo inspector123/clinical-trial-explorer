@@ -69,8 +69,8 @@ export const COHORT_PARAMS = {
 export const COHORT = {
   title: 'Recruiting studies with a site at Fred Hutch',
   definition:
-    'This is every study on ClinicalTrials.gov whose overall status is Recruiting and that lists at least one ' +
-    'study site whose name contains “Fred Hutch” or “Fred Hutchinson”.',
+    'Studies on ClinicalTrials.gov with overall status Recruiting and at least one study site whose name ' +
+    'contains “Fred Hutch” or “Fred Hutchinson”.',
 } as const;
 
 /**

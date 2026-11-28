@@ -43,7 +43,7 @@ const SECTIONS = {
   facts: 'Key facts',
   summary: 'Summary',
   eligibility: 'Who can join',
-  sites: 'Where the study runs and how to ask about it',
+  sites: 'Locations and contact',
   tests: 'What the study tests',
   measures: 'What the study measures',
   design: 'Study design',
@@ -114,7 +114,7 @@ export default async function TrialPage({ params }: TrialPageProps) {
         {trial.notes.length > 0 && (
           <Notice tone="warn">
             <p>
-              <strong>Read this record with care.</strong>
+              <strong>Notes on this record</strong>
             </p>
             <ul className={styles.noteList}>
               {trial.notes.map((note) => {

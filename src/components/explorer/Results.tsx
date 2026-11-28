@@ -41,7 +41,7 @@ export function ResultsHeading({
       <p className="visually-hidden" role="status">
         {loading ? 'Loading trials.' : announcement}
       </p>
-      <p className={styles.order}>Trials recruiting at the Fred Hutch site come first, then the most recently updated.</p>
+      <p className={styles.order}>Sorted by recruiting at Fred Hutch, then most recently updated.</p>
     </div>
   );
 }

@@ -61,7 +61,7 @@ export const TERMS: Record<TermKey, GlossaryTerm> = {
   },
   conditions: {
     label: 'Conditions',
-    short: "The diseases or health issues the study is about, in the sponsor's own words.",
+    short: 'The diseases or health issues the study is about, as the sponsor entered them.',
     definition:
       'The disease, disorder, syndrome, illness, or injury that is being studied. On ClinicalTrials.gov, conditions ' +
       'may also include other health-related issues, such as lifespan, quality of life, and health risks.',
@@ -228,7 +228,7 @@ export const TERMS: Record<TermKey, GlossaryTerm> = {
   },
   ageGroups: {
     label: 'Age groups',
-    short: 'Child (under 18), adult (18 to 64) or older adult (65 and over), worked out from the age limits.',
+    short: 'Child (under 18), adult (18 to 64) or older adult (65 and over), derived from the age limits.',
     definition:
       'A type of eligibility criteria that indicates the age a person must be to participate in a clinical study. ' +
       'ClinicalTrials.gov places each study in the age groups that its age limits cover: child (birth to 17), ' +

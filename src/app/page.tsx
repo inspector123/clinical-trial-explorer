@@ -32,8 +32,8 @@ export default function OverviewPage() {
       <div className={styles.intro}>
         <h1>{manifest.cohort.title}</h1>
         <p className={styles.lead}>
-          {formatCount(config.total, 'study is', 'studies are')} looking for participants. See how far along in testing
-          they are, then narrow the list to the ones worth a closer look.
+          {formatCount(config.total, 'study is', 'studies are')} open to new participants. Search, or filter by phase,
+          condition or age.
         </p>
         <p className={styles.definition}>
           <strong>Included:</strong> {manifest.cohort.definition} Data from ClinicalTrials.gov as of{' '}

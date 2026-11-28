@@ -80,7 +80,7 @@ export default function AboutPage() {
           against the site’s data rules and published {formatCount(counts.trials, 'study', 'studies')}.
         </p>
         {manifest.rejected.length === 0 ? (
-          <p>No study was left out.</p>
+          <p>None were rejected.</p>
         ) : (
           <>
             <p>These studies were left out, with the reasons:</p>
@@ -98,8 +98,7 @@ export default function AboutPage() {
       <section className={styles.section} aria-labelledby="completeness">
         <h2 id="completeness">How complete the records are</h2>
         <p>
-          Records leave things out. Where a value is missing, the site says “Not reported” instead of guessing. This table
-          counts the published studies that report each field.
+          Missing values are shown as “Not reported”. This table counts the published studies that report each field.
         </p>
         <div className={styles.tableWrap}>
           <table className={styles.table}>
@@ -133,12 +132,12 @@ export default function AboutPage() {
       <section className={styles.section} aria-labelledby="estimates">
         <h2 id="estimates">Actual and estimated dates</h2>
         <p>
-          For a study that is still recruiting, most dates are plans. The registry marks each date as actual or
-          estimated, and older records sometimes do not say. Trial pages print each date with that mark.
+          Most dates on a recruiting study are estimates. The registry marks each date as actual or estimated, and
+          some older records do not say which.
         </p>
         <div className={styles.tableWrap}>
           <table className={styles.table}>
-            <caption>How sure each kind of date is</caption>
+            <caption>Dates by type</caption>
             <thead>
               <tr>
                 <th scope="col">Date</th>
@@ -186,8 +185,8 @@ export default function AboutPage() {
         <p>The site reads these JSON files. They are the same files this page was built from.</p>
         <ul className={styles.files}>
           <li>
-            <a href={withBasePath('/data/trials.json')}>trials.json</a>: one summary record per study. The chart, the
-            filters and the list are all computed from this one array in the browser.
+            <a href={withBasePath('/data/trials.json')}>trials.json</a>: one summary record per study. The chart and
+            the list are computed from this file in the browser.
           </li>
           <li>
             <a href={withBasePath('/data/manifest.json')}>manifest.json</a>: where and when the data was copied, the

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "cohort": {
     "title": "Recruiting studies with a site at Fred Hutch",
-    "definition": "This is every study on ClinicalTrials.gov whose overall status is Recruiting and that lists at least one study site whose name contains “Fred Hutch” or “Fred Hutchinson”."
+    "definition": "Studies on ClinicalTrials.gov with overall status Recruiting and at least one study site whose name contains “Fred Hutch” or “Fred Hutchinson”."
   },
   "source": {
     "endpoint": "https://clinicaltrials.gov/api/v2/studies",
@@ -28,8 +28,8 @@
   "files": [
     {
       "path": "glossary.json",
-      "bytes": 83543,
-      "sha256": "e107033219d20e492d20e44013e7aaa7d84e1a8ffb6782891ed25a84f5e99670"
+      "bytes": 83495,
+      "sha256": "25a0f8934f8c4863d3ec919a549ace00ff6657528065294ed1cd0ed92a038206"
     },
     {
       "path": "trials.json",
